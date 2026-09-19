@@ -1,0 +1,45 @@
+{
+  "name": "rule-based-scanner",
+  "status": "completed",
+  "message": "Rule scanner completed with 2 finding(s).",
+  "findings_count": 2,
+  "duration_seconds": 0.289,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\representative-5\\20260715-210122\\express-standard-no-llm\\tool-execution\\rule-based-scanner-execution.json",
+  "findings": [
+    {
+      "finding_id": "4ce0494c6902",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/res.redirect.js",
+      "line": 115,
+      "snippet": "var xss = 'javascript:eval(document.body.innerHTML=`<p>XSS</p>`);';",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "e0767e94c103",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/res.redirect.js",
+      "line": 116,
+      "snippet": "var encodedXss = 'javascript:eval(document.body.innerHTML=%60%3Cp%3EXSS%3C/p%3E%60);';",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "JavaScript"
+      }
+    }
+  ]
+}

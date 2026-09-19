@@ -1,0 +1,10 @@
+{
+  "name": "eslint-security",
+  "status": "completed",
+  "message": "ESLint security completed with 0 finding(s).",
+  "findings_count": 0,
+  "duration_seconds": 2.086,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\representative-5\\stabilization-final\\express\\tool-execution\\eslint-security-execution.json",
+  "findings": []
+}

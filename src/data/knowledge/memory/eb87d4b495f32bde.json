@@ -1,0 +1,3275 @@
+{
+  "project_fingerprint": "eb87d4b495f32bde",
+  "project_root": "E:\\Code\\semester6\\AgentAudit\\test\\ansible-devel",
+  "scan_timestamp": "2026-07-16T04:50:33.807988+00:00",
+  "mode": "research",
+  "languages": {
+    "C#": 13,
+    "Go": 1,
+    "Python": 1503,
+    "Shell": 224
+  },
+  "frameworks": [],
+  "source_file_count": 1741,
+  "confirmed_findings": [],
+  "rejected_findings": [
+    {
+      "finding_id": "a274afcae23f",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "lib/ansible/cli/scripts/ansible_connection_cli_stub.py",
+      "line": 254,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "0fee91272144",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "lib/ansible/cli/scripts/ansible_connection_cli_stub.py",
+      "line": 255,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "67ca767f976a",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "lib/ansible/module_utils/service.py",
+      "line": 257,
+      "title": "不安全反序列化可能触发代码执行"
+    }
+  ],
+  "pending_findings": [
+    {
+      "finding_id": "f6b4b28c68b7",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "hacking/report.py",
+      "line": 210,
+      "title": "SQL 查询疑似通过字符串拼接构造"
+    },
+    {
+      "finding_id": "b73fe0ff2626",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "hacking/test-module.py",
+      "line": 233,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "2dab812ef68f",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "hacking/test-module.py",
+      "line": 262,
+      "title": "Python 命令执行参数可能可控"
+    },
+    {
+      "finding_id": "08f9c1b0fd22",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "hacking/test-module.py",
+      "line": 264,
+      "title": "shell=True 的子进程调用可能使用 f-string 拼接命令"
+    },
+    {
+      "finding_id": "6058b7d31468",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/cli/__init__.py",
+      "line": 524,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "8977e6c1497e",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/plugins/lookup/lines.py",
+      "line": 56,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "4d059967704c",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/plugins/lookup/pipe.py",
+      "line": 68,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "b65979cd4c69",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "lib/ansible/plugins/strategy/__init__.py",
+      "line": 1202,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "0742469f5a22",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "lib/ansible/plugins/strategy/__init__.py",
+      "line": 1225,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "6bf0e3e15b9c",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 583,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "c074ccedc3c1",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 614,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "895affec761c",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/cli/scripts/ansible_connection_cli_stub.py",
+      "line": 47,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "dd9fdbb4f91d",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/module_utils/connection.py",
+      "line": 63,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "a51de611633a",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/plugins/connection/ssh.py",
+      "line": 605,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "837a16a77430",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/plugins/inventory/__init__.py",
+      "line": 314,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "9955b34d9372",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/plugins/inventory/__init__.py",
+      "line": 318,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "1d87a1f2bd10",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/plugins/lookup/password.py",
+      "line": 271,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "ffec313c660c",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/vars/manager.py",
+      "line": 85,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "e864cf3c7372",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/vars/manager.py",
+      "line": 128,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "1c1cbb0e17b8",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "hacking/azp/incidental.py",
+      "line": 312,
+      "title": "Python 命令执行参数可能可控"
+    },
+    {
+      "finding_id": "c69237cd09c7",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "hacking/create_deprecation_bug_reports.py",
+      "line": 129,
+      "title": "SQL 查询通过 f-string 插值构造"
+    },
+    {
+      "finding_id": "dad63cec7cbc",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "hacking/create_deprecation_bug_reports.py",
+      "line": 163,
+      "title": "SQL 查询通过 f-string 插值构造"
+    },
+    {
+      "finding_id": "d86bc8506802",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "hacking/create_deprecation_bug_reports.py",
+      "line": 164,
+      "title": "SQL 查询通过 f-string 插值构造"
+    },
+    {
+      "finding_id": "8fcbfccc36b4",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "High",
+      "file_path": "hacking/report.py",
+      "line": 200,
+      "title": "Avoiding SQL string concatenation: untrusted input concatenated with raw SQL query can result in SQL Injection. In order to execute raw query safely, prepared statement should be used. SQLAlchemy provides TextualSQL to easily used prepared statement with named parameters. For complex SQL composition, use SQL Expression Language or Schema Definition Language. In most cases, SQLAlchemy ORM will be a better option."
+    },
+    {
+      "finding_id": "4542d3326229",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "High",
+      "file_path": "hacking/report.py",
+      "line": 201,
+      "title": "Avoiding SQL string concatenation: untrusted input concatenated with raw SQL query can result in SQL Injection. In order to execute raw query safely, prepared statement should be used. SQLAlchemy provides TextualSQL to easily used prepared statement with named parameters. For complex SQL composition, use SQL Expression Language or Schema Definition Language. In most cases, SQLAlchemy ORM will be a better option."
+    },
+    {
+      "finding_id": "51e8d8cb3fc0",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "hacking/test-module.py",
+      "line": 182,
+      "title": "Python 命令执行参数可能可控"
+    },
+    {
+      "finding_id": "2385560bd8b2",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "hacking/test-module.py",
+      "line": 227,
+      "title": "Python 命令执行参数可能可控"
+    },
+    {
+      "finding_id": "62c74995e70d",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "hacking/update-sanity-requirements.py",
+      "line": 50,
+      "title": "Python 命令执行参数可能可控"
+    },
+    {
+      "finding_id": "62938641e935",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "hacking/update-sanity-requirements.py",
+      "line": 55,
+      "title": "Python 命令执行参数可能可控"
+    },
+    {
+      "finding_id": "97ff8ca698b0",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "hacking/update-sanity-requirements.py",
+      "line": 56,
+      "title": "Python 命令执行参数可能可控"
+    },
+    {
+      "finding_id": "cc719aa6f0d4",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "hacking/update-sanity-requirements.py",
+      "line": 63,
+      "title": "Python 命令执行参数可能可控"
+    },
+    {
+      "finding_id": "51d862ce4935",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/cli/__init__.py",
+      "line": 511,
+      "title": "shell=True 的子进程调用可能使用 f-string 拼接命令"
+    },
+    {
+      "finding_id": "63a778384623",
+      "category": "compatibility",
+      "severity": "High",
+      "file_path": "lib/ansible/compat/importlib_resources.py",
+      "line": 19,
+      "title": "Found 'importlib.resources', which is a module only available on Python 3.7+. This does not work in lower versions, and therefore is not backwards compatible. Use importlib_resources instead for older Python versions."
+    },
+    {
+      "finding_id": "4d056dddcc56",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/executor/powershell/module_manifest.py",
+      "line": 79,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "24b875252898",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/executor/powershell/module_manifest.py",
+      "line": 162,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "e8699bb536a6",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/galaxy/collection/gpg.py",
+      "line": 41,
+      "title": "SQL 查询通过 f-string 插值构造"
+    },
+    {
+      "finding_id": "18da169ad9b4",
+      "category": "compatibility",
+      "severity": "High",
+      "file_path": "lib/ansible/galaxy/collection/gpg.py",
+      "line": 73,
+      "title": "the `encoding` argument to Popen is only available on Python 3.6+"
+    },
+    {
+      "finding_id": "02bfa4ab5be9",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/basic.py",
+      "line": 1945,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "c8e615cedae8",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/common/respawn.py",
+      "line": 62,
+      "title": "Python 命令执行参数可能可控"
+    },
+    {
+      "finding_id": "84d8301a8767",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/aix.py",
+      "line": 168,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "e8d95b8eb861",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 59,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "77d03d9907f1",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 64,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "b6bc94c776ad",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 67,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "2102ea9abc0e",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 70,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "1bf315e210f7",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 74,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "af7ef4a7191d",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 76,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "02616cdbc01e",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 79,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "d3e00362f0a6",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 85,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "f836c12e1209",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 94,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "2aff09f0ce95",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 97,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "903d97be8d6e",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 99,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "20b8b564c17f",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 101,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "954000059cc9",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 111,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "ff9b4e5230b7",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 124,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "95e5b06fbc55",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 129,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "8e04f3dfeca0",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 134,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "3cb81a511628",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 152,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "53392af4e31f",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 154,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "e563f017e96d",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/system/distribution.py",
+      "line": 594,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "a588b9b01e5d",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/facts/system/service_mgr.py",
+      "line": 90,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "e47472395e66",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "lib/ansible/module_utils/six/__init__.py",
+      "line": 746,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "559580e33d50",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/cron.py",
+      "line": 273,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "e9041732cc2f",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/cron.py",
+      "line": 324,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "e3a5d83bbb72",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/expect.py",
+      "line": 97,
+      "title": "疑似硬编码密钥或口令"
+    },
+    {
+      "finding_id": "e6e71f376749",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/hostname.py",
+      "line": 419,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "a28b82219f59",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/package_facts.py",
+      "line": 429,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "255807afe67e",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/rpm_key.py",
+      "line": 212,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "3bd045cd4c87",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 152,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "5c99099095da",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 166,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "e73f1c6af9d3",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 169,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "cbbfdeb36615",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 179,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "a7ef83bd181b",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 198,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "3aa0bd20a9ea",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 199,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "f9a913231aeb",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 261,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "1b285d522b5c",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 289,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "b3fdc7875e2b",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 300,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "e9aad4261d3b",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/plugins/loader.py",
+      "line": 1328,
+      "title": "SQL 查询通过 f-string 插值构造"
+    },
+    {
+      "finding_id": "74100f1dbb87",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/plugins/loader.py",
+      "line": 1329,
+      "title": "SQL 查询通过 f-string 插值构造"
+    },
+    {
+      "finding_id": "8067c73edcf2",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/plugins/lookup/pipe.py",
+      "line": 22,
+      "title": "使用了 shell=True 的子进程调用"
+    },
+    {
+      "finding_id": "1b4f757669e9",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "lib/ansible/plugins/strategy/__init__.py",
+      "line": 1237,
+      "title": "execute() 调用使用了字符串拼接的 SQL"
+    },
+    {
+      "finding_id": "8dc045d2ff7e",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "packaging/release.py",
+      "line": 444,
+      "title": "SQL 查询通过 f-string 插值构造"
+    },
+    {
+      "finding_id": "1d70e4dc7d85",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "packaging/release.py",
+      "line": 612,
+      "title": "SQL 查询通过 f-string 插值构造"
+    },
+    {
+      "finding_id": "ee7e23bc7520",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "packaging/release.py",
+      "line": 616,
+      "title": "SQL 查询通过 f-string 插值构造"
+    },
+    {
+      "finding_id": "0bee0cef5a70",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "packaging/release.py",
+      "line": 889,
+      "title": "SQL 查询通过 f-string 插值构造"
+    },
+    {
+      "finding_id": "c68f1160dd2a",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "packaging/release.py",
+      "line": 1454,
+      "title": "SQL 查询通过 f-string 插值构造"
+    },
+    {
+      "finding_id": "d68cfc5be549",
+      "category": "CWE-939: Improper Authorization in Handler for Custom URL Scheme",
+      "severity": "Medium",
+      "file_path": ".azure-pipelines/scripts/publish-codecov.py",
+      "line": 81,
+      "title": "Detected a dynamic value being used with urllib. urllib supports 'file://' schemes, so a dynamic value controlled by a malicious actor may allow them to read arbitrary files. Audit uses of urllib calls to ensure user data cannot control the URLs, or consider using the 'requests' library instead."
+    },
+    {
+      "finding_id": "7e1a04c98767",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "file_path": "lib/ansible/cli/doc.py",
+      "line": 635,
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code."
+    },
+    {
+      "finding_id": "a633c74e803e",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "lib/ansible/cli/pull.py",
+      "line": 144,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "dc07998a693e",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "lib/ansible/executor/powershell/module_manifest.py",
+      "line": 322,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "9fac27280d6a",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "lib/ansible/module_utils/api.py",
+      "line": 135,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "9d136612904a",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "file_path": "lib/ansible/module_utils/connection.py",
+      "line": 58,
+      "title": "Avoid using `cPickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format."
+    },
+    {
+      "finding_id": "2088daf99121",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "file_path": "lib/ansible/module_utils/connection.py",
+      "line": 180,
+      "title": "Avoid using `cPickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format."
+    },
+    {
+      "finding_id": "ad962a2e8229",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "file_path": "lib/ansible/module_utils/service.py",
+      "line": 229,
+      "title": "Avoid using `pickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format."
+    },
+    {
+      "finding_id": "db5dfd3783f7",
+      "category": "CWE-326: Inadequate Encryption Strength",
+      "severity": "Medium",
+      "file_path": "lib/ansible/module_utils/urls.py",
+      "line": 150,
+      "title": "An insecure SSL version was detected. TLS versions 1.0, 1.1, and all SSL versions are considered weak encryption and are deprecated. Use 'ssl.PROTOCOL_TLSv1_2' or higher."
+    },
+    {
+      "finding_id": "9a53b901a72c",
+      "category": "CWE-326: Inadequate Encryption Strength",
+      "severity": "Medium",
+      "file_path": "lib/ansible/module_utils/urls.py",
+      "line": 573,
+      "title": "'ssl.wrap_socket()' is deprecated. This function creates an insecure socket without server name indication or hostname matching. Instead, create an SSL context using 'ssl.SSLContext()' and use that to wrap a socket."
+    },
+    {
+      "finding_id": "27c9d0df584d",
+      "category": "CWE-295: Improper Certificate Validation",
+      "severity": "Medium",
+      "file_path": "lib/ansible/module_utils/urls.py",
+      "line": 616,
+      "title": "The HTTPSConnection API has changed frequently with minor releases of Python. Ensure you are using the API for your version of Python securely. For example, Python 3 versions prior to 3.4.3 will not verify SSL certificates by default. See https://docs.python.org/3/library/http.client.html#http.client.HTTPSConnection for more information."
+    },
+    {
+      "finding_id": "0718230c59ad",
+      "category": "CWE-326: Inadequate Encryption Strength",
+      "severity": "Medium",
+      "file_path": "lib/ansible/module_utils/urls.py",
+      "line": 1023,
+      "title": "The 'ssl' module disables insecure cipher suites by default. Therefore, use of 'set_ciphers()' should only be used when you have very specialized requirements. Otherwise, you risk lowering the security of the SSL channel."
+    },
+    {
+      "finding_id": "ab063b21e7d7",
+      "category": "CWE-326: Inadequate Encryption Strength",
+      "severity": "Medium",
+      "file_path": "lib/ansible/module_utils/urls.py",
+      "line": 1234,
+      "title": "'ssl.wrap_socket()' is deprecated. This function creates an insecure socket without server name indication or hostname matching. Instead, create an SSL context using 'ssl.SSLContext()' and use that to wrap a socket."
+    },
+    {
+      "finding_id": "e560fa9477bd",
+      "category": "CWE-326: Inadequate Encryption Strength",
+      "severity": "Medium",
+      "file_path": "lib/ansible/module_utils/urls.py",
+      "line": 1245,
+      "title": "'ssl.wrap_socket()' is deprecated. This function creates an insecure socket without server name indication or hostname matching. Instead, create an SSL context using 'ssl.SSLContext()' and use that to wrap a socket."
+    },
+    {
+      "finding_id": "3b5510a8645c",
+      "category": "CWE-276: Incorrect Default Permissions",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/apt.py",
+      "line": 442,
+      "title": "These permissions `0o0755` are widely permissive and grant access to more people than may be necessary. A good default is `0o644` which gives read and write access to yourself and read access to everyone else."
+    },
+    {
+      "finding_id": "1a08ef591f3c",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/apt.py",
+      "line": 1356,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "f1c66dfc611b",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/apt_repository.py",
+      "line": 738,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "2747785e718a",
+      "category": "CWE-96: Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection')",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/hostname.py",
+      "line": 626,
+      "title": "Found non static data as an index to 'globals()'. This is extremely dangerous because it allows an attacker to execute arbitrary code on the system. Refactor your code not to use 'globals()'."
+    },
+    {
+      "finding_id": "a550ec06d8ed",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "lib/ansible/parsing/vault/__init__.py",
+      "line": 793,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "820412db1fa5",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "lib/ansible/plugins/action/__init__.py",
+      "line": 1140,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "1b8dd85d72b8",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "lib/ansible/plugins/action/reboot.py",
+      "line": 303,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "487e1d52f34a",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "lib/ansible/plugins/filter/core.py",
+      "line": 232,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "9707911a8f72",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "lib/ansible/plugins/shell/__init__.py",
+      "line": 86,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "9eb4980c8e2a",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 851,
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code."
+    },
+    {
+      "finding_id": "a6e7a6d8e24f",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 909,
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code."
+    },
+    {
+      "finding_id": "a3660d58e57c",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 924,
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code."
+    },
+    {
+      "finding_id": "fb98e826abea",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 1120,
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code."
+    },
+    {
+      "finding_id": "167fcade6a66",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 1133,
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code."
+    },
+    {
+      "finding_id": "aab412471b42",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 1183,
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code."
+    },
+    {
+      "finding_id": "7e1ada785685",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 1225,
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code."
+    },
+    {
+      "finding_id": "ddcef306aec8",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 1304,
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code."
+    },
+    {
+      "finding_id": "30f12b098bdb",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "file_path": "lib/ansible/utils/jsonrpc.py",
+      "line": 87,
+      "title": "Avoid using `pickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format."
+    },
+    {
+      "finding_id": "2749814e2256",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "lib/ansible/utils/vars.py",
+      "line": 42,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "75f5a733eff6",
+      "category": "CWE-96: Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection')",
+      "severity": "Medium",
+      "file_path": "lib/ansible/vars/manager.py",
+      "line": 298,
+      "title": "Found non static data as an index to 'globals()'. This is extremely dangerous because it allows an attacker to execute arbitrary code on the system. Refactor your code not to use 'globals()'."
+    },
+    {
+      "finding_id": "ac9db7a986fd",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "packaging/cli-doc/build.py",
+      "line": 106,
+      "title": "Detected direct use of jinja2. If not done properly, this may bypass HTML escaping which opens up the application to cross-site scripting (XSS) vulnerabilities. Prefer using the Flask method 'render_template()' and templates with a '.html' extension in order to prevent XSS."
+    },
+    {
+      "finding_id": "3cd822bb85c9",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "packaging/cli-doc/build.py",
+      "line": 108,
+      "title": "Detected direct use of jinja2. If not done properly, this may bypass HTML escaping which opens up the application to cross-site scripting (XSS) vulnerabilities. Prefer using the Flask method 'render_template()' and templates with a '.html' extension in order to prevent XSS."
+    },
+    {
+      "finding_id": "e15bac6bd9fb",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "file_path": "packaging/cli-doc/build.py",
+      "line": 141,
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code."
+    },
+    {
+      "finding_id": "8393e2de412a",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/module_utils/basic.py",
+      "line": 1580,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "0bc5609be9b3",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/module_utils/basic.py",
+      "line": 1595,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "b38510b05b21",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/assemble.py",
+      "line": 242,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "e7a55f1d2b0e",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/assemble.py",
+      "line": 247,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "c4c6f34ff40d",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/assemble.py",
+      "line": 253,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "8c5180ff50dd",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/copy.py",
+      "line": 587,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "24f291dd6dad",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/copy.py",
+      "line": 592,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "e2ba97f1e514",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/copy.py",
+      "line": 645,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "74ee96d8382a",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/find.py",
+      "line": 493,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "2a73734fc035",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/find.py",
+      "line": 514,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "e651daa68cf2",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/get_url.py",
+      "line": 638,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "a4b625ac9c7a",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/get_url.py",
+      "line": 649,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "c532828bb2e9",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/get_url.py",
+      "line": 696,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "10a44362c7c2",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/stat.py",
+      "line": 524,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "357fe9c13158",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/uri.py",
+      "line": 493,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "3440de12bc3e",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/uri.py",
+      "line": 494,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "97d6d02ce5a3",
+      "category": "Path Traversal",
+      "severity": "Medium",
+      "file_path": "lib/ansible/modules/yum_repository.py",
+      "line": 558,
+      "title": "文件路径可能由外部输入控制"
+    },
+    {
+      "finding_id": "901ac8cab9d0",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/plugins/action/fetch.py",
+      "line": 184,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "d8df2e482d33",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/plugins/action/fetch.py",
+      "line": 199,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "3227de0a558c",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/plugins/connection/psrp.py",
+      "line": 572,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "09a5e69121ad",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/plugins/shell/sh.py",
+      "line": 73,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "633ca783da30",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "lib/ansible/utils/hashing.py",
+      "line": 86,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "b55899b489ae",
+      "category": "Sensitive Data Exposure",
+      "severity": "Medium",
+      "file_path": "hacking/backport/backport_of_line_adder.py",
+      "line": 237,
+      "title": "敏感数据可能写入日志或错误响应"
+    }
+  ],
+  "evidence_summary": [
+    {
+      "finding_id": "a274afcae23f",
+      "decision": "Rejected",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用",
+        "反序列化数据来源可被外部控制"
+      ]
+    },
+    {
+      "finding_id": "0fee91272144",
+      "decision": "Rejected",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用",
+        "反序列化数据来源可被外部控制"
+      ]
+    },
+    {
+      "finding_id": "67ca767f976a",
+      "decision": "Rejected",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "f6b4b28c68b7",
+      "decision": "Needs Review",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "b73fe0ff2626",
+      "decision": "Needs Review",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "2dab812ef68f",
+      "decision": "Needs Review",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "08f9c1b0fd22",
+      "decision": "Needs Review",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "6058b7d31468",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "8977e6c1497e",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4d059967704c",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b65979cd4c69",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0742469f5a22",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6bf0e3e15b9c",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c074ccedc3c1",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "895affec761c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "dd9fdbb4f91d",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "a51de611633a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "837a16a77430",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "9955b34d9372",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "1d87a1f2bd10",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "ffec313c660c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "e864cf3c7372",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "1c1cbb0e17b8",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c69237cd09c7",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "dad63cec7cbc",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d86bc8506802",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8fcbfccc36b4",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释"
+      ]
+    },
+    {
+      "finding_id": "4542d3326229",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释"
+      ]
+    },
+    {
+      "finding_id": "51e8d8cb3fc0",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释"
+      ]
+    },
+    {
+      "finding_id": "2385560bd8b2",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释"
+      ]
+    },
+    {
+      "finding_id": "62c74995e70d",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "62938641e935",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释"
+      ]
+    },
+    {
+      "finding_id": "97ff8ca698b0",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释"
+      ]
+    },
+    {
+      "finding_id": "cc719aa6f0d4",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "51d862ce4935",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "63a778384623",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4d056dddcc56",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "24b875252898",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e8699bb536a6",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "18da169ad9b4",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "02bfa4ab5be9",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c8e615cedae8",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "84d8301a8767",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e8d95b8eb861",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "77d03d9907f1",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b6bc94c776ad",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2102ea9abc0e",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1bf315e210f7",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "af7ef4a7191d",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "02616cdbc01e",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d3e00362f0a6",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f836c12e1209",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2aff09f0ce95",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "903d97be8d6e",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "20b8b564c17f",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "954000059cc9",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ff9b4e5230b7",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "95e5b06fbc55",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8e04f3dfeca0",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3cb81a511628",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "53392af4e31f",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e563f017e96d",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a588b9b01e5d",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e47472395e66",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "559580e33d50",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e9041732cc2f",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e3a5d83bbb72",
+      "decision": "Needs Review",
+      "coverage": 0.6,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "值形态符合密钥、Token、密码或私钥特征",
+        "需要轮换或迁移到密钥管理"
+      ]
+    },
+    {
+      "finding_id": "e6e71f376749",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a28b82219f59",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "255807afe67e",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3bd045cd4c87",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5c99099095da",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e73f1c6af9d3",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "cbbfdeb36615",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a7ef83bd181b",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3aa0bd20a9ea",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f9a913231aeb",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1b285d522b5c",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b3fdc7875e2b",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e9aad4261d3b",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "74100f1dbb87",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8067c73edcf2",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1b4f757669e9",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8dc045d2ff7e",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1d70e4dc7d85",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ee7e23bc7520",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0bee0cef5a70",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c68f1160dd2a",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d68cfc5be549",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    },
+    {
+      "finding_id": "7e1a04c98767",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    },
+    {
+      "finding_id": "a633c74e803e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "dc07998a693e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "9fac27280d6a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "9d136612904a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2088daf99121",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ad962a2e8229",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "db5dfd3783f7",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9a53b901a72c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "27c9d0df584d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0718230c59ad",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ab063b21e7d7",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e560fa9477bd",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3b5510a8645c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1a08ef591f3c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "f1c66dfc611b",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "2747785e718a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a550ec06d8ed",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "820412db1fa5",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "1b8dd85d72b8",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "487e1d52f34a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "9707911a8f72",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "9eb4980c8e2a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a6e7a6d8e24f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a3660d58e57c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "fb98e826abea",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "167fcade6a66",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "aab412471b42",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7e1ada785685",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ddcef306aec8",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "30f12b098bdb",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2749814e2256",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "75f5a733eff6",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ac9db7a986fd",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3cd822bb85c9",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e15bac6bd9fb",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8393e2de412a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "0bc5609be9b3",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "b38510b05b21",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "e7a55f1d2b0e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "c4c6f34ff40d",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "8c5180ff50dd",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "24f291dd6dad",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "e2ba97f1e514",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "74ee96d8382a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "2a73734fc035",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "e651daa68cf2",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "a4b625ac9c7a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "c532828bb2e9",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "10a44362c7c2",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "357fe9c13158",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "3440de12bc3e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "97d6d02ce5a3",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "901ac8cab9d0",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "d8df2e482d33",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "3227de0a558c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "09a5e69121ad",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "633ca783da30",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "b55899b489ae",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "a274afcae23f",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "0fee91272144",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "67ca767f976a",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "f6b4b28c68b7",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要拼接 SQL 字符串。"
+    },
+    {
+      "finding_id": "b73fe0ff2626",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "2dab812ef68f",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。"
+    },
+    {
+      "finding_id": "08f9c1b0fd22",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "6058b7d31468",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "8977e6c1497e",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "4d059967704c",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "b65979cd4c69",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "0742469f5a22",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "6bf0e3e15b9c",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "c074ccedc3c1",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "895affec761c",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "dd9fdbb4f91d",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "a51de611633a",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "837a16a77430",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "9955b34d9372",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "1d87a1f2bd10",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "ffec313c660c",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "e864cf3c7372",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "1c1cbb0e17b8",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。"
+    },
+    {
+      "finding_id": "c69237cd09c7",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。"
+    },
+    {
+      "finding_id": "dad63cec7cbc",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。"
+    },
+    {
+      "finding_id": "d86bc8506802",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。"
+    },
+    {
+      "finding_id": "8fcbfccc36b4",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4542d3326229",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "51e8d8cb3fc0",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。"
+    },
+    {
+      "finding_id": "2385560bd8b2",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。"
+    },
+    {
+      "finding_id": "62c74995e70d",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。"
+    },
+    {
+      "finding_id": "62938641e935",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。"
+    },
+    {
+      "finding_id": "97ff8ca698b0",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。"
+    },
+    {
+      "finding_id": "cc719aa6f0d4",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。"
+    },
+    {
+      "finding_id": "51d862ce4935",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "63a778384623",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4d056dddcc56",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "24b875252898",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "e8699bb536a6",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。"
+    },
+    {
+      "finding_id": "18da169ad9b4",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "02bfa4ab5be9",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "c8e615cedae8",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。"
+    },
+    {
+      "finding_id": "84d8301a8767",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "e8d95b8eb861",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "77d03d9907f1",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "b6bc94c776ad",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "2102ea9abc0e",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "1bf315e210f7",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "af7ef4a7191d",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "02616cdbc01e",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "d3e00362f0a6",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "f836c12e1209",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "2aff09f0ce95",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "903d97be8d6e",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "20b8b564c17f",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "954000059cc9",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "ff9b4e5230b7",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "95e5b06fbc55",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "8e04f3dfeca0",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "3cb81a511628",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "53392af4e31f",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "e563f017e96d",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "a588b9b01e5d",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "e47472395e66",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "559580e33d50",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "e9041732cc2f",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "e3a5d83bbb72",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。"
+    },
+    {
+      "finding_id": "e6e71f376749",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "a28b82219f59",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "255807afe67e",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "3bd045cd4c87",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "5c99099095da",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "e73f1c6af9d3",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "cbbfdeb36615",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "a7ef83bd181b",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "3aa0bd20a9ea",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "f9a913231aeb",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "1b285d522b5c",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "b3fdc7875e2b",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "e9aad4261d3b",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。"
+    },
+    {
+      "finding_id": "74100f1dbb87",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。"
+    },
+    {
+      "finding_id": "8067c73edcf2",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    },
+    {
+      "finding_id": "1b4f757669e9",
+      "recommendation": "使用参数化查询：execute(query, (param,))，不要将拼接字符串传入 execute()。"
+    },
+    {
+      "finding_id": "8dc045d2ff7e",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。"
+    },
+    {
+      "finding_id": "1d70e4dc7d85",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。"
+    },
+    {
+      "finding_id": "ee7e23bc7520",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。"
+    },
+    {
+      "finding_id": "0bee0cef5a70",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。"
+    },
+    {
+      "finding_id": "c68f1160dd2a",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。"
+    },
+    {
+      "finding_id": "d68cfc5be549",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7e1a04c98767",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a633c74e803e",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "dc07998a693e",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "9fac27280d6a",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "9d136612904a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2088daf99121",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ad962a2e8229",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "db5dfd3783f7",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "9a53b901a72c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "27c9d0df584d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0718230c59ad",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ab063b21e7d7",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "e560fa9477bd",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3b5510a8645c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1a08ef591f3c",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "f1c66dfc611b",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "2747785e718a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a550ec06d8ed",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "820412db1fa5",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "1b8dd85d72b8",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "487e1d52f34a",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "9707911a8f72",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "9eb4980c8e2a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a6e7a6d8e24f",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a3660d58e57c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "fb98e826abea",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "167fcade6a66",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "aab412471b42",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7e1ada785685",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ddcef306aec8",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "30f12b098bdb",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2749814e2256",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "75f5a733eff6",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ac9db7a986fd",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3cd822bb85c9",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "e15bac6bd9fb",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "8393e2de412a",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "0bc5609be9b3",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "b38510b05b21",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "e7a55f1d2b0e",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "c4c6f34ff40d",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "8c5180ff50dd",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "24f291dd6dad",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "e2ba97f1e514",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "74ee96d8382a",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "2a73734fc035",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "e651daa68cf2",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "a4b625ac9c7a",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "c532828bb2e9",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "10a44362c7c2",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "357fe9c13158",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "3440de12bc3e",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "97d6d02ce5a3",
+      "recommendation": "将用户输入限制在固定目录内，规范化路径并拒绝 `..` 等路径穿越片段。"
+    },
+    {
+      "finding_id": "901ac8cab9d0",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "d8df2e482d33",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "3227de0a558c",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "09a5e69121ad",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "633ca783da30",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "b55899b489ae",
+      "recommendation": "脱敏后再记录日志，禁止将密钥、Token、卡号等写入日志或错误响应。"
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 258,
+    "total_cost_cny": 1.1048,
+    "total_input_tokens": 431911,
+    "total_output_tokens": 113243,
+    "soft_limit_cny": 40.0,
+    "hard_limit_cny": 40.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {
+      "astron-code-latest": {
+        "calls": 87,
+        "input_tokens": 62672,
+        "output_tokens": 37553,
+        "cost_cny": 0.0
+      },
+      "deepseek-v4-flash": {
+        "calls": 86,
+        "input_tokens": 149124,
+        "output_tokens": 39711,
+        "cost_cny": 0.2288
+      },
+      "deepseek-v4-pro": {
+        "calls": 85,
+        "input_tokens": 220115,
+        "output_tokens": 35979,
+        "cost_cny": 0.876
+      }
+    },
+    "by_role": {
+      "xfyun:auditor": {
+        "calls": 87,
+        "input_tokens": 62672,
+        "output_tokens": 37553,
+        "cost_cny": 0.0
+      },
+      "deepseek:critic": {
+        "calls": 86,
+        "input_tokens": 149124,
+        "output_tokens": 39711,
+        "cost_cny": 0.2288
+      },
+      "deepseek:judge": {
+        "calls": 85,
+        "input_tokens": 220115,
+        "output_tokens": 35979,
+        "cost_cny": 0.876
+      }
+    }
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:47:22.833472+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 148 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:48:45.931177+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:48:45.932377+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 148, ledger entries: 430",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:50:33.803652+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:50:33.804623+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:50:33.804635+00:00"
+    }
+  ]
+}

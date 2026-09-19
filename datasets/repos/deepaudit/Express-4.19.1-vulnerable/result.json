@@ -1,0 +1,28 @@
+{
+  "target": "Express-4.19.1-vulnerable",
+  "pair": "express",
+  "role": "vulnerable",
+  "project_id": "9a047fe0-fa6b-42c4-a328-0e3396b54a6a",
+  "task_id": "52887068-6a3b-41d3-b83f-77da217d29ce",
+  "status": "completed",
+  "findings_count": 20,
+  "summary": {
+    "task_id": "52887068-6a3b-41d3-b83f-77da217d29ce",
+    "status": "completed",
+    "security_score": 0,
+    "total_findings": 20,
+    "verified_findings": 3,
+    "severity_distribution": {
+      "high": 11,
+      "medium": 8,
+      "low": 1
+    },
+    "vulnerability_types": {
+      "other": 18,
+      "path_traversal": 2
+    },
+    "duration_seconds": 292,
+    "phases_completed": []
+  },
+  "has_report": true
+}

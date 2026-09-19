@@ -1,0 +1,27 @@
+{
+  "target": "Express-4.19.2-patched",
+  "pair": "express",
+  "role": "patched",
+  "project_id": "d4f437fd-4673-4dd3-b222-805ff7b9d517",
+  "task_id": "6a705dd0-ae79-461b-8713-5f647dbf0651",
+  "status": "completed",
+  "findings_count": 10,
+  "summary": {
+    "task_id": "6a705dd0-ae79-461b-8713-5f647dbf0651",
+    "status": "completed",
+    "security_score": 0,
+    "total_findings": 10,
+    "verified_findings": 0,
+    "severity_distribution": {
+      "medium": 4,
+      "high": 6
+    },
+    "vulnerability_types": {
+      "other": 9,
+      "path_traversal": 1
+    },
+    "duration_seconds": 262,
+    "phases_completed": []
+  },
+  "has_report": true
+}

@@ -1,0 +1,232 @@
+{
+  "name": "rule-based-scanner",
+  "status": "completed",
+  "message": "Rule scanner completed with 13 finding(s).",
+  "findings_count": 13,
+  "duration_seconds": 0.483,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\flask\\tool-execution\\rule-based-scanner-execution.json",
+  "findings": [
+    {
+      "finding_id": "831de18daa0e",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/flask/cli.py",
+      "line": 963,
+      "snippet": "eval(compile(f.read(), startup, \"exec\"), ctx)",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "824276b345f4",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/flask/config.py",
+      "line": 187,
+      "snippet": "exec(compile(config_file.read(), filename, \"exec\"), d.__dict__)",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "d87ab830fba3",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/flask/app.py",
+      "line": 804,
+      "snippet": "invoke :meth:`run` with ``debug=True`` and ``use_reloader=False``.",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "5d4d2b557c3e",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/flask/config.py",
+      "line": 46,
+      "snippet": "DEBUG = True",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "c1906e109ad3",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/test_basic.py",
+      "line": 1052,
+      "snippet": "app.debug = True",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "49ed4684b705",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/test_basic.py",
+      "line": 1600,
+      "snippet": "app.debug = True",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "44ccb050e286",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/test_basic.py",
+      "line": 1635,
+      "snippet": "app.debug = True",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e7c475f27374",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/test_basic.py",
+      "line": 1794,
+      "snippet": "app.run(hostname, port, debug=True)",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "0140804c2f65",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/test_cli.py",
+      "line": 371,
+      "snippet": "app.debug = True",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "2c2a4ba555cf",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/test_json.py",
+      "line": 271,
+      "snippet": "app.debug = True",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "20b28e909bbd",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/test_logging.py",
+      "line": 43,
+      "snippet": "app.debug = True",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "953f1eb6b41b",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/test_templating.py",
+      "line": 403,
+      "snippet": "app.run(debug=True)",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "4375a451f141",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/test_views.py",
+      "line": 172,
+      "snippet": "app.debug = True",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "Python"
+      }
+    }
+  ]
+}

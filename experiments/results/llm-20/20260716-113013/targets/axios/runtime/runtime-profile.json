@@ -1,0 +1,12 @@
+{
+  "kind": "node",
+  "framework": "Express",
+  "start_command": "npm run start",
+  "port": 3000,
+  "confidence": "High",
+  "evidence": [
+    "package.json scripts.start: node ./sandbox/server.js"
+  ],
+  "docker_available": true,
+  "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+}

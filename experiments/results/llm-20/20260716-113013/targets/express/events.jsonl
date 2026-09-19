@@ -1,0 +1,29 @@
+2026-07-16T11:53:24 batch-agent:started Starting target Express.
+2026-07-16T11:53:24 memory-agent:retrieved Retrieved historical audit memory: 6 findings from 2026-07-16T03:44:09.301352+00:00. Confirmed: 0, Rejected: 1, Pending: 5.
+2026-07-16T11:53:24 recon-agent:started Analyzing repository E:\Code\semester6\AgentAudit\test\express-master.
+2026-07-16T11:53:24 recon-agent:completed Detected 109 source files, 0 entry points, languages={'JavaScript': 109}.
+2026-07-16T11:53:24 scanner-agent:started rule-based-scanner started.
+2026-07-16T11:53:25 scanner-agent:completed rule-based-scanner finished with 0 finding(s) in 0.50s. Rule scanner completed with 0 finding(s).
+2026-07-16T11:53:25 scanner-agent:started semgrep started.
+2026-07-16T11:53:39 scanner-agent:completed semgrep finished with 48 finding(s) in 13.87s. Semgrep completed with 48 finding(s).
+2026-07-16T11:53:39 scanner-agent:started gitleaks started.
+2026-07-16T11:53:39 scanner-agent:completed gitleaks finished with 0 finding(s) in 0.61s. Gitleaks completed with 0 finding(s).
+2026-07-16T11:53:39 filter-agent:completed Raw findings: 48, After filtering: 6, After dedup: 6, Security: 6, Quality: 0
+2026-07-16T11:53:39 evidence-planner:started Iterative evidence loop for 6 findings (budget: 3/finding, 15 total).
+2026-07-16T11:55:36 evidence-planner:iteration 32f4a8cae209 iter 1: ast_analysis → controllable_source
+2026-07-16T11:55:36 evidence-planner:iteration 32f4a8cae209 iter 2: rag_lookup → missing_guard
+2026-07-16T11:55:36 evidence-planner:iteration 32f4a8cae209 iter 3: heuristic_review → propagation
+2026-07-16T11:55:36 evidence-planner:iteration 0205d3066a0e iter 1: ast_analysis → controllable_source
+2026-07-16T11:55:36 evidence-planner:iteration 6b9030acb0f6 iter 1: ast_analysis → controllable_source
+2026-07-16T11:55:36 evidence-planner:iteration a8c38ab22694 iter 1: ast_analysis → controllable_source
+2026-07-16T11:55:36 evidence-planner:iteration a8c38ab22694 iter 2: rag_lookup → missing_guard
+2026-07-16T11:55:36 evidence-planner:iteration a8c38ab22694 iter 3: heuristic_review → propagation
+2026-07-16T11:55:36 evidence-planner:iteration 9d31856615fa iter 1: ast_analysis → controllable_source
+2026-07-16T11:55:36 evidence-planner:iteration 9d31856615fa iter 2: rag_lookup → missing_guard
+2026-07-16T11:55:36 evidence-planner:iteration 9d31856615fa iter 3: heuristic_review → propagation
+2026-07-16T11:55:36 evidence-planner:iteration 44fca7af5aec iter 1: ast_analysis → controllable_source
+2026-07-16T11:55:36 evidence-planner:iteration 44fca7af5aec iter 2: rag_lookup → missing_guard
+2026-07-16T11:55:36 evidence-planner:iteration 44fca7af5aec iter 3: heuristic_review → propagation
+2026-07-16T11:55:36 evidence-planner:completed Iterative loop done: 14 iterations, 6 reviews, 0 validations.
+2026-07-16T11:55:36 memory-agent:completed Audit memory saved to E:\Code\semester6\AgentAudit\1\AgentAudit\src\data\knowledge\memory\ea5e484133946ae3.json
+2026-07-16T11:55:37 batch-agent:completed Express completed with 6 finding(s).

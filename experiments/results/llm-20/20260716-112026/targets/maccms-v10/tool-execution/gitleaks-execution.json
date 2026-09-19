@@ -1,0 +1,96 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 5 finding(s).",
+  "findings_count": 5,
+  "duration_seconds": 1.047,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-112026\\targets\\maccms-v10\\tool-execution\\gitleaks-execution.json",
+  "findings": [
+    {
+      "finding_id": "8387041e34ce",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "application/extra/maccms.php",
+      "line": 203,
+      "snippet": "appkey' => 'REDACTED'",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/maccms10-master/application/extra/maccms.php:generic-api-key:203"
+      }
+    },
+    {
+      "finding_id": "eaa8638c8513",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "application/extra/maccms.php",
+      "line": 216,
+      "snippet": "appkey' => 'REDACTED'",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/maccms10-master/application/extra/maccms.php:generic-api-key:216"
+      }
+    },
+    {
+      "finding_id": "7a721230f6d8",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "extend/qiniu/src/Qiniu/Zone.php",
+      "line": 134,
+      "snippet": "apiHost = \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/maccms10-master/extend/qiniu/src/Qiniu/Zone.php:generic-api-key:134"
+      }
+    },
+    {
+      "finding_id": "f616ea7a4fbf",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "extend/qiniu/src/Qiniu/Zone.php",
+      "line": 138,
+      "snippet": "apiHost = \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/maccms10-master/extend/qiniu/src/Qiniu/Zone.php:generic-api-key:138"
+      }
+    },
+    {
+      "finding_id": "aac2aa43f79a",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "static/player/videojs/video.min.js",
+      "line": 12,
+      "snippet": "key:\"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/maccms10-master/static/player/videojs/video.min.js:generic-api-key:12"
+      }
+    }
+  ]
+}

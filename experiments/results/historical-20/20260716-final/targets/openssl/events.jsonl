@@ -1,0 +1,11 @@
+2026-07-16T01:35:26 batch-agent:started Starting target OpenSSL.
+2026-07-16T01:35:26 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\openssl-master.
+2026-07-16T01:35:50 recon-agent:completed Detected 1803 source files.
+2026-07-16T01:35:50 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:36:05 scanner-agent:completed rule-based-scanner finished with 646 finding(s) in 14.85s. Rule scanner completed with 646 finding(s).
+2026-07-16T01:36:05 scanner-agent:started semgrep started.
+2026-07-16T01:39:05 scanner-agent:failed semgrep finished with 0 finding(s) in 180.34s. Semgrep produced no JSON output. Exit code: 124. Details: Command timed out after 180s: C:\Users\yayag\anaconda3\python.exe -c import sys; sys.argv[0]='semgrep'; from semgrep.console_scripts.pysemgrep import main; main() scan --config auto --json --quiet E:\Code\semester6\AgentAudit\test\openssl-master
+2026-07-16T01:39:05 scanner-agent:started gitleaks started.
+2026-07-16T01:39:15 scanner-agent:completed gitleaks finished with 6949 finding(s) in 9.60s. Gitleaks completed with 6949 finding(s).
+2026-07-16T01:39:15 filter-agent:completed Raw findings: 7595, After filtering: 560, After dedup: 558, Security: 558, Quality: 0
+2026-07-16T01:39:20 batch-agent:completed OpenSSL completed with 558 finding(s).

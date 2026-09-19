@@ -1,0 +1,1886 @@
+{
+  "project_fingerprint": "8338a97ea43508c6",
+  "project_root": "E:\\Code\\semester6\\AgentAudit\\test\\gogs-main",
+  "scan_timestamp": "2026-07-16T04:22:29.356777+00:00",
+  "mode": "research",
+  "languages": {
+    "Go": 265,
+    "JavaScript": 169,
+    "SQL": 1,
+    "Shell": 5
+  },
+  "frameworks": [],
+  "source_file_count": 440,
+  "confirmed_findings": [],
+  "rejected_findings": [
+    {
+      "finding_id": "97b1d35edcf4",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/cmd/hook.go",
+      "line": 146,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "8c8a5aa48efe",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/cmd/hook.go",
+      "line": 180,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    }
+  ],
+  "pending_findings": [
+    {
+      "finding_id": "309a49599abc",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/sha1.go",
+      "line": 13,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "a168a3b0aa66",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/cmd/hook.go",
+      "line": 264,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "8feed6dddd59",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/cmd/serv.go",
+      "line": 259,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "f731483471e0",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/cmd/serv.go",
+      "line": 261,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "94d51f5ebb3b",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/process/manager.go",
+      "line": 86,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "03ebe838e623",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/ssh/ssh.go",
+      "line": 81,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "17bc6a6166e0",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/testutil/exec.go",
+      "line": 22,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "14c42335dfb4",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/codeql.yml",
+      "line": 17,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "d1d773163e60",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/codeql.yml",
+      "line": 30,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "bcbb784fdc49",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/codeql.yml",
+      "line": 38,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "f6dc7f47f57d",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/codeql.yml",
+      "line": 52,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "83b332cfb8d2",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 24,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "392de3608c1c",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 29,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "dfb6527188c5",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 31,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "0589a3264cd2",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 34,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "d44b3342df17",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 47,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "7ceaa6936445",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 52,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "3b462e7598ef",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 58,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "d81b2c3babbc",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 67,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "3d45cce8434c",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 90,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "407887364eac",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 93,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "51926bf2622a",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 106,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "0f0ff37b0a52",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 111,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "fdf1d35d7618",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 113,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "7a7dfc7227e0",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 128,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "c76de319d3a3",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 131,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "d6833858b4df",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 144,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "73d5b1ead235",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 160,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "a4449347b359",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 162,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "b9560d802ede",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 165,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "02e9401aef95",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 178,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "647244dc886b",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 183,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "18a5d64ccd11",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 189,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "2519c33eb2c3",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/docker.yml",
+      "line": 198,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "344c5d853d15",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/go.yml",
+      "line": 27,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "3858ad911f31",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/go.yml",
+      "line": 29,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "92ba88e5d5a7",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/go.yml",
+      "line": 34,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "85cfa0c35759",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/go.yml",
+      "line": 61,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "1a1803e6a222",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/go.yml",
+      "line": 65,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "b81dfaa889ee",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/go.yml",
+      "line": 69,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "ea41ad756d82",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/go.yml",
+      "line": 74,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "809e4b1f701f",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/lsif.yml",
+      "line": 16,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "35e7c7715384",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/lsif.yml",
+      "line": 18,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "7feb4e167638",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/shell.yml",
+      "line": 12,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "779064fa2ab1",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/shell.yml",
+      "line": 14,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "577ce8f2ccfb",
+      "category": "CWE-400: Uncontrolled Resource Consumption",
+      "severity": "Medium",
+      "file_path": "internal/assets/templates/templates_gen.go",
+      "line": 174,
+      "title": "Detected a possible denial-of-service via a zip bomb attack. By limiting the max bytes read, you can mitigate this attack. `io.CopyN()` can specify a size. "
+    },
+    {
+      "finding_id": "c9c26137e54e",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "internal/db/mirror.go",
+      "line": 322,
+      "title": "Variable `m` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "cce01144fff0",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/email/email.go",
+      "line": 58,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "f4a2646d99cb",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/gitutil/diff.go",
+      "line": 36,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "334988ffa25e",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/gitutil/diff.go",
+      "line": 109,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "82028df46f55",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "internal/route/api/v1/repo/repo.go",
+      "line": 157,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "7f9e54cbeba6",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "internal/route/api/v1/repo/repo.go",
+      "line": 260,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "76f355d2ddc3",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/route/repo/view.go",
+      "line": 186,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "f4e3a73a99f1",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/route/repo/view.go",
+      "line": 192,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "982f71d92544",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/route/user/setting.go",
+      "line": 431,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "08f64c140f0a",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/template/template.go",
+      "line": 140,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "e5fb5a284be6",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/template/template.go",
+      "line": 144,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "2bfabd13512a",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/tool/tool.go",
+      "line": 308,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "7b0928237b3b",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "templates/repo/diff/page.tmpl",
+      "line": 19,
+      "title": "Detected template variable interpolation in an HTML tag. This is potentially vulnerable to cross-site scripting (XSS) attacks because a malicious actor has control over HTML but without the need to use escaped characters. Use explicit tags instead."
+    },
+    {
+      "finding_id": "97ab11edc1cb",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "internal/auth/github/github.go",
+      "line": 22,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "052992dce1e7",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "internal/auth/ldap/ldap.go",
+      "line": 143,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "5355e376b9fd",
+      "category": "CWE-338: Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)",
+      "severity": "Medium",
+      "file_path": "internal/avatar/avatar.go",
+      "line": 11,
+      "title": "Do not use `math/rand`. Use `crypto/rand` instead."
+    },
+    {
+      "finding_id": "ab4939628711",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "internal/cmd/hook.go",
+      "line": 242,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "0620c7242449",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "Medium",
+      "file_path": "internal/cmd/web.go",
+      "line": 710,
+      "title": "Found an HTTP server without TLS. Use 'http.ListenAndServeTLS' instead. See https://golang.org/pkg/net/http/#ListenAndServeTLS for more information."
+    },
+    {
+      "finding_id": "36d18443f518",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/md5.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "20361a3c3990",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/md5.go",
+      "line": 13,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "8ff5e58490ab",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/md5.go",
+      "line": 19,
+      "title": "Detected MD5 hash algorithm which is considered insecure. MD5 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "3665b8aa4fe2",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/sha1.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "edb4f66ec4ae",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/db/access_tokens.go",
+      "line": 108,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "fb66d0b84de8",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "internal/db/login_source.go",
+      "line": 179,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "eed84dfe9d6c",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/db/repo_editor.go",
+      "line": 62,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "8eda1640740e",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/db/users.go",
+      "line": 208,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "2bfd4b4a2a7d",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "internal/db/webhook.go",
+      "line": 700,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "6a608ff2d933",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "internal/email/message.go",
+      "line": 109,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "4c1a546c62f8",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/route/repo/tasks.go",
+      "line": 42,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "cc556879ef42",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/route/user/setting.go",
+      "line": 120,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "60124a14896d",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/template/template.go",
+      "line": 153,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "9a96f64e2917",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/tool/tool.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "ec094012319f",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/tool/tool.go",
+      "line": 9,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "13f1e4253c6d",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "internal/tool/tool.go",
+      "line": 117,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "13443a396e76",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "internal/tool/tool.go",
+      "line": 129,
+      "title": "Detected MD5 hash algorithm which is considered insecure. MD5 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    }
+  ],
+  "evidence_summary": [
+    {
+      "finding_id": "309a49599abc",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "97b1d35edcf4",
+      "decision": "Rejected",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    },
+    {
+      "finding_id": "8c8a5aa48efe",
+      "decision": "Rejected",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    },
+    {
+      "finding_id": "a168a3b0aa66",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "8feed6dddd59",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "f731483471e0",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "94d51f5ebb3b",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "03ebe838e623",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "17bc6a6166e0",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "14c42335dfb4",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d1d773163e60",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "bcbb784fdc49",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f6dc7f47f57d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "83b332cfb8d2",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "392de3608c1c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "dfb6527188c5",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0589a3264cd2",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d44b3342df17",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7ceaa6936445",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3b462e7598ef",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d81b2c3babbc",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3d45cce8434c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "407887364eac",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "51926bf2622a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0f0ff37b0a52",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "fdf1d35d7618",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7a7dfc7227e0",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c76de319d3a3",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d6833858b4df",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "73d5b1ead235",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a4449347b359",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b9560d802ede",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "02e9401aef95",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "647244dc886b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "18a5d64ccd11",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2519c33eb2c3",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "344c5d853d15",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3858ad911f31",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "92ba88e5d5a7",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "85cfa0c35759",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1a1803e6a222",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b81dfaa889ee",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ea41ad756d82",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "809e4b1f701f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "35e7c7715384",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7feb4e167638",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "779064fa2ab1",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "577ce8f2ccfb",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c9c26137e54e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "cce01144fff0",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f4a2646d99cb",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "334988ffa25e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "82028df46f55",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7f9e54cbeba6",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "76f355d2ddc3",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f4e3a73a99f1",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "982f71d92544",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "08f64c140f0a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e5fb5a284be6",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2bfabd13512a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7b0928237b3b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "97ab11edc1cb",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "052992dce1e7",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5355e376b9fd",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ab4939628711",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    },
+    {
+      "finding_id": "0620c7242449",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "36d18443f518",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "20361a3c3990",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "8ff5e58490ab",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3665b8aa4fe2",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "edb4f66ec4ae",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "fb66d0b84de8",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "eed84dfe9d6c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "8eda1640740e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "2bfd4b4a2a7d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6a608ff2d933",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4c1a546c62f8",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "cc556879ef42",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "60124a14896d",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "9a96f64e2917",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "ec094012319f",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "13f1e4253c6d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "13443a396e76",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "309a49599abc",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "97b1d35edcf4",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "8c8a5aa48efe",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a168a3b0aa66",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "8feed6dddd59",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f731483471e0",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "94d51f5ebb3b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "03ebe838e623",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "17bc6a6166e0",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "14c42335dfb4",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "d1d773163e60",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "bcbb784fdc49",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f6dc7f47f57d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "83b332cfb8d2",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "392de3608c1c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "dfb6527188c5",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0589a3264cd2",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "d44b3342df17",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7ceaa6936445",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3b462e7598ef",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "d81b2c3babbc",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3d45cce8434c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "407887364eac",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "51926bf2622a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0f0ff37b0a52",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "fdf1d35d7618",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7a7dfc7227e0",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c76de319d3a3",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "d6833858b4df",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "73d5b1ead235",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a4449347b359",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b9560d802ede",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "02e9401aef95",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "647244dc886b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "18a5d64ccd11",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2519c33eb2c3",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "344c5d853d15",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3858ad911f31",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "92ba88e5d5a7",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "85cfa0c35759",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1a1803e6a222",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b81dfaa889ee",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ea41ad756d82",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "809e4b1f701f",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "35e7c7715384",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7feb4e167638",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "779064fa2ab1",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "577ce8f2ccfb",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c9c26137e54e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "cce01144fff0",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f4a2646d99cb",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "334988ffa25e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "82028df46f55",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7f9e54cbeba6",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "76f355d2ddc3",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f4e3a73a99f1",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "982f71d92544",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "08f64c140f0a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "e5fb5a284be6",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2bfabd13512a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7b0928237b3b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "97ab11edc1cb",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "052992dce1e7",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5355e376b9fd",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ab4939628711",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0620c7242449",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "36d18443f518",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "20361a3c3990",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "8ff5e58490ab",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3665b8aa4fe2",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "edb4f66ec4ae",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "fb66d0b84de8",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "eed84dfe9d6c",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "8eda1640740e",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "2bfd4b4a2a7d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "6a608ff2d933",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4c1a546c62f8",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "cc556879ef42",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "60124a14896d",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "9a96f64e2917",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "ec094012319f",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "13f1e4253c6d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "13443a396e76",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 173,
+    "total_cost_cny": 0.725,
+    "total_input_tokens": 275558,
+    "total_output_tokens": 77296,
+    "soft_limit_cny": 40.0,
+    "hard_limit_cny": 40.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {
+      "astron-code-latest": {
+        "calls": 58,
+        "input_tokens": 40391,
+        "output_tokens": 24165,
+        "cost_cny": 0.0
+      },
+      "deepseek-v4-flash": {
+        "calls": 58,
+        "input_tokens": 93608,
+        "output_tokens": 28013,
+        "cost_cny": 0.15
+      },
+      "deepseek-v4-pro": {
+        "calls": 57,
+        "input_tokens": 141559,
+        "output_tokens": 25118,
+        "cost_cny": 0.575
+      }
+    },
+    "by_role": {
+      "xfyun:auditor": {
+        "calls": 58,
+        "input_tokens": 40391,
+        "output_tokens": 24165,
+        "cost_cny": 0.0
+      },
+      "deepseek:critic": {
+        "calls": 58,
+        "input_tokens": 93608,
+        "output_tokens": 28013,
+        "cost_cny": 0.15
+      },
+      "deepseek:judge": {
+        "calls": 57,
+        "input_tokens": 141559,
+        "output_tokens": 25118,
+        "cost_cny": 0.575
+      }
+    }
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:17:39.798952+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 83 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:19:34.578732+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:19:34.579835+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 83, ledger entries: 206",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:22:29.353021+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:22:29.353912+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:22:29.353922+00:00"
+    }
+  ]
+}

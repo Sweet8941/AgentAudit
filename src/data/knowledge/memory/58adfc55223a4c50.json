@@ -1,0 +1,4845 @@
+{
+  "project_fingerprint": "58adfc55223a4c50",
+  "project_root": "E:\\Code\\semester6\\AgentAudit\\test\\openvpn-master",
+  "scan_timestamp": "2026-07-16T03:32:46.334204+00:00",
+  "mode": "research",
+  "languages": {
+    "C": 140,
+    "C/C++": 138,
+    "Python": 6,
+    "Shell": 14
+  },
+  "frameworks": [],
+  "source_file_count": 298,
+  "confirmed_findings": [],
+  "rejected_findings": [
+    {
+      "finding_id": "1d8587cf80f5",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "file_path": "contrib/vcpkg-ports/pkcs11-helper/pkcs11-helper-001-RFC7512.patch",
+      "line": 489,
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "finding_id": "1a8adb241689",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/auth_token.c",
+      "line": 344,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "98bd1cec4499",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/crypto_openssl.c",
+      "line": 709,
+      "title": "C/C++ 不安全内存操作函数"
+    }
+  ],
+  "pending_findings": [
+    {
+      "finding_id": "d0b1c4ae1e2e",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/env_set.c",
+      "line": 310,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "209b274a47fb",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/init.c",
+      "line": 762,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "ce72a722136b",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/init.c",
+      "line": 1670,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "e45fb97b3394",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/manage.c",
+      "line": 1901,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "5ddf85ba09bf",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/manage.c",
+      "line": 2219,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "e3c8426eaee9",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/misc.c",
+      "line": 186,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "599d548bbf06",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/mstats.c",
+      "line": 102,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "0807a6aae4e1",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/mudp.c",
+      "line": 341,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "bd5ba15a0fd7",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/mudp.c",
+      "line": 345,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "991cea440e7c",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/mudp.c",
+      "line": 349,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "879257d7f70f",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/mudp.c",
+      "line": 353,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "8a371687be54",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/mudp.c",
+      "line": 357,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "1d57668bd76d",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/networking_iproute2.c",
+      "line": 437,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "3c6d171ec9da",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/networking_sitnl.c",
+      "line": 206,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "eca358c022f3",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/networking_sitnl.c",
+      "line": 208,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "50b801ae3545",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/ntlm.c",
+      "line": 290,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "35427788255b",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/ntlm.c",
+      "line": 294,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "db138343cc5c",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/ntlm.c",
+      "line": 393,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "f56a3c6116ee",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/options.c",
+      "line": 5136,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "52865a5e51c1",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/ps.c",
+      "line": 350,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "0300d0a86706",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/route.c",
+      "line": 3233,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "657f8e430998",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/route.c",
+      "line": 3254,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "aacb6b645acc",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/socket.c",
+      "line": 844,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "a6cddc6bbcfb",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/socket.c",
+      "line": 872,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "8b00531d050e",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/socket.c",
+      "line": 1513,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "4574bd79c706",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/socket.c",
+      "line": 4051,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "e360ce406fb9",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/socks.c",
+      "line": 440,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "66b0061682d6",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/ssl_mbedtls.c",
+      "line": 1537,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "4752cac720b8",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "file_path": "src/openvpn/ssl_openssl.c",
+      "line": 593,
+      "title": "疑似硬编码密钥或口令"
+    },
+    {
+      "finding_id": "e6392f32d8f8",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/status.c",
+      "line": 248,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "0805e645aa93",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/tun.c",
+      "line": 3373,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "7814516be9a6",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/win32.c",
+      "line": 921,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "33cc33aa6685",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/win32.c",
+      "line": 934,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "b7e532b11daf",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/openvpn/win32.c",
+      "line": 979,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "b0570e68a1d7",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/plugins/auth-pam/auth-pam.c",
+      "line": 345,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "a1ab8eee092c",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "file_path": "src/plugins/auth-pam/utils.c",
+      "line": 83,
+      "title": "C/C++ 不安全内存操作函数"
+    },
+    {
+      "finding_id": "92e60cd866d8",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 16,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "faf0794cc68c",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 30,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "efb731612dc7",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 52,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "4ff95ffb1929",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 55,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "7bcb32052e9e",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 61,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "37057d0385be",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 67,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "9077786d0ed8",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 75,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "b499ccd715dc",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 94,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "344b2986a8ea",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 154,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "4b75e3e4ae85",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 181,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "77e2ff58a715",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 230,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "2064370c441b",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 252,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "059ac4e1e7a5",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 253,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "0c590c09de4d",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 259,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "cbebcf7173ef",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 265,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "9346ed697352",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 272,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "3c4a80cfe30d",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 279,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "90af6d2db5b6",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 319,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "26d2c6f88f91",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/build.yaml",
+      "line": 350,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "ef8ad7645830",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/coverity-scan.yml",
+      "line": 13,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "9badfe8420ff",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/coverity-scan.yml",
+      "line": 25,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "eb5ad52237b1",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/coverity-scan.yml",
+      "line": 65,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "deca6889c8e2",
+      "category": "CWE-676: Use of Potentially Dangerous Function",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options_util.c",
+      "line": 50,
+      "title": "Avoid using 'strtok()'. This function directly modifies the first argument buffer, permanently erasing the delimiter character. Use 'strtok_r()' instead."
+    },
+    {
+      "finding_id": "f8b8bb4379c6",
+      "category": "CWE-676: Use of Potentially Dangerous Function",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options_util.c",
+      "line": 83,
+      "title": "Avoid using 'strtok()'. This function directly modifies the first argument buffer, permanently erasing the delimiter character. Use 'strtok_r()' instead."
+    },
+    {
+      "finding_id": "2a15a8f1db1d",
+      "category": "CWE-676: Use of Potentially Dangerous Function",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_mbedtls.c",
+      "line": 320,
+      "title": "Avoid using 'strtok()'. This function directly modifies the first argument buffer, permanently erasing the delimiter character. Use 'strtok_r()' instead."
+    },
+    {
+      "finding_id": "3868dea42f45",
+      "category": "CWE-676: Use of Potentially Dangerous Function",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_mbedtls.c",
+      "line": 329,
+      "title": "Avoid using 'strtok()'. This function directly modifies the first argument buffer, permanently erasing the delimiter character. Use 'strtok_r()' instead."
+    },
+    {
+      "finding_id": "8efd70a07109",
+      "category": "CWE-676: Use of Potentially Dangerous Function",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_ncp.c",
+      "line": 102,
+      "title": "Avoid using 'strtok()'. This function directly modifies the first argument buffer, permanently erasing the delimiter character. Use 'strtok_r()' instead."
+    },
+    {
+      "finding_id": "69ee8b8f9d43",
+      "category": "CWE-676: Use of Potentially Dangerous Function",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_ncp.c",
+      "line": 176,
+      "title": "Avoid using 'strtok()'. This function directly modifies the first argument buffer, permanently erasing the delimiter character. Use 'strtok_r()' instead."
+    },
+    {
+      "finding_id": "2b9872d34b98",
+      "category": "CWE-676: Use of Potentially Dangerous Function",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_ncp.c",
+      "line": 212,
+      "title": "Avoid using 'strtok()'. This function directly modifies the first argument buffer, permanently erasing the delimiter character. Use 'strtok_r()' instead."
+    },
+    {
+      "finding_id": "4a0337a8e29e",
+      "category": "CWE-676: Use of Potentially Dangerous Function",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_ncp.c",
+      "line": 219,
+      "title": "Avoid using 'strtok()'. This function directly modifies the first argument buffer, permanently erasing the delimiter character. Use 'strtok_r()' instead."
+    },
+    {
+      "finding_id": "136d0306714c",
+      "category": "CWE-676: Use of Potentially Dangerous Function",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_verify.c",
+      "line": 890,
+      "title": "Avoid using 'strtok()'. This function directly modifies the first argument buffer, permanently erasing the delimiter character. Use 'strtok_r()' instead."
+    },
+    {
+      "finding_id": "a79c674e18cf",
+      "category": "CWE-676: Use of Potentially Dangerous Function",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_verify.c",
+      "line": 900,
+      "title": "Avoid using 'strtok()'. This function directly modifies the first argument buffer, permanently erasing the delimiter character. Use 'strtok_r()' instead."
+    },
+    {
+      "finding_id": "47512eeb0edd",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/buffer.h",
+      "line": 1110,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "16a6eae4fdbf",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/buffer.h",
+      "line": 1111,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "87713a90dfab",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/console_builtin.c",
+      "line": 70,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "ee08d6e48043",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/crypto.c",
+      "line": 1381,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "93af565e8de2",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/crypto_mbedtls.c",
+      "line": 683,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "b118a2d6d307",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/crypto_mbedtls.c",
+      "line": 699,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "7f80c5dadf88",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/cryptoapi.c",
+      "line": 269,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "2abbf277904a",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/cryptoapi.c",
+      "line": 310,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "88efe04b6910",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/dco_linux.c",
+      "line": 305,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "242e7e9c6357",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/dhcp.c",
+      "line": 68,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "9fcc5758c39e",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/dhcp.c",
+      "line": 99,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "9e58708d547c",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/dhcp.c",
+      "line": 111,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "b875141fbefe",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/dhcp.c",
+      "line": 136,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "b03cf4b4a19f",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/env_set.c",
+      "line": 308,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "13fc16d1c3c5",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/error.c",
+      "line": 52,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "17f869cfea04",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/error.c",
+      "line": 55,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "b820ae48de67",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/error.c",
+      "line": 56,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "4e2c60113c35",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/error.c",
+      "line": 57,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "616aa1b4f6d8",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/error.c",
+      "line": 210,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "19ef525433be",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/error.c",
+      "line": 625,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "dfc189f72704",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/error.c",
+      "line": 626,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "1427d9399aae",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/error.c",
+      "line": 627,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "aa4f876f5b18",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/event.c",
+      "line": 908,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "d3e757a9b116",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/event.c",
+      "line": 909,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "cac74d279e0d",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/forward.c",
+      "line": 844,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "dad4ad0f12d4",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/forward.c",
+      "line": 2059,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "068836b21b0d",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/init.c",
+      "line": 433,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "0a67b31f8a0a",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/init.c",
+      "line": 1549,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "b116b008d862",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/manage.c",
+      "line": 318,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "a9ee49bbe313",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/manage.c",
+      "line": 874,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "2499a1fd2184",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/manage.c",
+      "line": 1161,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "ea3950f026e3",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/manage.c",
+      "line": 1310,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "474aca45a1fc",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/manage.c",
+      "line": 2873,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "588bc15dc5c2",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/manage.h",
+      "line": 246,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "d6088dcc1e75",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/mroute.c",
+      "line": 331,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "de9bad4b0fdd",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/mroute.h",
+      "line": 132,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "e00f81c1ecb9",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/mroute.h",
+      "line": 133,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "521a33e9e006",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/mroute.h",
+      "line": 134,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "6b4179b008dc",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/multi.h",
+      "line": 108,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "7d3f803d81f4",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/multi.h",
+      "line": 134,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "7cb3a1a81bf1",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/multi.h",
+      "line": 140,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "8c17c09063e0",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/multi.h",
+      "line": 182,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "e98fef0ff16f",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/networking_iproute2.c",
+      "line": 424,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "fb5d8a0fc335",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/networking_sitnl.c",
+      "line": 451,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "209a69ca2f3e",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ntlm.c",
+      "line": 223,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "c66113eb73b0",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/occ.h",
+      "line": 75,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "4502ae7f9b35",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/occ.h",
+      "line": 76,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "b55119741495",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/openssl_compat.h",
+      "line": 676,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "d32cc5a3291d",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 302,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "54df6b32fc45",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 310,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "efbc2f9b83d9",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 311,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "f4f2bd0ee5d9",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 312,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "6a336fde4607",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 313,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "29cf1bf5e834",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 314,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "f39f2ce239d8",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 460,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "80f43b19b94d",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.c",
+      "line": 4729,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "a9cb651ce888",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 118,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "c000f0439350",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 119,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "cb2a5c081235",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 120,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "54f22410a4da",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 125,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "fc81097cdda7",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 127,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "4f2aad1a6a77",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 130,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "a0520ff41733",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 132,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "c14cc2539fee",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 135,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "12ba873c4d5b",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 141,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "ff8f828a8350",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 307,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "e0ddd0d1aca2",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 327,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "3e501325a7ef",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 333,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "5dd709ab6cdf",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 335,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "ae3b139ba50c",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 336,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "de6dce29312e",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 342,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "ba807fa48981",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 353,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "c287563e71bb",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 457,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "7e9e7cbc41ba",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 482,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "45d2adcec6d1",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 507,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "527fe78e1c38",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 601,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "34590dc5c50c",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/options.h",
+      "line": 608,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "92dc0d870e6c",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/otime.c",
+      "line": 47,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "85fff8548081",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/otime.c",
+      "line": 48,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "b4cfb94a743b",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/otime.h",
+      "line": 117,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "4bc24980a95c",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/otime.h",
+      "line": 249,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "5aafdb54706b",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/packet_id.h",
+      "line": 132,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "98b445adc4c9",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/packet_id.h",
+      "line": 133,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "be1747a4603e",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/packet_id.h",
+      "line": 134,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "000c7fe7a42d",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/pkcs11_openssl.c",
+      "line": 170,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "63bbeafc6dca",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/pkcs11_openssl.c",
+      "line": 247,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "f7b0086e76da",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/platform.c",
+      "line": 561,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "9205f0e0e47e",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/plugin.c",
+      "line": 319,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "2d05db89ec94",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/pool.c",
+      "line": 626,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "3598f70f1201",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/push.c",
+      "line": 778,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "6ed2f619ceae",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/reliable.h",
+      "line": 80,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "9e0b227c4f65",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.c",
+      "line": 2873,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "c51dd422b323",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.c",
+      "line": 3913,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "842e522e2d89",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.c",
+      "line": 3944,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "1115d5afbbe8",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.h",
+      "line": 70,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "7826a1028330",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.h",
+      "line": 94,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "9ade3b22b7a7",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.h",
+      "line": 107,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "bc31cfefa229",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.h",
+      "line": 127,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "40bc320e1767",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.h",
+      "line": 170,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "add80e55bad3",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.h",
+      "line": 202,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "7e727ef8ac24",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.h",
+      "line": 214,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "d9362014d25b",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.h",
+      "line": 220,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "665e55437e23",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.h",
+      "line": 222,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "e6a9ce19c26e",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.h",
+      "line": 228,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "d6919b038af3",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/route.h",
+      "line": 369,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "1ac31509bbca",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/run_command.c",
+      "line": 40,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "373d45b10959",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/schedule.h",
+      "line": 47,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "8f4829294c58",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/shaper.h",
+      "line": 167,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "ca93f27a0ff2",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/sig.c",
+      "line": 251,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "3060dc476914",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/socket.c",
+      "line": 493,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "85ff5500e1b3",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/socket.c",
+      "line": 1417,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "60a3fc6b7398",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/socket.h",
+      "line": 120,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "210691b9c481",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/socket.h",
+      "line": 123,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "f6cf41364998",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/socket.h",
+      "line": 202,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "bf1a046f1a2f",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl.c",
+      "line": 70,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "3a686581624f",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl.c",
+      "line": 71,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "a27df0eb6cd1",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl.c",
+      "line": 72,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "f307a2da0fcb",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl.c",
+      "line": 73,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "69b1db4070b2",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl.c",
+      "line": 2310,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "60043719c138",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl.c",
+      "line": 2778,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "f4ac07bf502d",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_common.h",
+      "line": 221,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "d40ce3e3b4b2",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_common.h",
+      "line": 484,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "2dc3faa6bafd",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_common.h",
+      "line": 494,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "863b5f62d52b",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_common.h",
+      "line": 615,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "0e9a40e2be09",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_common.h",
+      "line": 616,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "912630e0b12b",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_openssl.c",
+      "line": 81,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "7fc6258f85f9",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_openssl.c",
+      "line": 1751,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "1f99f7992852",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_openssl.h",
+      "line": 56,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "a3736819f863",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/ssl_verify_mbedtls.c",
+      "line": 208,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "ac7494a75e37",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/tun.c",
+      "line": 5882,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "b8cef5f290c6",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/tun.h",
+      "line": 103,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "44bd989e9dbc",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/tun.h",
+      "line": 162,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "dd455bd337e5",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/tun.h",
+      "line": 175,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "97ae8e1635ca",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/tun.h",
+      "line": 178,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "42bce1d59f60",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/tun.h",
+      "line": 222,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "694334a7f57a",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/win32.c",
+      "line": 64,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "dadb8c4f10e0",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/win32.c",
+      "line": 65,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "25d79d63aff3",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/xkey_common.h",
+      "line": 170,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "85050ad6ca29",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpn/xkey_helper.c",
+      "line": 74,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "e2cf44e67b79",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpnmsica/msica_arg.c",
+      "line": 59,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "b689e550e47f",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpnmsica/msica_arg.c",
+      "line": 80,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "5cb1fcd6d01d",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpnmsica/msica_arg.c",
+      "line": 97,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "a7d1438bc89e",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpnmsica/openvpnmsica.c",
+      "line": 1008,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "5a8dd8f616d6",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpnserv/interactive.c",
+      "line": 1041,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "23c1c07d4de8",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpnserv/interactive.c",
+      "line": 1100,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "51b0747ae9d9",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpnserv/interactive.c",
+      "line": 1159,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "e000b31c0481",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpnserv/interactive.c",
+      "line": 1174,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "576592316bfe",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/openvpnserv/validate.c",
+      "line": 264,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "e340075604c0",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/plugins/auth-pam/auth-pam.c",
+      "line": 429,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "b3342fd5d64a",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/plugins/auth-pam/utils.c",
+      "line": 52,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "1e22c422fae4",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/tapctl/error.c",
+      "line": 26,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "8abbc0efa84e",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/tapctl/tap.c",
+      "line": 1310,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "9e81e65c2895",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "src/tapctl/tap.c",
+      "line": 1311,
+      "title": "整数运算可能溢出"
+    }
+  ],
+  "evidence_summary": [
+    {
+      "finding_id": "1d8587cf80f5",
+      "decision": "Needs Review",
+      "coverage": 0.6,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "值形态符合密钥、Token、密码或私钥特征",
+        "需要轮换或迁移到密钥管理"
+      ]
+    },
+    {
+      "finding_id": "1a8adb241689",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "98bd1cec4499",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "d0b1c4ae1e2e",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "209b274a47fb",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "ce72a722136b",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "e45fb97b3394",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "5ddf85ba09bf",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "e3c8426eaee9",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "599d548bbf06",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "0807a6aae4e1",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "bd5ba15a0fd7",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "991cea440e7c",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "879257d7f70f",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "8a371687be54",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "1d57668bd76d",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "3c6d171ec9da",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "eca358c022f3",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "50b801ae3545",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "35427788255b",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "db138343cc5c",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "f56a3c6116ee",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "52865a5e51c1",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "0300d0a86706",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "657f8e430998",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "aacb6b645acc",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "a6cddc6bbcfb",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "8b00531d050e",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "4574bd79c706",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "e360ce406fb9",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "66b0061682d6",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "4752cac720b8",
+      "decision": "Needs Review",
+      "coverage": 0.6,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "值形态符合密钥、Token、密码或私钥特征",
+        "需要轮换或迁移到密钥管理"
+      ]
+    },
+    {
+      "finding_id": "e6392f32d8f8",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "0805e645aa93",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "7814516be9a6",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "33cc33aa6685",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "b7e532b11daf",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "b0570e68a1d7",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "a1ab8eee092c",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全内存操作函数"
+      ]
+    },
+    {
+      "finding_id": "92e60cd866d8",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "faf0794cc68c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "efb731612dc7",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4ff95ffb1929",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7bcb32052e9e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "37057d0385be",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9077786d0ed8",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b499ccd715dc",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "344b2986a8ea",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4b75e3e4ae85",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "77e2ff58a715",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2064370c441b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "059ac4e1e7a5",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0c590c09de4d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "cbebcf7173ef",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9346ed697352",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3c4a80cfe30d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "90af6d2db5b6",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "26d2c6f88f91",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ef8ad7645830",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9badfe8420ff",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "eb5ad52237b1",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "deca6889c8e2",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f8b8bb4379c6",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2a15a8f1db1d",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    },
+    {
+      "finding_id": "3868dea42f45",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    },
+    {
+      "finding_id": "8efd70a07109",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "69ee8b8f9d43",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2b9872d34b98",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4a0337a8e29e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "136d0306714c",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    },
+    {
+      "finding_id": "a79c674e18cf",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    },
+    {
+      "finding_id": "47512eeb0edd",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "16a6eae4fdbf",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "87713a90dfab",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "ee08d6e48043",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "93af565e8de2",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "b118a2d6d307",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "7f80c5dadf88",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "2abbf277904a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "88efe04b6910",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "242e7e9c6357",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "9fcc5758c39e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "9e58708d547c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "b875141fbefe",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "b03cf4b4a19f",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "13fc16d1c3c5",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "17f869cfea04",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "b820ae48de67",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "4e2c60113c35",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "616aa1b4f6d8",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "19ef525433be",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "dfc189f72704",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "1427d9399aae",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "aa4f876f5b18",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "d3e757a9b116",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "cac74d279e0d",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "dad4ad0f12d4",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "068836b21b0d",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "0a67b31f8a0a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "b116b008d862",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "a9ee49bbe313",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "2499a1fd2184",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "ea3950f026e3",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "474aca45a1fc",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "588bc15dc5c2",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "d6088dcc1e75",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "de9bad4b0fdd",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "e00f81c1ecb9",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "521a33e9e006",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "6b4179b008dc",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "7d3f803d81f4",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "7cb3a1a81bf1",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "8c17c09063e0",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "e98fef0ff16f",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "fb5d8a0fc335",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "209a69ca2f3e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "c66113eb73b0",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "4502ae7f9b35",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "b55119741495",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "d32cc5a3291d",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "54df6b32fc45",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "efbc2f9b83d9",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "f4f2bd0ee5d9",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "6a336fde4607",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "29cf1bf5e834",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "f39f2ce239d8",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "80f43b19b94d",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "a9cb651ce888",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "c000f0439350",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "cb2a5c081235",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "54f22410a4da",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "fc81097cdda7",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "4f2aad1a6a77",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "a0520ff41733",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "c14cc2539fee",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "12ba873c4d5b",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "ff8f828a8350",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "e0ddd0d1aca2",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "3e501325a7ef",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "5dd709ab6cdf",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "ae3b139ba50c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "de6dce29312e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "ba807fa48981",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "c287563e71bb",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "7e9e7cbc41ba",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "45d2adcec6d1",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "527fe78e1c38",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "34590dc5c50c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "92dc0d870e6c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "85fff8548081",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "b4cfb94a743b",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "4bc24980a95c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "5aafdb54706b",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "98b445adc4c9",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "be1747a4603e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "000c7fe7a42d",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "63bbeafc6dca",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "f7b0086e76da",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "9205f0e0e47e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "2d05db89ec94",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "3598f70f1201",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "6ed2f619ceae",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "9e0b227c4f65",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "c51dd422b323",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "842e522e2d89",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "1115d5afbbe8",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "7826a1028330",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "9ade3b22b7a7",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "bc31cfefa229",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "40bc320e1767",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "add80e55bad3",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "7e727ef8ac24",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "d9362014d25b",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "665e55437e23",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "e6a9ce19c26e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "d6919b038af3",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "1ac31509bbca",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "373d45b10959",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "8f4829294c58",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "ca93f27a0ff2",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "3060dc476914",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "85ff5500e1b3",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "60a3fc6b7398",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "210691b9c481",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "f6cf41364998",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "bf1a046f1a2f",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "3a686581624f",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "a27df0eb6cd1",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "f307a2da0fcb",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "69b1db4070b2",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "60043719c138",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "f4ac07bf502d",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "d40ce3e3b4b2",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "2dc3faa6bafd",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "863b5f62d52b",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "0e9a40e2be09",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "912630e0b12b",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "7fc6258f85f9",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "1f99f7992852",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "a3736819f863",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "ac7494a75e37",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "b8cef5f290c6",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "44bd989e9dbc",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "dd455bd337e5",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "97ae8e1635ca",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "42bce1d59f60",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "694334a7f57a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "dadb8c4f10e0",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "25d79d63aff3",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "85050ad6ca29",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "e2cf44e67b79",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "b689e550e47f",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "5cb1fcd6d01d",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "a7d1438bc89e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "5a8dd8f616d6",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "23c1c07d4de8",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "51b0747ae9d9",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "e000b31c0481",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "576592316bfe",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "e340075604c0",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "b3342fd5d64a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "1e22c422fae4",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "8abbc0efa84e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "9e81e65c2895",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "1d8587cf80f5",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。"
+    },
+    {
+      "finding_id": "1a8adb241689",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "98bd1cec4499",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "d0b1c4ae1e2e",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "209b274a47fb",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "ce72a722136b",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "e45fb97b3394",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "5ddf85ba09bf",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "e3c8426eaee9",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "599d548bbf06",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "0807a6aae4e1",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "bd5ba15a0fd7",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "991cea440e7c",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "879257d7f70f",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "8a371687be54",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "1d57668bd76d",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "3c6d171ec9da",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "eca358c022f3",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "50b801ae3545",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "35427788255b",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "db138343cc5c",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "f56a3c6116ee",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "52865a5e51c1",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "0300d0a86706",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "657f8e430998",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "aacb6b645acc",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "a6cddc6bbcfb",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "8b00531d050e",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "4574bd79c706",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "e360ce406fb9",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "66b0061682d6",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "4752cac720b8",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。"
+    },
+    {
+      "finding_id": "e6392f32d8f8",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "0805e645aa93",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "7814516be9a6",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "33cc33aa6685",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "b7e532b11daf",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "b0570e68a1d7",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "a1ab8eee092c",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。"
+    },
+    {
+      "finding_id": "92e60cd866d8",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "faf0794cc68c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "efb731612dc7",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4ff95ffb1929",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7bcb32052e9e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "37057d0385be",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "9077786d0ed8",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b499ccd715dc",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "344b2986a8ea",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4b75e3e4ae85",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "77e2ff58a715",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2064370c441b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "059ac4e1e7a5",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0c590c09de4d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "cbebcf7173ef",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "9346ed697352",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3c4a80cfe30d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "90af6d2db5b6",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "26d2c6f88f91",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ef8ad7645830",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "9badfe8420ff",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "eb5ad52237b1",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "deca6889c8e2",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f8b8bb4379c6",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2a15a8f1db1d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3868dea42f45",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "8efd70a07109",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "69ee8b8f9d43",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2b9872d34b98",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4a0337a8e29e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "136d0306714c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a79c674e18cf",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "47512eeb0edd",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "16a6eae4fdbf",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "87713a90dfab",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "ee08d6e48043",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "93af565e8de2",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "b118a2d6d307",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "7f80c5dadf88",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "2abbf277904a",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "88efe04b6910",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "242e7e9c6357",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "9fcc5758c39e",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "9e58708d547c",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "b875141fbefe",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "b03cf4b4a19f",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "13fc16d1c3c5",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "17f869cfea04",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "b820ae48de67",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "4e2c60113c35",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "616aa1b4f6d8",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "19ef525433be",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "dfc189f72704",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "1427d9399aae",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "aa4f876f5b18",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "d3e757a9b116",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "cac74d279e0d",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "dad4ad0f12d4",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "068836b21b0d",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "0a67b31f8a0a",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "b116b008d862",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "a9ee49bbe313",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "2499a1fd2184",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "ea3950f026e3",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "474aca45a1fc",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "588bc15dc5c2",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "d6088dcc1e75",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "de9bad4b0fdd",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "e00f81c1ecb9",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "521a33e9e006",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "6b4179b008dc",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "7d3f803d81f4",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "7cb3a1a81bf1",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "8c17c09063e0",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "e98fef0ff16f",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "fb5d8a0fc335",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "209a69ca2f3e",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "c66113eb73b0",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "4502ae7f9b35",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "b55119741495",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "d32cc5a3291d",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "54df6b32fc45",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "efbc2f9b83d9",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "f4f2bd0ee5d9",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "6a336fde4607",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "29cf1bf5e834",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "f39f2ce239d8",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "80f43b19b94d",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "a9cb651ce888",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "c000f0439350",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "cb2a5c081235",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "54f22410a4da",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "fc81097cdda7",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "4f2aad1a6a77",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "a0520ff41733",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "c14cc2539fee",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "12ba873c4d5b",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "ff8f828a8350",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "e0ddd0d1aca2",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "3e501325a7ef",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "5dd709ab6cdf",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "ae3b139ba50c",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "de6dce29312e",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "ba807fa48981",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "c287563e71bb",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "7e9e7cbc41ba",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "45d2adcec6d1",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "527fe78e1c38",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "34590dc5c50c",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "92dc0d870e6c",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "85fff8548081",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "b4cfb94a743b",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "4bc24980a95c",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "5aafdb54706b",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "98b445adc4c9",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "be1747a4603e",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "000c7fe7a42d",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "63bbeafc6dca",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "f7b0086e76da",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "9205f0e0e47e",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "2d05db89ec94",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "3598f70f1201",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "6ed2f619ceae",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "9e0b227c4f65",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "c51dd422b323",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "842e522e2d89",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "1115d5afbbe8",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "7826a1028330",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "9ade3b22b7a7",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "bc31cfefa229",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "40bc320e1767",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "add80e55bad3",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "7e727ef8ac24",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "d9362014d25b",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "665e55437e23",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "e6a9ce19c26e",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "d6919b038af3",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "1ac31509bbca",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "373d45b10959",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "8f4829294c58",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "ca93f27a0ff2",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "3060dc476914",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "85ff5500e1b3",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "60a3fc6b7398",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "210691b9c481",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "f6cf41364998",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "bf1a046f1a2f",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "3a686581624f",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "a27df0eb6cd1",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "f307a2da0fcb",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "69b1db4070b2",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "60043719c138",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "f4ac07bf502d",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "d40ce3e3b4b2",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "2dc3faa6bafd",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "863b5f62d52b",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "0e9a40e2be09",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "912630e0b12b",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "7fc6258f85f9",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "1f99f7992852",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "a3736819f863",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "ac7494a75e37",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "b8cef5f290c6",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "44bd989e9dbc",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "dd455bd337e5",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "97ae8e1635ca",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "42bce1d59f60",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "694334a7f57a",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "dadb8c4f10e0",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "25d79d63aff3",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "85050ad6ca29",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "e2cf44e67b79",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "b689e550e47f",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "5cb1fcd6d01d",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "a7d1438bc89e",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "5a8dd8f616d6",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "23c1c07d4de8",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "51b0747ae9d9",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "e000b31c0481",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "576592316bfe",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "e340075604c0",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "b3342fd5d64a",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "1e22c422fae4",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "8abbc0efa84e",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "9e81e65c2895",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 9,
+    "total_cost_cny": 0.0444,
+    "total_input_tokens": 16608,
+    "total_output_tokens": 4483,
+    "soft_limit_cny": 40.0,
+    "hard_limit_cny": 40.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {
+      "astron-code-latest": {
+        "calls": 3,
+        "input_tokens": 1987,
+        "output_tokens": 1434,
+        "cost_cny": 0.0
+      },
+      "deepseek-v4-flash": {
+        "calls": 3,
+        "input_tokens": 5752,
+        "output_tokens": 1572,
+        "cost_cny": 0.0089
+      },
+      "deepseek-v4-pro": {
+        "calls": 3,
+        "input_tokens": 8869,
+        "output_tokens": 1477,
+        "cost_cny": 0.0355
+      }
+    },
+    "by_role": {
+      "xfyun:auditor": {
+        "calls": 3,
+        "input_tokens": 1987,
+        "output_tokens": 1434,
+        "cost_cny": 0.0
+      },
+      "deepseek:critic": {
+        "calls": 3,
+        "input_tokens": 5752,
+        "output_tokens": 1572,
+        "cost_cny": 0.0089
+      },
+      "deepseek:judge": {
+        "calls": 3,
+        "input_tokens": 8869,
+        "output_tokens": 1477,
+        "cost_cny": 0.0355
+      }
+    }
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:30:15.437785+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 224 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:30:39.478376+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:30:39.480118+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 224, ledger entries: 690",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:32:46.330154+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:32:46.331111+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:32:46.331123+00:00"
+    }
+  ]
+}

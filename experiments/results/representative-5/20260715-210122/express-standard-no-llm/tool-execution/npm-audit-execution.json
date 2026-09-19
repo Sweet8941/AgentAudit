@@ -1,0 +1,10 @@
+{
+  "name": "npm-audit",
+  "status": "completed",
+  "message": "npm audit completed with 0 finding(s).",
+  "findings_count": 0,
+  "duration_seconds": 1.794,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\representative-5\\20260715-210122\\express-standard-no-llm\\tool-execution\\npm-audit-execution.json",
+  "findings": []
+}

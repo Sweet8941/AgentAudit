@@ -1,0 +1,2833 @@
+{
+  "name": "rule-based-scanner",
+  "status": "completed",
+  "message": "Rule scanner completed with 166 finding(s).",
+  "findings_count": 166,
+  "duration_seconds": 6.163,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-112026\\targets\\laravel-framework\\tool-execution\\rule-based-scanner-execution.json",
+  "findings": [
+    {
+      "finding_id": "74f0058d2946",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Auth/Recaller.php",
+      "line": 24,
+      "snippet": "$this->recaller = @unserialize($recaller, ['allowed_classes' => false]) ?: $recaller;",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a54f154d39d2",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Bus/DatabaseBatchRepository.php",
+      "line": 262,
+      "snippet": "unserialize($batch->options),",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "cd99449310fb",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Bus/Queueable.php",
+      "line": 193,
+      "snippet": "dispatch(tap(unserialize(array_shift($this->chained)), function ($next) {",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a955f2df849a",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/ArrayStore.php",
+      "line": 66,
+      "snippet": "return $this->serializesValues ? unserialize($item['value']) : $item['value'];",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5f60e5db5384",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/DatabaseStore.php",
+      "line": 107,
+      "snippet": "return $this->unserialize($cache->value);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d49871bbda84",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/DatabaseStore.php",
+      "line": 215,
+      "snippet": "$current = $this->unserialize($cache->value);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a2d367f190ea",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/DatabaseStore.php",
+      "line": 369,
+      "snippet": "protected function unserialize($value)",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2ec5c776aca9",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/DatabaseStore.php",
+      "line": 375,
+      "snippet": "return unserialize($value);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "25f9ef642fd2",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/DynamoDbStore.php",
+      "line": 114,
+      "snippet": "return $this->unserialize(",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2708c106476e",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/DynamoDbStore.php",
+      "line": 159,
+      "snippet": "$value = $this->unserialize(",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d2a6d161ba26",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/DynamoDbStore.php",
+      "line": 484,
+      "snippet": "protected function unserialize($value)",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "4ebd0eafa34d",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/DynamoDbStore.php",
+      "line": 494,
+      "snippet": "return unserialize($value);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5fb143f90666",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/FileStore.php",
+      "line": 223,
+      "snippet": "$data = unserialize(substr($contents, 10));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "4ae4607f932d",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/RedisStore.php",
+      "line": 56,
+      "snippet": "return ! is_null($value) ? $this->unserialize($value) : null;",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a0479b651b30",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/RedisStore.php",
+      "line": 76,
+      "snippet": "$results[$keys[$index]] = ! is_null($value) ? $this->unserialize($value) : null;",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "8fea6ce81e29",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/RedisStore.php",
+      "line": 304,
+      "snippet": "protected function unserialize($value)",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "fbf8f8040fab",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/RedisStore.php",
+      "line": 306,
+      "snippet": "return is_numeric($value) ? $value : unserialize($value);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "59073c0012f8",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Encryption/Encrypter.php",
+      "line": 151,
+      "snippet": "return $unserialize ? unserialize($decrypted) : $decrypted;",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "8acc05327f54",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Events/CallQueuedListener.php",
+      "line": 143,
+      "snippet": "$this->data = unserialize($this->data);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6c545e801a0a",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Mail/Events/MessageSent.php",
+      "line": 67,
+      "snippet": "$this->message = unserialize(base64_decode($data['message']));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ce1975e79815",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Mail/Events/MessageSent.php",
+      "line": 68,
+      "snippet": "$this->data = unserialize(base64_decode($data['data']));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "75507150254f",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Queue/CallQueuedHandler.php",
+      "line": 54,
+      "snippet": "$job, unserialize($data['command'])",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a11fb89dd0b6",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Queue/CallQueuedHandler.php",
+      "line": 193,
+      "snippet": "$command = unserialize($data['command']);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "43d23d57c14c",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Routing/Route.php",
+      "line": 226,
+      "snippet": "$callable = unserialize($this->action['uses'])->getClosure();",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3ad3b2eebfd7",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Session/Store.php",
+      "line": 98,
+      "snippet": "$data = @unserialize($this->prepareForUnserialize($data));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c2b0f66e4d4d",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Support/Testing/Fakes/QueueFake.php",
+      "line": 162,
+      "snippet": "return get_class(unserialize($job));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "08b8fe107de2",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Container/UtilTest.php",
+      "line": 39,
+      "snippet": "$obj = unserialize(serialize($obj));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "588c821e1ada",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Database/DatabaseEloquentModelTest.php",
+      "line": 1591,
+      "snippet": "unserialize($string);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "eed1ed6f238e",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Database/DatabaseEloquentModelCustomCastingTest.php",
+      "line": 26,
+      "snippet": "$unserializedModel = unserialize(serialize($model));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5942d09bc2cc",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Database/DatabaseEloquentModelCustomCastingTest.php",
+      "line": 324,
+      "snippet": "return unserialize($value);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5d1fa36380c5",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Database/DatabaseEloquentModelCustomCastingTest.php",
+      "line": 358,
+      "snippet": "return unserialize($value);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b678cd557009",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Database/EloquentPivotSerializationTest.php",
+      "line": 61,
+      "snippet": "$class = unserialize(serialize($class));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "bbc041699045",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Database/EloquentPivotSerializationTest.php",
+      "line": 78,
+      "snippet": "$class = unserialize(serialize($class));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5b5e183f229c",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Database/EloquentPivotSerializationTest.php",
+      "line": 99,
+      "snippet": "$class = unserialize(serialize($class));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "98d31c3ece86",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Database/EloquentPivotSerializationTest.php",
+      "line": 117,
+      "snippet": "$class = unserialize(serialize($class));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "72c6eadcae2a",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 88,
+      "snippet": "$unSerialized = unserialize($serialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9f2f5da894dd",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 95,
+      "snippet": "$unSerialized = unserialize($serialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0ce6b327c196",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 115,
+      "snippet": "$unSerialized = unserialize($serialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f40f6c137222",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 122,
+      "snippet": "$unSerialized = unserialize($serialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d867e1900ca5",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 147,
+      "snippet": "unserialize($serialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0340e00714c0",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 165,
+      "snippet": "$unSerialized = unserialize($serialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d0c159de6fcc",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 185,
+      "snippet": "$nestedUnSerialized = unserialize($nestedSerialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b53365f53492",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 212,
+      "snippet": "unserialize($serialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "bde7f66325ec",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 221,
+      "snippet": "unserialize($serialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "7d06c3e95313",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 233,
+      "snippet": "$unserialized = unserialize($serialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d7a1ad3cdafc",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 251,
+      "snippet": "$unserialized = unserialize($serialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "fafd20e55762",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 268,
+      "snippet": "$unserialized = unserialize($serialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "4c63aa34b345",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 291,
+      "snippet": "$unSerialized = unserialize($serialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "e06995d4ab6a",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Integration/Queue/ModelSerializationTest.php",
+      "line": 300,
+      "snippet": "$unSerialized = unserialize($serialized);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "8a6a8a4ecb1c",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Mail/MailMailableTest.php",
+      "line": 334,
+      "snippet": "$mailable = unserialize(serialize($mailable));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "89063bdb4f7a",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 60,
+      "snippet": "$this->assertEquals($jobs[2], unserialize(json_decode($this->queue->pop()->getRawBody())->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "97fbc620abd5",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 61,
+      "snippet": "$this->assertEquals($jobs[1], unserialize(json_decode($this->queue->pop()->getRawBody())->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6a9221dbac17",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 62,
+      "snippet": "$this->assertEquals($jobs[3], unserialize(json_decode($this->queue->pop()->getRawBody())->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "eba53c8b2baa",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 88,
+      "snippet": "$this->assertEquals(12, unserialize(json_decode($this->queue->pop()->getRawBody())->data->command)->i);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "510fd34f1022",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 112,
+      "snippet": "$this->assertEquals($i, unserialize(json_decode($this->queue->pop()->getRawBody())->data->command)->i);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "788ebc9ccdc8",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 136,
+      "snippet": "$this->assertEquals($job, unserialize(json_decode($redisJob->getRawBody())->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a49af8a4a0e7",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 138,
+      "snippet": "$this->assertEquals($job, unserialize(json_decode($redisJob->getReservedJob())->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "667c2d749f46",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 149,
+      "snippet": "$this->assertEquals($job, unserialize(json_decode($reservedJob)->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "57a570e004af",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 166,
+      "snippet": "$this->assertEquals($job, unserialize(json_decode($this->queue->pop()->getRawBody())->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "7c48ba69c46c",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 176,
+      "snippet": "$this->assertEquals($job, unserialize(json_decode($reservedJob)->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "67e0ba93d122",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 195,
+      "snippet": "$this->assertEquals($job, unserialize(json_decode($this->queue->pop()->getRawBody())->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "8c1cd98654ea",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 205,
+      "snippet": "$this->assertEquals($job, unserialize(json_decode($reservedJob)->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f9eeebfd96c7",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 226,
+      "snippet": "$this->assertEquals($job, unserialize(json_decode($redisJob->getReservedJob())->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "127e66fba84c",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 250,
+      "snippet": "$this->assertEquals($jobs[0], unserialize(json_decode($this->queue->pop()->getRawBody())->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f80fb2923627",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 251,
+      "snippet": "$this->assertEquals($jobs[1], unserialize(json_decode($this->queue->pop()->getRawBody())->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "501bcd81bd97",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 283,
+      "snippet": "$this->assertEquals($job, unserialize(json_decode($this->queue->pop()->getRawBody())->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0022e0831767",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 291,
+      "snippet": "$command = unserialize(json_decode($payload)->data->command);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "259d4c8e9299",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 321,
+      "snippet": "$this->assertEquals($job, unserialize(json_decode($this->queue->pop()->getRawBody())->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f58724a2a465",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 331,
+      "snippet": "$this->assertEquals($job, unserialize(json_decode($reservedJob)->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "15b9cb465013",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/RedisQueueIntegrationTest.php",
+      "line": 369,
+      "snippet": "$this->assertEquals($job, unserialize($decoded->data->command));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "064aa0d4919f",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/Support/SupportArrTest.php",
+      "line": 902,
+      "snippet": "$obj = unserialize(serialize($obj));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b3a18547a3f0",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Broadcasting/Broadcasters/RedisBroadcaster.php",
+      "line": 116,
+      "snippet": "$connection->eval(",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0b372935dde1",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/RedisLock.php",
+      "line": 51,
+      "snippet": "return (bool) $this->redis->eval(LuaScripts::releaseLock(), 1, $this->name, $this->owner);",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "7733dbbe23fd",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/RedisStore.php",
+      "line": 116,
+      "snippet": "$this->connection()->exec();",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "141b55c1219e",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/RedisStore.php",
+      "line": 133,
+      "snippet": "return (bool) $this->connection()->eval(",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d04551f6a654",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Console/Scheduling/Schedule.php",
+      "line": 113,
+      "snippet": "return $this->exec(",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "80688396425d",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Console/Scheduling/Schedule.php",
+      "line": 182,
+      "snippet": "public function exec($command, array $parameters = [])",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6bbf65101955",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Database/Concerns/ManagesTransactions.php",
+      "line": 144,
+      "snippet": "$this->getPdo()->exec(",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "8dad2025674a",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Database/Concerns/ManagesTransactions.php",
+      "line": 260,
+      "snippet": "$this->getPdo()->exec(",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0fcbbb62f589",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Database/Connection.php",
+      "line": 513,
+      "snippet": "$change = $this->getPdo()->exec($query) !== false",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "77def8622414",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Database/Connectors/MySqlConnector.php",
+      "line": 27,
+      "snippet": "$connection->exec(\"use `{$config['database']}`;\");",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "343811da785a",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Database/Schema/MySqlSchemaState.php",
+      "line": 70,
+      "snippet": "$process = $this->makeProcess('mysql --host=\"${:LARAVEL_LOAD_HOST}\" --port=\"${:LARAVEL_LOAD_PORT}\" --user=\"${:LARAVEL_LOAD_USER}\" --password=\"${:LARAVEL_LOAD_PASSWORD}\" --database=\"${:LARAVEL_LOAD_DATABASE}\" < \"${:LARAVEL_LOAD_PATH}\"');",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3106eb676e51",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Database/Schema/MySqlSchemaState.php",
+      "line": 86,
+      "snippet": "return 'mysqldump '.$gtidPurged.' --column-statistics=0 --skip-add-drop-table --skip-add-locks --skip-comments --skip-set-charset --tz-utc --host=\"${:LARAVEL_LOAD_HOST}\" --port=\"${:LARAVEL_LOAD_PORT}\" --user=\"${:LARAVEL_LOAD_USER}\" --password=\"${:LARAVEL_LOAD_PASSWORD}\" \"${:LARAVEL_LOAD_DATABASE}\"';",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "8ae3824092c8",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Database/SqlServerConnection.php",
+      "line": 33,
+      "snippet": "$this->getPdo()->exec('BEGIN TRAN');",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f0fea11c5262",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Database/SqlServerConnection.php",
+      "line": 41,
+      "snippet": "$this->getPdo()->exec('COMMIT TRAN');",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f78eadb07eab",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Database/SqlServerConnection.php",
+      "line": 48,
+      "snippet": "$this->getPdo()->exec('ROLLBACK TRAN');",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3b1c7186e091",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Filesystem/Filesystem.php",
+      "line": 320,
+      "snippet": "exec(\"mklink /{$mode} \".escapeshellarg($link).' '.escapeshellarg($target));",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "bc08741c3774",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Queue/RedisQueue.php",
+      "line": 77,
+      "snippet": "return $this->getConnection()->eval(",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "7cd42cd4fa22",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Queue/RedisQueue.php",
+      "line": 124,
+      "snippet": "$this->getConnection()->eval(",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5c68e1d90cea",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Queue/RedisQueue.php",
+      "line": 227,
+      "snippet": "return $this->getConnection()->eval(",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "e0e0cfeea78c",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Queue/RedisQueue.php",
+      "line": 241,
+      "snippet": "$nextJob = $this->getConnection()->eval(",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b2b32c756421",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Queue/RedisQueue.php",
+      "line": 284,
+      "snippet": "$this->getConnection()->eval(",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d081ba8d80a9",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Queue/RedisQueue.php",
+      "line": 300,
+      "snippet": "return $this->getConnection()->eval(",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "aaf85913f05a",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Redis/Connections/PhpRedisConnection.php",
+      "line": 406,
+      "snippet": ": tap($pipeline, $callback)->exec();",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b1d57207228c",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Redis/Connections/PhpRedisConnection.php",
+      "line": 421,
+      "snippet": ": tap($transaction, $callback)->exec();",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "4d213b230f94",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Redis/Connections/PhpRedisConnection.php",
+      "line": 447,
+      "snippet": "public function eval($script, $numberOfKeys, ...$arguments)",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b1b28346e88d",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Redis/Limiters/ConcurrencyLimiter.php",
+      "line": 107,
+      "snippet": "return $this->redis->eval(...array_merge(",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f30c1e0e3038",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Redis/Limiters/ConcurrencyLimiter.php",
+      "line": 144,
+      "snippet": "$this->redis->eval($this->releaseScript(), 1, $key, $id);",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "4a8fba95b33a",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Redis/Limiters/DurationLimiter.php",
+      "line": 103,
+      "snippet": "$results = $this->redis->eval(",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5cdae8818033",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Console/ConsoleEventSchedulerTest.php",
+      "line": 54,
+      "snippet": "$schedule->exec('path/to/command');",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "67122568ec1b",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Console/ConsoleEventSchedulerTest.php",
+      "line": 55,
+      "snippet": "$schedule->exec('path/to/command -f --foo=\"bar\"');",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "71c3827c9566",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Console/ConsoleEventSchedulerTest.php",
+      "line": 56,
+      "snippet": "$schedule->exec('path/to/command', ['-f']);",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "560da92d555e",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Console/ConsoleEventSchedulerTest.php",
+      "line": 57,
+      "snippet": "$schedule->exec('path/to/command', ['--foo' => 'bar']);",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "377020f398d9",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Console/ConsoleEventSchedulerTest.php",
+      "line": 58,
+      "snippet": "$schedule->exec('path/to/command', ['-f', '--foo' => 'bar']);",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f7828378a3f1",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Console/ConsoleEventSchedulerTest.php",
+      "line": 59,
+      "snippet": "$schedule->exec('path/to/command', ['--title' => 'A \"real\" test']);",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b3dfbb09b098",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Console/ConsoleEventSchedulerTest.php",
+      "line": 60,
+      "snippet": "$schedule->exec('path/to/command', [['one', 'two']]);",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f780f53cc464",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Console/ConsoleEventSchedulerTest.php",
+      "line": 61,
+      "snippet": "$schedule->exec('path/to/command', ['-1 minute']);",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ea5cf81d50aa",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Console/ConsoleEventSchedulerTest.php",
+      "line": 62,
+      "snippet": "$schedule->exec('path/to/command', ['foo' => ['bar', 'baz']]);",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f3af39a74296",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Console/ConsoleEventSchedulerTest.php",
+      "line": 63,
+      "snippet": "$schedule->exec('path/to/command', ['--foo' => ['bar', 'baz']]);",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a434bb50984b",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Console/ConsoleEventSchedulerTest.php",
+      "line": 64,
+      "snippet": "$schedule->exec('path/to/command', ['-F' => ['bar', 'baz']]);",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0ef9b1dc7920",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Console/ConsoleEventSchedulerTest.php",
+      "line": 83,
+      "snippet": "$schedule->exec('path/to/command');",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9f58e8f0d4a6",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Console/ConsoleEventSchedulerTest.php",
+      "line": 88,
+      "snippet": "$schedule->exec('path/to/command');",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3c52490e5715",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Database/DatabaseEloquentModelTest.php",
+      "line": 815,
+      "snippet": "$model->password = 'password1';",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0660f14b5043",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/QueueSqsJobTest.php",
+      "line": 18,
+      "snippet": "$this->secret = 'AmAz0n+SqSsEcReT+aLpHaNuM3R1CsTr1nG';",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "238a5638ced7",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Redis/RedisConnectionTest.php",
+      "line": 472,
+      "snippet": "$redis->eval('redis.call(\"set\", KEYS[1], ARGV[1])', 1, 'name', 'mohamed');",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "4da0d88158e4",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Support/SupportCarbonTest.php",
+      "line": 107,
+      "snippet": "$deserialized = eval($serialized);",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "92275c1d93e0",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/Support/SupportReflectorTest.php",
+      "line": 74,
+      "snippet": "eval('",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c2967ce89a2e",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Auth/Notifications/VerifyEmail.php",
+      "line": 66,
+      "snippet": "'hash' => sha1($notifiable->getEmailForVerification()),",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0350946a4183",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Auth/SessionGuard.php",
+      "line": 728,
+      "snippet": "return 'login_'.$this->name.'_'.sha1(static::class);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "375c11d40b35",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Auth/SessionGuard.php",
+      "line": 738,
+      "snippet": "return 'remember_'.$this->name.'_'.sha1(static::class);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3ce96b1e334b",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/FileStore.php",
+      "line": 256,
+      "snippet": "$parts = array_slice(str_split($hash = sha1($key), 2), 0, 2);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "fcdf6350b1d4",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/RedisTaggedCache.php",
+      "line": 128,
+      "snippet": "$fullKey = $this->store->getPrefix().sha1($namespace).':'.$key;",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "cf791ee60fb7",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/TaggedCache.php",
+      "line": 102,
+      "snippet": "return sha1($this->tags->getNamespace()).':'.$key;",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0bbc48efa4ce",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Console/Scheduling/CallbackEvent.php",
+      "line": 159,
+      "snippet": "return 'framework/schedule-'.sha1($this->description);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d1ed219bf644",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Console/Scheduling/Event.php",
+      "line": 210,
+      "snippet": "return 'framework'.DIRECTORY_SEPARATOR.'schedule-'.sha1($this->expression.$this->command);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c6d6f00211c9",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Console/Scheduling/Event.php",
+      "line": 464,
+      "snippet": "$this->sendOutputTo(storage_path('logs/schedule-'.sha1($this->mutexName()).'.log'));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b1e64747768f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Foundation/AliasLoader.php",
+      "line": 103,
+      "snippet": "if (is_file($path = storage_path('framework/cache/facade-'.sha1($alias).'.php'))) {",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "7556b3acb320",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Http/Middleware/SetCacheHeaders.php",
+      "line": 33,
+      "snippet": "$options['etag'] = md5($response->getContent());",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c35e8a30a08c",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Http/Request.php",
+      "line": 552,
+      "snippet": "return sha1(implode('|', array_merge(",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "eb2e68f13018",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Routing/Middleware/ThrottleRequests.php",
+      "line": 98,
+      "snippet": "'key' => md5($limiterName.$limit->key),",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "e061a9d0013f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Routing/Middleware/ThrottleRequests.php",
+      "line": 171,
+      "snippet": "return sha1($user->getAuthIdentifier());",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "76752ece708e",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Routing/Middleware/ThrottleRequests.php",
+      "line": 173,
+      "snippet": "return sha1($route->getDomain().'|'.$request->ip());",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3ae34cea9942",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/View/Compilers/Compiler.php",
+      "line": 51,
+      "snippet": "return $this->cachePath.'/'.sha1($path).'.php';",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ae4df671f32e",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/View/Compilers/Concerns/CompilesComponents.php",
+      "line": 48,
+      "snippet": "static::$componentHashStack[] = $hash = sha1($component);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9f20fc4c4dc8",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/View/Component.php",
+      "line": 102,
+      "snippet": "if (! is_file($viewFile = $directory.'/'.sha1($contents).'.blade.php')) {",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "25b0f923228c",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/View/Concerns/ManagesLayouts.php",
+      "line": 171,
+      "snippet": "static::$parentPlaceholder[$section] = '##parent-placeholder-'.sha1($section).'##';",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9ab66a747787",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheFileStoreTest.php",
+      "line": 40,
+      "snippet": "$hash = sha1('foo');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6d0c805365df",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheFileStoreTest.php",
+      "line": 76,
+      "snippet": "$hash = sha1('foo');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "008fa4906972",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheFileStoreTest.php",
+      "line": 88,
+      "snippet": "$hash = sha1('foo');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "96b80300f84f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheFileStoreTest.php",
+      "line": 108,
+      "snippet": "$hash = sha1('foo');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "331d9ec0d7d6",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheFileStoreTest.php",
+      "line": 135,
+      "snippet": "$hash = sha1('foo');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "dd87916dfba3",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheFileStoreTest.php",
+      "line": 144,
+      "snippet": "$hash = sha1('foobull');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "033c79c947b3",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheFileStoreTest.php",
+      "line": 154,
+      "snippet": "$hash = sha1('foobar');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "da812616e271",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheTaggedCacheTest.php",
+      "line": 94,
+      "snippet": "$conn->shouldReceive('sadd')->once()->with('prefix:foo:forever_ref', 'prefix:'.sha1('foo|bar').':key1');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5a51fcc041e2",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheTaggedCacheTest.php",
+      "line": 95,
+      "snippet": "$conn->shouldReceive('sadd')->once()->with('prefix:bar:forever_ref', 'prefix:'.sha1('foo|bar').':key1');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5124cdabc190",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheTaggedCacheTest.php",
+      "line": 97,
+      "snippet": "$store->shouldReceive('forever')->with(sha1('foo|bar').':key1', 'key1:value');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a6e65f0cd88f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheTaggedCacheTest.php",
+      "line": 111,
+      "snippet": "$conn->shouldReceive('sadd')->once()->with('prefix:foo:standard_ref', 'prefix:'.sha1('foo|bar').':key1');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5628fccd04f7",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheTaggedCacheTest.php",
+      "line": 112,
+      "snippet": "$conn->shouldReceive('sadd')->once()->with('prefix:bar:standard_ref', 'prefix:'.sha1('foo|bar').':key1');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5b55c51c6944",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheTaggedCacheTest.php",
+      "line": 113,
+      "snippet": "$store->shouldReceive('push')->with(sha1('foo|bar').':key1', 'key1:value');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6c5343582071",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheTaggedCacheTest.php",
+      "line": 128,
+      "snippet": "$conn->shouldReceive('sadd')->once()->with('prefix:foo:forever_ref', 'prefix:'.sha1('foo|bar').':key1');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c3b6a34a2cc2",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheTaggedCacheTest.php",
+      "line": 129,
+      "snippet": "$conn->shouldReceive('sadd')->once()->with('prefix:bar:forever_ref', 'prefix:'.sha1('foo|bar').':key1');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "40bd421de9b6",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Cache/CacheTaggedCacheTest.php",
+      "line": 130,
+      "snippet": "$store->shouldReceive('forever')->with(sha1('foo|bar').':key1', 'key1:value');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "4690931c7880",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Database/DatabaseEloquentModelTest.php",
+      "line": 2224,
+      "snippet": "$this->attributes['password_hash'] = sha1($value);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a445cbdc5524",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/QueueSqsJobTest.php",
+      "line": 46,
+      "snippet": "'MD5OfBody' => md5($this->mockedPayload),",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "181a22a9a39e",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/QueueSqsQueueTest.php",
+      "line": 43,
+      "snippet": "'MD5OfBody' => md5($this->mockedPayload),",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a210d4a7cb58",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/Queue/QueueSqsQueueTest.php",
+      "line": 53,
+      "snippet": "'MD5OfBody' => md5($this->mockedPayload),",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "503f4d0a655d",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/View/ViewBladeCompilerTest.php",
+      "line": 21,
+      "snippet": "$files->shouldReceive('exists')->once()->with(__DIR__.'/'.sha1('foo').'.php')->andReturn(false);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2c51eb804d1f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/View/ViewBladeCompilerTest.php",
+      "line": 36,
+      "snippet": "$files->shouldReceive('exists')->once()->with(__DIR__.'/'.sha1('foo').'.php')->andReturn(true);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "da776faf692e",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/View/ViewBladeCompilerTest.php",
+      "line": 38,
+      "snippet": "$files->shouldReceive('lastModified')->once()->with(__DIR__.'/'.sha1('foo').'.php')->andReturn(0);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5302a438757b",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/View/ViewBladeCompilerTest.php",
+      "line": 45,
+      "snippet": "$this->assertEquals(__DIR__.'/'.sha1('foo').'.php', $compiler->getCompiledPath('foo'));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "497b1c18941d",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/View/ViewBladeCompilerTest.php",
+      "line": 52,
+      "snippet": "$files->shouldReceive('put')->once()->with(__DIR__.'/'.sha1('foo').'.php', 'Hello World<?php /**PATH foo ENDPATH**/ ?>');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "765662834e69",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/View/ViewBladeCompilerTest.php",
+      "line": 60,
+      "snippet": "$files->shouldReceive('put')->once()->with(__DIR__.'/'.sha1('foo').'.php', 'Hello World<?php /**PATH foo ENDPATH**/ ?>');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6a5a395f905f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/View/ViewBladeCompilerTest.php",
+      "line": 76,
+      "snippet": "$files->shouldReceive('put')->once()->with(__DIR__.'/'.sha1('foo').'.php', 'Hello World<?php /**PATH foo ENDPATH**/ ?>');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "4d2c781e36c5",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/View/ViewBladeCompilerTest.php",
+      "line": 106,
+      "snippet": "$files->shouldReceive('put')->once()->with(__DIR__.'/'.sha1('foo').'.php', $compiled);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3290471f7538",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/View/ViewBladeCompilerTest.php",
+      "line": 160,
+      "snippet": "$files->shouldReceive('put')->once()->with(__DIR__.'/'.sha1('').'.php', 'Hello World');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "222d1f970f3d",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/View/ViewBladeCompilerTest.php",
+      "line": 169,
+      "snippet": "$files->shouldReceive('put')->once()->with(__DIR__.'/'.sha1(null).'.php', 'Hello World');",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+Logged in, token: eyJhbGciOiJIUzI1NiIs...
+
+============================================================
+Processing: Django-4.0.3-vulnerable (vulnerable)
+============================================================
+  Creating project...
+  Project ID: 17391769-f5be-4372-9604-a2ed7e043ece
+  Uploading ZIP (13.2 MB)...
+  ZIP uploaded
+  Starting multi-agent audit task...
+  Task ID: b6495b28-156b-4417-a3fe-5f1be7c26530
+  Waiting for completion...
+  [0s] status=pending
+  [15s] status=running
+  [30s] status=running
+  [45s] status=running
+  [62s] status=running
+  [78s] status=running
+  [95s] status=running
+  [111s] status=running
+  [128s] status=running
+  [143s] status=running
+  [158s] status=running
+  [173s] status=running
+  [188s] status=running
+  [203s] status=running
+  [218s] status=running
+  [233s] status=running
+  [248s] status=running
+  [263s] status=running
+  [282s] status=running
+  [299s] status=running
+  [318s] status=running
+  [337s] status=running
+  [359s] status=running
+  [380s] status=running
+  [397s] status=running
+  [418s] status=running
+  [436s] status=running
+  [454s] status=running
+  [469s] status=running
+  [484s] status=running
+  [499s] status=running
+  [514s] status=running
+  [529s] status=running
+  [544s] status=running
+  [559s] status=running
+  [574s] status=running
+  [589s] status=running
+  [604s] status=running
+  [619s] status=running
+  [634s] status=running
+  [649s] status=running
+  [664s] status=running
+  [679s] status=running
+  [694s] status=running
+  [709s] status=running
+  [724s] status=running
+  [739s] status=running
+  [754s] status=running
+  [769s] status=running
+  [784s] status=running
+  [799s] status=running
+  [814s] status=running
+  [829s] status=running
+  [844s] status=running
+  [859s] status=running
+  [874s] status=running
+  [889s] status=running
+  [904s] status=running
+  [919s] status=running
+  [934s] status=running
+  [949s] status=running
+  [964s] status=running
+  [979s] status=running
+  [994s] status=running
+  [1009s] status=running
+  [1024s] status=running
+  [1039s] status=running
+  [1054s] status=running
+  [1069s] status=running
+  [1084s] status=running
+  [1099s] status=running
+  [1114s] status=running
+  [1129s] status=running
+  [1144s] status=running
+  [1159s] status=running
+  [1174s] status=running
+  [1189s] status=running
+  [1204s] status=running
+  [1219s] status=running
+  [1234s] status=running
+  [1249s] status=running
+  [1264s] status=running
+  [1279s] status=running
+  [1294s] status=running
+  [1309s] status=running
+  [1324s] status=running
+  [1339s] status=running
+  [1354s] status=running
+  [1369s] status=running
+  [1384s] status=running
+  [1399s] status=running
+  [1414s] status=running
+  [1429s] status=running
+  [1444s] status=running
+  [1459s] status=running
+  [1474s] status=running
+  [1489s] status=running
+  [1504s] status=running
+  [1519s] status=running
+  [1534s] status=running
+  [1549s] status=running
+  [1564s] status=running
+  [1579s] status=completed
+  Final status: completed
+  Saved to /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/experiments/results/baselines/deepaudit-v4pro/20260717-011207-v4pro-baseline6-r1/Django-4.0.3-vulnerable
+
+============================================================
+Processing: Django-4.0.4-patched (patched)
+============================================================
+  Creating project...
+  Project ID: 58fef87a-c3fe-4b0b-9f6c-e7cfcbf98e45
+  Uploading ZIP (13.5 MB)...
+  ZIP uploaded
+  Starting multi-agent audit task...
+  Task ID: 44d4ac0c-0978-4a9b-bdd9-1ad48f20c2ef
+  Waiting for completion...
+  [0s] status=pending
+  [15s] status=running
+  [30s] status=running
+  [45s] status=running
+  [60s] status=running
+  [75s] status=running
+  [90s] status=running
+  [105s] status=running
+  [121s] status=running
+  [138s] status=running
+  [154s] status=running
+  [171s] status=running
+  [187s] status=running
+  [202s] status=running
+  [217s] status=running
+  [232s] status=running
+  [247s] status=running
+  [262s] status=running
+  [277s] status=running
+  [292s] status=running
+  [307s] status=running
+  [322s] status=running
+  [337s] status=running
+  [352s] status=running
+  [367s] status=running
+  [382s] status=running
+  [397s] status=running
+  [412s] status=running
+  [427s] status=running
+  [442s] status=running
+  [457s] status=running
+  [472s] status=running
+  [487s] status=running
+  [502s] status=running
+  [517s] status=running
+  [532s] status=running
+  [547s] status=running
+  [562s] status=running
+  [577s] status=running
+  [592s] status=running
+  [607s] status=running
+  [622s] status=running
+  [638s] status=running
+  [653s] status=completed
+  Final status: completed
+  Saved to /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/experiments/results/baselines/deepaudit-v4pro/20260717-011207-v4pro-baseline6-r1/Django-4.0.4-patched
+
+============================================================
+Processing: Express-4.19.1-vulnerable (vulnerable)
+============================================================
+  Creating project...
+  Project ID: b46c3e6a-c8d9-4aa8-b9ea-6f0c8490a958
+  Uploading ZIP (0.2 MB)...
+  ZIP uploaded
+  Starting multi-agent audit task...
+  Task ID: 760f5f9e-2317-4edc-94d8-73ba863e98b6
+  Waiting for completion...
+  [0s] status=pending
+  [15s] status=running
+  [30s] status=running
+  [45s] status=running
+  [60s] status=running
+  [75s] status=running
+  [90s] status=running
+  [105s] status=running
+  [120s] status=running
+  [135s] status=running
+  [150s] status=running
+  [165s] status=running
+  [180s] status=running
+  [195s] status=running
+  [210s] status=running
+  [225s] status=running
+  [240s] status=running
+  [255s] status=running
+  [270s] status=running
+  [285s] status=running
+  [300s] status=running
+  [315s] status=running
+  [330s] status=running
+  [345s] status=running
+  [360s] status=running
+  [375s] status=running
+  [390s] status=running
+  [405s] status=running
+  [420s] status=running
+  [435s] status=running
+  [450s] status=running
+  [465s] status=running
+  [480s] status=running
+  [495s] status=running
+  [510s] status=running
+  [525s] status=running
+  [540s] status=running
+  [555s] status=running
+  [570s] status=running
+  [585s] status=running
+  [600s] status=running
+  [615s] status=running
+  [630s] status=running
+  [645s] status=running
+  [660s] status=running
+  [675s] status=running
+  [690s] status=running
+  [705s] status=running
+  [720s] status=running
+  [735s] status=running
+  [750s] status=running
+  [765s] status=running
+  [780s] status=running
+  [795s] status=running
+  [810s] status=running
+  [825s] status=running
+  [840s] status=running
+  [855s] status=running
+  [870s] status=running
+  [885s] status=running
+  [900s] status=running
+  [915s] status=running
+  [930s] status=running
+  [945s] status=running
+  [960s] status=running
+  [975s] status=running
+  [990s] status=running
+  [1005s] status=running
+  [1020s] status=running
+  [1035s] status=running
+  [1050s] status=running
+  [1065s] status=running
+  [1080s] status=running
+  [1095s] status=running
+  [1110s] status=completed
+  Final status: completed
+  Saved to /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/experiments/results/baselines/deepaudit-v4pro/20260717-011207-v4pro-baseline6-r1/Express-4.19.1-vulnerable
+
+============================================================
+Processing: Express-4.19.2-patched (patched)
+============================================================
+  Creating project...
+  Project ID: 03a8e904-38b2-4fd7-8657-977ef99e27c4
+  Uploading ZIP (0.2 MB)...
+  ZIP uploaded
+  Starting multi-agent audit task...
+  Task ID: 3eb08505-a187-4521-beea-c0b29009a1d0
+  Waiting for completion...
+  [0s] status=pending
+  [15s] status=running
+  [30s] status=running
+  [45s] status=running
+  [60s] status=running
+  [75s] status=running
+  [90s] status=running
+  [105s] status=running
+  [120s] status=running
+  [135s] status=running
+  [150s] status=running
+  [165s] status=running
+  [180s] status=running
+  [195s] status=running
+  [210s] status=running
+  [225s] status=running
+  [240s] status=running
+  [255s] status=running
+  [270s] status=running
+  [285s] status=running
+  [300s] status=running
+  [315s] status=running
+  [330s] status=running
+  [345s] status=running
+  [360s] status=running
+  [375s] status=running
+  [390s] status=running
+  [405s] status=running
+  [420s] status=running
+  [435s] status=running
+  [450s] status=running
+  [465s] status=running
+  [480s] status=running
+  [495s] status=running
+  [510s] status=running
+  [525s] status=running
+  [540s] status=running
+  [555s] status=running
+  [570s] status=running
+  [585s] status=running
+  [600s] status=running
+  [615s] status=running
+  [630s] status=running
+  [645s] status=running
+  [660s] status=running
+  [675s] status=running
+  [690s] status=running
+  [705s] status=running
+  [720s] status=running
+  [735s] status=running
+  [750s] status=running
+  [765s] status=running
+  [780s] status=running
+  [795s] status=running
+  [810s] status=running
+  [825s] status=completed
+  Final status: completed
+  Saved to /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/experiments/results/baselines/deepaudit-v4pro/20260717-011207-v4pro-baseline6-r1/Express-4.19.2-patched
+
+============================================================
+Processing: Gogs-0.13.3-vulnerable (vulnerable)
+============================================================
+  Creating project...
+  Project ID: bc95064b-68a1-4cc2-9445-3fb00e5e6ef1
+  Uploading ZIP (14.1 MB)...
+  ZIP uploaded
+  Starting multi-agent audit task...
+  Task ID: ae324e35-ee01-4582-a7c5-01cd9174e3d8
+  Waiting for completion...
+  [0s] status=pending
+  [15s] status=running
+  [30s] status=running
+  [46s] status=running
+  [61s] status=running
+  [76s] status=running
+  [91s] status=running
+  [106s] status=running
+  [121s] status=running
+  [136s] status=running
+  [151s] status=running
+  [166s] status=running
+  [181s] status=running
+  [196s] status=running
+  [211s] status=running
+  [226s] status=running
+  [241s] status=running
+  [256s] status=running
+  [271s] status=running
+  [286s] status=running
+  [301s] status=running
+  [316s] status=running
+  [331s] status=running
+  [346s] status=running
+  [361s] status=running
+  [376s] status=running
+  [391s] status=running
+  [406s] status=running
+  [421s] status=running
+  [436s] status=running
+  [451s] status=running
+  [466s] status=running
+  [481s] status=running
+  [496s] status=running
+  [511s] status=running
+  [526s] status=running
+  [541s] status=running
+  [556s] status=running
+  [572s] status=running
+  [587s] status=running
+  [602s] status=running
+  [617s] status=running
+  [632s] status=running
+  [647s] status=running
+  [662s] status=completed
+  Final status: completed
+  Saved to /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/experiments/results/baselines/deepaudit-v4pro/20260717-011207-v4pro-baseline6-r1/Gogs-0.13.3-vulnerable
+
+============================================================
+Processing: Gogs-0.13.4-patched (patched)
+============================================================
+  Creating project...
+  Project ID: b1b8b0ac-7329-4f0d-95b7-47fd191aab23
+  Uploading ZIP (14.6 MB)...
+  ZIP uploaded
+  Starting multi-agent audit task...
+  Task ID: 8f331c42-9b40-45a9-98d8-da73913d3563
+  Waiting for completion...
+  [0s] status=pending
+  [15s] status=running
+  [30s] status=running
+  [46s] status=running
+  [61s] status=running
+  [76s] status=running
+  [91s] status=running
+  [106s] status=running
+  [121s] status=running
+  [136s] status=running
+  [151s] status=running
+  [166s] status=running
+  [181s] status=running
+  [196s] status=running
+  [211s] status=running
+  [226s] status=running
+  [241s] status=running
+  [256s] status=running
+  [271s] status=running
+  [286s] status=running
+  [301s] status=running
+  [316s] status=running
+  [331s] status=running
+  [346s] status=running
+  [361s] status=running
+  [376s] status=running
+  [391s] status=running
+  [406s] status=running
+  [421s] status=running
+  [436s] status=running
+  [451s] status=running
+  [466s] status=running
+  [481s] status=running
+  [496s] status=running
+  [511s] status=running
+  [526s] status=running
+  [541s] status=running
+  [556s] status=running
+  [571s] status=running
+  [586s] status=running
+  [601s] status=running
+  [616s] status=running
+  [631s] status=running
+  [646s] status=running
+  [661s] status=running
+  [676s] status=running
+  [691s] status=running
+  [706s] status=running
+  [721s] status=running
+  [736s] status=running
+  [751s] status=running
+  [766s] status=running
+  [781s] status=running
+  [796s] status=running
+  [811s] status=running
+  [826s] status=running
+  [841s] status=completed
+  Final status: completed
+  Saved to /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/experiments/results/baselines/deepaudit-v4pro/20260717-011207-v4pro-baseline6-r1/Gogs-0.13.4-patched
+
+Summary saved to /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/experiments/results/baselines/deepaudit-v4pro/20260717-011207-v4pro-baseline6-r1/baseline-summary.json
+  Django-4.0.3-vulnerable: completed (18 findings)
+  Django-4.0.4-patched: completed (19 findings)
+  Express-4.19.1-vulnerable: completed (10 findings)
+  Express-4.19.2-patched: completed (20 findings)
+  Gogs-0.13.3-vulnerable: completed (16 findings)
+  Gogs-0.13.4-patched: completed (24 findings)

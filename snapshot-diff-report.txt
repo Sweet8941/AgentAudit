@@ -1,0 +1,107 @@
+Only in .: .agentauditignore
+Only in /tmp/agentaudit-zip-snapshot/: .codex
+Only in .: .env
+Only in .: .env.example
+Only in .: .github
+Files /tmp/agentaudit-zip-snapshot/.gitignore and ./.gitignore differ
+Files /tmp/agentaudit-zip-snapshot/README.md and ./README.md differ
+Only in ./datasets: batch_manifest_20.json
+Only in ./datasets: ground_truth.json
+Only in /tmp/agentaudit-zip-snapshot/datasets/repos: github.com-OpenVPN-openvpn-31f12c96
+Only in /tmp/agentaudit-zip-snapshot/datasets/repos: github.com-WordPress-wordpress-develop-12f5dc3a
+Only in /tmp/agentaudit-zip-snapshot/datasets/repos: github.com-axios-axios-db2ceb87
+Only in /tmp/agentaudit-zip-snapshot/datasets/repos: github.com-django-django-4c2682aa
+Only in /tmp/agentaudit-zip-snapshot/datasets/repos: github.com-expressjs-express-564f5a06
+Only in /tmp/agentaudit-zip-snapshot/datasets/repos: github.com-fastapi-fastapi-e08ef814
+Only in /tmp/agentaudit-zip-snapshot/datasets/repos: github.com-laravel-framework-9ee0ca36
+Only in /tmp/agentaudit-zip-snapshot/datasets/repos: github.com-magicblack-maccms10-1891487d
+Only in /tmp/agentaudit-zip-snapshot/datasets/repos: github.com-pallets-flask-65450245
+Only in ./docs: current-status.md
+Files /tmp/agentaudit-zip-snapshot/docs/evaluation.md and ./docs/evaluation.md differ
+Only in ./docs: llm.md
+Only in ./docs: presentation-reference.md
+Only in /tmp/agentaudit-zip-snapshot/docs: roadmap.md
+Only in ./docs: system-delivery-guide.md
+Only in .: experiments
+Files /tmp/agentaudit-zip-snapshot/pyproject.toml and ./pyproject.toml differ
+Only in /tmp/agentaudit-zip-snapshot/reports: audit-report.html
+Only in /tmp/agentaudit-zip-snapshot/reports: audit-report.json
+Only in /tmp/agentaudit-zip-snapshot/reports: audit-report.md
+Only in /tmp/agentaudit-zip-snapshot/reports: batch
+Only in /tmp/agentaudit-zip-snapshot/reports: batch-20-plan
+Only in /tmp/agentaudit-zip-snapshot/reports: batch-demo
+Only in ./reports: environment-check.json
+Only in ./reports: index.html
+Only in ./reports: p0-llm-campaign.jsonl
+Only in /tmp/agentaudit-zip-snapshot/reports: validation
+Only in .: requirements-installed.txt
+Only in .: runtime
+Only in .: scripts
+Only in .: snapshot-diff-report.txt
+Files /tmp/agentaudit-zip-snapshot/src/agentaudit/agents/__init__.py and ./src/agentaudit/agents/__init__.py differ
+Only in ./src/agentaudit/agents: contracts.py
+Only in ./src/agentaudit/agents: orchestrator.py
+Files /tmp/agentaudit-zip-snapshot/src/agentaudit/agents/review.py and ./src/agentaudit/agents/review.py differ
+Only in ./src/agentaudit/agents: state_machine.py
+Only in ./src/agentaudit: analysis.py
+Only in ./src/agentaudit: analysis_ts
+Only in ./src/agentaudit: api.py
+Only in ./src/agentaudit: api_fastapi.py
+Files /tmp/agentaudit-zip-snapshot/src/agentaudit/batch.py and ./src/agentaudit/batch.py differ
+Only in ./src/agentaudit: budget.py
+Files /tmp/agentaudit-zip-snapshot/src/agentaudit/cli.py and ./src/agentaudit/cli.py differ
+Only in ./src/agentaudit: config.py
+Only in ./src/agentaudit: evidence.py
+Only in ./src/agentaudit: evidence_loop.py
+Only in ./src/agentaudit: exploit.py
+Only in ./src/agentaudit: exploit_oracles.py
+Only in ./src/agentaudit: exploit_planner.py
+Only in ./src/agentaudit: filtering.py
+Only in ./src/agentaudit: frontend.py
+Files /tmp/agentaudit-zip-snapshot/src/agentaudit/html_report.py and ./src/agentaudit/html_report.py differ
+Only in ./src/agentaudit: knowledge
+Only in ./src/agentaudit: llm.py
+Files /tmp/agentaudit-zip-snapshot/src/agentaudit/models.py and ./src/agentaudit/models.py differ
+Only in ./src/agentaudit: modes.py
+Only in ./src/agentaudit: process.py
+Only in ./src/agentaudit: progress.py
+Files /tmp/agentaudit-zip-snapshot/src/agentaudit/report.py and ./src/agentaudit/report.py differ
+Only in ./src/agentaudit: report_pdf.py
+Only in ./src/agentaudit: report_sarif.py
+Files /tmp/agentaudit-zip-snapshot/src/agentaudit/repository.py and ./src/agentaudit/repository.py differ
+Only in ./src/agentaudit: runtime.py
+Files /tmp/agentaudit-zip-snapshot/src/agentaudit/scanners/external.py and ./src/agentaudit/scanners/external.py differ
+Files /tmp/agentaudit-zip-snapshot/src/agentaudit/scanners/rules.py and ./src/agentaudit/scanners/rules.py differ
+Files /tmp/agentaudit-zip-snapshot/src/agentaudit/scanners/runner.py and ./src/agentaudit/scanners/runner.py differ
+Only in ./src/agentaudit: search.py
+Only in ./src/agentaudit: storage.py
+Files /tmp/agentaudit-zip-snapshot/src/agentaudit/validation/safe.py and ./src/agentaudit/validation/safe.py differ
+Only in ./src/agentaudit: web.py
+Only in ./src/agentaudit: web_dashboard.py
+Only in ./src: agentaudit.egg-info
+Files /tmp/agentaudit-zip-snapshot/targets/evaluation-20.json and ./targets/evaluation-20.json differ
+Only in ./tests: exploitable_projects
+Only in ./tests: test_api_fastapi.py
+Files /tmp/agentaudit-zip-snapshot/tests/test_batch.py and ./tests/test_batch.py differ
+Only in ./tests: test_cli.py
+Only in ./tests: test_docker_exploit_e2e.py
+Only in ./tests: test_e2e_exploit_chain.py
+Only in ./tests: test_evidence_loop.py
+Files /tmp/agentaudit-zip-snapshot/tests/test_external_scanners.py and ./tests/test_external_scanners.py differ
+Only in ./tests: test_filtering.py
+Only in ./tests: test_ground_truth_verifier.py
+Only in ./tests: test_knowledge_parsers.py
+Only in ./tests: test_llm_client.py
+Only in ./tests: test_modes.py
+Only in ./tests: test_p0_exploit.py
+Only in ./tests: test_p0_hardening.py
+Files /tmp/agentaudit-zip-snapshot/tests/test_report.py and ./tests/test_report.py differ
+Only in ./tests: test_report_sarif.py
+Files /tmp/agentaudit-zip-snapshot/tests/test_repository.py and ./tests/test_repository.py differ
+Files /tmp/agentaudit-zip-snapshot/tests/test_review_agent.py and ./tests/test_review_agent.py differ
+Files /tmp/agentaudit-zip-snapshot/tests/test_scanner.py and ./tests/test_scanner.py differ
+Only in ./tests: test_state_machine.py
+Files /tmp/agentaudit-zip-snapshot/tests/test_validation.py and ./tests/test_validation.py differ
+Only in /tmp/agentaudit-zip-snapshot/: tmp
+Only in .: tools
+Only in .: workspace

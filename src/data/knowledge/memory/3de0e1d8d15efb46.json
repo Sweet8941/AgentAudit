@@ -1,0 +1,115 @@
+{
+  "project_fingerprint": "3de0e1d8d15efb46",
+  "project_root": "C:\\Users\\yayag\\AppData\\Local\\Temp\\tmpj3cvbify\\sample-project",
+  "scan_timestamp": "2026-07-16T18:49:34.403558+00:00",
+  "mode": "standard",
+  "languages": {
+    "Python": 1
+  },
+  "frameworks": [],
+  "source_file_count": 1,
+  "confirmed_findings": [],
+  "rejected_findings": [],
+  "pending_findings": [
+    {
+      "finding_id": "5ad25e92c721",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "file_path": "app.py",
+      "line": 1,
+      "title": "疑似硬编码密钥或口令"
+    }
+  ],
+  "evidence_summary": [
+    {
+      "finding_id": "5ad25e92c721",
+      "decision": "Needs Review",
+      "coverage": 0.6,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "值形态符合密钥、Token、密码或私钥特征",
+        "需要轮换或迁移到密钥管理"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "5ad25e92c721",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。"
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 0,
+    "total_cost_cny": 0.0,
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "soft_limit_cny": 120.0,
+    "hard_limit_cny": 150.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {},
+    "by_role": {}
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T18:49:34.170024+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 1 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T18:49:34.385402+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T18:49:34.386405+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 1, ledger entries: 5",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T18:49:34.400912+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T18:49:34.401783+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T18:49:34.401792+00:00"
+    }
+  ]
+}

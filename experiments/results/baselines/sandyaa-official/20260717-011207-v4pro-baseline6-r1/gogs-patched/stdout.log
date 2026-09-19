@@ -1,0 +1,184 @@
+
+  ███████╗ █████╗ ███╗   ██╗██████╗ ██╗   ██╗ █████╗  █████╗ 
+  ██╔════╝██╔══██╗████╗  ██║██╔══██╗╚██╗ ██╔╝██╔══██╗██╔══██╗
+  ███████╗███████║██╔██╗ ██║██║  ██║ ╚████╔╝ ███████║███████║
+  ╚════██║██╔══██║██║╚██╗██║██║  ██║  ╚██╔╝  ██╔══██║██╔══██║
+  ███████║██║  ██║██║ ╚████║██████╔╝   ██║   ██║  ██║██║  ██║
+  ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝    ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝
+
+╭────────────────────────────────────────────────────╮
+│ ✵ Welcome to Sandyaa                               │
+│                                                    │
+│   Autonomous security bug hunter                   │
+│   no API key  ·  powered by Claude Code            │
+│                                                    │
+│ …udit/datasets/ground-truth/checkouts/gogs-patched │
+│   v1.0.0                                           │
+╰────────────────────────────────────────────────────╯
+
+→ Forcing all Claude tasks to: OPUS
+  (1M context — chunks can be larger; cost is ~5× sonnet)
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+[MODEL REGISTRY] No GEMINI_API_KEY — using static Gemini defaults
+Target: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/gogs-patched
+Mode: complete
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+Findings will be saved to: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/experiments/results/baselines/sandyaa-official/20260717-011207-v4pro-baseline6-r1/gogs-patched/findings/gogs-patched-<hash>
+Target boundary: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/gogs-patched
+⚡ Scanning codebase...    ⚡ Scanning codebase...                                                                                    Found 2366 files
+                                                  ✓ Found 459 files
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+Files to process: 459
+
+
+  ✽ SANDYAA — Security Bug Hunter
+  Target: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/gogs-patched
+  ──────────────────────────────────────────────────
+
+  · Codebase Mapping
+Phase 2: Systematic coverage (459 files remaining)
+
+
+[systematic] Chunk 1 (15 files | ~31 chunks remaining)
+  Starting with 15 files/chunk (baseline from config, will adapt)
+  · Chunking Files
+    04:08:54 Chunk 1: analyzing 15 files
+  Planning: examining 15 files...     DEBUG: First input file: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/gogs-patched/gogs.go
+    DEBUG: Base path: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/gogs-patched
+    DEBUG: First absolute file: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/gogs-patched/gogs.go
+    DEBUG: First relative file: gogs.go
+    ✓ All 15 files validated
+    🎯 Filtering 15 files for security relevance...
+    ✓ Filtered to 6/15 security-relevant files (60% reduction)
+    Patterns: dangerous_sinks(5), authentication(5), user_input(4)
+  → Planning: examining 6 files to determine needed analyses...
+      ⚡ Planning analyses (examining 6 files)...🚀 [EXECUTING] CLAUDE (opus)...
+                                                                                                          ⚠ Planning failed: Claude CLI exited with code 1
+Error: {"type":"system","subtype":"init","cwd":"/mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/gogs-patched","session_id":"59a12ae0-84d5-4aa8-9620-f17beb3a2f1e","tools":["Task","Bash","CronCreate","CronDelete","CronList","DesignSync","Edit","EnterWorktree","ExitWorktree","NotebookEdit","Read","ReportFindings","ScheduleWakeup","SendMessage","Skill","TaskCreate","TaskGet","TaskList","TaskOutput","TaskStop","TaskUpdate","WebFetch","WebSearch","Workflow","Write"],"mcp_servers...
+Debug files: .sandyaa/tasks/111a8667-179f-4123-9976-def43cdc4a81-stderr.txt, .sandyaa/tasks/111a8667-179f-4123-9976-def43cdc4a81-stdout-debug.txt
+    Plan: comprehensive-security-analysis-with-learnings
+    Reasoning: Comprehensive analysis with accumulated learnings (planning failed but using research data)
+
+  → Reading files and mapping data flows...
+🚀 [EXECUTING] CLAUDE (opus)...
+Error: Error: Context analysis failed: Claude CLI exited with code 1
+Error: {"type":"system","subtype":"init","cwd":"/mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/gogs-patched","session_id":"a785a6e1-2022-4783-92ff-52fa72cd8b8f","tools":["Task","Bash","CronCreate","CronDelete","CronList","DesignSync","Edit","EnterWorktree","ExitWorktree","NotebookEdit","Read","ReportFindings","ScheduleWakeup","SendMessage","Skill","TaskCreate","TaskGet","TaskList","TaskOutput","TaskStop","TaskUpdate","WebFetch","WebSearch","Workflow","Write"],"mcp_servers...
+Debug files: .sandyaa/tasks/dd8a1c73-b01d-45ed-a974-22b793d798c1-stderr.txt, .sandyaa/tasks/dd8a1c73-b01d-45ed-a974-22b793d798c1-stdout-debug.txt
+    at ContextAnalyzer.analyze (file:///mnt/e/Code/semester6/AgentAudit/Sandyaa/sandyaa-main/dist/analyzer/context-analyzer.js:333:19)
+    at async Orchestrator.run (file:///mnt/e/Code/semester6/AgentAudit/Sandyaa/sandyaa-main/dist/orchestrator/orchestrator.js:220:35)
+    at async Command.<anonymous> (file:///mnt/e/Code/semester6/AgentAudit/Sandyaa/sandyaa-main/dist/index.js:109:9)

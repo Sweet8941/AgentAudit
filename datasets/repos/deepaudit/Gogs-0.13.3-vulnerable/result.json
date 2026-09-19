@@ -1,0 +1,30 @@
+{
+  "target": "Gogs-0.13.3-vulnerable",
+  "pair": "gogs",
+  "role": "vulnerable",
+  "project_id": "83821039-b6ad-485b-80b3-cb3e62cab779",
+  "task_id": "5fc5579c-46d3-4b4b-951e-955030ebf873",
+  "status": "completed",
+  "findings_count": 16,
+  "summary": {
+    "task_id": "5fc5579c-46d3-4b4b-951e-955030ebf873",
+    "status": "completed",
+    "security_score": 0,
+    "total_findings": 16,
+    "verified_findings": 1,
+    "severity_distribution": {
+      "medium": 7,
+      "high": 7,
+      "low": 2
+    },
+    "vulnerability_types": {
+      "other": 8,
+      "path_traversal": 2,
+      "xss": 5,
+      "sql_injection": 1
+    },
+    "duration_seconds": 388,
+    "phases_completed": []
+  },
+  "has_report": true
+}

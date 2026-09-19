@@ -1,0 +1,142 @@
+{
+  "description": "Five official vulnerable/patched source pairs for deep AgentAudit and baseline comparison. Accuracy scoring requires the matching Docker harness oracle to pass on vulnerable and fail on patched.",
+  "policy": {
+    "target_count": 10,
+    "pair_count": 5,
+    "source": "official upstream Git repositories",
+    "runtime": "project-specific isolated Docker harness",
+    "accuracy_gate": "advisory + affected tag + fix evidence + vulnerable positive + patched negative"
+  },
+  "targets": [
+    {
+      "name": "Django 4.0.3 vulnerable",
+      "url": "https://github.com/django/django.git",
+      "local_path": "../datasets/ground-truth/checkouts/django-vulnerable",
+      "primary_language": "Python",
+      "category": "Web Framework",
+      "notes": "CVE-2022-28346; tag 4.0.3; vulnerable side of pair django-cve-2022-28346.",
+      "tag": "4.0.3",
+      "remote_tag_sha": "c23bdc7e4c4e117e8217b326841427b88ae3f57d",
+      "pair_id": "django-cve-2022-28346",
+      "version_role": "vulnerable",
+      "advisory": "https://www.djangoproject.com/weblog/2022/apr/11/security-releases/"
+    },
+    {
+      "name": "Django 4.0.4 patched",
+      "url": "https://github.com/django/django.git",
+      "local_path": "../datasets/ground-truth/checkouts/django-patched",
+      "primary_language": "Python",
+      "category": "Web Framework",
+      "notes": "CVE-2022-28346; tag 4.0.4; patched negative control.",
+      "tag": "4.0.4",
+      "remote_tag_sha": "27643e3094969a163dccab2ac8d0e8f2ec5fc2dc",
+      "pair_id": "django-cve-2022-28346",
+      "version_role": "patched",
+      "advisory": "https://www.djangoproject.com/weblog/2022/apr/11/security-releases/"
+    },
+    {
+      "name": "Express 4.19.1 vulnerable",
+      "url": "https://github.com/expressjs/express.git",
+      "local_path": "../datasets/ground-truth/checkouts/express-vulnerable",
+      "primary_language": "JavaScript",
+      "category": "Web Framework",
+      "notes": "CVE-2024-29041; tag 4.19.1.",
+      "tag": "4.19.1",
+      "remote_tag_sha": "dfe72bebb550e64402ff6f18697d731e3b56ba8f",
+      "pair_id": "express-cve-2024-29041",
+      "version_role": "vulnerable",
+      "advisory": "https://github.com/advisories/GHSA-rv95-896h-c2vc"
+    },
+    {
+      "name": "Express 4.19.2 patched",
+      "url": "https://github.com/expressjs/express.git",
+      "local_path": "../datasets/ground-truth/checkouts/express-patched",
+      "primary_language": "JavaScript",
+      "category": "Web Framework",
+      "notes": "CVE-2024-29041; tag 4.19.2; patched negative control.",
+      "tag": "4.19.2",
+      "remote_tag_sha": "d36495d7e666f30c06fbb0e039771c5267d7d1d4",
+      "pair_id": "express-cve-2024-29041",
+      "version_role": "patched",
+      "advisory": "https://github.com/advisories/GHSA-rv95-896h-c2vc"
+    },
+    {
+      "name": "Apache Struts 6.3.0.2 vulnerable",
+      "url": "https://github.com/apache/struts.git",
+      "local_path": "../datasets/ground-truth/checkouts/struts-vulnerable",
+      "primary_language": "Java",
+      "category": "Web Framework",
+      "notes": "CVE-2024-53677; tag STRUTS_6_3_0_2.",
+      "tag": "STRUTS_6_3_0_2",
+      "remote_tag_sha": "72d365e13efde9f3a10edcde5abc2e7be9c76156",
+      "pair_id": "struts-cve-2024-53677",
+      "version_role": "vulnerable",
+      "advisory": "https://cwiki.apache.org/confluence/spaces/WW/pages/327979397/S2-067"
+    },
+    {
+      "name": "Apache Struts 6.4.0 patched",
+      "url": "https://github.com/apache/struts.git",
+      "local_path": "../datasets/ground-truth/checkouts/struts-patched",
+      "primary_language": "Java",
+      "category": "Web Framework",
+      "notes": "CVE-2024-53677; tag STRUTS_6_4_0; patched control requires the new Action File Upload mechanism.",
+      "tag": "STRUTS_6_4_0",
+      "remote_tag_sha": "1b0e1dcb43deab7def340ec94be4d4d4d1f989a5",
+      "pair_id": "struts-cve-2024-53677",
+      "version_role": "patched",
+      "advisory": "https://cwiki.apache.org/confluence/spaces/WW/pages/327979397/S2-067"
+    },
+    {
+      "name": "Gogs 0.13.3 vulnerable",
+      "url": "https://github.com/gogs/gogs.git",
+      "local_path": "../datasets/ground-truth/checkouts/gogs-vulnerable",
+      "primary_language": "Go",
+      "category": "Developer Platform",
+      "notes": "CVE-2025-64111; tag v0.13.3.",
+      "tag": "v0.13.3",
+      "remote_tag_sha": "5084b4a9b77a506f5e287e82e945e1c6882b827a",
+      "pair_id": "gogs-cve-2025-64111",
+      "version_role": "vulnerable",
+      "advisory": "https://github.com/advisories/GHSA-gg64-xxr9-qhjp"
+    },
+    {
+      "name": "Gogs 0.13.4 patched",
+      "url": "https://github.com/gogs/gogs.git",
+      "local_path": "../datasets/ground-truth/checkouts/gogs-patched",
+      "primary_language": "Go",
+      "category": "Developer Platform",
+      "notes": "CVE-2025-64111; tag v0.13.4; patched negative control.",
+      "tag": "v0.13.4",
+      "remote_tag_sha": "d958a47a0e9d8747e399c687fdb3ec64a3b1a736",
+      "pair_id": "gogs-cve-2025-64111",
+      "version_role": "patched",
+      "advisory": "https://github.com/advisories/GHSA-gg64-xxr9-qhjp"
+    },
+    {
+      "name": "Apache HTTP 2.4.49 vulnerable",
+      "url": "https://github.com/apache/httpd.git",
+      "local_path": "../datasets/ground-truth/checkouts/httpd-vulnerable",
+      "primary_language": "C",
+      "category": "Web Server",
+      "notes": "CVE-2021-41773 and incomplete-fix chain CVE-2021-42013; tag 2.4.49.",
+      "tag": "2.4.49",
+      "remote_tag_sha": "c38d884bff62b081c6e282fb5461dcde40cd7e44",
+      "pair_id": "httpd-cve-2021-41773-42013",
+      "version_role": "vulnerable",
+      "advisory": "https://httpd.apache.org/security/vulnerabilities_24.html"
+    },
+    {
+      "name": "Apache HTTP 2.4.51 patched",
+      "url": "https://github.com/apache/httpd.git",
+      "local_path": "../datasets/ground-truth/checkouts/httpd-patched",
+      "primary_language": "C",
+      "category": "Web Server",
+      "notes": "CVE-2021-41773/CVE-2021-42013 fully patched negative control; tag 2.4.51.",
+      "tag": "2.4.51",
+      "remote_tag_sha": "c8a8ecae9dae2519e379553db5ff3712249a7d92",
+      "pair_id": "httpd-cve-2021-41773-42013",
+      "version_role": "patched",
+      "advisory": "https://httpd.apache.org/security/vulnerabilities_24.html"
+    }
+  ]
+}

@@ -1,0 +1,1530 @@
+{
+  "name": "semgrep",
+  "status": "completed",
+  "message": "Semgrep completed with 33 finding(s).",
+  "findings_count": 33,
+  "duration_seconds": 17.796,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-113013\\targets\\fastapi\\tool-execution\\semgrep-execution.json",
+  "findings": [
+    {
+      "finding_id": "b6bacadecd6a",
+      "title": "By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",
+      "category": "CWE-250: Execution with Unnecessary Privileges",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": ".github/actions/comment-docs-preview-in-pr/Dockerfile",
+      "line": 7,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `dockerfile.security.missing-user.missing-user` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "dockerfile.security.missing-user.missing-user",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-250: Execution with Unnecessary Privileges"
+          ],
+          "category": "security",
+          "technology": [
+            "dockerfile"
+          ],
+          "confidence": "MEDIUM",
+          "owasp": [
+            "A04:2021 - Insecure Design",
+            "A06:2025 - Insecure Design"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A04_2021-Insecure_Design"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/dockerfile.security.missing-user.missing-user",
+          "shortlink": "https://sg.run/Gbvn"
+        }
+      }
+    },
+    {
+      "finding_id": "ea3399b6e43b",
+      "title": "By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",
+      "category": "CWE-250: Execution with Unnecessary Privileges",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": ".github/actions/people/Dockerfile",
+      "line": 7,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `dockerfile.security.missing-user.missing-user` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "dockerfile.security.missing-user.missing-user",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-250: Execution with Unnecessary Privileges"
+          ],
+          "category": "security",
+          "technology": [
+            "dockerfile"
+          ],
+          "confidence": "MEDIUM",
+          "owasp": [
+            "A04:2021 - Insecure Design",
+            "A06:2025 - Insecure Design"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A04_2021-Insecure_Design"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/dockerfile.security.missing-user.missing-user",
+          "shortlink": "https://sg.run/Gbvn"
+        }
+      }
+    },
+    {
+      "finding_id": "4bb739b6506b",
+      "title": "By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",
+      "category": "CWE-250: Execution with Unnecessary Privileges",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": ".github/actions/watch-previews/Dockerfile",
+      "line": 7,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `dockerfile.security.missing-user.missing-user` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "dockerfile.security.missing-user.missing-user",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-250: Execution with Unnecessary Privileges"
+          ],
+          "category": "security",
+          "technology": [
+            "dockerfile"
+          ],
+          "confidence": "MEDIUM",
+          "owasp": [
+            "A04:2021 - Insecure Design",
+            "A06:2025 - Insecure Design"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A04_2021-Insecure_Design"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/dockerfile.security.missing-user.missing-user",
+          "shortlink": "https://sg.run/Gbvn"
+        }
+      }
+    },
+    {
+      "finding_id": "08fc1d39ce98",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/build-docs.yml",
+      "line": 14,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "083925e6ef81",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/build-docs.yml",
+      "line": 16,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "6b5f9df366eb",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/build-docs.yml",
+      "line": 19,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "17f7ae4d9035",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/build-docs.yml",
+      "line": 37,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "a8950e44ea74",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/build-docs.yml",
+      "line": 42,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "ae7e0d776593",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/issue-manager.yml",
+      "line": 18,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "e028f1e233c1",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/latest-changes.yml",
+      "line": 19,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "21e2d82dcf89",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/people.yml",
+      "line": 17,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "bd58f3dd34af",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/people.yml",
+      "line": 20,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "8c66cbecdeb9",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/preview-docs.yml",
+      "line": 13,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "ae0b0e1a576c",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/preview-docs.yml",
+      "line": 15,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "c26d7e7dfec6",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/preview-docs.yml",
+      "line": 28,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "57cef3ef98dc",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/publish.yml",
+      "line": 16,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "a0e200f21095",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/publish.yml",
+      "line": 18,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "5db5331524e4",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/publish.yml",
+      "line": 21,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "655099801a6d",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/test.yml",
+      "line": 17,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "7d02cac82319",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/test.yml",
+      "line": 19,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "1934479f39f0",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/test.yml",
+      "line": 22,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "8c5e0e8c0fca",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/test.yml",
+      "line": 36,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "319ad42654f1",
+      "title": "JWT token detected",
+      "category": "CWE-321: Use of Hard-coded Cryptographic Key",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/en/docs/tutorial/security/oauth2-jwt.md",
+      "line": 16,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `generic.secrets.security.detected-jwt-token.detected-jwt-token` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "generic.secrets.security.detected-jwt-token.detected-jwt-token",
+        "semgrep_metadata": {
+          "source-rule-url": "https://github.com/Yelp/detect-secrets/blob/master/detect_secrets/plugins/jwt.py",
+          "category": "security",
+          "technology": [
+            "secrets",
+            "jwt"
+          ],
+          "confidence": "LOW",
+          "references": [
+            "https://semgrep.dev/blog/2020/hardcoded-secrets-unverified-tokens-and-other-common-jwt-mistakes/"
+          ],
+          "cwe": [
+            "CWE-321: Use of Hard-coded Cryptographic Key"
+          ],
+          "owasp": [
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/generic.secrets.security.detected-jwt-token.detected-jwt-token",
+          "shortlink": "https://sg.run/05N5"
+        }
+      }
+    },
+    {
+      "finding_id": "e0b0e15cbb6c",
+      "title": "bcrypt hash detected",
+      "category": "CWE-798: Use of Hard-coded Credentials",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/en/docs/tutorial/security/oauth2-jwt.md",
+      "line": 117,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-798: Use of Hard-coded Credentials"
+          ],
+          "category": "security",
+          "technology": [
+            "secrets",
+            "bcrypt"
+          ],
+          "confidence": "LOW",
+          "owasp": [
+            "A07:2021 - Identification and Authentication Failures",
+            "A07:2025 - Authentication Failures"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Hard-coded Secrets"
+          ],
+          "source": "https://semgrep.dev/r/generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+          "shortlink": "https://sg.run/3A8G"
+        }
+      }
+    },
+    {
+      "finding_id": "3e5de0f0010a",
+      "title": "JWT token detected",
+      "category": "CWE-321: Use of Hard-coded Cryptographic Key",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/zh/docs/tutorial/security/oauth2-jwt.md",
+      "line": 16,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `generic.secrets.security.detected-jwt-token.detected-jwt-token` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "generic.secrets.security.detected-jwt-token.detected-jwt-token",
+        "semgrep_metadata": {
+          "source-rule-url": "https://github.com/Yelp/detect-secrets/blob/master/detect_secrets/plugins/jwt.py",
+          "category": "security",
+          "technology": [
+            "secrets",
+            "jwt"
+          ],
+          "confidence": "LOW",
+          "references": [
+            "https://semgrep.dev/blog/2020/hardcoded-secrets-unverified-tokens-and-other-common-jwt-mistakes/"
+          ],
+          "cwe": [
+            "CWE-321: Use of Hard-coded Cryptographic Key"
+          ],
+          "owasp": [
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/generic.secrets.security.detected-jwt-token.detected-jwt-token",
+          "shortlink": "https://sg.run/05N5"
+        }
+      }
+    },
+    {
+      "finding_id": "54534335733e",
+      "title": "bcrypt hash detected",
+      "category": "CWE-798: Use of Hard-coded Credentials",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/zh/docs/tutorial/security/oauth2-jwt.md",
+      "line": 117,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-798: Use of Hard-coded Credentials"
+          ],
+          "category": "security",
+          "technology": [
+            "secrets",
+            "bcrypt"
+          ],
+          "confidence": "LOW",
+          "owasp": [
+            "A07:2021 - Identification and Authentication Failures",
+            "A07:2025 - Authentication Failures"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Hard-coded Secrets"
+          ],
+          "source": "https://semgrep.dev/r/generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+          "shortlink": "https://sg.run/3A8G"
+        }
+      }
+    },
+    {
+      "finding_id": "da45289686fd",
+      "title": "bcrypt hash detected",
+      "category": "CWE-798: Use of Hard-coded Credentials",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs_src/security/tutorial004.py",
+      "line": 22,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-798: Use of Hard-coded Credentials"
+          ],
+          "category": "security",
+          "technology": [
+            "secrets",
+            "bcrypt"
+          ],
+          "confidence": "LOW",
+          "owasp": [
+            "A07:2021 - Identification and Authentication Failures",
+            "A07:2025 - Authentication Failures"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Hard-coded Secrets"
+          ],
+          "source": "https://semgrep.dev/r/generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+          "shortlink": "https://sg.run/3A8G"
+        }
+      }
+    },
+    {
+      "finding_id": "0dd915ada9c3",
+      "title": "Hardcoded JWT secret or private key is used. This is a Insufficiently Protected Credentials weakness: https://cwe.mitre.org/data/definitions/522.html Consider using an appropriate security mechanism to protect the credentials (e.g. keeping secrets in environment variables)",
+      "category": "CWE-522: Insufficiently Protected Credentials",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs_src/security/tutorial004.py",
+      "line": 85,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.jwt.security.jwt-hardcode.jwt-python-hardcoded-secret` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.jwt.security.jwt-hardcode.jwt-python-hardcoded-secret",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-522: Insufficiently Protected Credentials"
+          ],
+          "owasp": [
+            "A02:2017 - Broken Authentication",
+            "A04:2021 - Insecure Design",
+            "A06:2025 - Insecure Design"
+          ],
+          "references": [
+            "https://semgrep.dev/blog/2020/hardcoded-secrets-unverified-tokens-and-other-common-jwt-mistakes/"
+          ],
+          "category": "security",
+          "technology": [
+            "jwt"
+          ],
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.jwt.security.jwt-hardcode.jwt-python-hardcoded-secret",
+          "shortlink": "https://sg.run/l2E9"
+        }
+      }
+    },
+    {
+      "finding_id": "acf21236baa4",
+      "title": "bcrypt hash detected",
+      "category": "CWE-798: Use of Hard-coded Credentials",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs_src/security/tutorial005.py",
+      "line": 26,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-798: Use of Hard-coded Credentials"
+          ],
+          "category": "security",
+          "technology": [
+            "secrets",
+            "bcrypt"
+          ],
+          "confidence": "LOW",
+          "owasp": [
+            "A07:2021 - Identification and Authentication Failures",
+            "A07:2025 - Authentication Failures"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Hard-coded Secrets"
+          ],
+          "source": "https://semgrep.dev/r/generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+          "shortlink": "https://sg.run/3A8G"
+        }
+      }
+    },
+    {
+      "finding_id": "6f2d20b2ea01",
+      "title": "bcrypt hash detected",
+      "category": "CWE-798: Use of Hard-coded Credentials",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs_src/security/tutorial005.py",
+      "line": 33,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-798: Use of Hard-coded Credentials"
+          ],
+          "category": "security",
+          "technology": [
+            "secrets",
+            "bcrypt"
+          ],
+          "confidence": "LOW",
+          "owasp": [
+            "A07:2021 - Identification and Authentication Failures",
+            "A07:2025 - Authentication Failures"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Hard-coded Secrets"
+          ],
+          "source": "https://semgrep.dev/r/generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+          "shortlink": "https://sg.run/3A8G"
+        }
+      }
+    },
+    {
+      "finding_id": "6b50028a2405",
+      "title": "Hardcoded JWT secret or private key is used. This is a Insufficiently Protected Credentials weakness: https://cwe.mitre.org/data/definitions/522.html Consider using an appropriate security mechanism to protect the credentials (e.g. keeping secrets in environment variables)",
+      "category": "CWE-522: Insufficiently Protected Credentials",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs_src/security/tutorial005.py",
+      "line": 100,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.jwt.security.jwt-hardcode.jwt-python-hardcoded-secret` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.jwt.security.jwt-hardcode.jwt-python-hardcoded-secret",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-522: Insufficiently Protected Credentials"
+          ],
+          "owasp": [
+            "A02:2017 - Broken Authentication",
+            "A04:2021 - Insecure Design",
+            "A06:2025 - Insecure Design"
+          ],
+          "references": [
+            "https://semgrep.dev/blog/2020/hardcoded-secrets-unverified-tokens-and-other-common-jwt-mistakes/"
+          ],
+          "category": "security",
+          "technology": [
+            "jwt"
+          ],
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.jwt.security.jwt-hardcode.jwt-python-hardcoded-secret",
+          "shortlink": "https://sg.run/l2E9"
+        }
+      }
+    },
+    {
+      "finding_id": "d79c08ed1dc4",
+      "title": "Detected Flask route directly returning a formatted string. This is subject to cross-site scripting if user input can reach the string. Consider using the template engine instead and rendering pages with 'render_template()'.",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "docs_src/wsgi/tutorial001.py",
+      "line": 11,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.flask.security.audit.directly-returned-format-string.directly-returned-format-string` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.flask.security.audit.directly-returned-format-string.directly-returned-format-string",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+          ],
+          "owasp": [
+            "A07:2017 - Cross-Site Scripting (XSS)",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "category": "security",
+          "technology": [
+            "flask"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cross-Site-Scripting (XSS)"
+          ],
+          "source": "https://semgrep.dev/r/python.flask.security.audit.directly-returned-format-string.directly-returned-format-string",
+          "shortlink": "https://sg.run/Zv6o"
+        }
+      }
+    },
+    {
+      "finding_id": "968a2e3a3f75",
+      "title": "Detected direct use of jinja2. If not done properly, this may bypass HTML escaping which opens up the application to cross-site scripting (XSS) vulnerabilities. Prefer using the Flask method 'render_template()' and templates with a '.html' extension in order to prevent XSS.",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "scripts/docs.py",
+      "line": 232,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.flask.security.xss.audit.direct-use-of-jinja2.direct-use-of-jinja2` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.flask.security.xss.audit.direct-use-of-jinja2.direct-use-of-jinja2",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+          ],
+          "owasp": [
+            "A07:2017 - Cross-Site Scripting (XSS)",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://jinja.palletsprojects.com/en/2.11.x/api/#basics"
+          ],
+          "category": "security",
+          "technology": [
+            "flask"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cross-Site-Scripting (XSS)"
+          ],
+          "source": "https://semgrep.dev/r/python.flask.security.xss.audit.direct-use-of-jinja2.direct-use-of-jinja2",
+          "shortlink": "https://sg.run/RoKe"
+        }
+      }
+    }
+  ]
+}

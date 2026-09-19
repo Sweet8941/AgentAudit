@@ -1,0 +1,282 @@
+{
+  "project_fingerprint": "029d058c86224a7e",
+  "project_root": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\tests\\exploitable_projects\\python_sqli",
+  "scan_timestamp": "2026-07-16T08:02:38.939148+00:00",
+  "mode": "deep",
+  "languages": {
+    "Python": 1
+  },
+  "frameworks": [
+    "Flask"
+  ],
+  "source_file_count": 1,
+  "confirmed_findings": [],
+  "rejected_findings": [],
+  "pending_findings": [
+    {
+      "finding_id": "17d37ee2767b",
+      "category": "security",
+      "severity": "High",
+      "file_path": "app.py",
+      "line": 25,
+      "title": "This SQL query depends on a [user-provided value](1)."
+    },
+    {
+      "finding_id": "f088edb299b4",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "app.py",
+      "line": 11,
+      "title": "SQL Injection Sink: conn.execute(\"CREATE TABLE IF NOT EXISTS users (id INTEGER PRIMARY KEY, name TEX"
+    },
+    {
+      "finding_id": "98d78c22471f",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "app.py",
+      "line": 12,
+      "title": "SQL Injection Sink: conn.execute(\"INSERT OR IGNORE INTO users (id, name, email) VALUES (1, 'alice', "
+    },
+    {
+      "finding_id": "bd40d5570a01",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "app.py",
+      "line": 13,
+      "title": "SQL Injection Sink: conn.execute(\"INSERT OR IGNORE INTO users (id, name, email) VALUES (2, 'bob', 'b"
+    },
+    {
+      "finding_id": "0c3e14021450",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "app.py",
+      "line": 14,
+      "title": "SQL Injection Sink: conn.execute(\"INSERT OR IGNORE INTO users (id, name, email) VALUES (3, 'charlie'"
+    },
+    {
+      "finding_id": "1539dc317eaf",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "app.py",
+      "line": 25,
+      "title": "SQL Injection Sink: conn.execute(query)"
+    },
+    {
+      "finding_id": "a43674b05f0b",
+      "category": "security",
+      "severity": "Medium",
+      "file_path": "app.py",
+      "line": 28,
+      "title": "[Stack trace information](1) flows to this location and may be exposed to an external user."
+    },
+    {
+      "finding_id": "67cfd38a8f23",
+      "category": "SQL Injection",
+      "severity": "High",
+      "file_path": "app.py",
+      "line": 42,
+      "title": "SQL Injection Sink: conn.execute(query, (name,))"
+    }
+  ],
+  "evidence_summary": [
+    {
+      "finding_id": "17d37ee2767b",
+      "decision": "Likely",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "f088edb299b4",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "98d78c22471f",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "bd40d5570a01",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "0c3e14021450",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "1539dc317eaf",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "a43674b05f0b",
+      "decision": "Likely",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "67cfd38a8f23",
+      "decision": "Needs Review",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "17d37ee2767b",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。"
+    },
+    {
+      "finding_id": "f088edb299b4",
+      "recommendation": "Use parameterized queries or an ORM instead of string concatenation."
+    },
+    {
+      "finding_id": "98d78c22471f",
+      "recommendation": "Use parameterized queries or an ORM instead of string concatenation."
+    },
+    {
+      "finding_id": "bd40d5570a01",
+      "recommendation": "Use parameterized queries or an ORM instead of string concatenation."
+    },
+    {
+      "finding_id": "0c3e14021450",
+      "recommendation": "Use parameterized queries or an ORM instead of string concatenation."
+    },
+    {
+      "finding_id": "1539dc317eaf",
+      "recommendation": "Use parameterized queries or an ORM instead of string concatenation."
+    },
+    {
+      "finding_id": "a43674b05f0b",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。"
+    },
+    {
+      "finding_id": "67cfd38a8f23",
+      "recommendation": "Use parameterized queries or an ORM instead of string concatenation."
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 0,
+    "total_cost_cny": 0.0,
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "soft_limit_cny": 120.0,
+    "hard_limit_cny": 150.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {},
+    "by_role": {}
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T07:59:49.253817+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 8 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T08:02:38.475454+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T08:02:38.476375+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 8, ledger entries: 72",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T08:02:38.935444+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T08:02:38.936302+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T08:02:38.936313+00:00"
+    }
+  ]
+}

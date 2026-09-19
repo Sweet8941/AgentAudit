@@ -1,0 +1,266 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 15 finding(s).",
+  "findings_count": 15,
+  "duration_seconds": 1.981,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-112026\\targets\\openvpn\\tool-execution\\gitleaks-execution.json",
+  "findings": [
+    {
+      "finding_id": "a04c66ca0dbf",
+      "title": "疑似泄露密钥：Found a PKCS #12 file, which commonly contain bundled private keys.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "sample/sample-keys/client.p12",
+      "line": 1,
+      "snippet": "REDACTEDfREDACTEDiREDACTEDlREDACTEDeREDACTED REDACTEDdREDACTEDeREDACTEDtREDACTEDeREDACTEDcREDACTEDtREDACTEDeREDACTEDdREDACTED:REDACTED REDACTEDEREDACTED:REDACTED/REDACTEDCREDACTEDoREDACTEDdREDACTEDeREDACTED/REDACTEDsREDACTEDeREDACTEDmREDACTEDeREDACTEDsREDACTEDtREDACTEDeREDACTEDrREDACTED6REDACTED/REDACTEDAREDACTEDgREDACTEDeREDACTEDnREDACTEDtREDACTEDAREDACTEDuREDACTEDdREDACTEDiREDACTEDtREDACTED/REDACTEDtREDACTEDeREDACTEDsREDACTEDtREDACTED/REDACTEDoREDACTEDpREDACTEDeREDACTEDnREDACTEDvREDACTEDpREDACTEDnREDACTED-REDACTEDmREDACTEDaREDACTEDsREDACTEDtREDACTEDeREDACTEDrREDACTED/REDACTEDsREDACTEDaREDACTEDmREDACTEDpREDACTEDlREDACTEDeREDACTED/REDACTEDsREDACTEDaREDACTEDmREDACTEDpREDACTEDlREDACTEDeREDACTED-REDACTEDkREDACTEDeREDACTEDyREDACTEDsREDACTED/REDACTEDcREDACTEDlREDACTEDiREDACTEDeREDACTEDnREDACTEDtREDACTED.REDACTEDpREDACTED1REDACTED2REDACTED",
+      "evidence": "Gitleaks rule `pkcs12-file` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "pkcs12-file",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/sample/sample-keys/client.p12:pkcs12-file:0"
+      }
+    },
+    {
+      "finding_id": "56a6143d5220",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "sample/sample-keys/server-ec.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/sample/sample-keys/server-ec.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "4644f52dc2d0",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "doc/man-sections/example-fingerprint.rst",
+      "line": 94,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/doc/man-sections/example-fingerprint.rst:private-key:94"
+      }
+    },
+    {
+      "finding_id": "d1f1bf9345bd",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "sample/sample-keys/ca.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/sample/sample-keys/ca.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "e90ac679e0c9",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "sample/sample-keys/client-ec.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/sample/sample-keys/client-ec.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "7ccf1a19ea25",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "sample/sample-keys/client-pass.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/sample/sample-keys/client-pass.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "cd94ddacf940",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "sample/sample-keys/server.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/sample/sample-keys/server.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "1d8587cf80f5",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "contrib/vcpkg-ports/pkcs11-helper/pkcs11-helper-001-RFC7512.patch",
+      "line": 489,
+      "snippet": "ENABLE_PKCS11H_TOKEN || REDACTED ",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/contrib/vcpkg-ports/pkcs11-helper/pkcs11-helper-001-RFC7512.patch:generic-api-key:489"
+      }
+    },
+    {
+      "finding_id": "2c433d9da6fd",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "sample/sample-keys/client.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/sample/sample-keys/client.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "6fc677ae6813",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "sample/sample-plugins/keying-material-exporter-demo/README",
+      "line": 45,
+      "snippet": "key:  REDACTED\r",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/sample/sample-plugins/keying-material-exporter-demo/README:generic-api-key:45"
+      }
+    },
+    {
+      "finding_id": "802f08ca58a5",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "sample/sample-plugins/keying-material-exporter-demo/README",
+      "line": 53,
+      "snippet": "key:  REDACTED\r",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/sample/sample-plugins/keying-material-exporter-demo/README:generic-api-key:53"
+      }
+    },
+    {
+      "finding_id": "f5ad0f8129df",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "sample/sample-plugins/keying-material-exporter-demo/README",
+      "line": 64,
+      "snippet": "key:  REDACTED\r",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/sample/sample-plugins/keying-material-exporter-demo/README:generic-api-key:64"
+      }
+    },
+    {
+      "finding_id": "0fdcc2edd8ea",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "sample/sample-config-files/loopback-client",
+      "line": 64,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/sample/sample-config-files/loopback-client:private-key:64"
+      }
+    },
+    {
+      "finding_id": "fb114e43d838",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/unit_tests/openvpn/cert_data.h",
+      "line": 57,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/tests/unit_tests/openvpn/cert_data.h:private-key:57"
+      }
+    },
+    {
+      "finding_id": "815d41ce3bb6",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/unit_tests/openvpn/cert_data.h",
+      "line": 109,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/openvpn-master/tests/unit_tests/openvpn/cert_data.h:private-key:109"
+      }
+    }
+  ]
+}

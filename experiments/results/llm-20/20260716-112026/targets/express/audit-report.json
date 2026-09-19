@@ -1,0 +1,1884 @@
+{
+  "generated_at": "2026-07-16T03:44:09.352742+00:00",
+  "mode": "research",
+  "repository": {
+    "root": "E:\\Code\\semester6\\AgentAudit\\test\\express-master",
+    "languages": {
+      "JavaScript": 109
+    },
+    "frameworks": [
+      "Express"
+    ],
+    "dependency_files": [
+      "package.json"
+    ],
+    "source_file_count": 109,
+    "entry_points": [],
+    "symbols_count": 231,
+    "runtime": {
+      "kind": "unknown",
+      "framework": "Express",
+      "start_command": "",
+      "port": 0,
+      "confidence": "Low",
+      "evidence": [
+        "No reliable service startup command was detected."
+      ],
+      "docker_available": true,
+      "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+    }
+  },
+  "scanner_runs": [
+    {
+      "name": "rule-based-scanner",
+      "status": "completed",
+      "message": "Rule scanner completed with 0 finding(s).",
+      "findings_count": 0,
+      "duration_seconds": 0.505,
+      "artifacts": [
+        "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-112026\\targets\\express\\tool-execution\\rule-based-scanner-execution.json"
+      ]
+    },
+    {
+      "name": "semgrep",
+      "status": "completed",
+      "message": "Semgrep completed with 48 finding(s).",
+      "findings_count": 48,
+      "duration_seconds": 14.38,
+      "artifacts": [
+        "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-112026\\targets\\express\\tool-execution\\semgrep-execution.json"
+      ]
+    },
+    {
+      "name": "gitleaks",
+      "status": "completed",
+      "message": "Gitleaks completed with 0 finding(s).",
+      "findings_count": 0,
+      "duration_seconds": 0.679,
+      "artifacts": [
+        "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-112026\\targets\\express\\tool-execution\\gitleaks-execution.json"
+      ]
+    }
+  ],
+  "agent_steps": [
+    {
+      "agent": "memory-agent",
+      "action": "audit_memory_retrieved",
+      "status": "completed",
+      "detail": "检索到历史审计记忆: 0 已确认, 0 已排除, 2 待验证 (来自 2026-07-15T16:49:36)."
+    },
+    {
+      "agent": "recon-agent",
+      "action": "repository_analysis",
+      "status": "completed",
+      "detail": "识别 109 个源码文件、1 个依赖文件、0 个入口点。"
+    },
+    {
+      "agent": "runtime-agent",
+      "action": "startup_detection",
+      "status": "needs_manual_config",
+      "detail": "运行时: unknown / Express; 启动命令: 未识别; Docker: 可用"
+    },
+    {
+      "agent": "scanner-agent",
+      "action": "static_scan",
+      "status": "completed",
+      "detail": "产生 6 个候选风险。"
+    },
+    {
+      "agent": "llm-auditor-agent",
+      "action": "llm_review",
+      "status": "completed",
+      "detail": "target=propagation; cost=medium; review=false_positive/High"
+    },
+    {
+      "agent": "evidence-planner",
+      "action": "iterative_verification",
+      "status": "completed",
+      "detail": "32f4a8cae209: 1 轮迭代，覆盖率 0.33，裁决 Rejected。"
+    },
+    {
+      "agent": "llm-auditor-agent",
+      "action": "llm_review",
+      "status": "completed",
+      "detail": "target=propagation; cost=medium; review=needs_manual_review/Low"
+    },
+    {
+      "agent": "ast-analysis-agent",
+      "action": "ast_analysis",
+      "status": "no_evidence",
+      "detail": "target=controllable_source; cost=low; no new evidence was produced"
+    },
+    {
+      "agent": "knowledge-base-agent",
+      "action": "rag_lookup",
+      "status": "completed",
+      "detail": "target=missing_guard; cost=low; evidence_entries=3"
+    },
+    {
+      "agent": "evidence-planner",
+      "action": "iterative_verification",
+      "status": "completed",
+      "detail": "0205d3066a0e: 3 轮迭代，覆盖率 0.50，裁决 Needs Review。"
+    },
+    {
+      "agent": "llm-auditor-agent",
+      "action": "llm_review",
+      "status": "completed",
+      "detail": "target=propagation; cost=medium; review=needs_manual_review/Low"
+    },
+    {
+      "agent": "ast-analysis-agent",
+      "action": "ast_analysis",
+      "status": "no_evidence",
+      "detail": "target=controllable_source; cost=low; no new evidence was produced"
+    },
+    {
+      "agent": "knowledge-base-agent",
+      "action": "rag_lookup",
+      "status": "completed",
+      "detail": "target=missing_guard; cost=low; evidence_entries=3"
+    },
+    {
+      "agent": "evidence-planner",
+      "action": "iterative_verification",
+      "status": "completed",
+      "detail": "6b9030acb0f6: 3 轮迭代，覆盖率 0.50，裁决 Needs Review。"
+    },
+    {
+      "agent": "ast-analysis-agent",
+      "action": "ast_analysis",
+      "status": "no_evidence",
+      "detail": "target=controllable_source; cost=low; no new evidence was produced"
+    },
+    {
+      "agent": "knowledge-base-agent",
+      "action": "rag_lookup",
+      "status": "completed",
+      "detail": "target=missing_guard; cost=low; evidence_entries=3"
+    },
+    {
+      "agent": "heuristic-review-agent",
+      "action": "heuristic_review",
+      "status": "completed",
+      "detail": "target=propagation; cost=low; review=needs_manual_review/Low"
+    },
+    {
+      "agent": "evidence-planner",
+      "action": "iterative_verification",
+      "status": "completed",
+      "detail": "a8c38ab22694: 3 轮迭代，覆盖率 0.50，裁决 Needs Review。"
+    },
+    {
+      "agent": "ast-analysis-agent",
+      "action": "ast_analysis",
+      "status": "no_evidence",
+      "detail": "target=controllable_source; cost=low; no new evidence was produced"
+    },
+    {
+      "agent": "knowledge-base-agent",
+      "action": "rag_lookup",
+      "status": "completed",
+      "detail": "target=missing_guard; cost=low; evidence_entries=3"
+    },
+    {
+      "agent": "heuristic-review-agent",
+      "action": "heuristic_review",
+      "status": "completed",
+      "detail": "target=propagation; cost=low; review=needs_manual_review/Low"
+    },
+    {
+      "agent": "evidence-planner",
+      "action": "iterative_verification",
+      "status": "completed",
+      "detail": "9d31856615fa: 3 轮迭代，覆盖率 0.50，裁决 Needs Review。"
+    },
+    {
+      "agent": "ast-analysis-agent",
+      "action": "ast_analysis",
+      "status": "no_evidence",
+      "detail": "target=controllable_source; cost=low; no new evidence was produced"
+    },
+    {
+      "agent": "knowledge-base-agent",
+      "action": "rag_lookup",
+      "status": "completed",
+      "detail": "target=missing_guard; cost=low; evidence_entries=3"
+    },
+    {
+      "agent": "evidence-planner",
+      "action": "iterative_verification",
+      "status": "completed",
+      "detail": "44fca7af5aec: 2 轮迭代，覆盖率 0.50，裁决 Needs Review。"
+    },
+    {
+      "agent": "report-agent",
+      "action": "structured_report",
+      "status": "ready",
+      "detail": "审计结果已具备 JSON、Markdown、HTML 报告所需数据。"
+    }
+  ],
+  "summary": {
+    "total": 6,
+    "critical": 0,
+    "high": 0,
+    "medium": 6,
+    "low": 0,
+    "info": 0,
+    "candidate": 0,
+    "likely": 0,
+    "reviewed": 0,
+    "verified": 0,
+    "confirmed": 0,
+    "needs_verification": 0,
+    "needs_review": 5,
+    "rejected": 1,
+    "priority": 0,
+    "review_queue": 0,
+    "context": 6
+  },
+  "findings": [
+    {
+      "finding_id": "32f4a8cae209",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/ci.yml",
+      "line": 124,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/ci.yml",
+      "line": 189,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/ci.yml",
+      "line": 199,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/ci.yml",
+      "line": 206,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/ci.yml",
+      "line": 216,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "44fca7af5aec",
+      "title": "Checks for any usage of http servers instead of https servers. Encourages the usage of https protocol instead of http, which does not have TLS and is therefore unencrypted. Using http can lead to man-in-the-middle attacks in which the attacker is able to read sensitive information.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/application.js",
+      "line": 634,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server",
+        "semgrep_metadata": {
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "category": "security",
+          "cwe": "CWE-319: Cleartext Transmission of Sensitive Information",
+          "owasp": [
+            "A02:2021 - Cryptographic Failures",
+            "A03:2017 - Sensitive Data Exposure",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "references": [
+            "https://nodejs.org/api/http.html#http_class_http_agent",
+            "https://groups.google.com/g/rubyonrails-security/c/NCCsca7TEtY"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "technology": [
+            "node.js"
+          ],
+          "vulnerability": "Insecure Transport",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server",
+          "shortlink": "https://sg.run/x1zL"
+        },
+        "triage_score": 2,
+        "triage_tier": "context"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "finding_id": "32f4a8cae209",
+      "reviewer": "multi-agent-llm-review-agent:auditor=astron-code-latest;critic=deepseek-v4-flash;judge=deepseek-v4-pro;rounds=1",
+      "verdict": "false_positive",
+      "confidence": "High",
+      "rationale": "actions/checkout@v4 是 GitHub 官方维护的 Action，其标签 v4 由 GitHub 官方控制，具有严格的发布流程和不可变性保障。该工作流仅用于 CI 测试，不涉及生产环境或敏感数据，实际风险极低。CWE-1357 适用于不可信来源的依赖，但官方 Action 的信任级别远高于第三方，因此该发现属于误报。",
+      "evidence_chain": [
+        "第一轮判断: GitHub Actions 中使用可变的标签引用（如 actions/checkout@v4）确实存在供应链攻击风险，因为标签所有者可以随时将 v4 指向包含恶意代码的新提交。虽然 actions/checkout 是官方且维护良好的 Action，被篡改的风险相对较低，但从严格的安全合规角度来看，未固定为不可变的完整 commit SHA 即构成 CWE-1357 缺陷。",
+        "第二轮质疑: 第一轮结论将未固定为完整 commit SHA 的 actions/checkout@v4 标记为 CWE-1357 真实漏洞，但忽略了关键事实：actions/checkout 是 GitHub 官方维护的 Action，其标签 v4 由 GitHub 官方控制，且 GitHub 对官方 Action 有严格的发布流程和不可变性保障。此外，该工作流仅用于测试 Express 项目本身，不涉及生产环境或敏感数据，攻击面极低。因此，该发现属于误报。",
+        "扫描器在 .github/workflows/ci.yml 第 124 行匹配到 actions/checkout@v4，使用了可变的标签引用 v4",
+        "actions/checkout 是 GitHub 官方 Action，其标签由 GitHub 官方管理，具有不可变性和安全性保障",
+        "该工作流仅用于 CI 测试，不涉及部署、机密或生产环境，实际风险极低",
+        "CWE-1357 适用于不可信来源的依赖，但官方 Action 的信任级别远高于第三方"
+      ],
+      "validation_plan": [
+        "确认 actions/checkout@v4 在 GitHub 官方市场中的维护状态",
+        "检查项目是否使用了其他第三方 Action 且未固定 SHA，以评估整体风险"
+      ],
+      "false_positive_notes": [
+        "第一轮结论未考虑 actions/checkout 的官方性和高信任度",
+        "未评估工作流实际用途和敏感度，导致风险误判",
+        "第一轮结论未考虑 actions/checkout 的官方性和高信任度",
+        "未评估工作流实际用途和敏感度，导致风险误判"
+      ],
+      "risk_adjustment": "该发现应标记为信息性提示，无需修复。"
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "reviewer": "multi-agent-llm-review-agent:auditor=astron-code-latest;critic=deepseek-v4-flash;judge=deepseek-v4-pro;rounds=1",
+      "verdict": "needs_manual_review",
+      "confidence": "Low",
+      "rationale": "扫描器发现 actions/upload-artifact@v3 使用了可变标签，存在供应链劫持风险。但 actions/upload-artifact 是 GitHub 官方维护的 Action，其标签被恶意重定向的可能性极低。工作流仅用于上传覆盖率数据，保留期仅 1 天，敏感度低。缺乏实际攻击路径证据，且官方可能已推荐使用 SHA 固定，但需人工确认。",
+      "evidence_chain": [
+        "第一轮判断: 扫描器准确识别出 GitHub Actions 工作流中使用了可变的标签引用（actions/upload-artifact@v3）。在供应链安全中，标签（如v3）可以被维护者随时重定向到不同的提交，存在被劫持以执行恶意代码的风险，最佳实践是将其固定为不可变的完整 40 字符 commit SHA。",
+        "第二轮质疑: 第一轮结论认为使用可变标签@v3存在供应链劫持风险，但缺乏实际攻击路径证据。该工作流仅用于上传代码覆盖率报告，且retention-days设为1，敏感度低。此外，actions/upload-artifact是GitHub官方维护的Action，其标签被重定向的可能性极低。因此，该发现更可能是误报，但需人工确认官方维护策略。",
+        "扫描器匹配到 .github/workflows/ci.yml 第 189 行使用 actions/upload-artifact@v3，标签 v3 为可变引用。",
+        "actions/upload-artifact 是 GitHub 官方 Action，通常由 GitHub 团队维护，标签指向稳定版本，重定向风险极低。",
+        "工作流上下文：仅上传覆盖率数据，retention-days:1，数据敏感度低，攻击者收益有限。",
+        "未发现任何实际劫持案例或该 Action 被篡改的证据。"
+      ],
+      "validation_plan": [
+        "访问 https://github.com/actions/upload-artifact 查看 v3 标签是否指向固定 commit SHA，或官方文档是否推荐使用 SHA 固定。",
+        "检查仓库是否启用了 Dependabot 或 Renovate 等自动更新工具，若已启用则标签可能被自动更新为 SHA，风险已缓解。",
+        "若需进一步验证，可在本地执行 `gh api repos/actions/upload-artifact/git/refs/tags/v3 --jq '.object.sha'` 获取当前 SHA，确认其是否为完整 40 字符哈希。"
+      ],
+      "false_positive_notes": [
+        "若actions/upload-artifact的v3标签确实指向可变分支（如main），且官方未提供不可变引用，则风险存在，但概率极低",
+        "若该工作流被攻击者利用，需同时满足：Action维护者账号被攻破、恶意代码被注入、且攻击者能利用覆盖率数据窃取敏感信息，条件苛刻",
+        "若 actions/upload-artifact 的 v3 标签确实指向可变分支（如 main），且官方未提供不可变引用，则风险存在，但概率极低。",
+        "若该工作流被攻击者利用，需同时满足：Action 维护者账号被攻破、恶意代码被注入、且攻击者能利用覆盖率数据窃取敏感信息，条件苛刻。"
+      ],
+      "risk_adjustment": "降低至 Low。实际攻击路径不清晰，且官方维护的 Action 被劫持概率极低，原始 Medium 评级过高。"
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "reviewer": "multi-agent-llm-review-agent:auditor=astron-code-latest;critic=deepseek-v4-flash;judge=deepseek-v4-pro;rounds=1",
+      "verdict": "needs_manual_review",
+      "confidence": "Low",
+      "rationale": "扫描器检测到 GitHub Actions 工作流中使用了可变标签引用（如 @v3、@v4），这确实是一种安全最佳实践违规，但缺乏实际攻击路径和部署上下文。该工作流文件位于 test 目录下，可能仅为测试用途，且运行时画像显示无可靠启动命令，入口数量为 0，表明项目可能未被实际部署。此外，GitHub 官方 Actions 的标签通常受保护，被恶意覆盖的可能性极低。因此，无法确认该漏洞是否可达或可被利用。",
+      "evidence_chain": [
+        "第一轮判断: GitHub Actions 中使用可变的标签或分支引用（如 @v3 或 @v4）确实存在供应链攻击风险，因为标签可以被强制推送覆盖指向恶意提交。将第三方 Action 固定到不可变的完整 40 字符 commit SHA 是业界的最佳安全实践，该扫描结果准确指出了这一风险。",
+        "第二轮质疑: 第一轮结论认为使用可变标签（如 @v3、@v4）存在供应链攻击风险，但缺乏实际攻击路径的证明。首先，GitHub 官方 Actions（如 actions/checkout）的标签通常由 GitHub 维护，被强制推送覆盖的可能性极低，且 GitHub 有保护机制。其次，该仓库的 workflow 文件位于 test 目录下，可能并非生产环境使用的实际 CI 配置，而是测试文件。此外，运行时画像显示无可靠启动命令，入口数量为 0，表明该项目可能未被实际部署，因此风险不可达。证据缺口包括：未验证这些 workflow 文件是否被实际触发执行，未确认标签是否可被外部攻击者控制，未检查是否有其他安全控制（如分支保护规则、签名验证）。",
+        "代码位置 .github/workflows/ci.yml:199 使用了 actions/checkout@v4，属于可变标签引用",
+        "代码位置 .github/workflows/ci.yml:189 和 206 分别使用了 actions/upload-artifact@v3 和 actions/download-artifact@v3，同样存在可变引用风险",
+        "Semgrep 规则 yaml.github-actions.security.github-actions-mutable-action-tag 匹配了此类模式",
+        "运行时画像显示无可靠启动命令，入口数量为 0，表明项目可能未被实际部署，攻击路径不可达",
+        "workflow 文件位于 test 目录下，可能仅为测试用途，非生产 CI 配置",
+        "未提供证据证明攻击者能够强制推送覆盖 actions/checkout 或 actions/upload-artifact 的标签"
+      ],
+      "validation_plan": [
+        "检查 .github/workflows/ci.yml 是否被实际用于生产 CI（例如查看仓库的 Actions 选项卡是否有运行记录）",
+        "确认 actions/checkout 和 actions/upload-artifact 的标签是否由 GitHub 官方维护，并验证其是否启用了标签保护（如不可变标签）",
+        "检查仓库是否有分支保护规则或签名要求，防止恶意标签推送",
+        "如果 workflow 文件仅用于测试，则风险不适用"
+      ],
+      "false_positive_notes": [
+        "如果这些 workflow 文件是测试用例而非实际 CI 配置，则扫描结果为误报",
+        "GitHub 官方 Actions 的标签通常受保护，被劫持概率极低",
+        "即使标签可变，攻击者仍需先获得仓库写入权限才能推送恶意标签，这本身是更严重的安全问题",
+        "如果这些 workflow 文件是测试用例而非实际 CI 配置，则扫描结果为误报",
+        "GitHub 官方 Actions 的标签通常受保护，被劫持概率极低",
+        "即使标签可变，攻击者仍需先获得仓库写入权限才能推送恶意标签，这本身是更严重的安全问题"
+      ],
+      "risk_adjustment": "降低为 Low。由于缺乏实际攻击路径和部署证据，且目标为官方 Actions，风险较低。"
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "reviewer": "heuristic-review-agent",
+      "verdict": "needs_manual_review",
+      "confidence": "Low",
+      "rationale": "当前复核器无法仅凭规则类型判断是否真实可利用，需要人工或 LLM 深入分析。",
+      "evidence_chain": [
+        "扫描器 `semgrep` 在 `.github/workflows/ci.yml:206` 报告候选风险。",
+        "需要结合调用链、输入来源和运行环境继续判断。"
+      ],
+      "validation_plan": [
+        "读取上下文代码，识别数据来源、传播路径和危险 sink。",
+        "确认是否存在校验、编码、鉴权或沙箱边界。",
+        "生成最小无害复现步骤并记录结果。"
+      ],
+      "false_positive_notes": [
+        "缺少调用链和输入来源时，不应直接判定为真实漏洞。"
+      ],
+      "risk_adjustment": "暂不调整，等待人工或 LLM 复核。"
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "reviewer": "heuristic-review-agent",
+      "verdict": "needs_manual_review",
+      "confidence": "Low",
+      "rationale": "当前复核器无法仅凭规则类型判断是否真实可利用，需要人工或 LLM 深入分析。",
+      "evidence_chain": [
+        "扫描器 `semgrep` 在 `.github/workflows/ci.yml:216` 报告候选风险。",
+        "需要结合调用链、输入来源和运行环境继续判断。"
+      ],
+      "validation_plan": [
+        "读取上下文代码，识别数据来源、传播路径和危险 sink。",
+        "确认是否存在校验、编码、鉴权或沙箱边界。",
+        "生成最小无害复现步骤并记录结果。"
+      ],
+      "false_positive_notes": [
+        "缺少调用链和输入来源时，不应直接判定为真实漏洞。"
+      ],
+      "risk_adjustment": "暂不调整，等待人工或 LLM 复核。"
+    }
+  ],
+  "validations": [],
+  "evidence_graphs": [
+    {
+      "finding_id": "32f4a8cae209",
+      "vulnerability_type": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/workflows/ci.yml:124"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Refuted",
+          "source": "multi-agent-llm-review-agent:auditor=astron-code-latest;critic=deepseek-v4-flash;judge=deepseek-v4-pro;rounds=1",
+          "detail": "actions/checkout@v4 是 GitHub 官方维护的 Action，其标签 v4 由 GitHub 官方控制，具有严格的发布流程和不可变性保障。该工作流仅用于 CI 测试，不涉及生产环境或敏感数据，实际风险极低。CWE-1357 适用于不可信来源的依赖，但官方 Action 的信任级别远高于第三方，因此该发现属于误报。"
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Refuted",
+          "source": "multi-agent-llm-review-agent:auditor=astron-code-latest;critic=deepseek-v4-flash;judge=deepseek-v4-pro;rounds=1",
+          "detail": "复核智能体给出误报条件和风险调整建议。"
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Rejected",
+      "coverage": 0.33,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "vulnerability_type": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/workflows/ci.yml:189"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "multi-agent-llm-review-agent:auditor=astron-code-latest;critic=deepseek-v4-flash;judge=deepseek-v4-pro;rounds=1",
+          "detail": "扫描器发现 actions/upload-artifact@v3 使用了可变标签，存在供应链劫持风险。但 actions/upload-artifact 是 GitHub 官方维护的 Action，其标签被恶意重定向的可能性极低。工作流仅用于上传覆盖率数据，保留期仅 1 天，敏感度低。缺乏实际攻击路径证据，且官方可能已推荐使用 SHA 固定，但需人工确认。"
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Supported",
+          "source": "knowledge-base-agent",
+          "detail": "CWE-71: This entry has been deprecated as it represents a specific observed example of a UNIX Hard Link weakness type rather than its own individual weakness type. Please refer to CWE-62."
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "vulnerability_type": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/workflows/ci.yml:199"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "multi-agent-llm-review-agent:auditor=astron-code-latest;critic=deepseek-v4-flash;judge=deepseek-v4-pro;rounds=1",
+          "detail": "扫描器检测到 GitHub Actions 工作流中使用了可变标签引用（如 @v3、@v4），这确实是一种安全最佳实践违规，但缺乏实际攻击路径和部署上下文。该工作流文件位于 test 目录下，可能仅为测试用途，且运行时画像显示无可靠启动命令，入口数量为 0，表明项目可能未被实际部署。此外，GitHub 官方 Actions 的标签通常受保护，被恶意覆盖的可能性极低。因此，无法确认该漏洞是否可达或可被利用。"
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Supported",
+          "source": "knowledge-base-agent",
+          "detail": "CWE-71: This entry has been deprecated as it represents a specific observed example of a UNIX Hard Link weakness type rather than its own individual weakness type. Please refer to CWE-62."
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "vulnerability_type": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/workflows/ci.yml:206"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "heuristic-review-agent",
+          "detail": "当前复核器无法仅凭规则类型判断是否真实可利用，需要人工或 LLM 深入分析。"
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Supported",
+          "source": "knowledge-base-agent",
+          "detail": "CWE-71: This entry has been deprecated as it represents a specific observed example of a UNIX Hard Link weakness type rather than its own individual weakness type. Please refer to CWE-62."
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "vulnerability_type": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/workflows/ci.yml:216"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "heuristic-review-agent",
+          "detail": "当前复核器无法仅凭规则类型判断是否真实可利用，需要人工或 LLM 深入分析。"
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Supported",
+          "source": "knowledge-base-agent",
+          "detail": "CWE-71: This entry has been deprecated as it represents a specific observed example of a UNIX Hard Link weakness type rather than its own individual weakness type. Please refer to CWE-62."
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "44fca7af5aec",
+      "vulnerability_type": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "lib/application.js:634"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Supported",
+          "source": "knowledge-base-agent",
+          "detail": "CWE-315: The product stores sensitive information in cleartext in a cookie.\n\nAttackers can use widely-available tools to view the cookie and read the sensitive information. Even if the information is encoded i"
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "具备可复现验证或安全复核结果"
+      ]
+    }
+  ],
+  "evidence_ledger": [
+    {
+      "finding_id": "32f4a8cae209",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/workflows/ci.yml:124",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "32f4a8cae209",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "32f4a8cae209",
+      "node_id": "propagation",
+      "status": "Refuted",
+      "producer": "multi-agent-llm-review-agent:auditor=astron-code-latest;critic=deepseek-v4-flash;judge=deepseek-v4-pro;rounds=1",
+      "evidence": "actions/checkout@v4 是 GitHub 官方维护的 Action，其标签 v4 由 GitHub 官方控制，具有严格的发布流程和不可变性保障。该工作流仅用于 CI 测试，不涉及生产环境或敏感数据，实际风险极低。CWE-1357 适用于不可信来源的依赖，但官方 Action 的信任级别远高于第三方，因此该发现属于误报。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "32f4a8cae209",
+      "node_id": "missing_guard",
+      "status": "Refuted",
+      "producer": "multi-agent-llm-review-agent:auditor=astron-code-latest;critic=deepseek-v4-flash;judge=deepseek-v4-pro;rounds=1",
+      "evidence": "复核智能体给出误报条件和风险调整建议。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/workflows/ci.yml:189",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "node_id": "propagation",
+      "status": "Unknown",
+      "producer": "multi-agent-llm-review-agent:auditor=astron-code-latest;critic=deepseek-v4-flash;judge=deepseek-v4-pro;rounds=1",
+      "evidence": "扫描器发现 actions/upload-artifact@v3 使用了可变标签，存在供应链劫持风险。但 actions/upload-artifact 是 GitHub 官方维护的 Action，其标签被恶意重定向的可能性极低。工作流仅用于上传覆盖率数据，保留期仅 1 天，敏感度低。缺乏实际攻击路径证据，且官方可能已推荐使用 SHA 固定，但需人工确认。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "node_id": "missing_guard",
+      "status": "Unknown",
+      "producer": "multi-agent-llm-review-agent:auditor=astron-code-latest;critic=deepseek-v4-flash;judge=deepseek-v4-pro;rounds=1",
+      "evidence": "复核智能体给出误报条件和风险调整建议。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-73: the checks have been performed, or by changing the client to remove the client-side checks entirely. Then, these modified values would be submitted to the server. Use a built-in path canonicalization ",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-78: inputs so that you do not accidentally mark dangerous inputs as untainted (see CWE-183 and CWE-184). Run the code in an environment that performs automatic taint propagation and prevents any command e",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-71: This entry has been deprecated as it represents a specific observed example of a UNIX Hard Link weakness type rather than its own individual weakness type. Please refer to CWE-62.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/workflows/ci.yml:199",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "node_id": "propagation",
+      "status": "Unknown",
+      "producer": "multi-agent-llm-review-agent:auditor=astron-code-latest;critic=deepseek-v4-flash;judge=deepseek-v4-pro;rounds=1",
+      "evidence": "扫描器检测到 GitHub Actions 工作流中使用了可变标签引用（如 @v3、@v4），这确实是一种安全最佳实践违规，但缺乏实际攻击路径和部署上下文。该工作流文件位于 test 目录下，可能仅为测试用途，且运行时画像显示无可靠启动命令，入口数量为 0，表明项目可能未被实际部署。此外，GitHub 官方 Actions 的标签通常受保护，被恶意覆盖的可能性极低。因此，无法确认该漏洞是否可达或可被利用。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "node_id": "missing_guard",
+      "status": "Unknown",
+      "producer": "multi-agent-llm-review-agent:auditor=astron-code-latest;critic=deepseek-v4-flash;judge=deepseek-v4-pro;rounds=1",
+      "evidence": "复核智能体给出误报条件和风险调整建议。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-73: the checks have been performed, or by changing the client to remove the client-side checks entirely. Then, these modified values would be submitted to the server. Use a built-in path canonicalization ",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-78: inputs so that you do not accidentally mark dangerous inputs as untainted (see CWE-183 and CWE-184). Run the code in an environment that performs automatic taint propagation and prevents any command e",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-71: This entry has been deprecated as it represents a specific observed example of a UNIX Hard Link weakness type rather than its own individual weakness type. Please refer to CWE-62.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/workflows/ci.yml:206",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "node_id": "propagation",
+      "status": "Unknown",
+      "producer": "heuristic-review-agent",
+      "evidence": "当前复核器无法仅凭规则类型判断是否真实可利用，需要人工或 LLM 深入分析。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "node_id": "missing_guard",
+      "status": "Unknown",
+      "producer": "heuristic-review-agent",
+      "evidence": "复核智能体给出误报条件和风险调整建议。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-73: the checks have been performed, or by changing the client to remove the client-side checks entirely. Then, these modified values would be submitted to the server. Use a built-in path canonicalization ",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-78: inputs so that you do not accidentally mark dangerous inputs as untainted (see CWE-183 and CWE-184). Run the code in an environment that performs automatic taint propagation and prevents any command e",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-71: This entry has been deprecated as it represents a specific observed example of a UNIX Hard Link weakness type rather than its own individual weakness type. Please refer to CWE-62.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/workflows/ci.yml:216",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "node_id": "propagation",
+      "status": "Unknown",
+      "producer": "heuristic-review-agent",
+      "evidence": "当前复核器无法仅凭规则类型判断是否真实可利用，需要人工或 LLM 深入分析。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "node_id": "missing_guard",
+      "status": "Unknown",
+      "producer": "heuristic-review-agent",
+      "evidence": "复核智能体给出误报条件和风险调整建议。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-73: the checks have been performed, or by changing the client to remove the client-side checks entirely. Then, these modified values would be submitted to the server. Use a built-in path canonicalization ",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-78: inputs so that you do not accidentally mark dangerous inputs as untainted (see CWE-183 and CWE-184). Run the code in an environment that performs automatic taint propagation and prevents any command e",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-71: This entry has been deprecated as it represents a specific observed example of a UNIX Hard Link weakness type rather than its own individual weakness type. Please refer to CWE-62.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "44fca7af5aec",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "lib/application.js:634",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "44fca7af5aec",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "44fca7af5aec",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-311: The product does not encrypt sensitive or critical information before storage or transmission. Mitigations:\nClearly specify which data or resources are valuable enough that they should be protected by",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "44fca7af5aec",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-1428: The product provides or relies on use of HTTP communications when HTTPS is available.\n\nMitigations:\nExplicitly require HTTPS or another mechanism that ensures that communication is encrypted [REF-1464",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "44fca7af5aec",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-315: The product stores sensitive information in cleartext in a cookie.\n\nAttackers can use widely-available tools to view the cookie and read the sensitive information. Even if the information is encoded i",
+      "cost": "low",
+      "reproducible": true
+    }
+  ],
+  "iterations": [
+    {
+      "finding_id": "32f4a8cae209",
+      "iteration": 1,
+      "action_type": "llm_review",
+      "target_node": "propagation",
+      "coverage_before": 0.33,
+      "coverage_after": 0.33,
+      "reward": 0.0,
+      "detail": "单轮 LLM 复核验证传播路径",
+      "estimated_cost": "medium"
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "iteration": 1,
+      "action_type": "llm_review",
+      "target_node": "propagation",
+      "coverage_before": 0.33,
+      "coverage_after": 0.33,
+      "reward": 0.0,
+      "detail": "单轮 LLM 复核验证传播路径",
+      "estimated_cost": "medium"
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "iteration": 2,
+      "action_type": "ast_analysis",
+      "target_node": "controllable_source",
+      "coverage_before": 0.33,
+      "coverage_after": 0.33,
+      "reward": 0.0,
+      "detail": "AST 数据流分析追踪 Source 到 Sink 路径",
+      "estimated_cost": "low"
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "iteration": 3,
+      "action_type": "rag_lookup",
+      "target_node": "missing_guard",
+      "coverage_before": 0.33,
+      "coverage_after": 0.5,
+      "reward": 0.17,
+      "detail": "RAG 检索 CWE 缓解模式和 OWASP 防护指南",
+      "estimated_cost": "low"
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "iteration": 1,
+      "action_type": "llm_review",
+      "target_node": "propagation",
+      "coverage_before": 0.33,
+      "coverage_after": 0.33,
+      "reward": 0.0,
+      "detail": "单轮 LLM 复核验证传播路径",
+      "estimated_cost": "medium"
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "iteration": 2,
+      "action_type": "ast_analysis",
+      "target_node": "controllable_source",
+      "coverage_before": 0.33,
+      "coverage_after": 0.33,
+      "reward": 0.0,
+      "detail": "AST 数据流分析追踪 Source 到 Sink 路径",
+      "estimated_cost": "low"
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "iteration": 3,
+      "action_type": "rag_lookup",
+      "target_node": "missing_guard",
+      "coverage_before": 0.33,
+      "coverage_after": 0.5,
+      "reward": 0.17,
+      "detail": "RAG 检索 CWE 缓解模式和 OWASP 防护指南",
+      "estimated_cost": "low"
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "iteration": 1,
+      "action_type": "ast_analysis",
+      "target_node": "controllable_source",
+      "coverage_before": 0.33,
+      "coverage_after": 0.33,
+      "reward": 0.0,
+      "detail": "AST 数据流分析追踪 Source 到 Sink 路径",
+      "estimated_cost": "low"
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "iteration": 2,
+      "action_type": "rag_lookup",
+      "target_node": "missing_guard",
+      "coverage_before": 0.33,
+      "coverage_after": 0.5,
+      "reward": 0.17,
+      "detail": "RAG 检索 CWE 缓解模式和 OWASP 防护指南",
+      "estimated_cost": "low"
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "iteration": 3,
+      "action_type": "heuristic_review",
+      "target_node": "propagation",
+      "coverage_before": 0.5,
+      "coverage_after": 0.5,
+      "reward": 0.0,
+      "detail": "启发式复核快速判断传播路径和防护缺失",
+      "estimated_cost": "low"
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "iteration": 1,
+      "action_type": "ast_analysis",
+      "target_node": "controllable_source",
+      "coverage_before": 0.33,
+      "coverage_after": 0.33,
+      "reward": 0.0,
+      "detail": "AST 数据流分析追踪 Source 到 Sink 路径",
+      "estimated_cost": "low"
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "iteration": 2,
+      "action_type": "rag_lookup",
+      "target_node": "missing_guard",
+      "coverage_before": 0.33,
+      "coverage_after": 0.5,
+      "reward": 0.17,
+      "detail": "RAG 检索 CWE 缓解模式和 OWASP 防护指南",
+      "estimated_cost": "low"
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "iteration": 3,
+      "action_type": "heuristic_review",
+      "target_node": "propagation",
+      "coverage_before": 0.5,
+      "coverage_after": 0.5,
+      "reward": 0.0,
+      "detail": "启发式复核快速判断传播路径和防护缺失",
+      "estimated_cost": "low"
+    },
+    {
+      "finding_id": "44fca7af5aec",
+      "iteration": 1,
+      "action_type": "ast_analysis",
+      "target_node": "controllable_source",
+      "coverage_before": 0.33,
+      "coverage_after": 0.33,
+      "reward": 0.0,
+      "detail": "AST 数据流分析追踪 Source 到 Sink 路径",
+      "estimated_cost": "low"
+    },
+    {
+      "finding_id": "44fca7af5aec",
+      "iteration": 2,
+      "action_type": "rag_lookup",
+      "target_node": "missing_guard",
+      "coverage_before": 0.33,
+      "coverage_after": 0.5,
+      "reward": 0.17,
+      "detail": "RAG 检索 CWE 缓解模式和 OWASP 防护指南",
+      "estimated_cost": "low"
+    }
+  ],
+  "search_results": [],
+  "filtering_stats": {
+    "raw": 48,
+    "after_filter": 6,
+    "after_dedup": 6,
+    "security": 6,
+    "quality": 0,
+    "priority": 0,
+    "review": 0,
+    "context": 6
+  },
+  "llm_budget": {
+    "total_calls": 9,
+    "total_cost_cny": 0.0399,
+    "total_input_tokens": 14925,
+    "total_output_tokens": 4056,
+    "soft_limit_cny": 40.0,
+    "hard_limit_cny": 40.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {
+      "astron-code-latest": {
+        "calls": 3,
+        "input_tokens": 2070,
+        "output_tokens": 1190,
+        "cost_cny": 0.0
+      },
+      "deepseek-v4-flash": {
+        "calls": 3,
+        "input_tokens": 5175,
+        "output_tokens": 1398,
+        "cost_cny": 0.008
+      },
+      "deepseek-v4-pro": {
+        "calls": 3,
+        "input_tokens": 7680,
+        "output_tokens": 1468,
+        "cost_cny": 0.0319
+      }
+    },
+    "by_role": {
+      "xfyun:auditor": {
+        "calls": 3,
+        "input_tokens": 2070,
+        "output_tokens": 1190,
+        "cost_cny": 0.0
+      },
+      "deepseek:critic": {
+        "calls": 3,
+        "input_tokens": 5175,
+        "output_tokens": 1398,
+        "cost_cny": 0.008
+      },
+      "deepseek:judge": {
+        "calls": 3,
+        "input_tokens": 7680,
+        "output_tokens": 1468,
+        "cost_cny": 0.0319
+      }
+    }
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:41:43.682483+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 6 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:42:00.025444+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:42:00.028119+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 6, ledger entries: 37",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:44:09.298107+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:44:09.299026+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:44:09.299035+00:00"
+    }
+  ],
+  "memory_hits": [
+    {
+      "project_fingerprint": "ea5e484133946ae3",
+      "project_root": "E:\\Code\\semester6\\AgentAudit\\test\\express-master",
+      "scan_timestamp": "2026-07-15T16:49:36.846982+00:00",
+      "mode": "standard",
+      "languages": {
+        "JavaScript": 98
+      },
+      "frameworks": [
+        "Express"
+      ],
+      "source_file_count": 98,
+      "confirmed_findings": [],
+      "rejected_findings": [],
+      "pending_findings": [
+        {
+          "finding_id": "2f4cfea556d6",
+          "category": "CWE-829: Inclusion of Functionality from Untrusted Control Sphere",
+          "severity": "Medium",
+          "file_path": ".github/dependabot.yml",
+          "line": 3,
+          "title": "This Dependabot configuration does not set a cooldown period. Newly published packages can be malicious or unstable. Add a `cooldown` block with `default-days: 7` to each `package-ecosystem` entry under `updates` to wait 7 days before proposing updates to newly published package versions. Reference: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown"
+        },
+        {
+          "finding_id": "de8da19246a9",
+          "category": "CWE-829: Inclusion of Functionality from Untrusted Control Sphere",
+          "severity": "Medium",
+          "file_path": ".github/dependabot.yml",
+          "line": 8,
+          "title": "This Dependabot configuration does not set a cooldown period. Newly published packages can be malicious or unstable. Add a `cooldown` block with `default-days: 7` to each `package-ecosystem` entry under `updates` to wait 7 days before proposing updates to newly published package versions. Reference: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown"
+        }
+      ],
+      "evidence_summary": [
+        {
+          "finding_id": "2f4cfea556d6",
+          "decision": "Candidate",
+          "coverage": 0.33,
+          "key_nodes": [
+            "定位到具体文件与代码行",
+            "存在危险 Sink 或安全敏感操作"
+          ]
+        },
+        {
+          "finding_id": "de8da19246a9",
+          "decision": "Candidate",
+          "coverage": 0.33,
+          "key_nodes": [
+            "定位到具体文件与代码行",
+            "存在危险 Sink 或安全敏感操作"
+          ]
+        }
+      ],
+      "fix_suggestions": [
+        {
+          "finding_id": "2f4cfea556d6",
+          "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+        },
+        {
+          "finding_id": "de8da19246a9",
+          "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+        }
+      ],
+      "llm_budget_summary": {
+        "total_calls": 0,
+        "total_cost_cny": 0.0,
+        "total_input_tokens": 0,
+        "total_output_tokens": 0,
+        "soft_limit_cny": 120.0,
+        "hard_limit_cny": 150.0,
+        "soft_limit_reached": false,
+        "hard_limit_reached": false,
+        "by_model": {},
+        "by_role": {}
+      },
+      "transition_log": [
+        {
+          "from_stage": "RECON",
+          "agent": "orchestrator-agent",
+          "finding_id": "",
+          "tool_calls": [],
+          "output_summary": "Starting repository reconnaissance",
+          "duration_seconds": 0.0,
+          "failure_reason": "",
+          "timestamp": "2026-07-15T16:49:15.917301+00:00"
+        },
+        {
+          "from_stage": "SCANNING",
+          "agent": "scanner-agent",
+          "finding_id": "",
+          "tool_calls": [],
+          "output_summary": "Static scan produced 2 candidate findings",
+          "duration_seconds": 0.0,
+          "failure_reason": "",
+          "timestamp": "2026-07-15T16:49:36.843068+00:00"
+        },
+        {
+          "from_stage": "REVIEWING",
+          "agent": "verifier-agent",
+          "finding_id": "",
+          "tool_calls": [],
+          "output_summary": "Starting linear review flow",
+          "duration_seconds": 0.0,
+          "failure_reason": "",
+          "timestamp": "2026-07-15T16:49:36.843867+00:00"
+        },
+        {
+          "from_stage": "EVIDENCE",
+          "agent": "evidence-planner",
+          "finding_id": "",
+          "tool_calls": [],
+          "output_summary": "Evidence graphs built: 2, ledger entries: 8",
+          "duration_seconds": 0.0,
+          "failure_reason": "",
+          "timestamp": "2026-07-15T16:49:36.844048+00:00"
+        },
+        {
+          "from_stage": "REPORTING",
+          "agent": "report-agent",
+          "finding_id": "",
+          "tool_calls": [],
+          "output_summary": "Generating structured audit report",
+          "duration_seconds": 0.0,
+          "failure_reason": "",
+          "timestamp": "2026-07-15T16:49:36.844750+00:00"
+        },
+        {
+          "from_stage": "COMPLETED",
+          "agent": "orchestrator-agent",
+          "finding_id": "",
+          "tool_calls": [],
+          "output_summary": "Audit pipeline finished",
+          "duration_seconds": 0.0,
+          "failure_reason": "",
+          "timestamp": "2026-07-15T16:49:36.844757+00:00"
+        }
+      ]
+    }
+  ]
+}

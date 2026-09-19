@@ -1,0 +1,1610 @@
+{
+  "project_fingerprint": "6be1461227f94240",
+  "project_root": "E:\\Code\\semester6\\AgentAudit\\test\\struts-main",
+  "scan_timestamp": "2026-07-16T04:17:38.441266+00:00",
+  "mode": "research",
+  "languages": {
+    "Java": 1925,
+    "JavaScript": 14
+  },
+  "frameworks": [
+    "Express",
+    "Spring"
+  ],
+  "source_file_count": 1939,
+  "confirmed_findings": [],
+  "rejected_findings": [
+    {
+      "finding_id": "9ce3a923ae65",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "core/src/main/resources/org/apache/struts2/static/domTT.js",
+      "line": 46,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "2b7372d9fdc1",
+      "category": "RCE",
+      "severity": "Critical",
+      "file_path": "plugins/sitegraph/src/main/java/org/apache/struts2/sitegraph/SiteGraph.java",
+      "line": 135,
+      "title": "Java Runtime.exec 可能接收外部输入"
+    }
+  ],
+  "pending_findings": [
+    {
+      "finding_id": "bfd59bb5ba20",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/util/DomHelper.java",
+      "line": 103,
+      "title": "DOCTYPE declarations are enabled for this SAXParserFactory. This is vulnerable to XML external entity attacks. Disable this by setting the feature `http://apache.org/xml/features/disallow-doctype-decl` to true. Alternatively, allow DOCTYPE declarations and only prohibit external entities declarations. This can be done by setting the features `http://xml.org/sax/features/external-general-entities` and `http://xml.org/sax/features/external-parameter-entities` to false. NOTE - The previous links are not meant to be clicked. They are the literal config key values that are supposed to be used to disable these features. For more information, see https://semgrep.dev/docs/cheat-sheets/java-xxe/#3a-documentbuilderfactory."
+    },
+    {
+      "finding_id": "666149ddf958",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/compiler/JspDocumentParser.java",
+      "line": 1415,
+      "title": "DOCTYPE declarations are enabled for this SAXParserFactory. This is vulnerable to XML external entity attacks. Disable this by setting the feature `http://apache.org/xml/features/disallow-doctype-decl` to true. Alternatively, allow DOCTYPE declarations and only prohibit external entities declarations. This can be done by setting the features `http://xml.org/sax/features/external-general-entities` and `http://xml.org/sax/features/external-parameter-entities` to false. NOTE - The previous links are not meant to be clicked. They are the literal config key values that are supposed to be used to disable these features. For more information, see https://semgrep.dev/docs/cheat-sheets/java-xxe/#3a-documentbuilderfactory."
+    },
+    {
+      "finding_id": "6bada9dcb744",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/xmlparser/ParserUtils.java",
+      "line": 94,
+      "title": "DOCTYPE declarations are enabled for this DocumentBuilderFactory. This is vulnerable to XML external entity attacks. Disable this by setting the feature \"http://apache.org/xml/features/disallow-doctype-decl\" to true. Alternatively, allow DOCTYPE declarations and only prohibit external entities declarations. This can be done by setting the features \"http://xml.org/sax/features/external-general-entities\" and \"http://xml.org/sax/features/external-parameter-entities\" to false."
+    },
+    {
+      "finding_id": "4f1b6be38903",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "apps/showcase/src/main/java/org/apache/struts2/showcase/hangman/PropertiesVocabSource.java",
+      "line": 55,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "89063aef5fc8",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/ActionSupport.java",
+      "line": 124,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "ae9e3a039d7c",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/conversion/impl/XWorkBasicConverter.java",
+      "line": 168,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "4d8700b3e13e",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/conversion/impl/XWorkConverter.java",
+      "line": 196,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "75c16b1394e1",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/interceptor/AliasInterceptor.java",
+      "line": 124,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "4e543243132b",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/interceptor/ParametersInterceptor.java",
+      "line": 160,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "b3879cd2e30c",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/interceptor/StaticParametersInterceptor.java",
+      "line": 125,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "dbf821ad1b26",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/ognl/OgnlUtil.java",
+      "line": 96,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "4ddbf7efbd08",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/ognl/OgnlValueStackFactory.java",
+      "line": 80,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "90f751a1f8dd",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/ognl/OgnlValueStackFactory.java",
+      "line": 94,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "01f6c6f6a4b7",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/ognl/OgnlValueStackFactory.java",
+      "line": 102,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "f65481dfad42",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/spring/SpringProxyableObjectFactory.java",
+      "line": 53,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "444662d86bad",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/util/ClassLoaderUtil.java",
+      "line": 171,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "feb46be3d3b5",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/util/LocalizedTextUtil.java",
+      "line": 448,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "0707a03d4541",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/util/TextParseUtil.java",
+      "line": 152,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "2b7fe3ca7149",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/util/TextParseUtil.java",
+      "line": 195,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "a0b9948ebea8",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/util/logging/LoggerFactory.java",
+      "line": 90,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "6cbbcd43e7ca",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/com/opensymphony/xwork2/util/logging/LoggerFactory.java",
+      "line": 123,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "d497ba9ddf3a",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/components/ServletUrlRenderer.java",
+      "line": 68,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "bba565673ce9",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/components/Set.java",
+      "line": 94,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "55ab98a20d66",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/dispatcher/Dispatcher.java",
+      "line": 346,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "0a270c88fa60",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/dispatcher/Dispatcher.java",
+      "line": 355,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "017408204dc3",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/dispatcher/StrutsRequestWrapper.java",
+      "line": 72,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "565873491d29",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/interceptor/CookieInterceptor.java",
+      "line": 326,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "39acc8c75035",
+      "category": "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/interceptor/CookieProviderInterceptor.java",
+      "line": 92,
+      "title": "A cookie was detected without setting the 'HttpOnly' flag. The 'HttpOnly' flag for cookies instructs the browser to forbid client-side scripts from reading the cookie. Set the 'HttpOnly' flag by calling 'cookie.setHttpOnly(true);'"
+    },
+    {
+      "finding_id": "990c5fc58fa3",
+      "category": "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/interceptor/CookieProviderInterceptor.java",
+      "line": 92,
+      "title": "A cookie was detected without setting the 'secure' flag. The 'secure' flag for cookies prevents the client from transmitting the cookie over insecure channels such as HTTP. Set the 'secure' flag by calling 'cookie.setSecure(true);'"
+    },
+    {
+      "finding_id": "2e8bf296fe10",
+      "category": "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/interceptor/I18nInterceptor.java",
+      "line": 350,
+      "title": "A cookie was detected without setting the 'HttpOnly' flag. The 'HttpOnly' flag for cookies instructs the browser to forbid client-side scripts from reading the cookie. Set the 'HttpOnly' flag by calling 'cookie.setHttpOnly(true);'"
+    },
+    {
+      "finding_id": "441cda8efeab",
+      "category": "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/interceptor/I18nInterceptor.java",
+      "line": 350,
+      "title": "A cookie was detected without setting the 'secure' flag. The 'secure' flag for cookies prevents the client from transmitting the cookie over insecure channels such as HTTP. Set the 'secure' flag by calling 'cookie.setSecure(true);'"
+    },
+    {
+      "finding_id": "d9126c536e32",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/interceptor/MessageStorePreResultListener.java",
+      "line": 104,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "60f2aa639de7",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/interceptor/ScopeInterceptor.java",
+      "line": 275,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "0bfdab5b21ba",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/interceptor/ScopeInterceptor.java",
+      "line": 333,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "707acb9fe2a5",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/interceptor/debugging/DebuggingInterceptor.java",
+      "line": 144,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "16791cfb61cb",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/interceptor/debugging/DebuggingInterceptor.java",
+      "line": 213,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "d0ef7f5b6e51",
+      "category": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/result/ServletRedirectResult.java",
+      "line": 255,
+      "title": "Application redirects to a destination URL specified by a user-supplied parameter that is not validated. This could direct users to malicious locations. Consider using an allowlist to validate URLs."
+    },
+    {
+      "finding_id": "39013eff77bf",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/util/StrutsUtil.java",
+      "line": 127,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "4795d540af9f",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/util/TextProviderHelper.java",
+      "line": 69,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "ccf36b462482",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/views/xslt/XSLTResult.java",
+      "line": 149,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "109bafbc2b12",
+      "category": "CWE-353: Missing Support for Integrity Check",
+      "severity": "Medium",
+      "file_path": "core/src/main/resources/org/apache/struts2/interceptor/debugging/webconsole.html",
+      "line": 27,
+      "title": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "finding_id": "cfc3dee2d924",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/JSPLoader.java",
+      "line": 99,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "87c44f07a49c",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/el/util/ReflectionUtil.java",
+      "line": 62,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "6f07ca2ced8d",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/el/util/ReflectionUtil.java",
+      "line": 65,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "d8ce8378f58b",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/JspCompilationContext.java",
+      "line": 225,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "4b77772b950b",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/compiler/Node.java",
+      "line": 2135,
+      "title": "An expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "198c68fc690f",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/compiler/TagPluginManager.java",
+      "line": 107,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "4b7d500cfe41",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/compiler/Validator.java",
+      "line": 1511,
+      "title": "An expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "230e70a667ff",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/runtime/PageContextImpl.java",
+      "line": 910,
+      "title": "An expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "4b331f047eb2",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/runtime/TagHandlerPool.java",
+      "line": 53,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "65d0c16ba20b",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "plugins/gxp/src/main/java/org/apache/struts2/views/gxp/AbstractGxp.java",
+      "line": 168,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "6d59121ec1dd",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "plugins/jasperreports/src/main/java/org/apache/struts2/views/jasperreports/JasperReportsResult.java",
+      "line": 244,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "f679855a2935",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "plugins/javatemplates/src/main/java/org/apache/struts2/views/java/simple/AbstractTagHandler.java",
+      "line": 80,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "690e2ed6bfd0",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "plugins/javatemplates/src/main/java/org/apache/struts2/views/java/simple/AbstractTagHandler.java",
+      "line": 89,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "15aa9d4bd196",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "plugins/javatemplates/src/main/java/org/apache/struts2/views/java/simple/SelectHandler.java",
+      "line": 119,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "313418d76057",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "plugins/json/src/main/java/org/apache/struts2/json/JSONInterceptor.java",
+      "line": 76,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "8d8d874991af",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "plugins/json/src/main/java/org/apache/struts2/json/JSONResult.java",
+      "line": 210,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "def35d1ccf8d",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "plugins/json/src/main/java/org/apache/struts2/json/JSONWriter.java",
+      "line": 325,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "e5c8af675465",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "plugins/json/src/main/java/org/apache/struts2/json/JSONWriter.java",
+      "line": 335,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "b2050b7728fa",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "plugins/tiles/src/main/java/org/apache/struts2/tiles/StrutsAttributeEvaluator.java",
+      "line": 40,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "f405fc06dc9e",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/interceptor/I18nInterceptor.java",
+      "line": 348,
+      "title": "Default session middleware settings: `setSecure` not set to true. This ensures that the cookie is sent only over HTTPS to prevent cross-site scripting attacks."
+    },
+    {
+      "finding_id": "8538afa11aac",
+      "category": "CWE-200: Exposure of Sensitive Information to an Unauthorized Actor",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/result/ServletRedirectResult.java",
+      "line": 177,
+      "title": "URL rewriting has significant security risks. Since session ID appears in the URL, it may be easily seen by third parties."
+    },
+    {
+      "finding_id": "97ab7edcc52d",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/util/tomcat/buf/HexUtils.java",
+      "line": 103,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "fffd2859f329",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "core/src/main/java/org/apache/struts2/util/tomcat/buf/HexUtils.java",
+      "line": 104,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "2a19b361a041",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/Constants.java",
+      "line": 81,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "d926462d4c50",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/compiler/PageInfo.java",
+      "line": 58,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "4b0ae0cb3a72",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/xmlparser/XMLStringBuffer.java",
+      "line": 145,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "689801e9f778",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/xmlparser/XMLStringBuffer.java",
+      "line": 164,
+      "title": "整数运算可能溢出"
+    }
+  ],
+  "evidence_summary": [
+    {
+      "finding_id": "9ce3a923ae65",
+      "decision": "Rejected",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2b7372d9fdc1",
+      "decision": "Rejected",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "bfd59bb5ba20",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "666149ddf958",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "6bada9dcb744",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "4f1b6be38903",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "89063aef5fc8",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "ae9e3a039d7c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4d8700b3e13e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "75c16b1394e1",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4e543243132b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b3879cd2e30c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "dbf821ad1b26",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4ddbf7efbd08",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "90f751a1f8dd",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "01f6c6f6a4b7",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f65481dfad42",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "444662d86bad",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "feb46be3d3b5",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0707a03d4541",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2b7fe3ca7149",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a0b9948ebea8",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6cbbcd43e7ca",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d497ba9ddf3a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "bba565673ce9",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "55ab98a20d66",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0a270c88fa60",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "017408204dc3",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "565873491d29",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "39acc8c75035",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "990c5fc58fa3",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2e8bf296fe10",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "441cda8efeab",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d9126c536e32",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "60f2aa639de7",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0bfdab5b21ba",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "707acb9fe2a5",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "16791cfb61cb",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d0ef7f5b6e51",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在重定向函数调用"
+      ]
+    },
+    {
+      "finding_id": "39013eff77bf",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4795d540af9f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ccf36b462482",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "109bafbc2b12",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "cfc3dee2d924",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "87c44f07a49c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6f07ca2ced8d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d8ce8378f58b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4b77772b950b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "198c68fc690f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4b7d500cfe41",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "230e70a667ff",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4b331f047eb2",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "65d0c16ba20b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6d59121ec1dd",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f679855a2935",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "690e2ed6bfd0",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "15aa9d4bd196",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "313418d76057",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8d8d874991af",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "def35d1ccf8d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e5c8af675465",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b2050b7728fa",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f405fc06dc9e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8538afa11aac",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "97ab7edcc52d",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "fffd2859f329",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "2a19b361a041",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "d926462d4c50",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "4b0ae0cb3a72",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "689801e9f778",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "9ce3a923ae65",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "2b7372d9fdc1",
+      "recommendation": "避免 Runtime.exec 处理用户输入，使用 ProcessBuilder 并严格校验参数。"
+    },
+    {
+      "finding_id": "bfd59bb5ba20",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "666149ddf958",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "6bada9dcb744",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4f1b6be38903",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "89063aef5fc8",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ae9e3a039d7c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4d8700b3e13e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "75c16b1394e1",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4e543243132b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b3879cd2e30c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "dbf821ad1b26",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4ddbf7efbd08",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "90f751a1f8dd",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "01f6c6f6a4b7",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f65481dfad42",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "444662d86bad",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "feb46be3d3b5",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0707a03d4541",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2b7fe3ca7149",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a0b9948ebea8",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "6cbbcd43e7ca",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "d497ba9ddf3a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "bba565673ce9",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "55ab98a20d66",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0a270c88fa60",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "017408204dc3",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "565873491d29",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "39acc8c75035",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "990c5fc58fa3",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2e8bf296fe10",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "441cda8efeab",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "d9126c536e32",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "60f2aa639de7",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0bfdab5b21ba",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "707acb9fe2a5",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "16791cfb61cb",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "d0ef7f5b6e51",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "39013eff77bf",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4795d540af9f",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ccf36b462482",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "109bafbc2b12",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "cfc3dee2d924",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "87c44f07a49c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "6f07ca2ced8d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "d8ce8378f58b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4b77772b950b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "198c68fc690f",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4b7d500cfe41",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "230e70a667ff",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4b331f047eb2",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "65d0c16ba20b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "6d59121ec1dd",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f679855a2935",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "690e2ed6bfd0",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "15aa9d4bd196",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "313418d76057",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "8d8d874991af",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "def35d1ccf8d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "e5c8af675465",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b2050b7728fa",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f405fc06dc9e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "8538afa11aac",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "97ab7edcc52d",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "fffd2859f329",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "2a19b361a041",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "d926462d4c50",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "4b0ae0cb3a72",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "689801e9f778",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 158,
+    "total_cost_cny": 0.6717,
+    "total_input_tokens": 255329,
+    "total_output_tokens": 70801,
+    "soft_limit_cny": 40.0,
+    "hard_limit_cny": 40.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {
+      "astron-code-latest": {
+        "calls": 53,
+        "input_tokens": 36810,
+        "output_tokens": 22171,
+        "cost_cny": 0.0
+      },
+      "deepseek-v4-flash": {
+        "calls": 53,
+        "input_tokens": 86521,
+        "output_tokens": 25644,
+        "cost_cny": 0.1381
+      },
+      "deepseek-v4-pro": {
+        "calls": 52,
+        "input_tokens": 131998,
+        "output_tokens": 22986,
+        "cost_cny": 0.5336
+      }
+    },
+    "by_role": {
+      "xfyun:auditor": {
+        "calls": 53,
+        "input_tokens": 36810,
+        "output_tokens": 22171,
+        "cost_cny": 0.0
+      },
+      "deepseek:critic": {
+        "calls": 53,
+        "input_tokens": 86521,
+        "output_tokens": 25644,
+        "cost_cny": 0.1381
+      },
+      "deepseek:judge": {
+        "calls": 52,
+        "input_tokens": 131998,
+        "output_tokens": 22986,
+        "cost_cny": 0.5336
+      }
+    }
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:15:05.031845+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 70 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:16:04.875780+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:16:04.876966+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 70, ledger entries: 165",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:17:38.437429+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:17:38.438484+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:17:38.438494+00:00"
+    }
+  ]
+}

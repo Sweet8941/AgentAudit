@@ -1,0 +1,10 @@
+{
+  "name": "gosec",
+  "status": "skipped",
+  "message": "gosec is not installed or not on PATH.",
+  "findings_count": 0,
+  "duration_seconds": 0.058,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\representative-5\\20260715-211031\\gogs-standard-no-llm\\tool-execution\\gosec-execution.json",
+  "findings": []
+}

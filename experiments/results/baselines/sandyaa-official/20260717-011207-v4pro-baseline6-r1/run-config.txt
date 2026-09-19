@@ -1,0 +1,4 @@
+run_id=20260717-011207-v4pro-baseline6-r1
+provider=DeepSeek official
+base_url=https://api.deepseek.com/anthropic
+model=deepseek-v4-pro[1m]

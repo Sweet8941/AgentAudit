@@ -1,0 +1,2630 @@
+{
+  "name": "semgrep",
+  "status": "completed",
+  "message": "Semgrep completed with 55 finding(s).",
+  "findings_count": 55,
+  "duration_seconds": 56.969,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\ansible\\tool-execution\\semgrep-execution.json",
+  "findings": [
+    {
+      "finding_id": "d68cfc5be549",
+      "title": "Detected a dynamic value being used with urllib. urllib supports 'file://' schemes, so a dynamic value controlled by a malicious actor may allow them to read arbitrary files. Audit uses of urllib calls to ensure user data cannot control the URLs, or consider using the 'requests' library instead.",
+      "category": "CWE-939: Improper Authorization in Handler for Custom URL Scheme",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".azure-pipelines/scripts/publish-codecov.py",
+      "line": 81,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-939: Improper Authorization in Handler for Custom URL Scheme"
+          ],
+          "owasp": "A01:2017 - Injection",
+          "source-rule-url": "https://github.com/PyCQA/bandit/blob/b1411bfb43795d3ffd268bef17a839dee954c2b1/bandit/blacklists/calls.py#L163",
+          "bandit-code": "B310",
+          "asvs": {
+            "control_id": "5.2.4 Dynamic Code Execution Features",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x13-V5-Validation-Sanitization-Encoding.md#v52-sanitization-and-sandboxing-requirements",
+            "section": "V5: Validation, Sanitization and Encoding Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://cwe.mitre.org/data/definitions/939.html"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected",
+          "shortlink": "https://sg.run/dKZZ"
+        }
+      }
+    },
+    {
+      "finding_id": "fca380fd7db4",
+      "title": "Detected possible formatted SQL query. Use parameterized queries instead.",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "hacking/report.py",
+      "line": 200,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.formatted-sql-query.formatted-sql-query` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.formatted-sql-query.formatted-sql-query",
+        "semgrep_metadata": {
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "references": [
+            "https://stackoverflow.com/questions/775296/mysql-parameterized-queries"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.formatted-sql-query.formatted-sql-query",
+          "shortlink": "https://sg.run/EkWw"
+        }
+      }
+    },
+    {
+      "finding_id": "8fcbfccc36b4",
+      "title": "Avoiding SQL string concatenation: untrusted input concatenated with raw SQL query can result in SQL Injection. In order to execute raw query safely, prepared statement should be used. SQLAlchemy provides TextualSQL to easily used prepared statement with named parameters. For complex SQL composition, use SQL Expression Language or Schema Definition Language. In most cases, SQLAlchemy ORM will be a better option.",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/report.py",
+      "line": 200,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://docs.sqlalchemy.org/en/14/core/tutorial.html#using-textual-sql",
+            "https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_quick_guide.htm",
+            "https://docs.sqlalchemy.org/en/14/core/tutorial.html#using-more-specific-text-with-table-expression-literal-column-and-expression-column"
+          ],
+          "category": "security",
+          "technology": [
+            "sqlalchemy"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query",
+          "shortlink": "https://sg.run/2b1L"
+        }
+      }
+    },
+    {
+      "finding_id": "057b2c966ad3",
+      "title": "Detected possible formatted SQL query. Use parameterized queries instead.",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "hacking/report.py",
+      "line": 201,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.formatted-sql-query.formatted-sql-query` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.formatted-sql-query.formatted-sql-query",
+        "semgrep_metadata": {
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "references": [
+            "https://stackoverflow.com/questions/775296/mysql-parameterized-queries"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.formatted-sql-query.formatted-sql-query",
+          "shortlink": "https://sg.run/EkWw"
+        }
+      }
+    },
+    {
+      "finding_id": "4542d3326229",
+      "title": "Avoiding SQL string concatenation: untrusted input concatenated with raw SQL query can result in SQL Injection. In order to execute raw query safely, prepared statement should be used. SQLAlchemy provides TextualSQL to easily used prepared statement with named parameters. For complex SQL composition, use SQL Expression Language or Schema Definition Language. In most cases, SQLAlchemy ORM will be a better option.",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/report.py",
+      "line": 201,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://docs.sqlalchemy.org/en/14/core/tutorial.html#using-textual-sql",
+            "https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_quick_guide.htm",
+            "https://docs.sqlalchemy.org/en/14/core/tutorial.html#using-more-specific-text-with-table-expression-literal-column-and-expression-column"
+          ],
+          "category": "security",
+          "technology": [
+            "sqlalchemy"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query",
+          "shortlink": "https://sg.run/2b1L"
+        }
+      }
+    },
+    {
+      "finding_id": "3c827f984090",
+      "title": "Avoiding SQL string concatenation: untrusted input concatenated with raw SQL query can result in SQL Injection. In order to execute raw query safely, prepared statement should be used. SQLAlchemy provides TextualSQL to easily used prepared statement with named parameters. For complex SQL composition, use SQL Expression Language or Schema Definition Language. In most cases, SQLAlchemy ORM will be a better option.",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/report.py",
+      "line": 210,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://docs.sqlalchemy.org/en/14/core/tutorial.html#using-textual-sql",
+            "https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_quick_guide.htm",
+            "https://docs.sqlalchemy.org/en/14/core/tutorial.html#using-more-specific-text-with-table-expression-literal-column-and-expression-column"
+          ],
+          "category": "security",
+          "technology": [
+            "sqlalchemy"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query",
+          "shortlink": "https://sg.run/2b1L"
+        }
+      }
+    },
+    {
+      "finding_id": "af137194a13f",
+      "title": "Found 'subprocess' function 'Popen' with 'shell=True'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use 'shell=False' instead.",
+      "category": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/test-module.py",
+      "line": 233,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.subprocess-shell-true.subprocess-shell-true` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+        "semgrep_metadata": {
+          "source-rule-url": "https://bandit.readthedocs.io/en/latest/plugins/b602_subprocess_popen_with_shell_equals_true.html",
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "cwe": [
+            "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+          ],
+          "references": [
+            "https://stackoverflow.com/questions/3172470/actual-meaning-of-shell-true-in-subprocess",
+            "https://docs.python.org/3/library/subprocess.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "secure default"
+          ],
+          "likelihood": "HIGH",
+          "impact": "LOW",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Command Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+          "shortlink": "https://sg.run/J92w"
+        }
+      }
+    },
+    {
+      "finding_id": "abab37cbed7c",
+      "title": "Found 'subprocess' function 'call' with 'shell=True'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use 'shell=False' instead.",
+      "category": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/test-module.py",
+      "line": 262,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.subprocess-shell-true.subprocess-shell-true` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+        "semgrep_metadata": {
+          "source-rule-url": "https://bandit.readthedocs.io/en/latest/plugins/b602_subprocess_popen_with_shell_equals_true.html",
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "cwe": [
+            "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+          ],
+          "references": [
+            "https://stackoverflow.com/questions/3172470/actual-meaning-of-shell-true-in-subprocess",
+            "https://docs.python.org/3/library/subprocess.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "secure default"
+          ],
+          "likelihood": "HIGH",
+          "impact": "LOW",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Command Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+          "shortlink": "https://sg.run/J92w"
+        }
+      }
+    },
+    {
+      "finding_id": "f83a15bd8525",
+      "title": "Found 'subprocess' function 'call' with 'shell=True'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use 'shell=False' instead.",
+      "category": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/test-module.py",
+      "line": 264,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.subprocess-shell-true.subprocess-shell-true` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+        "semgrep_metadata": {
+          "source-rule-url": "https://bandit.readthedocs.io/en/latest/plugins/b602_subprocess_popen_with_shell_equals_true.html",
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "cwe": [
+            "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+          ],
+          "references": [
+            "https://stackoverflow.com/questions/3172470/actual-meaning-of-shell-true-in-subprocess",
+            "https://docs.python.org/3/library/subprocess.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "secure default"
+          ],
+          "likelihood": "HIGH",
+          "impact": "LOW",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Command Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+          "shortlink": "https://sg.run/J92w"
+        }
+      }
+    },
+    {
+      "finding_id": "75903f3fce8f",
+      "title": "Found 'subprocess' function 'Popen' with 'shell=True'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use 'shell=False' instead.",
+      "category": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/cli/__init__.py",
+      "line": 524,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.subprocess-shell-true.subprocess-shell-true` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+        "semgrep_metadata": {
+          "source-rule-url": "https://bandit.readthedocs.io/en/latest/plugins/b602_subprocess_popen_with_shell_equals_true.html",
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "cwe": [
+            "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+          ],
+          "references": [
+            "https://stackoverflow.com/questions/3172470/actual-meaning-of-shell-true-in-subprocess",
+            "https://docs.python.org/3/library/subprocess.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "secure default"
+          ],
+          "likelihood": "HIGH",
+          "impact": "LOW",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Command Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+          "shortlink": "https://sg.run/J92w"
+        }
+      }
+    },
+    {
+      "finding_id": "7e1a04c98767",
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code.",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/cli/doc.py",
+      "line": 635,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.non-literal-import.non-literal-import` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.non-literal-import.non-literal-import",
+        "semgrep_metadata": {
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-706: Use of Incorrectly-Resolved Name or Reference"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.non-literal-import.non-literal-import",
+          "shortlink": "https://sg.run/y6Jk"
+        }
+      }
+    },
+    {
+      "finding_id": "39e62b82547a",
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead.",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/cli/scripts/ansible_connection_cli_stub.py",
+      "line": 47,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+        "semgrep_metadata": {
+          "source-rule-url": "https://github.com/PyCQA/bandit/blob/d5f8fa0d89d7b11442fc6ec80ca42953974354c8/bandit/blacklists/calls.py#L59",
+          "cwe": [
+            "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "bandit-code": "B303",
+          "asvs": {
+            "control_id": "6.2.2 Insecure Custom Algorithm",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x14-V6-Cryptography.md#v62-algorithms",
+            "section": "V6 Stored Cryptography Verification Requirements",
+            "version": "4"
+          },
+          "references": [
+            "https://www.schneier.com/blog/archives/2012/10/when_will_we_se.html",
+            "https://www.trendmicro.com/vinfo/us/security/news/vulnerabilities-and-exploits/sha-1-collision-signals-the-end-of-the-algorithm-s-viability",
+            "http://2012.sharcs.org/slides/stevens.pdf",
+            "https://pycryptodome.readthedocs.io/en/latest/src/hash/sha3_256.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+          "shortlink": "https://sg.run/ydYx"
+        }
+      }
+    },
+    {
+      "finding_id": "25644f78a62b",
+      "title": "Avoid using `pickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format.",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/cli/scripts/ansible_connection_cli_stub.py",
+      "line": 254,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.deserialization.pickle.avoid-pickle` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.deserialization.pickle.avoid-pickle",
+        "semgrep_metadata": {
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "references": [
+            "https://docs.python.org/3/library/pickle.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.deserialization.pickle.avoid-pickle",
+          "shortlink": "https://sg.run/OPwB"
+        }
+      }
+    },
+    {
+      "finding_id": "e4a03b3c611e",
+      "title": "Avoid using `pickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format.",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/cli/scripts/ansible_connection_cli_stub.py",
+      "line": 255,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.deserialization.pickle.avoid-pickle` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.deserialization.pickle.avoid-pickle",
+        "semgrep_metadata": {
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "references": [
+            "https://docs.python.org/3/library/pickle.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.deserialization.pickle.avoid-pickle",
+          "shortlink": "https://sg.run/OPwB"
+        }
+      }
+    },
+    {
+      "finding_id": "63a778384623",
+      "title": "Found 'importlib.resources', which is a module only available on Python 3.7+. This does not work in lower versions, and therefore is not backwards compatible. Use importlib_resources instead for older Python versions.",
+      "category": "compatibility",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/compat/importlib_resources.py",
+      "line": 19,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.compatibility.python37.python37-compatibility-importlib2` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.compatibility.python37.python37-compatibility-importlib2",
+        "semgrep_metadata": {
+          "category": "compatibility",
+          "technology": [
+            "python"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "source": "https://semgrep.dev/r/python.lang.compatibility.python37.python37-compatibility-importlib2",
+          "shortlink": "https://sg.run/eL3y"
+        }
+      }
+    },
+    {
+      "finding_id": "18da169ad9b4",
+      "title": "the `encoding` argument to Popen is only available on Python 3.6+",
+      "category": "compatibility",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/galaxy/collection/gpg.py",
+      "line": 73,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.compatibility.python36.python36-compatibility-Popen2` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.compatibility.python36.python36-compatibility-Popen2",
+        "semgrep_metadata": {
+          "category": "compatibility",
+          "technology": [
+            "python"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "source": "https://semgrep.dev/r/python.lang.compatibility.python36.python36-compatibility-Popen2",
+          "shortlink": "https://sg.run/x1Dg"
+        }
+      }
+    },
+    {
+      "finding_id": "9d136612904a",
+      "title": "Avoid using `cPickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format.",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/connection.py",
+      "line": 58,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.deserialization.pickle.avoid-cPickle` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.deserialization.pickle.avoid-cPickle",
+        "semgrep_metadata": {
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "references": [
+            "https://docs.python.org/3/library/pickle.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.deserialization.pickle.avoid-cPickle",
+          "shortlink": "https://sg.run/eLxb"
+        }
+      }
+    },
+    {
+      "finding_id": "1d899bab9d29",
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead.",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/connection.py",
+      "line": 63,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+        "semgrep_metadata": {
+          "source-rule-url": "https://github.com/PyCQA/bandit/blob/d5f8fa0d89d7b11442fc6ec80ca42953974354c8/bandit/blacklists/calls.py#L59",
+          "cwe": [
+            "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "bandit-code": "B303",
+          "asvs": {
+            "control_id": "6.2.2 Insecure Custom Algorithm",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x14-V6-Cryptography.md#v62-algorithms",
+            "section": "V6 Stored Cryptography Verification Requirements",
+            "version": "4"
+          },
+          "references": [
+            "https://www.schneier.com/blog/archives/2012/10/when_will_we_se.html",
+            "https://www.trendmicro.com/vinfo/us/security/news/vulnerabilities-and-exploits/sha-1-collision-signals-the-end-of-the-algorithm-s-viability",
+            "http://2012.sharcs.org/slides/stevens.pdf",
+            "https://pycryptodome.readthedocs.io/en/latest/src/hash/sha3_256.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+          "shortlink": "https://sg.run/ydYx"
+        }
+      }
+    },
+    {
+      "finding_id": "2088daf99121",
+      "title": "Avoid using `cPickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format.",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/connection.py",
+      "line": 180,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.deserialization.pickle.avoid-cPickle` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.deserialization.pickle.avoid-cPickle",
+        "semgrep_metadata": {
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "references": [
+            "https://docs.python.org/3/library/pickle.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.deserialization.pickle.avoid-cPickle",
+          "shortlink": "https://sg.run/eLxb"
+        }
+      }
+    },
+    {
+      "finding_id": "ad962a2e8229",
+      "title": "Avoid using `pickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format.",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/service.py",
+      "line": 229,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.deserialization.pickle.avoid-pickle` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.deserialization.pickle.avoid-pickle",
+        "semgrep_metadata": {
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "references": [
+            "https://docs.python.org/3/library/pickle.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.deserialization.pickle.avoid-pickle",
+          "shortlink": "https://sg.run/OPwB"
+        }
+      }
+    },
+    {
+      "finding_id": "f4c4ed5784a2",
+      "title": "Avoid using `pickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format.",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/service.py",
+      "line": 257,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.deserialization.pickle.avoid-pickle` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.deserialization.pickle.avoid-pickle",
+        "semgrep_metadata": {
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "references": [
+            "https://docs.python.org/3/library/pickle.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.deserialization.pickle.avoid-pickle",
+          "shortlink": "https://sg.run/OPwB"
+        }
+      }
+    },
+    {
+      "finding_id": "db5dfd3783f7",
+      "title": "An insecure SSL version was detected. TLS versions 1.0, 1.1, and all SSL versions are considered weak encryption and are deprecated. Use 'ssl.PROTOCOL_TLSv1_2' or higher.",
+      "category": "CWE-326: Inadequate Encryption Strength",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/urls.py",
+      "line": 150,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.weak-ssl-version.weak-ssl-version` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.weak-ssl-version.weak-ssl-version",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-326: Inadequate Encryption Strength"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "source-rule-url": "https://github.com/PyCQA/bandit/blob/b1411bfb43795d3ffd268bef17a839dee954c2b1/bandit/plugins/insecure_ssl_tls.py#L30",
+          "asvs": {
+            "control_id": "9.1.3 Weak TLS",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x17-V9-Communications.md#v91-client-communications-security-requirements",
+            "section": "V9 Communications Verification Requirements",
+            "version": "4"
+          },
+          "references": [
+            "https://tools.ietf.org/html/rfc7568",
+            "https://tools.ietf.org/id/draft-ietf-tls-oldversions-deprecate-02.html",
+            "https://docs.python.org/3/library/ssl.html#ssl.PROTOCOL_TLSv1_2"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.weak-ssl-version.weak-ssl-version",
+          "shortlink": "https://sg.run/RoZO"
+        }
+      }
+    },
+    {
+      "finding_id": "9a53b901a72c",
+      "title": "'ssl.wrap_socket()' is deprecated. This function creates an insecure socket without server name indication or hostname matching. Instead, create an SSL context using 'ssl.SSLContext()' and use that to wrap a socket.",
+      "category": "CWE-326: Inadequate Encryption Strength",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/urls.py",
+      "line": 573,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.ssl-wrap-socket-is-deprecated.ssl-wrap-socket-is-deprecated` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.ssl-wrap-socket-is-deprecated.ssl-wrap-socket-is-deprecated",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-326: Inadequate Encryption Strength"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "references": [
+            "https://docs.python.org/3/library/ssl.html#ssl.wrap_socket",
+            "https://docs.python.org/3/library/ssl.html#ssl.SSLContext.wrap_socket"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.ssl-wrap-socket-is-deprecated.ssl-wrap-socket-is-deprecated",
+          "shortlink": "https://sg.run/PJOY"
+        }
+      }
+    },
+    {
+      "finding_id": "27c9d0df584d",
+      "title": "The HTTPSConnection API has changed frequently with minor releases of Python. Ensure you are using the API for your version of Python securely. For example, Python 3 versions prior to 3.4.3 will not verify SSL certificates by default. See https://docs.python.org/3/library/http.client.html#http.client.HTTPSConnection for more information.",
+      "category": "CWE-295: Improper Certificate Validation",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/urls.py",
+      "line": 616,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.httpsconnection-detected.httpsconnection-detected` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.httpsconnection-detected.httpsconnection-detected",
+        "semgrep_metadata": {
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A07:2021 - Identification and Authentication Failures",
+            "A07:2025 - Authentication Failures"
+          ],
+          "cwe": [
+            "CWE-295: Improper Certificate Validation"
+          ],
+          "references": [
+            "https://docs.python.org/3/library/http.client.html#http.client.HTTPSConnection"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authentication"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.httpsconnection-detected.httpsconnection-detected",
+          "shortlink": "https://sg.run/8yby"
+        }
+      }
+    },
+    {
+      "finding_id": "0718230c59ad",
+      "title": "The 'ssl' module disables insecure cipher suites by default. Therefore, use of 'set_ciphers()' should only be used when you have very specialized requirements. Otherwise, you risk lowering the security of the SSL channel.",
+      "category": "CWE-326: Inadequate Encryption Strength",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/urls.py",
+      "line": 1023,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.insecure-transport.ssl.no-set-ciphers.no-set-ciphers` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.insecure-transport.ssl.no-set-ciphers.no-set-ciphers",
+        "semgrep_metadata": {
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "cwe": [
+            "CWE-326: Inadequate Encryption Strength"
+          ],
+          "asvs": {
+            "control_id": "9.1.3 Weak TLS",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x17-V9-Communications.md#v91-client-communications-security-requirements",
+            "section": "V9 Communications Verification Requirements",
+            "version": "4"
+          },
+          "references": [
+            "https://docs.python.org/3/library/ssl.html#cipher-selection",
+            "https://docs.python.org/3/library/ssl.html#ssl.SSLContext.set_ciphers"
+          ],
+          "category": "security",
+          "technology": [
+            "ssl"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.insecure-transport.ssl.no-set-ciphers.no-set-ciphers",
+          "shortlink": "https://sg.run/0Q0v"
+        }
+      }
+    },
+    {
+      "finding_id": "ab063b21e7d7",
+      "title": "'ssl.wrap_socket()' is deprecated. This function creates an insecure socket without server name indication or hostname matching. Instead, create an SSL context using 'ssl.SSLContext()' and use that to wrap a socket.",
+      "category": "CWE-326: Inadequate Encryption Strength",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/urls.py",
+      "line": 1234,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.ssl-wrap-socket-is-deprecated.ssl-wrap-socket-is-deprecated` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.ssl-wrap-socket-is-deprecated.ssl-wrap-socket-is-deprecated",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-326: Inadequate Encryption Strength"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "references": [
+            "https://docs.python.org/3/library/ssl.html#ssl.wrap_socket",
+            "https://docs.python.org/3/library/ssl.html#ssl.SSLContext.wrap_socket"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.ssl-wrap-socket-is-deprecated.ssl-wrap-socket-is-deprecated",
+          "shortlink": "https://sg.run/PJOY"
+        }
+      }
+    },
+    {
+      "finding_id": "e560fa9477bd",
+      "title": "'ssl.wrap_socket()' is deprecated. This function creates an insecure socket without server name indication or hostname matching. Instead, create an SSL context using 'ssl.SSLContext()' and use that to wrap a socket.",
+      "category": "CWE-326: Inadequate Encryption Strength",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/urls.py",
+      "line": 1245,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.ssl-wrap-socket-is-deprecated.ssl-wrap-socket-is-deprecated` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.ssl-wrap-socket-is-deprecated.ssl-wrap-socket-is-deprecated",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-326: Inadequate Encryption Strength"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "references": [
+            "https://docs.python.org/3/library/ssl.html#ssl.wrap_socket",
+            "https://docs.python.org/3/library/ssl.html#ssl.SSLContext.wrap_socket"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.ssl-wrap-socket-is-deprecated.ssl-wrap-socket-is-deprecated",
+          "shortlink": "https://sg.run/PJOY"
+        }
+      }
+    },
+    {
+      "finding_id": "3b5510a8645c",
+      "title": "These permissions `0o0755` are widely permissive and grant access to more people than may be necessary. A good default is `0o644` which gives read and write access to yourself and read access to everyone else.",
+      "category": "CWE-276: Incorrect Default Permissions",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/apt.py",
+      "line": 442,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.insecure-file-permissions.insecure-file-permissions` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.insecure-file-permissions.insecure-file-permissions",
+        "semgrep_metadata": {
+          "category": "security",
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-276: Incorrect Default Permissions"
+          ],
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.insecure-file-permissions.insecure-file-permissions",
+          "shortlink": "https://sg.run/AXY4"
+        }
+      }
+    },
+    {
+      "finding_id": "2747785e718a",
+      "title": "Found non static data as an index to 'globals()'. This is extremely dangerous because it allows an attacker to execute arbitrary code on the system. Refactor your code not to use 'globals()'.",
+      "category": "CWE-96: Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/hostname.py",
+      "line": 626,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.dangerous-globals-use.dangerous-globals-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.dangerous-globals-use.dangerous-globals-use",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-96: Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://github.com/mpirnat/lets-be-bad-guys/blob/d92768fb3ade32956abd53bd6bb06e19d634a084/badguys/vulnerable/views.py#L181-L186"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.dangerous-globals-use.dangerous-globals-use",
+          "shortlink": "https://sg.run/jNzn"
+        }
+      }
+    },
+    {
+      "finding_id": "7e992c309604",
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead.",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/connection/ssh.py",
+      "line": 605,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+        "semgrep_metadata": {
+          "source-rule-url": "https://github.com/PyCQA/bandit/blob/d5f8fa0d89d7b11442fc6ec80ca42953974354c8/bandit/blacklists/calls.py#L59",
+          "cwe": [
+            "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "bandit-code": "B303",
+          "asvs": {
+            "control_id": "6.2.2 Insecure Custom Algorithm",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x14-V6-Cryptography.md#v62-algorithms",
+            "section": "V6 Stored Cryptography Verification Requirements",
+            "version": "4"
+          },
+          "references": [
+            "https://www.schneier.com/blog/archives/2012/10/when_will_we_se.html",
+            "https://www.trendmicro.com/vinfo/us/security/news/vulnerabilities-and-exploits/sha-1-collision-signals-the-end-of-the-algorithm-s-viability",
+            "http://2012.sharcs.org/slides/stevens.pdf",
+            "https://pycryptodome.readthedocs.io/en/latest/src/hash/sha3_256.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+          "shortlink": "https://sg.run/ydYx"
+        }
+      }
+    },
+    {
+      "finding_id": "f7d7d3d816f8",
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead.",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/inventory/__init__.py",
+      "line": 314,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+        "semgrep_metadata": {
+          "source-rule-url": "https://github.com/PyCQA/bandit/blob/d5f8fa0d89d7b11442fc6ec80ca42953974354c8/bandit/blacklists/calls.py#L59",
+          "cwe": [
+            "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "bandit-code": "B303",
+          "asvs": {
+            "control_id": "6.2.2 Insecure Custom Algorithm",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x14-V6-Cryptography.md#v62-algorithms",
+            "section": "V6 Stored Cryptography Verification Requirements",
+            "version": "4"
+          },
+          "references": [
+            "https://www.schneier.com/blog/archives/2012/10/when_will_we_se.html",
+            "https://www.trendmicro.com/vinfo/us/security/news/vulnerabilities-and-exploits/sha-1-collision-signals-the-end-of-the-algorithm-s-viability",
+            "http://2012.sharcs.org/slides/stevens.pdf",
+            "https://pycryptodome.readthedocs.io/en/latest/src/hash/sha3_256.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+          "shortlink": "https://sg.run/ydYx"
+        }
+      }
+    },
+    {
+      "finding_id": "693c6245a591",
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead.",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/inventory/__init__.py",
+      "line": 318,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+        "semgrep_metadata": {
+          "source-rule-url": "https://github.com/PyCQA/bandit/blob/d5f8fa0d89d7b11442fc6ec80ca42953974354c8/bandit/blacklists/calls.py#L59",
+          "cwe": [
+            "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "bandit-code": "B303",
+          "asvs": {
+            "control_id": "6.2.2 Insecure Custom Algorithm",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x14-V6-Cryptography.md#v62-algorithms",
+            "section": "V6 Stored Cryptography Verification Requirements",
+            "version": "4"
+          },
+          "references": [
+            "https://www.schneier.com/blog/archives/2012/10/when_will_we_se.html",
+            "https://www.trendmicro.com/vinfo/us/security/news/vulnerabilities-and-exploits/sha-1-collision-signals-the-end-of-the-algorithm-s-viability",
+            "http://2012.sharcs.org/slides/stevens.pdf",
+            "https://pycryptodome.readthedocs.io/en/latest/src/hash/sha3_256.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+          "shortlink": "https://sg.run/ydYx"
+        }
+      }
+    },
+    {
+      "finding_id": "dd4d90dac41c",
+      "title": "Found 'subprocess' function 'Popen' with 'shell=True'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use 'shell=False' instead.",
+      "category": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/lookup/lines.py",
+      "line": 56,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.subprocess-shell-true.subprocess-shell-true` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+        "semgrep_metadata": {
+          "source-rule-url": "https://bandit.readthedocs.io/en/latest/plugins/b602_subprocess_popen_with_shell_equals_true.html",
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "cwe": [
+            "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+          ],
+          "references": [
+            "https://stackoverflow.com/questions/3172470/actual-meaning-of-shell-true-in-subprocess",
+            "https://docs.python.org/3/library/subprocess.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "secure default"
+          ],
+          "likelihood": "HIGH",
+          "impact": "LOW",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Command Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+          "shortlink": "https://sg.run/J92w"
+        }
+      }
+    },
+    {
+      "finding_id": "bd7f6f2d3748",
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead.",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/lookup/password.py",
+      "line": 271,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+        "semgrep_metadata": {
+          "source-rule-url": "https://github.com/PyCQA/bandit/blob/d5f8fa0d89d7b11442fc6ec80ca42953974354c8/bandit/blacklists/calls.py#L59",
+          "cwe": [
+            "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "bandit-code": "B303",
+          "asvs": {
+            "control_id": "6.2.2 Insecure Custom Algorithm",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x14-V6-Cryptography.md#v62-algorithms",
+            "section": "V6 Stored Cryptography Verification Requirements",
+            "version": "4"
+          },
+          "references": [
+            "https://www.schneier.com/blog/archives/2012/10/when_will_we_se.html",
+            "https://www.trendmicro.com/vinfo/us/security/news/vulnerabilities-and-exploits/sha-1-collision-signals-the-end-of-the-algorithm-s-viability",
+            "http://2012.sharcs.org/slides/stevens.pdf",
+            "https://pycryptodome.readthedocs.io/en/latest/src/hash/sha3_256.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+          "shortlink": "https://sg.run/ydYx"
+        }
+      }
+    },
+    {
+      "finding_id": "047ae53a8c85",
+      "title": "Found 'subprocess' function 'Popen' with 'shell=True'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use 'shell=False' instead.",
+      "category": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/lookup/pipe.py",
+      "line": 68,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.subprocess-shell-true.subprocess-shell-true` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+        "semgrep_metadata": {
+          "source-rule-url": "https://bandit.readthedocs.io/en/latest/plugins/b602_subprocess_popen_with_shell_equals_true.html",
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "cwe": [
+            "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+          ],
+          "references": [
+            "https://stackoverflow.com/questions/3172470/actual-meaning-of-shell-true-in-subprocess",
+            "https://docs.python.org/3/library/subprocess.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "secure default"
+          ],
+          "likelihood": "HIGH",
+          "impact": "LOW",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Command Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.subprocess-shell-true.subprocess-shell-true",
+          "shortlink": "https://sg.run/J92w"
+        }
+      }
+    },
+    {
+      "finding_id": "75d362b60e47",
+      "title": "Detected the use of eval(). eval() can be dangerous if used to evaluate dynamic content. If this content can be input from outside the program, this may be a code injection vulnerability. Ensure evaluated content is not definable by external sources.",
+      "category": "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/strategy/__init__.py",
+      "line": 1202,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.eval-detected.eval-detected` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.eval-detected.eval-detected",
+        "semgrep_metadata": {
+          "source-rule-url": "https://bandit.readthedocs.io/en/latest/blacklists/blacklist_calls.html#b307-eval",
+          "cwe": [
+            "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "asvs": {
+            "control_id": "5.2.4 Dyanmic Code Execution Features",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x13-V5-Validation-Sanitization-Encoding.md#v52-sanitization-and-sandboxing-requirements",
+            "section": "V5: Validation, Sanitization and Encoding Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.eval-detected.eval-detected",
+          "shortlink": "https://sg.run/ZvrD"
+        }
+      }
+    },
+    {
+      "finding_id": "5bc531deea38",
+      "title": "Detected the use of exec(). exec() can be dangerous if used to evaluate dynamic content. If this content can be input from outside the program, this may be a code injection vulnerability. Ensure evaluated content is not definable by external sources.",
+      "category": "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/strategy/__init__.py",
+      "line": 1225,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.exec-detected.exec-detected` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.exec-detected.exec-detected",
+        "semgrep_metadata": {
+          "source-rule-url": "https://bandit.readthedocs.io/en/latest/plugins/b102_exec_used.html",
+          "cwe": [
+            "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "asvs": {
+            "control_id": "5.2.4 Dyanmic Code Execution Features",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x13-V5-Validation-Sanitization-Encoding.md#v52-sanitization-and-sandboxing-requirements",
+            "section": "V5: Validation, Sanitization and Encoding Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.exec-detected.exec-detected",
+          "shortlink": "https://sg.run/ndRX"
+        }
+      }
+    },
+    {
+      "finding_id": "e582e8bf8972",
+      "title": "Detected the use of exec(). exec() can be dangerous if used to evaluate dynamic content. If this content can be input from outside the program, this may be a code injection vulnerability. Ensure evaluated content is not definable by external sources.",
+      "category": "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 583,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.exec-detected.exec-detected` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.exec-detected.exec-detected",
+        "semgrep_metadata": {
+          "source-rule-url": "https://bandit.readthedocs.io/en/latest/plugins/b102_exec_used.html",
+          "cwe": [
+            "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "asvs": {
+            "control_id": "5.2.4 Dyanmic Code Execution Features",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x13-V5-Validation-Sanitization-Encoding.md#v52-sanitization-and-sandboxing-requirements",
+            "section": "V5: Validation, Sanitization and Encoding Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.exec-detected.exec-detected",
+          "shortlink": "https://sg.run/ndRX"
+        }
+      }
+    },
+    {
+      "finding_id": "8ea41a9af4c1",
+      "title": "Detected the use of exec(). exec() can be dangerous if used to evaluate dynamic content. If this content can be input from outside the program, this may be a code injection vulnerability. Ensure evaluated content is not definable by external sources.",
+      "category": "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 614,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.exec-detected.exec-detected` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.exec-detected.exec-detected",
+        "semgrep_metadata": {
+          "source-rule-url": "https://bandit.readthedocs.io/en/latest/plugins/b102_exec_used.html",
+          "cwe": [
+            "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "asvs": {
+            "control_id": "5.2.4 Dyanmic Code Execution Features",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x13-V5-Validation-Sanitization-Encoding.md#v52-sanitization-and-sandboxing-requirements",
+            "section": "V5: Validation, Sanitization and Encoding Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.exec-detected.exec-detected",
+          "shortlink": "https://sg.run/ndRX"
+        }
+      }
+    },
+    {
+      "finding_id": "9eb4980c8e2a",
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code.",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 851,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.non-literal-import.non-literal-import` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.non-literal-import.non-literal-import",
+        "semgrep_metadata": {
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-706: Use of Incorrectly-Resolved Name or Reference"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.non-literal-import.non-literal-import",
+          "shortlink": "https://sg.run/y6Jk"
+        }
+      }
+    },
+    {
+      "finding_id": "a6e7a6d8e24f",
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code.",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 909,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.non-literal-import.non-literal-import` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.non-literal-import.non-literal-import",
+        "semgrep_metadata": {
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-706: Use of Incorrectly-Resolved Name or Reference"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.non-literal-import.non-literal-import",
+          "shortlink": "https://sg.run/y6Jk"
+        }
+      }
+    },
+    {
+      "finding_id": "a3660d58e57c",
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code.",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 924,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.non-literal-import.non-literal-import` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.non-literal-import.non-literal-import",
+        "semgrep_metadata": {
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-706: Use of Incorrectly-Resolved Name or Reference"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.non-literal-import.non-literal-import",
+          "shortlink": "https://sg.run/y6Jk"
+        }
+      }
+    },
+    {
+      "finding_id": "fb98e826abea",
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code.",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 1120,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.non-literal-import.non-literal-import` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.non-literal-import.non-literal-import",
+        "semgrep_metadata": {
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-706: Use of Incorrectly-Resolved Name or Reference"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.non-literal-import.non-literal-import",
+          "shortlink": "https://sg.run/y6Jk"
+        }
+      }
+    },
+    {
+      "finding_id": "167fcade6a66",
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code.",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 1133,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.non-literal-import.non-literal-import` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.non-literal-import.non-literal-import",
+        "semgrep_metadata": {
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-706: Use of Incorrectly-Resolved Name or Reference"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.non-literal-import.non-literal-import",
+          "shortlink": "https://sg.run/y6Jk"
+        }
+      }
+    },
+    {
+      "finding_id": "aab412471b42",
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code.",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 1183,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.non-literal-import.non-literal-import` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.non-literal-import.non-literal-import",
+        "semgrep_metadata": {
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-706: Use of Incorrectly-Resolved Name or Reference"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.non-literal-import.non-literal-import",
+          "shortlink": "https://sg.run/y6Jk"
+        }
+      }
+    },
+    {
+      "finding_id": "7e1ada785685",
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code.",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 1225,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.non-literal-import.non-literal-import` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.non-literal-import.non-literal-import",
+        "semgrep_metadata": {
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-706: Use of Incorrectly-Resolved Name or Reference"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.non-literal-import.non-literal-import",
+          "shortlink": "https://sg.run/y6Jk"
+        }
+      }
+    },
+    {
+      "finding_id": "ddcef306aec8",
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code.",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 1304,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.non-literal-import.non-literal-import` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.non-literal-import.non-literal-import",
+        "semgrep_metadata": {
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-706: Use of Incorrectly-Resolved Name or Reference"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.non-literal-import.non-literal-import",
+          "shortlink": "https://sg.run/y6Jk"
+        }
+      }
+    },
+    {
+      "finding_id": "30f12b098bdb",
+      "title": "Avoid using `pickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format.",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/jsonrpc.py",
+      "line": 87,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.deserialization.pickle.avoid-pickle` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.deserialization.pickle.avoid-pickle",
+        "semgrep_metadata": {
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "references": [
+            "https://docs.python.org/3/library/pickle.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.deserialization.pickle.avoid-pickle",
+          "shortlink": "https://sg.run/OPwB"
+        }
+      }
+    },
+    {
+      "finding_id": "0784688182f7",
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead.",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/vars/manager.py",
+      "line": 85,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+        "semgrep_metadata": {
+          "source-rule-url": "https://github.com/PyCQA/bandit/blob/d5f8fa0d89d7b11442fc6ec80ca42953974354c8/bandit/blacklists/calls.py#L59",
+          "cwe": [
+            "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "bandit-code": "B303",
+          "asvs": {
+            "control_id": "6.2.2 Insecure Custom Algorithm",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x14-V6-Cryptography.md#v62-algorithms",
+            "section": "V6 Stored Cryptography Verification Requirements",
+            "version": "4"
+          },
+          "references": [
+            "https://www.schneier.com/blog/archives/2012/10/when_will_we_se.html",
+            "https://www.trendmicro.com/vinfo/us/security/news/vulnerabilities-and-exploits/sha-1-collision-signals-the-end-of-the-algorithm-s-viability",
+            "http://2012.sharcs.org/slides/stevens.pdf",
+            "https://pycryptodome.readthedocs.io/en/latest/src/hash/sha3_256.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+          "shortlink": "https://sg.run/ydYx"
+        }
+      }
+    },
+    {
+      "finding_id": "c4efd5fd773e",
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead.",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/vars/manager.py",
+      "line": 128,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+        "semgrep_metadata": {
+          "source-rule-url": "https://github.com/PyCQA/bandit/blob/d5f8fa0d89d7b11442fc6ec80ca42953974354c8/bandit/blacklists/calls.py#L59",
+          "cwe": [
+            "CWE-327: Use of a Broken or Risky Cryptographic Algorithm"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "bandit-code": "B303",
+          "asvs": {
+            "control_id": "6.2.2 Insecure Custom Algorithm",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x14-V6-Cryptography.md#v62-algorithms",
+            "section": "V6 Stored Cryptography Verification Requirements",
+            "version": "4"
+          },
+          "references": [
+            "https://www.schneier.com/blog/archives/2012/10/when_will_we_se.html",
+            "https://www.trendmicro.com/vinfo/us/security/news/vulnerabilities-and-exploits/sha-1-collision-signals-the-end-of-the-algorithm-s-viability",
+            "http://2012.sharcs.org/slides/stevens.pdf",
+            "https://pycryptodome.readthedocs.io/en/latest/src/hash/sha3_256.html"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+          "shortlink": "https://sg.run/ydYx"
+        }
+      }
+    },
+    {
+      "finding_id": "75f5a733eff6",
+      "title": "Found non static data as an index to 'globals()'. This is extremely dangerous because it allows an attacker to execute arbitrary code on the system. Refactor your code not to use 'globals()'.",
+      "category": "CWE-96: Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/vars/manager.py",
+      "line": 298,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.dangerous-globals-use.dangerous-globals-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.dangerous-globals-use.dangerous-globals-use",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-96: Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://github.com/mpirnat/lets-be-bad-guys/blob/d92768fb3ade32956abd53bd6bb06e19d634a084/badguys/vulnerable/views.py#L181-L186"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.dangerous-globals-use.dangerous-globals-use",
+          "shortlink": "https://sg.run/jNzn"
+        }
+      }
+    },
+    {
+      "finding_id": "ac9db7a986fd",
+      "title": "Detected direct use of jinja2. If not done properly, this may bypass HTML escaping which opens up the application to cross-site scripting (XSS) vulnerabilities. Prefer using the Flask method 'render_template()' and templates with a '.html' extension in order to prevent XSS.",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "packaging/cli-doc/build.py",
+      "line": 106,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.flask.security.xss.audit.direct-use-of-jinja2.direct-use-of-jinja2` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.flask.security.xss.audit.direct-use-of-jinja2.direct-use-of-jinja2",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+          ],
+          "owasp": [
+            "A07:2017 - Cross-Site Scripting (XSS)",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://jinja.palletsprojects.com/en/2.11.x/api/#basics"
+          ],
+          "category": "security",
+          "technology": [
+            "flask"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cross-Site-Scripting (XSS)"
+          ],
+          "source": "https://semgrep.dev/r/python.flask.security.xss.audit.direct-use-of-jinja2.direct-use-of-jinja2",
+          "shortlink": "https://sg.run/RoKe"
+        }
+      }
+    },
+    {
+      "finding_id": "3cd822bb85c9",
+      "title": "Detected direct use of jinja2. If not done properly, this may bypass HTML escaping which opens up the application to cross-site scripting (XSS) vulnerabilities. Prefer using the Flask method 'render_template()' and templates with a '.html' extension in order to prevent XSS.",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "packaging/cli-doc/build.py",
+      "line": 108,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.flask.security.xss.audit.direct-use-of-jinja2.direct-use-of-jinja2` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.flask.security.xss.audit.direct-use-of-jinja2.direct-use-of-jinja2",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+          ],
+          "owasp": [
+            "A07:2017 - Cross-Site Scripting (XSS)",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://jinja.palletsprojects.com/en/2.11.x/api/#basics"
+          ],
+          "category": "security",
+          "technology": [
+            "flask"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cross-Site-Scripting (XSS)"
+          ],
+          "source": "https://semgrep.dev/r/python.flask.security.xss.audit.direct-use-of-jinja2.direct-use-of-jinja2",
+          "shortlink": "https://sg.run/RoKe"
+        }
+      }
+    },
+    {
+      "finding_id": "e15bac6bd9fb",
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code.",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "packaging/cli-doc/build.py",
+      "line": 141,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.non-literal-import.non-literal-import` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.non-literal-import.non-literal-import",
+        "semgrep_metadata": {
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-706: Use of Incorrectly-Resolved Name or Reference"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.non-literal-import.non-literal-import",
+          "shortlink": "https://sg.run/y6Jk"
+        }
+      }
+    },
+    {
+      "finding_id": "0ab04d8d2015",
+      "title": "Detected direct use of jinja2. If not done properly, this may bypass HTML escaping which opens up the application to cross-site scripting (XSS) vulnerabilities. Prefer using the Flask method 'render_template()' and templates with a '.html' extension in order to prevent XSS.",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "packaging/release.py",
+      "line": 960,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.flask.security.xss.audit.direct-use-of-jinja2.direct-use-of-jinja2` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.flask.security.xss.audit.direct-use-of-jinja2.direct-use-of-jinja2",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+          ],
+          "owasp": [
+            "A07:2017 - Cross-Site Scripting (XSS)",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://jinja.palletsprojects.com/en/2.11.x/api/#basics"
+          ],
+          "category": "security",
+          "technology": [
+            "flask"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cross-Site-Scripting (XSS)"
+          ],
+          "source": "https://semgrep.dev/r/python.flask.security.xss.audit.direct-use-of-jinja2.direct-use-of-jinja2",
+          "shortlink": "https://sg.run/RoKe"
+        }
+      }
+    }
+  ]
+}

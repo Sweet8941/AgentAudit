@@ -1,0 +1,997 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 58 finding(s).",
+  "findings_count": 58,
+  "duration_seconds": 1.954,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\gitea\\tool-execution\\gitleaks-execution.json",
+  "findings": [
+    {
+      "finding_id": "ae1b92d0e67e",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "contrib/pr/checkout.go",
+      "line": 72,
+      "snippet": "REDACTED\"",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/contrib/pr/checkout.go:jwt:72"
+      }
+    },
+    {
+      "finding_id": "2dbd4b9c2f63",
+      "title": "疑似泄露密钥：Discovered a potential authorization token provided in a curl command header, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/development/api-usage.zh-cn.md",
+      "line": 46,
+      "snippet": "curl` 命令为例，它会以如下形式携带在请求中：\n\n```\ncurl \"http://localhost:4000/api/v1/repos/test1/test1/issues\" \\\n    -H \"accept: application/json\" \\\n    -H \"Authorization: token REDACTED\"",
+      "evidence": "Gitleaks rule `curl-auth-header` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-header",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/development/api-usage.zh-cn.md:curl-auth-header:46"
+      }
+    },
+    {
+      "finding_id": "2e1eaa2fe8af",
+      "title": "疑似泄露密钥：Discovered a potential authorization token provided in a curl command header, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/development/api-usage.en-us.md",
+      "line": 96,
+      "snippet": "curl` command, for instance, this would look like:\n\n```sh\ncurl \"http://localhost:4000/api/v1/repos/test1/test1/issues\" \\\n    -H \"accept: application/json\" \\\n    -H \"Authorization: token REDACTED\"",
+      "evidence": "Gitleaks rule `curl-auth-header` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-header",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/development/api-usage.en-us.md:curl-auth-header:96"
+      }
+    },
+    {
+      "finding_id": "ebbc091825d6",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/packages/conda.en-us.md",
+      "line": 65,
+      "snippet": "curl --user REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/packages/conda.en-us.md:curl-auth-user:65"
+      }
+    },
+    {
+      "finding_id": "d6c749dc7776",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/packages/composer.en-us.md",
+      "line": 51,
+      "snippet": "curl --user REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/packages/composer.en-us.md:curl-auth-user:51"
+      }
+    },
+    {
+      "finding_id": "2df74087f71d",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/packages/composer.en-us.md",
+      "line": 59,
+      "snippet": "curl --user REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/packages/composer.en-us.md:curl-auth-user:59"
+      }
+    },
+    {
+      "finding_id": "ca4071c3ad12",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/packages/vagrant.en-us.md",
+      "line": 46,
+      "snippet": "curl --user REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/packages/vagrant.en-us.md:curl-auth-user:46"
+      }
+    },
+    {
+      "finding_id": "acef8b0ed421",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/development/oauth2-provider.en-us.md",
+      "line": 127,
+      "snippet": "REDACTED\"",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/development/oauth2-provider.en-us.md:jwt:127"
+      }
+    },
+    {
+      "finding_id": "282302837ffd",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/development/oauth2-provider.en-us.md",
+      "line": 130,
+      "snippet": "REDACTED\"",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/development/oauth2-provider.en-us.md:jwt:130"
+      }
+    },
+    {
+      "finding_id": "7aaa2016749f",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/development/oauth2-provider.zh-tw.md",
+      "line": 85,
+      "snippet": "REDACTED\"",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/development/oauth2-provider.zh-tw.md:jwt:85"
+      }
+    },
+    {
+      "finding_id": "602112676d93",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/development/oauth2-provider.zh-tw.md",
+      "line": 88,
+      "snippet": "REDACTED\"",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/development/oauth2-provider.zh-tw.md:jwt:88"
+      }
+    },
+    {
+      "finding_id": "ba21ef92a3c9",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/packages/generic.en-us.md",
+      "line": 47,
+      "snippet": "curl --user REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/packages/generic.en-us.md:curl-auth-user:47"
+      }
+    },
+    {
+      "finding_id": "f5d714eae573",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/packages/generic.en-us.md",
+      "line": 82,
+      "snippet": "curl --user REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/packages/generic.en-us.md:curl-auth-user:82"
+      }
+    },
+    {
+      "finding_id": "a58df29cb46f",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/packages/generic.en-us.md",
+      "line": 110,
+      "snippet": "curl --user REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/packages/generic.en-us.md:curl-auth-user:110"
+      }
+    },
+    {
+      "finding_id": "69834a282ba6",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/content/doc/packages/generic.en-us.md",
+      "line": 139,
+      "snippet": "curl --user REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/docs/content/doc/packages/generic.en-us.md:curl-auth-user:139"
+      }
+    },
+    {
+      "finding_id": "491c0c7cae73",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "models/fixtures/two_factor.yml",
+      "line": 4,
+      "snippet": "secret: REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/models/fixtures/two_factor.yml:generic-api-key:4"
+      }
+    },
+    {
+      "finding_id": "ba674b0602f2",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "models/fixtures/access_token.yml",
+      "line": 5,
+      "snippet": "token: REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/models/fixtures/access_token.yml:generic-api-key:5"
+      }
+    },
+    {
+      "finding_id": "58c87d2b03f8",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "models/fixtures/access_token.yml",
+      "line": 6,
+      "snippet": "token_hash: REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/models/fixtures/access_token.yml:generic-api-key:6"
+      }
+    },
+    {
+      "finding_id": "c55f73d30bd8",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "models/fixtures/access_token.yml",
+      "line": 16,
+      "snippet": "token: REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/models/fixtures/access_token.yml:generic-api-key:16"
+      }
+    },
+    {
+      "finding_id": "962d99c2f7cc",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "models/fixtures/access_token.yml",
+      "line": 17,
+      "snippet": "token_hash: REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/models/fixtures/access_token.yml:generic-api-key:17"
+      }
+    },
+    {
+      "finding_id": "d02223e204ee",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "models/fixtures/access_token.yml",
+      "line": 27,
+      "snippet": "token: REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/models/fixtures/access_token.yml:generic-api-key:27"
+      }
+    },
+    {
+      "finding_id": "512888737f63",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "models/fixtures/access_token.yml",
+      "line": 28,
+      "snippet": "token_hash: REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/models/fixtures/access_token.yml:generic-api-key:28"
+      }
+    },
+    {
+      "finding_id": "209341a780ff",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "models/asymkey/ssh_key_test.go",
+      "line": 195,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/models/asymkey/ssh_key_test.go:private-key:195"
+      }
+    },
+    {
+      "finding_id": "c4caaa99abdb",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "models/asymkey/ssh_key_test.go",
+      "line": 237,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/models/asymkey/ssh_key_test.go:private-key:237"
+      }
+    },
+    {
+      "finding_id": "38b729f9de67",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "models/asymkey/ssh_key_test.go",
+      "line": 280,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/models/asymkey/ssh_key_test.go:private-key:280"
+      }
+    },
+    {
+      "finding_id": "14be47007e40",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "modules/util/keypair_test.go",
+      "line": 26,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/modules/util/keypair_test.go:private-key:26"
+      }
+    },
+    {
+      "finding_id": "183e2172a52e",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "public/vendor/plugins/pdfjs/build/pdf.worker.js.map",
+      "line": 1,
+      "snippet": "cacheKey\",\"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/public/vendor/plugins/pdfjs/build/pdf.worker.js.map:generic-api-key:1"
+      }
+    },
+    {
+      "finding_id": "a173147a4647",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/api_packages_chef_test.go",
+      "line": 45,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/api_packages_chef_test.go:private-key:45"
+      }
+    },
+    {
+      "finding_id": "7d2a3e41fe3a",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/attachment_test.go",
+      "line": 113,
+      "snippet": "NotLinkedAccessibleByUploader\", \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/attachment_test.go:generic-api-key:113"
+      }
+    },
+    {
+      "finding_id": "515855e4c2ea",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/attachment_test.go",
+      "line": 116,
+      "snippet": "PrivateAccessibleByAdmin\", \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/attachment_test.go:generic-api-key:116"
+      }
+    },
+    {
+      "finding_id": "2e161bd04fcc",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/attachment_test.go",
+      "line": 117,
+      "snippet": "PrivateAccessibleByUser\", \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/attachment_test.go:generic-api-key:117"
+      }
+    },
+    {
+      "finding_id": "53adb4df513d",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/attachment_test.go",
+      "line": 118,
+      "snippet": "RepoNotAccessibleByUser\", \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/attachment_test.go:generic-api-key:118"
+      }
+    },
+    {
+      "finding_id": "6464591bb760",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/attachment_test.go",
+      "line": 119,
+      "snippet": "OrgNotAccessibleByUser\", \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/attachment_test.go:generic-api-key:119"
+      }
+    },
+    {
+      "finding_id": "1d514e0d2966",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/api_keys_test.go",
+      "line": 110,
+      "snippet": "keyContent := \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/api_keys_test.go:generic-api-key:110"
+      }
+    },
+    {
+      "finding_id": "f2d0c286fedc",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/private-testing.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/private-testing.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "ed085c0ecc1c",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/api_httpsig_test.go",
+      "line": 22,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/api_httpsig_test.go:private-key:22"
+      }
+    },
+    {
+      "finding_id": "5035ded4ac70",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/api_httpsig_test.go",
+      "line": 59,
+      "snippet": "keyContent := \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/api_httpsig_test.go:generic-api-key:59"
+      }
+    },
+    {
+      "finding_id": "f60a060b3623",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/sqlite.ini.tmpl",
+      "line": 100,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/sqlite.ini.tmpl:jwt:100"
+      }
+    },
+    {
+      "finding_id": "5425ad584ede",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/sqlite.ini.tmpl",
+      "line": 47,
+      "snippet": "LFS_JWT_SECRET   = REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/sqlite.ini.tmpl:generic-api-key:47"
+      }
+    },
+    {
+      "finding_id": "bfd7b2243800",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/sqlite.ini.tmpl",
+      "line": 103,
+      "snippet": "JWT_SECRET = REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/sqlite.ini.tmpl:generic-api-key:103"
+      }
+    },
+    {
+      "finding_id": "02f2b74f9621",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/mssql.ini.tmpl",
+      "line": 104,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/mssql.ini.tmpl:jwt:104"
+      }
+    },
+    {
+      "finding_id": "eb0396c8394c",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/mssql.ini.tmpl",
+      "line": 51,
+      "snippet": "LFS_JWT_SECRET   = REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/mssql.ini.tmpl:generic-api-key:51"
+      }
+    },
+    {
+      "finding_id": "b91768987a4c",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/mysql8.ini.tmpl",
+      "line": 101,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/mysql8.ini.tmpl:jwt:101"
+      }
+    },
+    {
+      "finding_id": "d3022d3d14d1",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/mysql8.ini.tmpl",
+      "line": 51,
+      "snippet": "LFS_JWT_SECRET   = REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/mysql8.ini.tmpl:generic-api-key:51"
+      }
+    },
+    {
+      "finding_id": "c212131d1cda",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/pgsql.ini.tmpl",
+      "line": 52,
+      "snippet": "LFS_JWT_SECRET   = REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/pgsql.ini.tmpl:generic-api-key:52"
+      }
+    },
+    {
+      "finding_id": "85b5b80309c5",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/pgsql.ini.tmpl",
+      "line": 105,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/pgsql.ini.tmpl:jwt:105"
+      }
+    },
+    {
+      "finding_id": "e832f365f12c",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/mysql.ini.tmpl",
+      "line": 55,
+      "snippet": "LFS_JWT_SECRET   = REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/mysql.ini.tmpl:generic-api-key:55"
+      }
+    },
+    {
+      "finding_id": "bdab89a0af45",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/mysql.ini.tmpl",
+      "line": 124,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/mysql.ini.tmpl:jwt:124"
+      }
+    },
+    {
+      "finding_id": "76d12710c234",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/oauth_test.go",
+      "line": 104,
+      "snippet": "client_secret\": \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/oauth_test.go:generic-api-key:104"
+      }
+    },
+    {
+      "finding_id": "39ea76df8c13",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/oauth_test.go",
+      "line": 128,
+      "snippet": "client_secret\": \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/oauth_test.go:generic-api-key:128"
+      }
+    },
+    {
+      "finding_id": "03a5242c8ec1",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/oauth_test.go",
+      "line": 152,
+      "snippet": "client_secret\": \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/oauth_test.go:generic-api-key:152"
+      }
+    },
+    {
+      "finding_id": "89a4f79a41c2",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/oauth_test.go",
+      "line": 169,
+      "snippet": "client_secret\": \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/oauth_test.go:generic-api-key:169"
+      }
+    },
+    {
+      "finding_id": "6728b13d6130",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/oauth_test.go",
+      "line": 199,
+      "snippet": "client_secret\": \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/oauth_test.go:generic-api-key:199"
+      }
+    },
+    {
+      "finding_id": "a9b66aaa6f08",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/oauth_test.go",
+      "line": 214,
+      "snippet": "client_secret\": \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/oauth_test.go:generic-api-key:214"
+      }
+    },
+    {
+      "finding_id": "3cbe2f4300fa",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/oauth_test.go",
+      "line": 229,
+      "snippet": "client_secret\": \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/oauth_test.go:generic-api-key:229"
+      }
+    },
+    {
+      "finding_id": "38853630c3c5",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/oauth_test.go",
+      "line": 324,
+      "snippet": "client_secret\": \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/oauth_test.go:generic-api-key:324"
+      }
+    },
+    {
+      "finding_id": "187d19e24522",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/oauth_test.go",
+      "line": 359,
+      "snippet": "client_secret\": \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/oauth_test.go:generic-api-key:359"
+      }
+    },
+    {
+      "finding_id": "b071777cae17",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/oauth_test.go",
+      "line": 372,
+      "snippet": "client_secret\": \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/gitea-main/tests/integration/oauth_test.go:generic-api-key:372"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "target": "Django-4.0.3-vulnerable",
+  "pair": "django",
+  "role": "vulnerable",
+  "project_id": "d63c98ff-c692-45fb-86f2-e620e8569c0f",
+  "task_id": "3b424a2f-6ebd-4655-bef8-d39fea7b2880",
+  "status": "completed",
+  "findings_count": 16,
+  "summary": {
+    "task_id": "3b424a2f-6ebd-4655-bef8-d39fea7b2880",
+    "status": "completed",
+    "security_score": 0,
+    "total_findings": 16,
+    "verified_findings": 0,
+    "severity_distribution": {
+      "medium": 6,
+      "high": 5,
+      "low": 5
+    },
+    "vulnerability_types": {
+      "other": 13,
+      "sql_injection": 3
+    },
+    "duration_seconds": 511,
+    "phases_completed": []
+  },
+  "has_report": true
+}

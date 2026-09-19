@@ -1,0 +1,10 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 0 finding(s).",
+  "findings_count": 0,
+  "duration_seconds": 1.0,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\apache-struts\\tool-execution\\gitleaks-execution.json",
+  "findings": []
+}

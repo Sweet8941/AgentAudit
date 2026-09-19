@@ -1,0 +1,22 @@
+{
+  "system": "esaa-security",
+  "target": "flask-main",
+  "status": "completed",
+  "findings": [],
+  "error": null,
+  "llm_usage": {
+    "prompt_tokens": 3261,
+    "completion_tokens": 30,
+    "total_tokens": 3291,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3261
+  },
+  "checks_count": 0,
+  "checks_performed": 0,
+  "checks_passed": 0,
+  "checks_failed": 0,
+  "elapsed_seconds": 1.35
+}

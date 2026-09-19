@@ -1,0 +1,36 @@
+target:
+  path: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/gogs-patched
+  language: auto
+provider:
+  primary: claude
+  fallback: none
+  autoSwitch: false
+  models:
+    claude: opus
+analysis:
+  chunk_size: 15
+  depth: maximum
+  incremental: false
+detection:
+  min_severity: medium
+  exploitability_threshold: 0.7
+  validate_findings: true
+recursive:
+  enabled: true
+  max_depth: 5
+  refinement_iterations: 3
+  strategies:
+    - call-chain-tracing
+    - data-flow-expansion
+    - self-verification
+    - vulnerability-chaining
+    - poc-refinement
+    - contradiction-detection
+poc:
+  generate: true
+  validate: false
+  max_poc_runtime: 60
+output:
+  findings_dir: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/experiments/results/baselines/sandyaa-official/20260717-011207-v4pro-baseline6-r1/gogs-patched/findings
+  checkpoint_file: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/experiments/results/baselines/sandyaa-official/20260717-011207-v4pro-baseline6-r1/gogs-patched/checkpoint.json
+  verbose: true

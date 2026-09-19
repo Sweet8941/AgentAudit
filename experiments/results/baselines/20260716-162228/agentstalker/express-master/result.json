@@ -1,0 +1,44 @@
+{
+  "system": "agentstalker",
+  "target": "express-master",
+  "status": "completed",
+  "findings": [
+    {
+      "cwe": "CWE-1321",
+      "severity": "High",
+      "file": "lib/middleware/query.js",
+      "line": 23,
+      "title": "原型污染漏洞 (Prototype Pollution)",
+      "description": "查询解析中间件默认将qs库的allowPrototypes选项设置为true，允许攻击者通过查询字符串注入__proto__等属性，污染Object.prototype，可能导致权限绕过、拒绝服务或远程代码执行。",
+      "attack_path": "用户输入 → HTTP查询字符串 → qs.parse() with allowPrototypes:true → 原型污染",
+      "has_guard": false
+    },
+    {
+      "cwe": "CWE-200",
+      "severity": "Low",
+      "file": "lib/middleware/init.js",
+      "line": 22,
+      "title": "服务器信息泄露 (Information Exposure Through Server Header)",
+      "description": "默认情况下，Express在响应头中添加X-Powered-By: Express，泄露了服务器技术栈信息，可能被攻击者利用来针对已知漏洞进行攻击。",
+      "attack_path": "默认配置 → 响应头包含X-Powered-By → 信息泄露",
+      "has_guard": false
+    }
+  ],
+  "error": null,
+  "llm_usage": {
+    "prompt_tokens": 4128,
+    "completion_tokens": 3575,
+    "total_tokens": 7703,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3291
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 32
+  },
+  "llm_response_raw": "{\n  \"vulnerabilities\": [\n    {\n      \"cwe\": \"CWE-1321\",\n      \"severity\": \"High\",\n      \"file\": \"lib/middleware/query.js\",\n      \"line\": 23,\n      \"title\": \"原型污染漏洞 (Prototype Pollution)\",\n      \"description\": \"查询解析中间件默认将qs库的allowPrototypes选项设置为true，允许攻击者通过查询字符串注入__proto__等属性，污染Object.prototype，可能导致权限绕过、拒绝服务或远程代码执行。\",\n      \"attack_path\": \"用户输入 → HTTP查询字符串 → qs.parse() with allowPrototypes:true → 原型污染\",\n      \"has_guard\": false\n    },\n    {\n      \"cwe\": \"CWE-200\",\n      \"severity\": \"Low\",\n      \"file\": \"lib/middleware/init.js\",\n      \"line\": 22,\n      \"title\": \"服务器信息泄露 (Information Exposure Through Server Header)\",\n      \"description\": \"默认情况下，Express在响应头中添加X-Powered-By: Express，泄露了服务器技术栈信息，可能被攻击者利用来针对已知漏洞进行攻击。\",\n      \"attack_path\": \"默认配置 → 响应头包含X-Powered-By → 信息泄露\",\n      \"has_guard\": false\n    }\n  ]\n}",
+  "analysis_data": "{}",
+  "elapsed_seconds": 108.35
+}

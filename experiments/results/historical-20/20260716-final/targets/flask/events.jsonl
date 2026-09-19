@@ -1,0 +1,11 @@
+2026-07-16T01:11:17 batch-agent:started Starting target Flask.
+2026-07-16T01:11:17 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\flask-main.
+2026-07-16T01:11:19 recon-agent:completed Detected 63 source files.
+2026-07-16T01:11:19 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:11:19 scanner-agent:completed rule-based-scanner finished with 13 finding(s) in 0.48s. Rule scanner completed with 13 finding(s).
+2026-07-16T01:11:19 scanner-agent:started semgrep started.
+2026-07-16T01:11:37 scanner-agent:completed semgrep finished with 17 finding(s) in 17.48s. Semgrep completed with 17 finding(s).
+2026-07-16T01:11:37 scanner-agent:started gitleaks started.
+2026-07-16T01:11:37 scanner-agent:completed gitleaks finished with 6 finding(s) in 0.58s. Gitleaks completed with 6 finding(s).
+2026-07-16T01:11:37 filter-agent:completed Raw findings: 36, After filtering: 10, After dedup: 8, Security: 8, Quality: 0
+2026-07-16T01:11:37 batch-agent:completed Flask completed with 8 finding(s).

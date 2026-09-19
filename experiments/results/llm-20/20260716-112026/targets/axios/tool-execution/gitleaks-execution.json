@@ -1,0 +1,45 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 2 finding(s).",
+  "findings_count": 2,
+  "duration_seconds": 0.796,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-112026\\targets\\axios\\tool-execution\\gitleaks-execution.json",
+  "findings": [
+    {
+      "finding_id": "453026f0f638",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/unit/adapters/key.pem",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/axios-1.x/test/unit/adapters/key.pem:private-key:1"
+      }
+    },
+    {
+      "finding_id": "f0e4216afac3",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "dist/axios.js",
+      "line": 1028,
+      "snippet": "allOwnKeys = REDACTED;",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/axios-1.x/dist/axios.js:generic-api-key:1028"
+      }
+    }
+  ]
+}

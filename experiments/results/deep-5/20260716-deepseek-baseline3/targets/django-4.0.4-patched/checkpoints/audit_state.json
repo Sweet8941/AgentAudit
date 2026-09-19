@@ -1,0 +1,27 @@
+{
+  "stage": "RECON",
+  "target_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\django-patched",
+  "finding_ids": [],
+  "completed_steps": [
+    "INIT"
+  ],
+  "checkpoint_data": {},
+  "error": "",
+  "completed_finding_ids": [],
+  "tool_results_cache": {},
+  "budget_spent_cny": 0.0,
+  "llm_call_count": 0,
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T12:19:59.418632+00:00"
+    }
+  ],
+  "saved_at": "2026-07-16T12:19:59.418685+00:00"
+}

@@ -1,0 +1,22 @@
+# Manual Validation Template
+
+Finding: `ca036d4883b0`
+Location: `application/admin/controller/Make.php:1228`
+Category: `Authentication Bypass`
+
+Code context:
+
+```text
+1225:         $this->_param['start'] = $start + $n;
+1226:         $this->echoLink(lang('server_rest'));
+1227:         $url = url('make/make') .'?'. http_build_query($this->_param);
+1228:         if(ENTRANCE=='admin') {
+1229:             mac_jump($url, 3);
+1230:         }
+1231:     }
+```
+
+1. Identify source, propagation path, and sink.
+2. Check sanitization, authorization, and runtime boundaries.
+3. Build a minimal local reproduction using synthetic data.
+4. Record whether the candidate is confirmed, refuted, or unresolved.

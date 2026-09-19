@@ -1,0 +1,21 @@
+services:
+  target:
+    build:
+      context: E:/Code/semester6/AgentAudit/test/flask-main
+      dockerfile: E:/Code/semester6/AgentAudit/1/AgentAudit/experiments/results/llm-20/20260716-113013/targets/flask/runtime/Dockerfile.agentaudit
+    ports:
+      - "8000:8000"
+    read_only: true
+    tmpfs:
+      - "/tmp:size=100m"
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 512m
+    cpus: 1.0
+    pids_limit: 100
+    stop_grace_period: 10s
+networks:
+  audit_internal:
+    internal: true

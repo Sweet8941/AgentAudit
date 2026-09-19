@@ -1,0 +1,10 @@
+{
+  "name": "pip-audit",
+  "status": "failed",
+  "message": "pip-audit produced no JSON output. Exit code: 1. Details: ERROR:pip_audit._cli:Failed to upgrade `pip`: ['C:\\\\Users\\\\yayag\\\\AppData\\\\Local\\\\Temp\\\\tmpxj9njgfq\\\\Scripts\\\\python.exe', '-m', 'pip', 'install', '--upgrade', 'pip', 'wheel', 'setuptools']",
+  "findings_count": 0,
+  "duration_seconds": 41.524,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\deep-5\\20260716-deepseek-baseline3\\targets\\django-4.0.3-vulnerable\\tool-execution\\pip-audit-execution.json",
+  "findings": []
+}

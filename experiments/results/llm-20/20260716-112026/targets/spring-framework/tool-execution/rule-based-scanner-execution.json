@@ -1,0 +1,1660 @@
+{
+  "name": "rule-based-scanner",
+  "status": "completed",
+  "message": "Rule scanner completed with 97 finding(s).",
+  "findings_count": 97,
+  "duration_seconds": 30.717,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-112026\\targets\\spring-framework\\tool-execution\\rule-based-scanner-execution.json",
+  "findings": [
+    {
+      "finding_id": "cb487f35a183",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "spring-context/src/test/java/org/springframework/validation/DataBinderTests.java",
+      "line": 1836,
+      "snippet": "ObjectInputStream ois = new ObjectInputStream(bais);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "217b7c969daf",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "spring-context/src/testFixtures/java/org/springframework/context/testfixture/AbstractApplicationContextTests.java",
+      "line": 167,
+      "snippet": "event = (MyEvent) new ObjectInputStream(new ByteArrayInputStream(",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "467472e7eab8",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/util/SerializationUtils.java",
+      "line": 66,
+      "snippet": "try (ObjectInputStream ois = new ObjectInputStream(new ByteArrayInputStream(bytes))) {",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "7f9efda4e2b3",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/test/java/org/springframework/core/ResolvableTypeTests.java",
+      "line": 1339,
+      "snippet": "ObjectInputStream ois = new ObjectInputStream(new ByteArrayInputStream(bos.toByteArray()));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "73619b8ff1a9",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/test/java/org/springframework/core/SerializableTypeWrapperTests.java",
+      "line": 116,
+      "snippet": "ObjectInputStream ois = new ObjectInputStream(new ByteArrayInputStream(bos.toByteArray()));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "3f621ba9a94e",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/test/java/org/springframework/core/convert/TypeDescriptorTests.java",
+      "line": 732,
+      "snippet": "ObjectInputStream inputStream = new ObjectInputStream(new ByteArrayInputStream(",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "bf1b5ee52451",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/testFixtures/java/org/springframework/core/testfixture/io/SerializationTestUtils.java",
+      "line": 64,
+      "snippet": "try (ObjectInputStream ois = new ObjectInputStream(is)) {",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "3c65f1e51345",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/testFixtures/java/org/springframework/core/testfixture/io/SerializationTestUtils.java",
+      "line": 78,
+      "snippet": "try (ObjectInputStream ois = new ObjectInputStream(is)) {",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "23b913bb4578",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/test/java/org/springframework/web/client/HttpStatusCodeExceptionTests.java",
+      "line": 52,
+      "snippet": "(HttpStatusCodeException) new ObjectInputStream(in).readObject();",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "ae5f6c3aa0d5",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/test/java/org/springframework/web/util/UriComponentsTests.java",
+      "line": 186,
+      "snippet": "ObjectInputStream ois = new ObjectInputStream(new ByteArrayInputStream(bos.toByteArray()));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "a2b6c534d176",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "spring-jdbc/src/test/java/org/springframework/jdbc/datasource/DelegatingDataSourceTests.java",
+      "line": 54,
+      "snippet": "String password = \"password\";",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "d04afa692dc3",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-beans/src/test/java/org/springframework/beans/ConcurrentBeanWrapperTests.java",
+      "line": 87,
+      "snippet": "if (Math.random() > 0.9) {",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "19c350928ccb",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/AnnotationWriter.java",
+      "line": 496,
+      "snippet": "int attributeSize = 7 + 2 * annotableParameterCount;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "f22e192e2f74",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/AnnotationWriter.java",
+      "line": 524,
+      "snippet": "int attributeLength = 1 + 2 * annotableParameterCount;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "6ce3017f2207",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/ByteVector.java",
+      "line": 358,
+      "snippet": "int doubleCapacity = 2 * data.length;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "517c6de7730d",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/ClassReader.java",
+      "line": 92,
+      "snippet": "private static final int MAX_BUFFER_SIZE = 1024 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "fb4e24dd4afa",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/ClassReader.java",
+      "line": 3437,
+      "snippet": "int currentOffset = header + 8 + readUnsignedShort(header + 6) * 2;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "95301e3fe756",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/ClassWriter.java",
+      "line": 477,
+      "snippet": "int size = 24 + 2 * interfaceCount;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "feb20d49daaa",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/MethodWriter.java",
+      "line": 1643,
+      "snippet": "int frameIndex = visitFrameStart(startOffset, /* numLocal = */ 0, /* numStack = */ 1);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "5d88c7cac1e1",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/SymbolTable.java",
+      "line": 409,
+      "snippet": "int newCapacity = currentCapacity * 2 + 1;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "4b96f139e5a4",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/TypePath.java",
+      "line": 197,
+      "snippet": "int length = typePath.typePathContainer[typePath.typePathOffset] * 2 + 1;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "f30b184a6d7e",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/cglib/core/KeyFactory.java",
+      "line": 306,
+      "snippet": "int hm = (multiplier != 0) ? multiplier : PRIMES[(Math.abs(seed * 13) % PRIMES.length)];",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "588537a1d991",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/core/codec/AbstractDataBufferDecoder.java",
+      "line": 51,
+      "snippet": "private int maxInMemorySize = 256 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "def9650363fb",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/core/io/buffer/DataBuffer.java",
+      "line": 254,
+      "snippet": "int estimatedSize = (int) (inBuffer.remaining() * charsetEncoder.averageBytesPerChar());",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "a6da8eac2a20",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/core/io/buffer/DataBuffer.java",
+      "line": 268,
+      "snippet": "int maximumSize = (int) (inBuffer.remaining() * charsetEncoder.maxBytesPerChar());",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "f47a2382af58",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/core/io/buffer/DefaultDataBuffer.java",
+      "line": 50,
+      "snippet": "private static final int CAPACITY_THRESHOLD = 1024 * 1024 * 4;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "daee23b481fa",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/core/io/buffer/DefaultDataBuffer.java",
+      "line": 418,
+      "snippet": "int newCapacity = neededCapacity / CAPACITY_THRESHOLD * CAPACITY_THRESHOLD;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "83e939fabdbc",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/util/ConcurrentReferenceHashMap.java",
+      "line": 185,
+      "snippet": "int resizeThreshold = (int) (initialSize * getLoadFactor());",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "12f4214a667a",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/util/ResizableByteArrayOutputStream.java",
+      "line": 86,
+      "snippet": "int newCapacity = Math.max(this.buf.length * 2, this.count + additionalCapacity);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "5b7d32b72a20",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/util/StopWatch.java",
+      "line": 322,
+      "snippet": "long percent = Math.round(100.0 * task.getTimeNanos() / getTotalTimeNanos());",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "b7342b593335",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/util/StringUtils.java",
+      "line": 1304,
+      "snippet": "int totalLength = coll.size() * (prefix.length() + suffix.length()) + (coll.size() - 1) * delim.length();",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "3d09d7751b9a",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/util/unit/DataSize.java",
+      "line": 68,
+      "snippet": "private static final long BYTES_PER_MB = BYTES_PER_KB * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "1096602f6848",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/util/unit/DataSize.java",
+      "line": 73,
+      "snippet": "private static final long BYTES_PER_GB = BYTES_PER_MB * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "f98862896ad5",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/main/java/org/springframework/util/unit/DataSize.java",
+      "line": 78,
+      "snippet": "private static final long BYTES_PER_TB = BYTES_PER_GB * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "e4e5ffc7a554",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/test/java/org/springframework/core/LocalVariableTableParameterNameDiscovererTests.java",
+      "line": 231,
+      "snippet": "long u = x * y;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "bf4ccbbc13ca",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/test/java/org/springframework/core/LocalVariableTableParameterNameDiscovererTests.java",
+      "line": 236,
+      "snippet": "long u = x * y * z;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "8ec2f3c6a95f",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/test/java/org/springframework/core/LocalVariableTableParameterNameDiscovererTests.java",
+      "line": 278,
+      "snippet": "long u = x * y;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "f3b78f94f3f1",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/test/java/org/springframework/util/DigestUtilsTests.java",
+      "line": 44,
+      "snippet": "void md5() throws IOException {",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "7739651769ce",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/test/java/org/springframework/util/ObjectUtilsTests.java",
+      "line": 389,
+      "snippet": "int expected = 31 * 7 + Boolean.TRUE.hashCode();",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "649f378c76bf",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/test/java/org/springframework/util/ObjectUtilsTests.java",
+      "line": 405,
+      "snippet": "int expected = 31 * 7 + 8;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "ebbf56818139",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/test/java/org/springframework/util/ObjectUtilsTests.java",
+      "line": 421,
+      "snippet": "int expected = 31 * 7 + 'a';",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "cc658688cad4",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/test/java/org/springframework/util/ObjectUtilsTests.java",
+      "line": 438,
+      "snippet": "int expected = 31 * 7 + (int) (bits ^ (bits >>> 32));",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "ec4f4d5ff969",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/test/java/org/springframework/util/ObjectUtilsTests.java",
+      "line": 455,
+      "snippet": "int expected = 31 * 7 + Float.floatToIntBits(9.6f);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "26e07c84945a",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/test/java/org/springframework/util/ObjectUtilsTests.java",
+      "line": 471,
+      "snippet": "int expected = 31 * 7 + 884;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "a35fa2fac32d",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/test/java/org/springframework/util/ObjectUtilsTests.java",
+      "line": 488,
+      "snippet": "int expected = 31 * 7 + (int) (lng ^ (lng >>> 32));",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "b984d7104e8b",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/test/java/org/springframework/util/ObjectUtilsTests.java",
+      "line": 511,
+      "snippet": "int expected = 31 * 7 + \"Leia\".hashCode();",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "31b877ae5130",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-core/src/test/java/org/springframework/util/ObjectUtilsTests.java",
+      "line": 595,
+      "snippet": "int expected = 31 * 7 + 70;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "3126005617c5",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-expression/src/main/java/org/springframework/expression/spel/ast/ConstructorReference.java",
+      "line": 66,
+      "snippet": "private static final int MAX_ARRAY_ELEMENTS = 256 * 1024; // 256K",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "2208089f4813",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-expression/src/test/java/org/springframework/expression/spel/EvaluationTests.java",
+      "line": 205,
+      "snippet": "int twentyFour = parser.parseExpression(\"2.0 * 3e0 * 4\").getValue(Integer.class);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "5754d5160a7e",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-expression/src/test/java/org/springframework/expression/spel/EvaluationTests.java",
+      "line": 213,
+      "snippet": "int minusFortyFive = parser.parseExpression(\"1+2-3*8^2/2/2\").getValue(Integer.class);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "fa34f72e8693",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-expression/src/test/java/org/springframework/expression/spel/SpelDocumentationTests.java",
+      "line": 330,
+      "snippet": "int minusTwentyOne = parser.parseExpression(\"1+2-3*8\").getValue(Integer.class); // -21",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "067eba002e4b",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-jdbc/src/main/java/org/springframework/jdbc/core/JdbcTemplate.java",
+      "line": 1140,
+      "snippet": "int items = n - ((n % batchSize == 0) ? n / batchSize - 1 : (n / batchSize)) * batchSize;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "144fd3cdda43",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-messaging/src/main/java/org/springframework/messaging/simp/stomp/DefaultStompSession.java",
+      "line": 501,
+      "snippet": "long interval = Math.max(connect[1], connected[0]) * HEARTBEAT_MULTIPLIER;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "8261203b8364",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-messaging/src/main/java/org/springframework/messaging/simp/stomp/StompBrokerRelayMessageHandler.java",
+      "line": 96,
+      "snippet": "private static final int MAX_TIME_TO_CONNECTED_FRAME = 60 * 1000;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "794d85eaa297",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-messaging/src/main/java/org/springframework/messaging/simp/stomp/StompBrokerRelayMessageHandler.java",
+      "line": 1005,
+      "snippet": "final long interval = Math.max(clientReceiveInterval, serverSendInterval) * HEARTBEAT_MULTIPLIER;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "81c7da0ed9c8",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-test/src/main/java/org/springframework/mock/web/MockAsyncContext.java",
+      "line": 56,
+      "snippet": "private long timeout = 10 * 1000L;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "3d5a0f1fc78e",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-test/src/test/resources/META-INF/web-resources/resources/Spring.js",
+      "line": 16,
+      "snippet": "Spring={};Spring.debug=true;Spring.decorations={};Spring.decorations.applied=false;Spring.initialize=function(){Spring.applyDecorations();Spring.remoting=new Spring.RemotingHandler();};Spring.addDecoration=function(_1){if(!Spring.decorations[_1.elementId]){Spring.decorations[_1.elementId]=[];Spring.decorations[_1.elementId].push(_1);}else{var _2=false;for(var i=0;i<Spring.decorations[_1.elementId].length;i++){var _4=Spring.decorations[_1.elementId][i];if(_4.equals(_1)){if(_4.cleanup!=undefined){_4.cleanup();}Spring.decorations[_1.elementId][i]=_1;_2=true;break;}}if(!_2){Spring.decorations[_1.elementId].push(_1);}}if(Spring.decorations.applied){_1.apply();}};Spring.applyDecorations=function(){if(!Spring.decorations.applied){for(var _5 in Spring.decorations){for(var x=0;x<Spring.decorations[_5].length;x++){Spring.decorations[_5][x].apply();}}Spring.decorations.applied=true;}};Spring.validateAll=function(){var _7=true;for(var _8 in Spring.decorations){for(var x=0;x<Spring.decorations[_8].length;x++){if(Spring.decorations[_8][x].widget&&!Spring.decorations[_8][x].validate()){_7=false;}}}return _7;};Spring.validateRequired=function(){var _a=true;for(var _b in Spring.decorations){for(var x=0;x<Spring.decorations[_b].length;x++){if(Spring.decorations[_b][x].widget&&Spring.decorations[_b][x].isRequired()&&!Spring.decorations[_b][x].validate()){_a=false;}}}return _a;};Spring.AbstractElementDecoration=function(){};Spring.AbstractElementDecoration.prototype={elementId:\"\",widgetType:\"\",widgetModule:\"\",widget:null,widgetAttrs:{},apply:function(){},validate:function(){},isRequired:function(){},equals:function(_d){}};Spring.AbstractValidateAllDecoration=function(){};Spring.AbstractValidateAllDecoration.prototype={event:\"\",elementId:\"\",apply:function(){},cleanup:function(){},handleEvent:function(_e){},equals:function(_f){}};Spring.AbstractCommandLinkDecoration=function(){};Spring.AbstractCommandLinkDecoration.prototype={elementId:\"\",linkHtml:\"\",apply:function(){},submitFormFromLink:function(_10,_11,_12){},equals:function(_13){}};Spring.AbstractAjaxEventDecoration=function(){};Spring.AbstractAjaxEventDecoration.prototype={event:\"\",elementId:\"\",sourceId:\"\",formId:\"\",popup:false,params:{},apply:function(){},cleanup:function(){},submit:function(_14){},equals:function(_15){}};Spring.AbstractRemotingHandler=function(){};Spring.AbstractRemotingHandler.prototype={submitForm:function(_16,_17,_18){},getLinkedResource:function(_19,_1a,_1b){},getResource:function(_1c,_1d,_1e){},handleResponse:function(){},handleError:function(){}};",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "802cc7686451",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-test/src/test/webapp/resources/Spring.js",
+      "line": 16,
+      "snippet": "Spring={};Spring.debug=true;Spring.decorations={};Spring.decorations.applied=false;Spring.initialize=function(){Spring.applyDecorations();Spring.remoting=new Spring.RemotingHandler();};Spring.addDecoration=function(_1){if(!Spring.decorations[_1.elementId]){Spring.decorations[_1.elementId]=[];Spring.decorations[_1.elementId].push(_1);}else{var _2=false;for(var i=0;i<Spring.decorations[_1.elementId].length;i++){var _4=Spring.decorations[_1.elementId][i];if(_4.equals(_1)){if(_4.cleanup!=undefined){_4.cleanup();}Spring.decorations[_1.elementId][i]=_1;_2=true;break;}}if(!_2){Spring.decorations[_1.elementId].push(_1);}}if(Spring.decorations.applied){_1.apply();}};Spring.applyDecorations=function(){if(!Spring.decorations.applied){for(var _5 in Spring.decorations){for(var x=0;x<Spring.decorations[_5].length;x++){Spring.decorations[_5][x].apply();}}Spring.decorations.applied=true;}};Spring.validateAll=function(){var _7=true;for(var _8 in Spring.decorations){for(var x=0;x<Spring.decorations[_8].length;x++){if(Spring.decorations[_8][x].widget&&!Spring.decorations[_8][x].validate()){_7=false;}}}return _7;};Spring.validateRequired=function(){var _a=true;for(var _b in Spring.decorations){for(var x=0;x<Spring.decorations[_b].length;x++){if(Spring.decorations[_b][x].widget&&Spring.decorations[_b][x].isRequired()&&!Spring.decorations[_b][x].validate()){_a=false;}}}return _a;};Spring.AbstractElementDecoration=function(){};Spring.AbstractElementDecoration.prototype={elementId:\"\",widgetType:\"\",widgetModule:\"\",widget:null,widgetAttrs:{},apply:function(){},validate:function(){},isRequired:function(){},equals:function(_d){}};Spring.AbstractValidateAllDecoration=function(){};Spring.AbstractValidateAllDecoration.prototype={event:\"\",elementId:\"\",apply:function(){},cleanup:function(){},handleEvent:function(_e){},equals:function(_f){}};Spring.AbstractCommandLinkDecoration=function(){};Spring.AbstractCommandLinkDecoration.prototype={elementId:\"\",linkHtml:\"\",apply:function(){},submitFormFromLink:function(_10,_11,_12){},equals:function(_13){}};Spring.AbstractAjaxEventDecoration=function(){};Spring.AbstractAjaxEventDecoration.prototype={event:\"\",elementId:\"\",sourceId:\"\",formId:\"\",popup:false,params:{},apply:function(){},cleanup:function(){},submit:function(_14){},equals:function(_15){}};Spring.AbstractRemotingHandler=function(){};Spring.AbstractRemotingHandler.prototype={submitForm:function(_16,_17,_18){},getLinkedResource:function(_19,_1a,_1b){},getResource:function(_1c,_1d,_1e){},handleResponse:function(){},handleError:function(){}};",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "f460f2bba557",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/main/java/org/springframework/http/client/Netty4ClientHttpRequestFactory.java",
+      "line": 72,
+      "snippet": "public static final int DEFAULT_MAX_RESPONSE_SIZE = 1024 * 1024 * 10;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "adf99e7e0ea7",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/main/java/org/springframework/http/client/Netty4ClientHttpRequestFactory.java",
+      "line": 97,
+      "snippet": "int ioWorkerCount = Runtime.getRuntime().availableProcessors() * 2;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "d2ffb1032804",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/FormHttpMessageReader.java",
+      "line": 66,
+      "snippet": "private int maxInMemorySize = 256 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "d61e1d65676c",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/json/AbstractJackson2Decoder.java",
+      "line": 66,
+      "snippet": "private int maxInMemorySize = 256 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "0f416a3bcfdb",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/multipart/DefaultPartHttpMessageReader.java",
+      "line": 64,
+      "snippet": "private int maxInMemorySize = 256 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "600b738e7ceb",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/multipart/DefaultPartHttpMessageReader.java",
+      "line": 66,
+      "snippet": "private int maxHeadersSize = 10 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "548ee5477847",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/multipart/SynchronossPartHttpMessageReader.java",
+      "line": 89,
+      "snippet": "private int maxInMemorySize = 256 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "0d843ba267d3",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/protobuf/ProtobufDecoder.java",
+      "line": 77,
+      "snippet": "protected static final int DEFAULT_MESSAGE_MAX_SIZE = 256 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "d513b8bf585c",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/xml/Jaxb2XmlDecoder.java",
+      "line": 92,
+      "snippet": "private int maxInMemorySize = 256 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "8d86fea97b6a",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/xml/XmlEventDecoder.java",
+      "line": 94,
+      "snippet": "private int maxInMemorySize = 256 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "d22bcff8f3f3",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/main/java/org/springframework/remoting/httpinvoker/HttpComponentsHttpInvokerRequestExecutor.java",
+      "line": 72,
+      "snippet": "private static final int DEFAULT_READ_TIMEOUT_MILLISECONDS = (60 * 1000);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "8304ee7520ce",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/main/java/org/springframework/web/server/session/InMemoryWebSessionStore.java",
+      "line": 311,
+      "snippet": "private static final int CHECK_PERIOD = 60 * 1000;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "424fa57efe56",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/test/java/org/springframework/http/server/reactive/EchoHandlerIntegrationTests.java",
+      "line": 37,
+      "snippet": "private static final int REQUEST_SIZE = 4096 * 3;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "afec9530be2b",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/test/java/org/springframework/http/server/reactive/RandomHandlerIntegrationTests.java",
+      "line": 41,
+      "snippet": "private static final int REQUEST_SIZE = 4096 * 3;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "55a87bf62eb9",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/test/java/org/springframework/http/server/reactive/RandomHandlerIntegrationTests.java",
+      "line": 43,
+      "snippet": "private static final int RESPONSE_SIZE = 1024 * 4;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "17e542b8109a",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/test/java/org/springframework/http/server/reactive/WriteOnlyHandlerIntegrationTests.java",
+      "line": 41,
+      "snippet": "private static final int REQUEST_SIZE = 4096 * 3;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "fcd128ae8e1d",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/test/java/org/springframework/web/context/request/ServletWebRequestHttpMethodsTests.java",
+      "line": 121,
+      "snippet": "long oneMinuteAgo = currentDate.getTime() - (1000 * 60);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "e300d6d998bf",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/test/java/org/springframework/web/context/request/ServletWebRequestHttpMethodsTests.java",
+      "line": 226,
+      "snippet": "long oneMinuteAgo = currentEpoch - (1000 * 60);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "c120039a4490",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/test/java/org/springframework/web/context/request/ServletWebRequestHttpMethodsTests.java",
+      "line": 320,
+      "snippet": "long oneMinuteAgo = currentEpoch - (1000 * 60);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "e2d7ca3a6304",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/test/java/org/springframework/web/context/request/ServletWebRequestHttpMethodsTests.java",
+      "line": 334,
+      "snippet": "long oneMinuteAgo = currentEpoch - (1000 * 60);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "56f62aa9be42",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-web/src/testFixtures/java/org/springframework/web/testfixture/servlet/MockAsyncContext.java",
+      "line": 56,
+      "snippet": "private long timeout = 10 * 1000L;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "a14d9349a719",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-webflux/src/main/java/org/springframework/web/reactive/socket/adapter/NettyWebSocketSessionSupport.java",
+      "line": 50,
+      "snippet": "public static final int DEFAULT_FRAME_MAX_SIZE = 64 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "049f83b87312",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-webflux/src/test/java/org/springframework/web/reactive/resource/ResourceWebHandlerTests.java",
+      "line": 456,
+      "snippet": "long timestamp = resourceLastModified(\"test/foo.css\") / 1000 * 1000 - 1;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "38bab22c5d24",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-webmvc/src/test/java/org/springframework/web/servlet/mvc/method/annotation/HttpEntityMethodProcessorMockTests.java",
+      "line": 411,
+      "snippet": "long oneMinuteAgo = currentTime - (1000 * 60);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "ec2c12d17439",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-webmvc/src/test/java/org/springframework/web/servlet/mvc/method/annotation/HttpEntityMethodProcessorMockTests.java",
+      "line": 471,
+      "snippet": "long oneMinuteAgo = currentTime - (1000 * 60);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "fdd26d926a8a",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-webmvc/src/test/java/org/springframework/web/servlet/mvc/method/annotation/HttpEntityMethodProcessorMockTests.java",
+      "line": 488,
+      "snippet": "long oneMinuteAgo = currentTime - (1000 * 60);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "e7d69ab5f6b1",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-webmvc/src/test/java/org/springframework/web/servlet/mvc/method/annotation/HttpEntityMethodProcessorMockTests.java",
+      "line": 502,
+      "snippet": "long oneMinuteAgo = currentTime - (1000 * 60);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "2a2e88950523",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-webmvc/src/test/java/org/springframework/web/servlet/mvc/method/annotation/HttpEntityMethodProcessorMockTests.java",
+      "line": 671,
+      "snippet": "long justModified = dateTime.plus(1, ChronoUnit.SECONDS).toEpochSecond() * 1000;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "99ce2b3dc699",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-webmvc/src/test/java/org/springframework/web/servlet/mvc/method/annotation/ServletInvocableHandlerMethodTests.java",
+      "line": 142,
+      "snippet": "int lastModifiedTimestamp = 1000 * 1000;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "b7151f4c1b94",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/messaging/StompSubProtocolHandler.java",
+      "line": 82,
+      "snippet": "public static final int MINIMUM_WEBSOCKET_MESSAGE_SIZE = 16 * 1024 + 256;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "c52a44e663a9",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/messaging/StompSubProtocolHandler.java",
+      "line": 100,
+      "snippet": "private int messageSizeLimit = 64 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "89896f7d7ffc",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/messaging/SubProtocolWebSocketHandler.java",
+      "line": 72,
+      "snippet": "private static final int DEFAULT_TIME_TO_FIRST_MESSAGE = 60 * 1000;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "8b68d646bbe1",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/messaging/SubProtocolWebSocketHandler.java",
+      "line": 92,
+      "snippet": "private int sendTimeLimit = 10 * 1000;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "d81d221912d5",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/messaging/SubProtocolWebSocketHandler.java",
+      "line": 94,
+      "snippet": "private int sendBufferSizeLimit = 512 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "5949db3fef10",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/messaging/WebSocketStompClient.java",
+      "line": 79,
+      "snippet": "private int inboundMessageSizeLimit = 64 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "6f08c7f67374",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/sockjs/support/AbstractSockJsService.java",
+      "line": 86,
+      "snippet": "private int streamBytesLimit = 128 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "56a7c3658757",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-websocket/src/test/java/org/springframework/web/socket/messaging/SubProtocolWebSocketHandlerTests.java",
+      "line": 176,
+      "snippet": "long sixtyOneSecondsAgo = System.currentTimeMillis() - 61 * 1000;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "a8ff5e04fbaf",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-websocket/src/test/java/org/springframework/web/socket/sockjs/transport/session/StubSockJsServiceConfig.java",
+      "line": 30,
+      "snippet": "private int streamBytesLimit = 128 * 1024;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    },
+    {
+      "finding_id": "51d2986bf636",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "spring-websocket/src/test/java/org/springframework/web/socket/sockjs/transport/session/StubSockJsServiceConfig.java",
+      "line": 32,
+      "snippet": "private long heartbeatTime = 25 * 1000;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "Java"
+      }
+    }
+  ]
+}

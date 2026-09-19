@@ -1,0 +1,99 @@
+{
+  "pairs": [
+    {
+      "pair_id": "django-cve-2022-28346",
+      "vulnerable": [
+        {
+          "path": "django/db/models/sql/query.py",
+          "absent": "FORBIDDEN_ALIAS_PATTERN"
+        }
+      ],
+      "patched": [
+        {
+          "path": "django/db/models/sql/query.py",
+          "present": "FORBIDDEN_ALIAS_PATTERN"
+        },
+        {
+          "path": "tests/annotations/tests.py",
+          "present": "test_alias_sql_injection"
+        }
+      ]
+    },
+    {
+      "pair_id": "express-cve-2024-29041",
+      "vulnerable": [
+        {
+          "path": "lib/response.js",
+          "absent": "schemaAndHostRegExp.exec(loc)"
+        }
+      ],
+      "patched": [
+        {
+          "path": "lib/response.js",
+          "present": "schemaAndHostRegExp.exec(loc)"
+        },
+        {
+          "path": "test/res.location.js",
+          "present": "should not encode urls in such a way that they can bypass redirect allow lists"
+        }
+      ]
+    },
+    {
+      "pair_id": "struts-cve-2024-53677",
+      "vulnerable": [
+        {
+          "path": "core/src/main/java/org/apache/struts2/interceptor/ActionFileUploadInterceptor.java",
+          "missing": true
+        }
+      ],
+      "patched": [
+        {
+          "path": "core/src/main/java/org/apache/struts2/interceptor/ActionFileUploadInterceptor.java",
+          "present": "UploadedFilesAware"
+        },
+        {
+          "path": "core/src/main/java/org/apache/struts2/action/UploadedFilesAware.java",
+          "present": "withUploadedFiles"
+        }
+      ]
+    },
+    {
+      "pair_id": "gogs-cve-2025-64111",
+      "vulnerable": [
+        {
+          "path": "internal/db/repo_editor.go",
+          "absent": "hasSymlinkInPath"
+        }
+      ],
+      "patched": [
+        {
+          "path": "internal/db/repo_editor.go",
+          "present": "hasSymlinkInPath"
+        },
+        {
+          "path": "internal/db/repo_editor.go",
+          "present": "cannot update file with symbolic link in path"
+        }
+      ]
+    },
+    {
+      "pair_id": "httpd-cve-2021-41773-42013",
+      "vulnerable": [
+        {
+          "path": "server/util.c",
+          "absent": "int decode_unreserved ="
+        }
+      ],
+      "patched": [
+        {
+          "path": "server/util.c",
+          "present": "int decode_unreserved ="
+        },
+        {
+          "path": "server/util.c",
+          "present": "decoded only the first dot above"
+        }
+      ]
+    }
+  ]
+}

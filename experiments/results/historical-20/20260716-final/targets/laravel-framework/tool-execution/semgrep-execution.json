@@ -1,0 +1,1963 @@
+{
+  "name": "semgrep",
+  "status": "completed",
+  "message": "Semgrep completed with 41 finding(s).",
+  "findings_count": 41,
+  "duration_seconds": 21.865,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\laravel-framework\\tool-execution\\semgrep-execution.json",
+  "findings": [
+    {
+      "finding_id": "6958c2f511e6",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/tests.yml",
+      "line": 37,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "42e35fb865fd",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/tests.yml",
+      "line": 40,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "f79d5592ed02",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/tests.yml",
+      "line": 48,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "075e8ade4e5c",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/tests.yml",
+      "line": 81,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "57c5ddae61d2",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/tests.yml",
+      "line": 84,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "50052b1aa013",
+      "title": "Service 'memcached' allows for privilege escalation via setuid or setgid binaries. Add 'no-new-privileges:true' in 'security_opt' to prevent this.",
+      "category": "CWE-732: Incorrect Permission Assignment for Critical Resource",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "docker-compose.yml",
+      "line": 3,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.docker-compose.security.no-new-privileges.no-new-privileges` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.docker-compose.security.no-new-privileges.no-new-privileges",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-732: Incorrect Permission Assignment for Critical Resource"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "references": [
+            "https://raesene.github.io/blog/2019/06/01/docker-capabilities-and-no-new-privs/",
+            "https://www.kernel.org/doc/Documentation/prctl/no_new_privs.txt",
+            "https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html#rule-4-add-no-new-privileges-flag"
+          ],
+          "category": "security",
+          "technology": [
+            "docker-compose"
+          ],
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/yaml.docker-compose.security.no-new-privileges.no-new-privileges",
+          "shortlink": "https://sg.run/0n8q"
+        }
+      }
+    },
+    {
+      "finding_id": "c89bc03f9b4e",
+      "title": "Service 'memcached' is running with a writable root filesystem. This may allow malicious applications to download and run additional payloads, or modify container files. If an application inside a container has to save something temporarily consider using a tmpfs. Add 'read_only: true' to this service to prevent this.",
+      "category": "CWE-732: Incorrect Permission Assignment for Critical Resource",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "docker-compose.yml",
+      "line": 3,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-732: Incorrect Permission Assignment for Critical Resource"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "references": [
+            "https://docs.docker.com/compose/compose-file/compose-file-v3/#domainname-hostname-ipc-mac_address-privileged-read_only-shm_size-stdin_open-tty-user-working_dir",
+            "https://blog.atomist.com/security-of-docker-kubernetes/",
+            "https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html#rule-8-set-filesystem-and-volumes-to-read-only"
+          ],
+          "category": "security",
+          "technology": [
+            "docker-compose"
+          ],
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service",
+          "shortlink": "https://sg.run/e4JE"
+        }
+      }
+    },
+    {
+      "finding_id": "6d8a9f2c169b",
+      "title": "Service 'mysql' allows for privilege escalation via setuid or setgid binaries. Add 'no-new-privileges:true' in 'security_opt' to prevent this.",
+      "category": "CWE-732: Incorrect Permission Assignment for Critical Resource",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "docker-compose.yml",
+      "line": 8,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.docker-compose.security.no-new-privileges.no-new-privileges` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.docker-compose.security.no-new-privileges.no-new-privileges",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-732: Incorrect Permission Assignment for Critical Resource"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "references": [
+            "https://raesene.github.io/blog/2019/06/01/docker-capabilities-and-no-new-privs/",
+            "https://www.kernel.org/doc/Documentation/prctl/no_new_privs.txt",
+            "https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html#rule-4-add-no-new-privileges-flag"
+          ],
+          "category": "security",
+          "technology": [
+            "docker-compose"
+          ],
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/yaml.docker-compose.security.no-new-privileges.no-new-privileges",
+          "shortlink": "https://sg.run/0n8q"
+        }
+      }
+    },
+    {
+      "finding_id": "4a6c47cc0d6f",
+      "title": "Service 'mysql' is running with a writable root filesystem. This may allow malicious applications to download and run additional payloads, or modify container files. If an application inside a container has to save something temporarily consider using a tmpfs. Add 'read_only: true' to this service to prevent this.",
+      "category": "CWE-732: Incorrect Permission Assignment for Critical Resource",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "docker-compose.yml",
+      "line": 8,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-732: Incorrect Permission Assignment for Critical Resource"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "references": [
+            "https://docs.docker.com/compose/compose-file/compose-file-v3/#domainname-hostname-ipc-mac_address-privileged-read_only-shm_size-stdin_open-tty-user-working_dir",
+            "https://blog.atomist.com/security-of-docker-kubernetes/",
+            "https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html#rule-8-set-filesystem-and-volumes-to-read-only"
+          ],
+          "category": "security",
+          "technology": [
+            "docker-compose"
+          ],
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service",
+          "shortlink": "https://sg.run/e4JE"
+        }
+      }
+    },
+    {
+      "finding_id": "2a2dbd82e893",
+      "title": "Service 'redis' allows for privilege escalation via setuid or setgid binaries. Add 'no-new-privileges:true' in 'security_opt' to prevent this.",
+      "category": "CWE-732: Incorrect Permission Assignment for Critical Resource",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "docker-compose.yml",
+      "line": 17,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.docker-compose.security.no-new-privileges.no-new-privileges` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.docker-compose.security.no-new-privileges.no-new-privileges",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-732: Incorrect Permission Assignment for Critical Resource"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "references": [
+            "https://raesene.github.io/blog/2019/06/01/docker-capabilities-and-no-new-privs/",
+            "https://www.kernel.org/doc/Documentation/prctl/no_new_privs.txt",
+            "https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html#rule-4-add-no-new-privileges-flag"
+          ],
+          "category": "security",
+          "technology": [
+            "docker-compose"
+          ],
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/yaml.docker-compose.security.no-new-privileges.no-new-privileges",
+          "shortlink": "https://sg.run/0n8q"
+        }
+      }
+    },
+    {
+      "finding_id": "523553be8af4",
+      "title": "Service 'redis' is running with a writable root filesystem. This may allow malicious applications to download and run additional payloads, or modify container files. If an application inside a container has to save something temporarily consider using a tmpfs. Add 'read_only: true' to this service to prevent this.",
+      "category": "CWE-732: Incorrect Permission Assignment for Critical Resource",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "docker-compose.yml",
+      "line": 17,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-732: Incorrect Permission Assignment for Critical Resource"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "references": [
+            "https://docs.docker.com/compose/compose-file/compose-file-v3/#domainname-hostname-ipc-mac_address-privileged-read_only-shm_size-stdin_open-tty-user-working_dir",
+            "https://blog.atomist.com/security-of-docker-kubernetes/",
+            "https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html#rule-8-set-filesystem-and-volumes-to-read-only"
+          ],
+          "category": "security",
+          "technology": [
+            "docker-compose"
+          ],
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service",
+          "shortlink": "https://sg.run/e4JE"
+        }
+      }
+    },
+    {
+      "finding_id": "cd9192ef9933",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Auth/Recaller.php",
+      "line": 24,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "29f4a2e9a9fb",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Bus/DatabaseBatchRepository.php",
+      "line": 262,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "2e93ef7e26ad",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Bus/Queueable.php",
+      "line": 193,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "981ed37a9c7e",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/ArrayStore.php",
+      "line": 66,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "df9292b00acb",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/DatabaseStore.php",
+      "line": 375,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "f7ddcb85c40e",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/DynamoDbStore.php",
+      "line": 494,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "f77e997c2819",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/FileStore.php",
+      "line": 223,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "eff91522213d",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Cache/RedisStore.php",
+      "line": 306,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "b684d31ab636",
+      "title": "Detected string concatenation with a non-literal variable in a Doctrine DBAL query method. This could lead to SQL injection if the variable is user-controlled and not properly sanitized. In order to prevent SQL injection, use parameterized queries or prepared statements instead.",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Database/Connection.php",
+      "line": 331,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.doctrine.security.audit.doctrine-dbal-dangerous-query.doctrine-dbal-dangerous-query` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.doctrine.security.audit.doctrine-dbal-dangerous-query.doctrine-dbal-dangerous-query",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://www.doctrine-project.org/projects/doctrine-dbal/en/current/reference/security.html",
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"
+          ],
+          "technology": [
+            "doctrine"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/php.doctrine.security.audit.doctrine-dbal-dangerous-query.doctrine-dbal-dangerous-query",
+          "shortlink": "https://sg.run/KXWn"
+        }
+      }
+    },
+    {
+      "finding_id": "097462720aee",
+      "title": "Detected string concatenation with a non-literal variable in a Doctrine DBAL query method. This could lead to SQL injection if the variable is user-controlled and not properly sanitized. In order to prevent SQL injection, use parameterized queries or prepared statements instead.",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Database/Connection.php",
+      "line": 360,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.doctrine.security.audit.doctrine-dbal-dangerous-query.doctrine-dbal-dangerous-query` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.doctrine.security.audit.doctrine-dbal-dangerous-query.doctrine-dbal-dangerous-query",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://www.doctrine-project.org/projects/doctrine-dbal/en/current/reference/security.html",
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"
+          ],
+          "technology": [
+            "doctrine"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/php.doctrine.security.audit.doctrine-dbal-dangerous-query.doctrine-dbal-dangerous-query",
+          "shortlink": "https://sg.run/KXWn"
+        }
+      }
+    },
+    {
+      "finding_id": "74f42970ee01",
+      "title": "Detected string concatenation with a non-literal variable in a Doctrine DBAL query method. This could lead to SQL injection if the variable is user-controlled and not properly sanitized. In order to prevent SQL injection, use parameterized queries or prepared statements instead.",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Database/Connection.php",
+      "line": 458,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.doctrine.security.audit.doctrine-dbal-dangerous-query.doctrine-dbal-dangerous-query` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.doctrine.security.audit.doctrine-dbal-dangerous-query.doctrine-dbal-dangerous-query",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://www.doctrine-project.org/projects/doctrine-dbal/en/current/reference/security.html",
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"
+          ],
+          "technology": [
+            "doctrine"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/php.doctrine.security.audit.doctrine-dbal-dangerous-query.doctrine-dbal-dangerous-query",
+          "shortlink": "https://sg.run/KXWn"
+        }
+      }
+    },
+    {
+      "finding_id": "870eafc24278",
+      "title": "Detected string concatenation with a non-literal variable in a Doctrine DBAL query method. This could lead to SQL injection if the variable is user-controlled and not properly sanitized. In order to prevent SQL injection, use parameterized queries or prepared statements instead.",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Database/Connection.php",
+      "line": 485,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.doctrine.security.audit.doctrine-dbal-dangerous-query.doctrine-dbal-dangerous-query` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.doctrine.security.audit.doctrine-dbal-dangerous-query.doctrine-dbal-dangerous-query",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://www.doctrine-project.org/projects/doctrine-dbal/en/current/reference/security.html",
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"
+          ],
+          "technology": [
+            "doctrine"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/php.doctrine.security.audit.doctrine-dbal-dangerous-query.doctrine-dbal-dangerous-query",
+          "shortlink": "https://sg.run/KXWn"
+        }
+      }
+    },
+    {
+      "finding_id": "f5b2f4547bcd",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Encryption/Encrypter.php",
+      "line": 151,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "4ebb17ff72f5",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Events/CallQueuedListener.php",
+      "line": 143,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "442522b83343",
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to.",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Filesystem/Filesystem.php",
+      "line": 270,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unlink-use.unlink-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unlink-use.unlink-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unlink",
+            "https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A05:2017 - Broken Access Control",
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Path Traversal"
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unlink-use.unlink-use",
+          "shortlink": "https://sg.run/rYeR"
+        }
+      }
+    },
+    {
+      "finding_id": "480d235b283a",
+      "title": "Executing non-constant commands. This can lead to command injection.",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Filesystem/Filesystem.php",
+      "line": 320,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.exec-use.exec-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.exec-use.exec-use",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-94: Improper Control of Generation of Code ('Code Injection')"
+          ],
+          "references": [
+            "https://github.com/FloeDesignTechnologies/phpcs-security-audit/blob/master/Security/Sniffs/BadFunctions/SystemExecFunctionsSniff.php"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "cwe2022-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.exec-use.exec-use",
+          "shortlink": "https://sg.run/5Q1j"
+        }
+      }
+    },
+    {
+      "finding_id": "f9cec54c4c5f",
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to.",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Foundation/ComposerScripts.php",
+      "line": 58,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unlink-use.unlink-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unlink-use.unlink-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unlink",
+            "https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A05:2017 - Broken Access Control",
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Path Traversal"
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unlink-use.unlink-use",
+          "shortlink": "https://sg.run/rYeR"
+        }
+      }
+    },
+    {
+      "finding_id": "11c89a264346",
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to.",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Foundation/ComposerScripts.php",
+      "line": 62,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unlink-use.unlink-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unlink-use.unlink-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unlink",
+            "https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A05:2017 - Broken Access Control",
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Path Traversal"
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unlink-use.unlink-use",
+          "shortlink": "https://sg.run/rYeR"
+        }
+      }
+    },
+    {
+      "finding_id": "4b81f86b3784",
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to.",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Foundation/Console/ClearCompiledCommand.php",
+      "line": 31,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unlink-use.unlink-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unlink-use.unlink-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unlink",
+            "https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A05:2017 - Broken Access Control",
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Path Traversal"
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unlink-use.unlink-use",
+          "shortlink": "https://sg.run/rYeR"
+        }
+      }
+    },
+    {
+      "finding_id": "0f0daaf60306",
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to.",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Foundation/Console/ClearCompiledCommand.php",
+      "line": 35,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unlink-use.unlink-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unlink-use.unlink-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unlink",
+            "https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A05:2017 - Broken Access Control",
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Path Traversal"
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unlink-use.unlink-use",
+          "shortlink": "https://sg.run/rYeR"
+        }
+      }
+    },
+    {
+      "finding_id": "57952405b1d1",
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to.",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Foundation/Console/UpCommand.php",
+      "line": 38,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unlink-use.unlink-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unlink-use.unlink-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unlink",
+            "https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A05:2017 - Broken Access Control",
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Path Traversal"
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unlink-use.unlink-use",
+          "shortlink": "https://sg.run/rYeR"
+        }
+      }
+    },
+    {
+      "finding_id": "fa3a8aeeca36",
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to.",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Foundation/Console/UpCommand.php",
+      "line": 41,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unlink-use.unlink-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unlink-use.unlink-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unlink",
+            "https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A05:2017 - Broken Access Control",
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Path Traversal"
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unlink-use.unlink-use",
+          "shortlink": "https://sg.run/rYeR"
+        }
+      }
+    },
+    {
+      "finding_id": "3edf6ea06340",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Mail/Events/MessageSent.php",
+      "line": 67,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "5d936cb7a58c",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Mail/Events/MessageSent.php",
+      "line": 68,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "69caf2d20011",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Queue/CallQueuedHandler.php",
+      "line": 54,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "15fdb00b9786",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Queue/CallQueuedHandler.php",
+      "line": 193,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "f1f7385c5a53",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Routing/Route.php",
+      "line": 226,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "222d822ee347",
+      "title": "The `redirect()` method does not check its destination in any way. If you redirect to a URL provided by end-users, your application may be open to the unvalidated redirects security vulnerability. Consider using literal values or an allowlist to validate URLs.",
+      "category": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Routing/Router.php",
+      "line": 259,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.symfony.security.audit.symfony-non-literal-redirect.symfony-non-literal-redirect` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.symfony.security.audit.symfony-non-literal-redirect.symfony-non-literal-redirect",
+        "semgrep_metadata": {
+          "references": [
+            "https://symfony.com/doc/current/controller.html#redirecting",
+            "https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html"
+          ],
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')"
+          ],
+          "category": "security",
+          "technology": [
+            "symfony"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Open Redirect"
+          ],
+          "source": "https://semgrep.dev/r/php.symfony.security.audit.symfony-non-literal-redirect.symfony-non-literal-redirect",
+          "shortlink": "https://sg.run/4ey5"
+        }
+      }
+    },
+    {
+      "finding_id": "980e44230342",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Session/Store.php",
+      "line": 98,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    },
+    {
+      "finding_id": "385a3ef008f5",
+      "title": "Calling `unserialize()` with user input in the pattern can lead to arbitrary code execution. Consider using JSON or structured data approaches (e.g. Google Protocol Buffers).",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/Illuminate/Support/Testing/Fakes/QueueFake.php",
+      "line": 162,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `php.lang.security.unserialize-use.unserialize-use` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "php.lang.security.unserialize-use.unserialize-use",
+        "semgrep_metadata": {
+          "references": [
+            "https://www.php.net/manual/en/function.unserialize.php",
+            "https://owasp.org/www-project-top-ten/2017/A8_2017-Insecure_Deserialization.html"
+          ],
+          "category": "security",
+          "technology": [
+            "php"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/php.lang.security.unserialize-use.unserialize-use",
+          "shortlink": "https://sg.run/b24E"
+        }
+      }
+    }
+  ]
+}

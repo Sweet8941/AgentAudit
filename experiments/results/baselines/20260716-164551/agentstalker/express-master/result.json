@@ -1,0 +1,8 @@
+{
+  "system": "agentstalker",
+  "target": "express-master",
+  "status": "failed",
+  "findings": [],
+  "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions",
+  "elapsed_seconds": 0.94
+}

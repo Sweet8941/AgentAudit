@@ -1,0 +1,20 @@
+{
+  "system": "agentstalker",
+  "target": "flask-main",
+  "status": "completed",
+  "findings": [],
+  "error": null,
+  "llm_usage": {
+    "prompt_tokens": 3275,
+    "completion_tokens": 9,
+    "total_tokens": 3284,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3275
+  },
+  "llm_response_raw": "{\n  \"vulnerabilities\": []\n}",
+  "analysis_data": "{}",
+  "elapsed_seconds": 1.47
+}

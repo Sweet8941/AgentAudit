@@ -1,0 +1,8 @@
+{
+  "system": "sandyaa",
+  "target": "maccms10-master",
+  "status": "failed",
+  "findings": [],
+  "error": "DEEPSEEK_API_KEY is not configured.",
+  "elapsed_seconds": 0.25
+}

@@ -1,0 +1,181 @@
+{
+  "system": "DeepAudit",
+  "model": "deepseek-chat",
+  "provider": "DeepSeek official",
+  "timestamp": "2026-07-16T22:08:44",
+  "results": [
+    {
+      "target": "Django-4.0.3-vulnerable",
+      "pair": "django",
+      "role": "vulnerable",
+      "project_id": "d63c98ff-c692-45fb-86f2-e620e8569c0f",
+      "task_id": "3b424a2f-6ebd-4655-bef8-d39fea7b2880",
+      "status": "completed",
+      "findings_count": 16,
+      "summary": {
+        "task_id": "3b424a2f-6ebd-4655-bef8-d39fea7b2880",
+        "status": "completed",
+        "security_score": 0,
+        "total_findings": 16,
+        "verified_findings": 0,
+        "severity_distribution": {
+          "medium": 6,
+          "high": 5,
+          "low": 5
+        },
+        "vulnerability_types": {
+          "other": 13,
+          "sql_injection": 3
+        },
+        "duration_seconds": 511,
+        "phases_completed": []
+      },
+      "has_report": true
+    },
+    {
+      "target": "Django-4.0.4-patched",
+      "pair": "django",
+      "role": "patched",
+      "project_id": "1b7999c8-b371-47c6-8e00-6ab8bce1b957",
+      "task_id": "d77a2f7d-11b2-4436-bf56-d138144725b0",
+      "status": "completed",
+      "findings_count": 19,
+      "summary": {
+        "task_id": "d77a2f7d-11b2-4436-bf56-d138144725b0",
+        "status": "completed",
+        "security_score": 0,
+        "total_findings": 19,
+        "verified_findings": 0,
+        "severity_distribution": {
+          "high": 8,
+          "medium": 9,
+          "low": 2
+        },
+        "vulnerability_types": {
+          "other": 12,
+          "xss": 2,
+          "sql_injection": 5
+        },
+        "duration_seconds": 435,
+        "phases_completed": []
+      },
+      "has_report": true
+    },
+    {
+      "target": "Express-4.19.1-vulnerable",
+      "pair": "express",
+      "role": "vulnerable",
+      "project_id": "9a047fe0-fa6b-42c4-a328-0e3396b54a6a",
+      "task_id": "52887068-6a3b-41d3-b83f-77da217d29ce",
+      "status": "completed",
+      "findings_count": 20,
+      "summary": {
+        "task_id": "52887068-6a3b-41d3-b83f-77da217d29ce",
+        "status": "completed",
+        "security_score": 0,
+        "total_findings": 20,
+        "verified_findings": 3,
+        "severity_distribution": {
+          "high": 11,
+          "medium": 8,
+          "low": 1
+        },
+        "vulnerability_types": {
+          "other": 18,
+          "path_traversal": 2
+        },
+        "duration_seconds": 292,
+        "phases_completed": []
+      },
+      "has_report": true
+    },
+    {
+      "target": "Express-4.19.2-patched",
+      "pair": "express",
+      "role": "patched",
+      "project_id": "d4f437fd-4673-4dd3-b222-805ff7b9d517",
+      "task_id": "6a705dd0-ae79-461b-8713-5f647dbf0651",
+      "status": "completed",
+      "findings_count": 10,
+      "summary": {
+        "task_id": "6a705dd0-ae79-461b-8713-5f647dbf0651",
+        "status": "completed",
+        "security_score": 0,
+        "total_findings": 10,
+        "verified_findings": 0,
+        "severity_distribution": {
+          "medium": 4,
+          "high": 6
+        },
+        "vulnerability_types": {
+          "other": 9,
+          "path_traversal": 1
+        },
+        "duration_seconds": 262,
+        "phases_completed": []
+      },
+      "has_report": true
+    },
+    {
+      "target": "Gogs-0.13.3-vulnerable",
+      "pair": "gogs",
+      "role": "vulnerable",
+      "project_id": "83821039-b6ad-485b-80b3-cb3e62cab779",
+      "task_id": "5fc5579c-46d3-4b4b-951e-955030ebf873",
+      "status": "completed",
+      "findings_count": 16,
+      "summary": {
+        "task_id": "5fc5579c-46d3-4b4b-951e-955030ebf873",
+        "status": "completed",
+        "security_score": 0,
+        "total_findings": 16,
+        "verified_findings": 1,
+        "severity_distribution": {
+          "medium": 7,
+          "high": 7,
+          "low": 2
+        },
+        "vulnerability_types": {
+          "other": 8,
+          "path_traversal": 2,
+          "xss": 5,
+          "sql_injection": 1
+        },
+        "duration_seconds": 388,
+        "phases_completed": []
+      },
+      "has_report": true
+    },
+    {
+      "target": "Gogs-0.13.4-patched",
+      "pair": "gogs",
+      "role": "patched",
+      "project_id": "883ce27b-c364-413e-a93a-a9cf57480eee",
+      "task_id": "da4b98de-4167-4df2-ab83-ce0fc7544fce",
+      "status": "completed",
+      "findings_count": 11,
+      "summary": {
+        "task_id": "da4b98de-4167-4df2-ab83-ce0fc7544fce",
+        "status": "completed",
+        "security_score": 0,
+        "total_findings": 11,
+        "verified_findings": 0,
+        "severity_distribution": {
+          "medium": 4,
+          "high": 4,
+          "low": 3
+        },
+        "vulnerability_types": {
+          "command_injection": 7,
+          "sql_injection": 1,
+          "path_traversal": 1,
+          "xss": 1,
+          "ssrf": 1
+        },
+        "duration_seconds": 484,
+        "phases_completed": []
+      },
+      "has_report": true
+    }
+  ]
+}

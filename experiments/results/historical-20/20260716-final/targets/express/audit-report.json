@@ -1,0 +1,971 @@
+{
+  "generated_at": "2026-07-15T17:12:33.892978+00:00",
+  "mode": "standard",
+  "repository": {
+    "root": "E:\\Code\\semester6\\AgentAudit\\test\\express-master",
+    "languages": {
+      "JavaScript": 109
+    },
+    "frameworks": [
+      "Express"
+    ],
+    "dependency_files": [
+      "package.json"
+    ],
+    "source_file_count": 109,
+    "entry_points": [],
+    "symbols_count": 231,
+    "runtime": {
+      "kind": "unknown",
+      "framework": "Express",
+      "start_command": "",
+      "port": 0,
+      "confidence": "Low",
+      "evidence": [
+        "No reliable service startup command was detected."
+      ],
+      "docker_available": true,
+      "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+    }
+  },
+  "scanner_runs": [
+    {
+      "name": "rule-based-scanner",
+      "status": "completed",
+      "message": "Rule scanner completed with 0 finding(s).",
+      "findings_count": 0,
+      "duration_seconds": 0.443,
+      "artifacts": [
+        "experiments\\results\\historical-20\\20260716-final\\targets\\express\\tool-execution\\rule-based-scanner-execution.json"
+      ]
+    },
+    {
+      "name": "semgrep",
+      "status": "completed",
+      "message": "Semgrep completed with 48 finding(s).",
+      "findings_count": 48,
+      "duration_seconds": 15.761,
+      "artifacts": [
+        "experiments\\results\\historical-20\\20260716-final\\targets\\express\\tool-execution\\semgrep-execution.json"
+      ]
+    },
+    {
+      "name": "gitleaks",
+      "status": "completed",
+      "message": "Gitleaks completed with 0 finding(s).",
+      "findings_count": 0,
+      "duration_seconds": 0.505,
+      "artifacts": [
+        "experiments\\results\\historical-20\\20260716-final\\targets\\express\\tool-execution\\gitleaks-execution.json"
+      ]
+    }
+  ],
+  "agent_steps": [],
+  "summary": {
+    "total": 6,
+    "critical": 0,
+    "high": 0,
+    "medium": 6,
+    "low": 0,
+    "info": 0,
+    "candidate": 6,
+    "likely": 0,
+    "reviewed": 0,
+    "verified": 0,
+    "confirmed": 0,
+    "needs_verification": 0,
+    "needs_review": 0,
+    "rejected": 0,
+    "priority": 0,
+    "review_queue": 0,
+    "context": 6
+  },
+  "findings": [
+    {
+      "finding_id": "32f4a8cae209",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/ci.yml",
+      "line": 124,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/ci.yml",
+      "line": 189,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/ci.yml",
+      "line": 199,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/ci.yml",
+      "line": 206,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/ci.yml",
+      "line": 216,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "44fca7af5aec",
+      "title": "Checks for any usage of http servers instead of https servers. Encourages the usage of https protocol instead of http, which does not have TLS and is therefore unencrypted. Using http can lead to man-in-the-middle attacks in which the attacker is able to read sensitive information.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/application.js",
+      "line": 634,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server",
+        "semgrep_metadata": {
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "category": "security",
+          "cwe": "CWE-319: Cleartext Transmission of Sensitive Information",
+          "owasp": [
+            "A02:2021 - Cryptographic Failures",
+            "A03:2017 - Sensitive Data Exposure",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "references": [
+            "https://nodejs.org/api/http.html#http_class_http_agent",
+            "https://groups.google.com/g/rubyonrails-security/c/NCCsca7TEtY"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "technology": [
+            "node.js"
+          ],
+          "vulnerability": "Insecure Transport",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server",
+          "shortlink": "https://sg.run/x1zL"
+        },
+        "triage_score": 2,
+        "triage_tier": "context"
+      }
+    }
+  ],
+  "reviews": [],
+  "validations": [],
+  "evidence_graphs": [
+    {
+      "finding_id": "32f4a8cae209",
+      "vulnerability_type": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/workflows/ci.yml:124"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "vulnerability_type": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/workflows/ci.yml:189"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "vulnerability_type": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/workflows/ci.yml:199"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "vulnerability_type": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/workflows/ci.yml:206"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "vulnerability_type": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/workflows/ci.yml:216"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "44fca7af5aec",
+      "vulnerability_type": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "lib/application.js:634"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验",
+        "具备可复现验证或安全复核结果"
+      ]
+    }
+  ],
+  "evidence_ledger": [
+    {
+      "finding_id": "32f4a8cae209",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/workflows/ci.yml:124",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "32f4a8cae209",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/workflows/ci.yml:189",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "0205d3066a0e",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/workflows/ci.yml:199",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "6b9030acb0f6",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/workflows/ci.yml:206",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "a8c38ab22694",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/workflows/ci.yml:216",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "9d31856615fa",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "44fca7af5aec",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "lib/application.js:634",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "44fca7af5aec",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    }
+  ],
+  "iterations": [],
+  "search_results": [],
+  "filtering_stats": {},
+  "llm_budget": {
+    "total_calls": 0,
+    "total_cost_cny": 0.0,
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "soft_limit_cny": 120.0,
+    "hard_limit_cny": 150.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {},
+    "by_role": {}
+  },
+  "transition_log": [],
+  "memory_hits": []
+}

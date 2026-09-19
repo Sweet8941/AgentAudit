@@ -1,0 +1,11 @@
+2026-07-16T01:11:37 batch-agent:started Starting target FastAPI.
+2026-07-16T01:11:37 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\fastapi-master.
+2026-07-16T01:11:43 recon-agent:completed Detected 561 source files.
+2026-07-16T01:11:43 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:11:44 scanner-agent:completed rule-based-scanner finished with 15 finding(s) in 1.18s. Rule scanner completed with 15 finding(s).
+2026-07-16T01:11:44 scanner-agent:started semgrep started.
+2026-07-16T01:12:13 scanner-agent:completed semgrep finished with 33 finding(s) in 28.81s. Semgrep completed with 33 finding(s).
+2026-07-16T01:12:13 scanner-agent:started gitleaks started.
+2026-07-16T01:12:14 scanner-agent:completed gitleaks finished with 6 finding(s) in 0.67s. Gitleaks completed with 6 finding(s).
+2026-07-16T01:12:14 filter-agent:completed Raw findings: 54, After filtering: 44, After dedup: 44, Security: 44, Quality: 0
+2026-07-16T01:12:14 batch-agent:completed FastAPI completed with 44 finding(s).

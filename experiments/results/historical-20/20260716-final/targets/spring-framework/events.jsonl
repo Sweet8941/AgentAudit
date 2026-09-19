@@ -1,0 +1,11 @@
+2026-07-16T01:15:58 batch-agent:started Starting target Spring Framework.
+2026-07-16T01:15:58 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\spring-framework-main.
+2026-07-16T01:17:16 recon-agent:completed Detected 7534 source files.
+2026-07-16T01:17:16 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:17:39 scanner-agent:completed rule-based-scanner finished with 97 finding(s) in 22.55s. Rule scanner completed with 97 finding(s).
+2026-07-16T01:17:39 scanner-agent:started semgrep started.
+2026-07-16T01:18:50 scanner-agent:completed semgrep finished with 46 finding(s) in 70.92s. Semgrep completed with 46 finding(s).
+2026-07-16T01:18:50 scanner-agent:started gitleaks started.
+2026-07-16T01:18:52 scanner-agent:completed gitleaks finished with 3 finding(s) in 2.46s. Gitleaks completed with 3 finding(s).
+2026-07-16T01:18:52 filter-agent:completed Raw findings: 146, After filtering: 98, After dedup: 93, Security: 93, Quality: 0
+2026-07-16T01:18:53 batch-agent:completed Spring Framework completed with 93 finding(s).

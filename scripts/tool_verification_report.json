@@ -1,0 +1,126 @@
+{
+  "semgrep": {
+    "name": "semgrep",
+    "available": true,
+    "healthy": true,
+    "path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\.venv\\Scripts\\semgrep.EXE",
+    "version": "1.168.0",
+    "test_result": "available"
+  },
+  "bandit": {
+    "name": "bandit",
+    "available": true,
+    "healthy": true,
+    "path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\.venv\\Scripts\\bandit.EXE",
+    "version": "bandit.EXE 1.9.4\n  python version = 3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "test_result": "available",
+    "language_filter": [
+      "Python"
+    ]
+  },
+  "gitleaks": {
+    "name": "gitleaks",
+    "available": true,
+    "healthy": true,
+    "path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\tools\\gitleaks\\gitleaks.EXE",
+    "version": "8.30.1",
+    "test_result": "available"
+  },
+  "osv-scanner": {
+    "name": "osv-scanner",
+    "available": true,
+    "healthy": true,
+    "path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\tools\\osv-scanner\\osv-scanner.EXE",
+    "version": "osv-scanner version: 2.4.0\nosv-scalibr version: 0.4.5\ncommit: b56b5191101d5f27d4787d5583d8d01e9518a7af\nbuilt at: 2026-06-18T12:55:27Z",
+    "test_result": "available"
+  },
+  "pip-audit": {
+    "name": "pip-audit",
+    "available": true,
+    "healthy": true,
+    "path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\.venv\\Scripts\\pip-audit.EXE",
+    "version": "pip-audit 2.10.1",
+    "test_result": "available",
+    "language_filter": [
+      "Python"
+    ]
+  },
+  "codeql": {
+    "name": "codeql",
+    "available": true,
+    "healthy": true,
+    "path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\tools\\codeql\\codeql.EXE",
+    "version": "CodeQL command-line toolchain release 2.26.0.\nCopyright (C) 2019-2026 GitHub, Inc.\nUnpacked in: E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\tools\\codeql\n   Analysis results depend critically on separate",
+    "test_result": "available",
+    "language_filter": [
+      "JavaScript",
+      "C",
+      "Java",
+      "Python",
+      "C++"
+    ]
+  },
+  "joern-parse": {
+    "name": "joern-parse",
+    "available": true,
+    "healthy": false,
+    "path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\tools\\joern-cli\\bin\\joern-parse.BAT",
+    "version": "not probed: launcher may open an interactive JVM session on Windows",
+    "test_result": "found_requires_deep_smoke",
+    "language_filter": [
+      "PHP",
+      "C",
+      "C++",
+      "Java"
+    ]
+  },
+  "trufflehog": {
+    "name": "trufflehog",
+    "available": false,
+    "path": "",
+    "version": "",
+    "test_result": "not_installed"
+  },
+  "docker": {
+    "name": "docker",
+    "available": true,
+    "healthy": true,
+    "path": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE",
+    "version": "Docker version 29.5.3, build d1c06ef",
+    "test_result": "available"
+  },
+  "npm": {
+    "name": "npm",
+    "available": true,
+    "healthy": true,
+    "path": "C:\\Program Files\\nodejs\\npm.CMD",
+    "version": "10.9.3",
+    "test_result": "available",
+    "language_filter": [
+      "JavaScript",
+      "TypeScript"
+    ]
+  },
+  "composer": {
+    "name": "composer",
+    "available": true,
+    "healthy": true,
+    "path": "E:\\Code\\semester6\\AgentAudit\\tools-runtime\\composer\\composer.BAT",
+    "version": "Composer version 2.10.2 2026-07-01 11:24:45\nPHP version 8.3.32 (E:\\Code\\semester6\\AgentAudit\\tools-runtime\\php\\php.exe)\nRun the \"diagnose\" command to get more detailed diagnostics output.",
+    "test_result": "available",
+    "language_filter": [
+      "PHP"
+    ]
+  },
+  "go": {
+    "name": "go",
+    "available": true,
+    "healthy": true,
+    "path": "C:\\Program Files\\Go\\bin\\go.EXE",
+    "version": "go version go1.26.5 windows/amd64",
+    "test_result": "available",
+    "language_filter": [
+      "Go"
+    ]
+  }
+}

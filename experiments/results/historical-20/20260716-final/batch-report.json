@@ -1,0 +1,677 @@
+{
+  "generated_at": "2026-07-15T17:42:18.110241+00:00",
+  "manifest_path": "targets\\evaluation-historical-20.json",
+  "output_dir": "experiments\\results\\historical-20\\20260716-final",
+  "total_targets": 20,
+  "scanned_targets": 20,
+  "skipped_targets": 0,
+  "failed_targets": 0,
+  "total_findings": 5542,
+  "severity_counts": {
+    "Critical": 265,
+    "High": 1179,
+    "Medium": 4016,
+    "Low": 82,
+    "Info": 0
+  },
+  "scanner_status_counts": {
+    "gitleaks:completed": 20,
+    "rule-based-scanner:completed": 20,
+    "semgrep:completed": 19,
+    "semgrep:failed": 1
+  },
+  "target_results": [
+    {
+      "name": "OpenVPN",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/OpenVPN/openvpn",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\openvpn-master",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\openvpn",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\openvpn\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\openvpn\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\openvpn\\audit-report.html",
+      "source_files": 298,
+      "findings": 224,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 213,
+        "semgrep": 38,
+        "gitleaks": 15
+      },
+      "severity_counts": {
+        "Critical": 1,
+        "High": 38,
+        "Medium": 185,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "MacCMS v10",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/magicblack/maccms10",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\maccms10-master",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\maccms-v10",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\maccms-v10\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\maccms-v10\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\maccms-v10\\audit-report.html",
+      "source_files": 511,
+      "findings": 424,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 306,
+        "semgrep": 255,
+        "gitleaks": 5
+      },
+      "severity_counts": {
+        "Critical": 9,
+        "High": 121,
+        "Medium": 294,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "Django",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/django/django",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\django-main",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\django",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\django\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\django\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\django\\audit-report.html",
+      "source_files": 2802,
+      "findings": 600,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 401,
+        "semgrep": 612,
+        "gitleaks": 6
+      },
+      "severity_counts": {
+        "Critical": 8,
+        "High": 126,
+        "Medium": 411,
+        "Low": 55,
+        "Info": 0
+      }
+    },
+    {
+      "name": "Flask",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/pallets/flask",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\flask-main",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\flask",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\flask\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\flask\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\flask\\audit-report.html",
+      "source_files": 63,
+      "findings": 8,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 13,
+        "semgrep": 17,
+        "gitleaks": 6
+      },
+      "severity_counts": {
+        "Critical": 0,
+        "High": 3,
+        "Medium": 5,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "FastAPI",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/fastapi/fastapi",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\fastapi-master",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\fastapi",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\fastapi\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\fastapi\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\fastapi\\audit-report.html",
+      "source_files": 561,
+      "findings": 44,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 15,
+        "semgrep": 33,
+        "gitleaks": 6
+      },
+      "severity_counts": {
+        "Critical": 2,
+        "High": 15,
+        "Medium": 27,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "Express",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/expressjs/express",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\express-master",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\express",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\express\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\express\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\express\\audit-report.html",
+      "source_files": 109,
+      "findings": 6,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 0,
+        "semgrep": 48,
+        "gitleaks": 0
+      },
+      "severity_counts": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 6,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "Axios",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/axios/axios",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\axios-1.x",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\axios",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\axios\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\axios\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\axios\\audit-report.html",
+      "source_files": 151,
+      "findings": 38,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 20,
+        "semgrep": 52,
+        "gitleaks": 2
+      },
+      "severity_counts": {
+        "Critical": 0,
+        "High": 3,
+        "Medium": 34,
+        "Low": 1,
+        "Info": 0
+      }
+    },
+    {
+      "name": "Laravel Framework",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/laravel/framework",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\framework-13.x",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\laravel-framework",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\laravel-framework\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\laravel-framework\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\laravel-framework\\audit-report.html",
+      "source_files": 1449,
+      "findings": 93,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 166,
+        "semgrep": 41,
+        "gitleaks": 0
+      },
+      "severity_counts": {
+        "Critical": 25,
+        "High": 29,
+        "Medium": 39,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "WordPress Develop",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/WordPress/wordpress-develop",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\wordpress-develop-trunk",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\wordpress-develop",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\wordpress-develop\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\wordpress-develop\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\wordpress-develop\\audit-report.html",
+      "source_files": 2757,
+      "findings": 447,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 300,
+        "semgrep": 234,
+        "gitleaks": 1
+      },
+      "severity_counts": {
+        "Critical": 19,
+        "High": 110,
+        "Medium": 318,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "Spring Framework",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/spring-projects/spring-framework",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\spring-framework-main",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\spring-framework",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\spring-framework\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\spring-framework\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\spring-framework\\audit-report.html",
+      "source_files": 7534,
+      "findings": 93,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 97,
+        "semgrep": 46,
+        "gitleaks": 3
+      },
+      "severity_counts": {
+        "Critical": 4,
+        "High": 7,
+        "Medium": 82,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "Apache Struts",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/apache/struts",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\struts-main",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\apache-struts",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\apache-struts\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\apache-struts\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\apache-struts\\audit-report.html",
+      "source_files": 1939,
+      "findings": 70,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 23,
+        "semgrep": 67,
+        "gitleaks": 0
+      },
+      "severity_counts": {
+        "Critical": 1,
+        "High": 4,
+        "Medium": 65,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "Gogs",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/gogs/gogs",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\gogs-main",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\gogs",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\gogs\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\gogs\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\gogs\\audit-report.html",
+      "source_files": 440,
+      "findings": 83,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 92,
+        "semgrep": 296,
+        "gitleaks": 0
+      },
+      "severity_counts": {
+        "Critical": 0,
+        "High": 8,
+        "Medium": 75,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "Gitea",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/go-gitea/gitea",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\gitea-main",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\gitea",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\gitea\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\gitea\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\gitea\\audit-report.html",
+      "source_files": 2146,
+      "findings": 174,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 42,
+        "semgrep": 199,
+        "gitleaks": 58
+      },
+      "severity_counts": {
+        "Critical": 1,
+        "High": 21,
+        "Medium": 152,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "Kubernetes",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\kubernetes-master",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\kubernetes",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\kubernetes\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\kubernetes\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\kubernetes\\audit-report.html",
+      "source_files": 10402,
+      "findings": 270,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 306,
+        "semgrep": 844,
+        "gitleaks": 311
+      },
+      "severity_counts": {
+        "Critical": 23,
+        "High": 29,
+        "Medium": 192,
+        "Low": 26,
+        "Info": 0
+      }
+    },
+    {
+      "name": "HashiCorp Vault",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/hashicorp/vault",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\vault-main",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\hashicorp-vault",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\hashicorp-vault\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\hashicorp-vault\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\hashicorp-vault\\audit-report.html",
+      "source_files": 3613,
+      "findings": 372,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 221,
+        "semgrep": 241,
+        "gitleaks": 349
+      },
+      "severity_counts": {
+        "Critical": 151,
+        "High": 91,
+        "Medium": 130,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "Ansible",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/ansible/ansible",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\ansible-devel",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\ansible",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\ansible\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\ansible\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\ansible\\audit-report.html",
+      "source_files": 1741,
+      "findings": 149,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 179,
+        "semgrep": 55,
+        "gitleaks": 4
+      },
+      "severity_counts": {
+        "Critical": 3,
+        "High": 77,
+        "Medium": 69,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "curl",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/curl/curl",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\curl-master",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\curl",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\curl\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\curl\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\curl\\audit-report.html",
+      "source_files": 769,
+      "findings": 442,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 537,
+        "semgrep": 56,
+        "gitleaks": 25
+      },
+      "severity_counts": {
+        "Critical": 0,
+        "High": 94,
+        "Medium": 348,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "OpenSSL",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/openssl/openssl",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\openssl-master",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\openssl",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\openssl\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\openssl\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\openssl\\audit-report.html",
+      "source_files": 1803,
+      "findings": 558,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "failed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 646,
+        "semgrep": 0,
+        "gitleaks": 6949
+      },
+      "severity_counts": {
+        "Critical": 16,
+        "High": 119,
+        "Medium": 423,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "Redis",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/redis/redis",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\redis-unstable",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\redis",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\redis\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\redis\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\redis\\audit-report.html",
+      "source_files": 610,
+      "findings": 964,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 1069,
+        "semgrep": 164,
+        "gitleaks": 0
+      },
+      "severity_counts": {
+        "Critical": 0,
+        "High": 170,
+        "Medium": 794,
+        "Low": 0,
+        "Info": 0
+      }
+    },
+    {
+      "name": "Apache HTTP Server",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/apache/httpd",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\httpd-trunk",
+      "report_dir": "experiments\\results\\historical-20\\20260716-final\\targets\\apache-http-server",
+      "json_report": "experiments\\results\\historical-20\\20260716-final\\targets\\apache-http-server\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-final\\targets\\apache-http-server\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-final\\targets\\apache-http-server\\audit-report.html",
+      "source_files": 485,
+      "findings": 483,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "rule-based-scanner": "completed",
+        "semgrep": "completed",
+        "gitleaks": "completed"
+      },
+      "scanner_findings": {
+        "rule-based-scanner": 487,
+        "semgrep": 20,
+        "gitleaks": 4
+      },
+      "severity_counts": {
+        "Critical": 2,
+        "High": 114,
+        "Medium": 367,
+        "Low": 0,
+        "Info": 0
+      }
+    }
+  ],
+  "llm_budget": {
+    "total_calls": 0,
+    "total_cost_cny": 0.0,
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "soft_limit_cny": 120.0,
+    "hard_limit_cny": 150.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {},
+    "by_role": {}
+  }
+}

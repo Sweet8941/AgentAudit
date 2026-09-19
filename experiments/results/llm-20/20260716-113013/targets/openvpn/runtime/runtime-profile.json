@@ -1,0 +1,12 @@
+{
+  "kind": "unknown",
+  "framework": "unknown",
+  "start_command": "",
+  "port": 0,
+  "confidence": "Low",
+  "evidence": [
+    "No reliable service startup command was detected."
+  ],
+  "docker_available": true,
+  "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+}

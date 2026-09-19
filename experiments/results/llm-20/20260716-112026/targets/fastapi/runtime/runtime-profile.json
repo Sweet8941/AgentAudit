@@ -1,0 +1,17 @@
+{
+  "kind": "python",
+  "framework": "FastAPI",
+  "start_command": "python -m uvicorn docs_src.additional_responses.tutorial001:app --host 0.0.0.0 --port 8000",
+  "port": 8000,
+  "confidence": "High",
+  "evidence": [
+    "Found FastAPI application: docs_src/additional_responses/tutorial001.py::app"
+  ],
+  "entry": {
+    "file": "docs_src/additional_responses/tutorial001.py",
+    "module": "docs_src.additional_responses.tutorial001",
+    "variable": "app"
+  },
+  "docker_available": true,
+  "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+}

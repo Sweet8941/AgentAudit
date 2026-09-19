@@ -1,0 +1,999 @@
+{
+  "name": "semgrep",
+  "status": "completed",
+  "message": "Semgrep completed with 20 finding(s).",
+  "findings_count": 20,
+  "duration_seconds": 108.242,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-112026\\targets\\apache-http-server\\tool-execution\\semgrep-execution.json",
+  "findings": [
+    {
+      "finding_id": "72b1e28923ab",
+      "title": "This link points to a plaintext HTTP URL. Prefer an encrypted HTTPS URL if possible.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "docs/icons/README.html",
+      "line": 19,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `html.security.plaintext-http-link.plaintext-http-link` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "html.security.plaintext-http-link.plaintext-http-link",
+        "semgrep_metadata": {
+          "category": "security",
+          "technology": [
+            "html"
+          ],
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "confidence": "HIGH",
+          "subcategory": [
+            "vuln"
+          ],
+          "references": [
+            "https://cwe.mitre.org/data/definitions/319.html"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/html.security.plaintext-http-link.plaintext-http-link",
+          "shortlink": "https://sg.run/RA5q"
+        }
+      }
+    },
+    {
+      "finding_id": "8279ed37347e",
+      "title": "bcrypt hash detected",
+      "category": "CWE-798: Use of Hard-coded Credentials",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/misc/password_encryptions.html.en",
+      "line": 73,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-798: Use of Hard-coded Credentials"
+          ],
+          "category": "security",
+          "technology": [
+            "secrets",
+            "bcrypt"
+          ],
+          "confidence": "LOW",
+          "owasp": [
+            "A07:2021 - Identification and Authentication Failures",
+            "A07:2025 - Authentication Failures"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Hard-coded Secrets"
+          ],
+          "source": "https://semgrep.dev/r/generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+          "shortlink": "https://sg.run/3A8G"
+        }
+      }
+    },
+    {
+      "finding_id": "9fc67ed76dbc",
+      "title": "bcrypt hash detected",
+      "category": "CWE-798: Use of Hard-coded Credentials",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/misc/password_encryptions.html.fr.utf8",
+      "line": 77,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-798: Use of Hard-coded Credentials"
+          ],
+          "category": "security",
+          "technology": [
+            "secrets",
+            "bcrypt"
+          ],
+          "confidence": "LOW",
+          "owasp": [
+            "A07:2021 - Identification and Authentication Failures",
+            "A07:2025 - Authentication Failures"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Hard-coded Secrets"
+          ],
+          "source": "https://semgrep.dev/r/generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+          "shortlink": "https://sg.run/3A8G"
+        }
+      }
+    },
+    {
+      "finding_id": "96f02178510d",
+      "title": "bcrypt hash detected",
+      "category": "CWE-798: Use of Hard-coded Credentials",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/misc/password_encryptions.xml",
+      "line": 68,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-798: Use of Hard-coded Credentials"
+          ],
+          "category": "security",
+          "technology": [
+            "secrets",
+            "bcrypt"
+          ],
+          "confidence": "LOW",
+          "owasp": [
+            "A07:2021 - Identification and Authentication Failures",
+            "A07:2025 - Authentication Failures"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Hard-coded Secrets"
+          ],
+          "source": "https://semgrep.dev/r/generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+          "shortlink": "https://sg.run/3A8G"
+        }
+      }
+    },
+    {
+      "finding_id": "b708477f9845",
+      "title": "bcrypt hash detected",
+      "category": "CWE-798: Use of Hard-coded Credentials",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/misc/password_encryptions.xml.fr",
+      "line": 76,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-798: Use of Hard-coded Credentials"
+          ],
+          "category": "security",
+          "technology": [
+            "secrets",
+            "bcrypt"
+          ],
+          "confidence": "LOW",
+          "owasp": [
+            "A07:2021 - Identification and Authentication Failures",
+            "A07:2025 - Authentication Failures"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Hard-coded Secrets"
+          ],
+          "source": "https://semgrep.dev/r/generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash",
+          "shortlink": "https://sg.run/3A8G"
+        }
+      }
+    },
+    {
+      "finding_id": "f36849ba3608",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/mod/mod_proxy_wstunnel.html.en",
+      "line": 50,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    },
+    {
+      "finding_id": "5126ed1c7bbe",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/mod/mod_proxy_wstunnel.html.en",
+      "line": 58,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    },
+    {
+      "finding_id": "2b96fb833872",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/mod/mod_proxy_wstunnel.html.en",
+      "line": 70,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    },
+    {
+      "finding_id": "dbbabcf627d8",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/mod/mod_proxy_wstunnel.html.fr.utf8",
+      "line": 52,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    },
+    {
+      "finding_id": "16f8d52b27ab",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/mod/mod_proxy_wstunnel.html.fr.utf8",
+      "line": 59,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    },
+    {
+      "finding_id": "8a41f1fd3eaf",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/mod/mod_proxy_wstunnel.html.fr.utf8",
+      "line": 71,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    },
+    {
+      "finding_id": "cb7d899db9d0",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/mod/mod_proxy_wstunnel.xml",
+      "line": 49,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    },
+    {
+      "finding_id": "4cbcac5aaf25",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/mod/mod_proxy_wstunnel.xml",
+      "line": 58,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    },
+    {
+      "finding_id": "19d373ac0cb7",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/mod/mod_proxy_wstunnel.xml",
+      "line": 71,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    },
+    {
+      "finding_id": "12a2933c99fe",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/mod/mod_proxy_wstunnel.xml.fr",
+      "line": 53,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    },
+    {
+      "finding_id": "1afbcdb05bb4",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/mod/mod_proxy_wstunnel.xml.fr",
+      "line": 62,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    },
+    {
+      "finding_id": "6a48c974909e",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs/manual/mod/mod_proxy_wstunnel.xml.fr",
+      "line": 76,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    },
+    {
+      "finding_id": "e747db2af152",
+      "title": "RegExp() called with a `options` function argument, this might allow an attacker to cause a Regular Expression Denial-of-Service (ReDoS) within your application as RegExP blocks the main thread. For this reason, it is recommended to use hardcoded regexes instead. If your regex is run on user-controlled input, consider performing input validation or use a regex checking/sanitization library such as https://www.npmjs.com/package/recheck to verify that the regex does not appear vulnerable to ReDoS.",
+      "category": "CWE-1333: Inefficient Regular Expression Complexity",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "docs/manual/style/scripts/prettify.js",
+      "line": 895,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+        "semgrep_metadata": {
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "cwe": [
+            "CWE-1333: Inefficient Regular Expression Complexity"
+          ],
+          "references": [
+            "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS"
+          ],
+          "source-rule-url": "https://github.com/nodesecurity/eslint-plugin-security/blob/master/rules/detect-non-literal-regexp.js",
+          "category": "security",
+          "technology": [
+            "javascript"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Denial-of-Service (DoS)"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "shortlink": "https://sg.run/gr65"
+        }
+      }
+    },
+    {
+      "finding_id": "62456678e1ff",
+      "title": "RegExp() called with a `options` function argument, this might allow an attacker to cause a Regular Expression Denial-of-Service (ReDoS) within your application as RegExP blocks the main thread. For this reason, it is recommended to use hardcoded regexes instead. If your regex is run on user-controlled input, consider performing input validation or use a regex checking/sanitization library such as https://www.npmjs.com/package/recheck to verify that the regex does not appear vulnerable to ReDoS.",
+      "category": "CWE-1333: Inefficient Regular Expression Complexity",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "docs/manual/style/scripts/prettify.js",
+      "line": 904,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+        "semgrep_metadata": {
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "cwe": [
+            "CWE-1333: Inefficient Regular Expression Complexity"
+          ],
+          "references": [
+            "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS"
+          ],
+          "source-rule-url": "https://github.com/nodesecurity/eslint-plugin-security/blob/master/rules/detect-non-literal-regexp.js",
+          "category": "security",
+          "technology": [
+            "javascript"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Denial-of-Service (DoS)"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "shortlink": "https://sg.run/gr65"
+        }
+      }
+    },
+    {
+      "finding_id": "d9cc7a6e4951",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "modules/mappers/mod_rewrite.c",
+      "line": 611,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    }
+  ]
+}

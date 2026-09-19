@@ -1,0 +1,184 @@
+
+  ███████╗ █████╗ ███╗   ██╗██████╗ ██╗   ██╗ █████╗  █████╗ 
+  ██╔════╝██╔══██╗████╗  ██║██╔══██╗╚██╗ ██╔╝██╔══██╗██╔══██╗
+  ███████╗███████║██╔██╗ ██║██║  ██║ ╚████╔╝ ███████║███████║
+  ╚════██║██╔══██║██║╚██╗██║██║  ██║  ╚██╔╝  ██╔══██║██╔══██║
+  ███████║██║  ██║██║ ╚████║██████╔╝   ██║   ██║  ██║██║  ██║
+  ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝    ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝
+
+╭────────────────────────────────────────────────────╮
+│ ✵ Welcome to Sandyaa                               │
+│                                                    │
+│   Autonomous security bug hunter                   │
+│   no API key  ·  powered by Claude Code            │
+│                                                    │
+│ …atasets/ground-truth/checkouts/express-vulnerable │
+│   v1.0.0                                           │
+╰────────────────────────────────────────────────────╯
+
+→ Forcing all Claude tasks to: OPUS
+  (1M context — chunks can be larger; cost is ~5× sonnet)
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+[MODEL REGISTRY] No GEMINI_API_KEY — using static Gemini defaults
+Target: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/express-vulnerable
+Mode: complete
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+Findings will be saved to: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/experiments/results/baselines/sandyaa-official/20260717-011207-v4pro-baseline6-r1/express-vulnerable/findings/express-vulnerable-<hash>
+Target boundary: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/express-vulnerable
+⚡ Scanning codebase...    ⚡ Scanning codebase...                                                                                    Found 224 files
+                                                  ✓ Found 152 files
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+Files to process: 152
+
+
+  ✽ SANDYAA — Security Bug Hunter
+  Target: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/express-vulnerable
+  ──────────────────────────────────────────────────
+
+  · Codebase Mapping
+Phase 2: Systematic coverage (152 files remaining)
+
+
+[systematic] Chunk 1 (15 files | ~11 chunks remaining)
+  Starting with 15 files/chunk (baseline from config, will adapt)
+  · Chunking Files
+    04:07:37 Chunk 1: analyzing 15 files
+  Planning: examining 15 files...     DEBUG: First input file: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/express-vulnerable/index.js
+    DEBUG: Base path: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/express-vulnerable
+    DEBUG: First absolute file: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/express-vulnerable/index.js
+    DEBUG: First relative file: index.js
+    ✓ All 15 files validated
+    🎯 Filtering 15 files for security relevance...
+    ✓ Filtered to 9/15 security-relevant files (40% reduction)
+    Patterns: user_input(9), network_ops(5), memory_unsafe(1)
+  → Planning: examining 9 files to determine needed analyses...
+      ⚡ Planning analyses (examining 9 files)...🚀 [EXECUTING] CLAUDE (opus)...
+                                                                                                          ⚠ Planning failed: Claude CLI exited with code 1
+Error: {"type":"system","subtype":"init","cwd":"/mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/express-vulnerable","session_id":"4aece7b2-4400-454c-af3b-5c30fbed7c53","tools":["Task","Bash","CronCreate","CronDelete","CronList","DesignSync","Edit","EnterWorktree","ExitWorktree","NotebookEdit","Read","ReportFindings","ScheduleWakeup","SendMessage","Skill","TaskCreate","TaskGet","TaskList","TaskOutput","TaskStop","TaskUpdate","WebFetch","WebSearch","Workflow","Write"],"mcp_s...
+Debug files: .sandyaa/tasks/7a0c76ff-fdb3-43d6-8c06-383e451b52dd-stderr.txt, .sandyaa/tasks/7a0c76ff-fdb3-43d6-8c06-383e451b52dd-stdout-debug.txt
+    Plan: comprehensive-security-analysis-with-learnings
+    Reasoning: Comprehensive analysis with accumulated learnings (planning failed but using research data)
+
+  → Reading files and mapping data flows...
+🚀 [EXECUTING] CLAUDE (opus)...
+Error: Error: Context analysis failed: Claude CLI exited with code 1
+Error: {"type":"system","subtype":"init","cwd":"/mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/express-vulnerable","session_id":"4376c26b-d0e2-4614-aaed-c7f6eee0ab58","tools":["Task","Bash","CronCreate","CronDelete","CronList","DesignSync","Edit","EnterWorktree","ExitWorktree","NotebookEdit","Read","ReportFindings","ScheduleWakeup","SendMessage","Skill","TaskCreate","TaskGet","TaskList","TaskOutput","TaskStop","TaskUpdate","WebFetch","WebSearch","Workflow","Write"],"mcp_s...
+Debug files: .sandyaa/tasks/9e840640-e6fb-4eb1-93a6-46e6fefec61e-stderr.txt, .sandyaa/tasks/9e840640-e6fb-4eb1-93a6-46e6fefec61e-stdout-debug.txt
+    at ContextAnalyzer.analyze (file:///mnt/e/Code/semester6/AgentAudit/Sandyaa/sandyaa-main/dist/analyzer/context-analyzer.js:333:19)
+    at async Orchestrator.run (file:///mnt/e/Code/semester6/AgentAudit/Sandyaa/sandyaa-main/dist/orchestrator/orchestrator.js:220:35)
+    at async Command.<anonymous> (file:///mnt/e/Code/semester6/AgentAudit/Sandyaa/sandyaa-main/dist/index.js:109:9)

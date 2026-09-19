@@ -1,0 +1,113 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 6 finding(s).",
+  "findings_count": 6,
+  "duration_seconds": 0.575,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\flask\\tool-execution\\gitleaks-execution.json",
+  "findings": [
+    {
+      "finding_id": "d7d226599098",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/tutorial/deploy.rst",
+      "line": 73,
+      "snippet": "SECRET_KEY = 'REDACTED'",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/flask-main/docs/tutorial/deploy.rst:generic-api-key:73"
+      }
+    },
+    {
+      "finding_id": "47d079680915",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/config.rst",
+      "line": 41,
+      "snippet": "SECRET_KEY='REDACTED'",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/flask-main/docs/config.rst:generic-api-key:41"
+      }
+    },
+    {
+      "finding_id": "c63ee06765ef",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/config.rst",
+      "line": 395,
+      "snippet": "SECRET_KEY = 'REDACTED'",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/flask-main/docs/config.rst:generic-api-key:395"
+      }
+    },
+    {
+      "finding_id": "e9388d8da80e",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/config.rst",
+      "line": 442,
+      "snippet": "FLASK_SECRET_KEY=\"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/flask-main/docs/config.rst:generic-api-key:442"
+      }
+    },
+    {
+      "finding_id": "af0e3f7d504f",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/config.rst",
+      "line": 460,
+      "snippet": "FLASK_SECRET_KEY=\"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/flask-main/docs/config.rst:generic-api-key:460"
+      }
+    },
+    {
+      "finding_id": "46cf6dd32f46",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/config.rst",
+      "line": 469,
+      "snippet": "FLASK_SECRET_KEY = \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/flask-main/docs/config.rst:generic-api-key:469"
+      }
+    }
+  ]
+}

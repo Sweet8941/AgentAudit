@@ -1,0 +1,5213 @@
+{
+  "name": "rule-based-scanner",
+  "status": "completed",
+  "message": "Rule scanner completed with 306 finding(s).",
+  "findings_count": 306,
+  "duration_seconds": 61.064,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\kubernetes\\tool-execution\\rule-based-scanner-execution.json",
+  "findings": [
+    {
+      "finding_id": "535166fc1c79",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "cmd/kube-apiserver/app/testing/testserver.go",
+      "line": 66,
+      "snippet": "const ecdsaPrivateKey = `-----BEGIN EC PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b2364b9d084d",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "cmd/kubeadm/app/preflight/checks_test.go",
+      "line": 123,
+      "snippet": "-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a6d6f14ae28a",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "pkg/kubelet/certificate/transport_test.go",
+      "line": 51,
+      "snippet": "-----END CERTIFICATE-----`, `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "eaacb3766bb4",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "pkg/kubelet/certificate/transport_test.go",
+      "line": 78,
+      "snippet": "-----END CERTIFICATE-----`, `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "16d2ff9930d8",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "pkg/serviceaccount/jwt_test.go",
+      "line": 70,
+      "snippet": "const rsaPrivateKey = `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a1ac9cd17ef7",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "pkg/serviceaccount/jwt_test.go",
+      "line": 101,
+      "snippet": "const ecdsaPrivateKey = `-----BEGIN EC PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e370151ce3d8",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "plugin/pkg/admission/imagepolicy/certs_test.go",
+      "line": 64,
+      "snippet": "var serverKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b29c89528356",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "plugin/pkg/admission/imagepolicy/certs_test.go",
+      "line": 112,
+      "snippet": "var clientKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4cc76ab734c7",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiextensions-apiserver/test/integration/conversion/webhook.go",
+      "line": 235,
+      "snippet": "var localhostKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "52d11ba57578",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apimachinery/pkg/util/httpstream/spdy/roundtripper_test.go",
+      "line": 737,
+      "snippet": "var exampleKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "cd88607575ab",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apimachinery/pkg/util/httpstream/spdy/roundtripper_test.go",
+      "line": 789,
+      "snippet": "var localhostKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "67eeaa34101b",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apimachinery/pkg/util/proxy/dial_test.go",
+      "line": 203,
+      "snippet": "var localhostKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "9a2ce8ace404",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apimachinery/pkg/util/proxy/upgradeaware_test.go",
+      "line": 1235,
+      "snippet": "var exampleKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "24952e04394e",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/admission/plugin/webhook/testcerts/certs.go",
+      "line": 22,
+      "snippet": "var CAKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "22bbee5b90e5",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/admission/plugin/webhook/testcerts/certs.go",
+      "line": 71,
+      "snippet": "var BadCAKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c7923315bb13",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/admission/plugin/webhook/testcerts/certs.go",
+      "line": 120,
+      "snippet": "var ServerKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b78d679cd871",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/admission/plugin/webhook/testcerts/certs.go",
+      "line": 169,
+      "snippet": "var ClientKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3142673eda5f",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/server/dynamiccertificates/tlsconfig_test.go",
+      "line": 26,
+      "snippet": "var serverKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "8d85aa40539a",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/server/filters/timeout_test.go",
+      "line": 563,
+      "snippet": "var tsKey = []byte(`-----BEGIN PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b5d3265f3513",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/server/graceful_shutdown_test.go",
+      "line": 65,
+      "snippet": "var backendKey = []byte(`-----BEGIN PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "46c6c52abc87",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/storage/etcd3/testing/testingcert/certificates.go",
+      "line": 91,
+      "snippet": "-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "208e7157c854",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/certs_test.go",
+      "line": 22,
+      "snippet": "var caKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3d9198a8202e",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/certs_test.go",
+      "line": 132,
+      "snippet": "var serverKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ebd8a3b69bbc",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/certs_test.go",
+      "line": 199,
+      "snippet": "var clientKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f064e3817f7d",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/x509metrics/server_cert_deprecations_test.go",
+      "line": 102,
+      "snippet": "var serverKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "407984e5958a",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/plugin/pkg/authenticator/token/webhook/certs_test.go",
+      "line": 62,
+      "snippet": "var serverKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "af91e81fdcc1",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/plugin/pkg/authenticator/token/webhook/certs_test.go",
+      "line": 110,
+      "snippet": "var clientKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "17c71a4a1d13",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/plugin/pkg/authorizer/webhook/certs_test.go",
+      "line": 62,
+      "snippet": "var serverKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "6ee832ddc837",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/apiserver/plugin/pkg/authorizer/webhook/certs_test.go",
+      "line": 110,
+      "snippet": "var clientKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0d472398dc9a",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/client-go/plugin/pkg/client/auth/exec/exec_test.go",
+      "line": 67,
+      "snippet": "keyData = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e3ab352809ba",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/client-go/transport/transport_test.go",
+      "line": 68,
+      "snippet": "keyData = `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "456fcc01699f",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/client-go/util/certificate/certificate_manager_test.go",
+      "line": 58,
+      "snippet": "-----END CERTIFICATE-----`, `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7dc19fd2d5c9",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/client-go/util/certificate/certificate_manager_test.go",
+      "line": 103,
+      "snippet": "-----END CERTIFICATE-----`, `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f79ede6f2fc2",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/client-go/util/certificate/certificate_manager_test.go",
+      "line": 137,
+      "snippet": "-----END CERTIFICATE-----`, `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "87188cf1e3b6",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/client-go/util/certificate/certificate_manager_test.go",
+      "line": 162,
+      "snippet": "-----END CERTIFICATE-----`, `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "927a56adb333",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/client-go/util/certificate/certificate_manager_test.go",
+      "line": 187,
+      "snippet": "-----END CERTIFICATE-----`, `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5918307e192a",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/client-go/util/keyutil/key_test.go",
+      "line": 27,
+      "snippet": "rsaPrivateKey = `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ac6bc81aa729",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/client-go/util/keyutil/key_test.go",
+      "line": 94,
+      "snippet": "-----BEGIN EC PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2edc1a9e77f7",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/client-go/util/keyutil/key_test.go",
+      "line": 102,
+      "snippet": "ecdsaPrivateKey = `-----BEGIN EC PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "cfcf66b05e92",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/kube-aggregator/pkg/apiserver/handler_proxy_test.go",
+      "line": 635,
+      "snippet": "-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b6a6f9ba6d46",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/kube-aggregator/pkg/apiserver/handler_proxy_test.go",
+      "line": 707,
+      "snippet": "var svcKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ad9989a8f93b",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/create/create_secret_tls_test.go",
+      "line": 43,
+      "snippet": "var rsaKeyPEM = `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4bd7ec2a0fa1",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/create/create_secret_tls_test.go",
+      "line": 54,
+      "snippet": "const mismatchRSAKeyPEM = `-----BEGIN PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e563b57e3b7e",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "staging/src/k8s.io/legacy-cloud-providers/vsphere/vsphere_test.go",
+      "line": 85,
+      "snippet": "var localhostKey = `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4ed7c74de421",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/cmd/kubeconfig.sh",
+      "line": 122,
+      "snippet": "-----BEGIN PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Shell"
+      }
+    },
+    {
+      "finding_id": "b121207369b4",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/e2e_node/services/apiserver.go",
+      "line": 38,
+      "snippet": "ecdsaPrivateKey = `-----BEGIN EC PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b64522b074e8",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/integration/apiserver/admissionwebhook/admission_test.go",
+      "line": 1756,
+      "snippet": "var localhostKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "52bbf13692b5",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/integration/apiserver/certreload/certreload_test.go",
+      "line": 333,
+      "snippet": "var serverKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "74ee080b637b",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/integration/apiserver/certreload/certreload_test.go",
+      "line": 382,
+      "snippet": "var anotherServerKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "6cf78c8540f1",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/integration/auth/svcaccttoken_test.go",
+      "line": 57,
+      "snippet": "ecdsaPrivateKey = `-----BEGIN EC PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3f00a220d9ee",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/integration/etcd/server.go",
+      "line": 59,
+      "snippet": "const ecdsaPrivateKey = `-----BEGIN EC PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "28533921b49a",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/integration/framework/test_server.go",
+      "line": 47,
+      "snippet": "const ecdsaPrivateKey = `-----BEGIN EC PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c377d45e44f3",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/utils/admission_webhook.go",
+      "line": 112,
+      "snippet": "var LocalhostKey = []byte(`-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "86b14edda49f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 37,
+      "snippet": "{BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"}, `\"abcdef.abcdef0123456789\"`},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "260aa86c742e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 70,
+      "snippet": "{`\"abcdef.abcdef0123456789\"`, &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"}, false},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3d2937766f18",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 71,
+      "snippet": "{`\"123456.aabbccddeeffgghh\"`, &BootstrapTokenString{ID: \"123456\", Secret: \"aabbccddeeffgghh\"}, false},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1299887e0fc5",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 96,
+      "snippet": "{\"\", &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d12e73c8ebe0",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 150,
+      "snippet": "{BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"}, \"abcdef.abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "41fd4701761c",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 175,
+      "snippet": "{token: \"1234567890123456789012\", expectedError: true, bts: nil},   // invalid parcel size",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "9f946607f9fb",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 176,
+      "snippet": "{token: \"12345.1234567890123456\", expectedError: true, bts: nil},   // invalid parcel size",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e38685d96265",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 177,
+      "snippet": "{token: \".1234567890123456\", expectedError: true, bts: nil},        // invalid parcel size",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a30dd3609196",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 179,
+      "snippet": "{token: \"123456:1234567890.123456\", expectedError: true, bts: nil}, // invalid separation",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "8bd69c690ee0",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 180,
+      "snippet": "{token: \"abcdef:1234567890123456\", expectedError: true, bts: nil},  // invalid separation",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "88337e531f10",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 181,
+      "snippet": "{token: \"Abcdef.1234567890123456\", expectedError: true, bts: nil},  // invalid token id",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "aa0921fd0fe8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 182,
+      "snippet": "{token: \"123456.AABBCCDDEEFFGGHH\", expectedError: true, bts: nil},  // invalid token secret",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "25bd550bc639",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 183,
+      "snippet": "{token: \"123456.AABBCCD-EEFFGGHH\", expectedError: true, bts: nil},  // invalid character",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2b16be070a1a",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 184,
+      "snippet": "{token: \"abc*ef.1234567890123456\", expectedError: true, bts: nil},  // invalid character",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "8cbd179e66ac",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 185,
+      "snippet": "{token: \"abcdef.1234567890123456\", expectedError: false, bts: &BootstrapTokenString{ID: \"abcdef\", Secret: \"1234567890123456\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5195358096b4",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 186,
+      "snippet": "{token: \"123456.aabbccddeeffgghh\", expectedError: false, bts: &BootstrapTokenString{ID: \"123456\", Secret: \"aabbccddeeffgghh\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0b66a8a7d341",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 187,
+      "snippet": "{token: \"abcdef.abcdef0123456789\", expectedError: false, bts: &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1341ad649cd4",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 188,
+      "snippet": "{token: \"123456.1234560123456789\", expectedError: false, bts: &BootstrapTokenString{ID: \"123456\", Secret: \"1234560123456789\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e426cf4b4923",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 220,
+      "snippet": "{id: \"12345\", secret: \"1234567890123456\", expectedError: true, bts: nil},  // invalid parcel size",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0962499fe489",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 221,
+      "snippet": "{id: \"\", secret: \"1234567890123456\", expectedError: true, bts: nil},       // invalid parcel size",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a6d93778e5bc",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 223,
+      "snippet": "{id: \"Abcdef\", secret: \"1234567890123456\", expectedError: true, bts: nil}, // invalid token id",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2ce767cbc39e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 224,
+      "snippet": "{id: \"123456\", secret: \"AABBCCDDEEFFGGHH\", expectedError: true, bts: nil}, // invalid token secret",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a4496bd5abd4",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 225,
+      "snippet": "{id: \"123456\", secret: \"AABBCCD-EEFFGGHH\", expectedError: true, bts: nil}, // invalid character",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "19510b7eebb0",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 226,
+      "snippet": "{id: \"abc*ef\", secret: \"1234567890123456\", expectedError: true, bts: nil}, // invalid character",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "409abd0b4e31",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 227,
+      "snippet": "{id: \"abcdef\", secret: \"1234567890123456\", expectedError: false, bts: &BootstrapTokenString{ID: \"abcdef\", Secret: \"1234567890123456\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ef8bc2e404dd",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 228,
+      "snippet": "{id: \"123456\", secret: \"aabbccddeeffgghh\", expectedError: false, bts: &BootstrapTokenString{ID: \"123456\", Secret: \"aabbccddeeffgghh\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7a7d1d6fb339",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 229,
+      "snippet": "{id: \"abcdef\", secret: \"abcdef0123456789\", expectedError: false, bts: &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "77ad9849a443",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 230,
+      "snippet": "{id: \"123456\", secret: \"1234560123456789\", expectedError: false, bts: &BootstrapTokenString{ID: \"123456\", Secret: \"1234560123456789\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "08e9b691fe35",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 266,
+      "snippet": "Token:       &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0655cec72226",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 312,
+      "snippet": "Token:       &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "28118742c370",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 348,
+      "snippet": "Token: &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f45dd17bcf28",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 358,
+      "snippet": "Token:       &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d097e6857f19",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 370,
+      "snippet": "Token: &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "24cebe592878",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 384,
+      "snippet": "Token: &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a98bac7ac67c",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 398,
+      "snippet": "Token: &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "568aa3125159",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 415,
+      "snippet": "Token:  &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "615a9fabbfa7",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 428,
+      "snippet": "Token:  &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ed3b77dc8184",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 440,
+      "snippet": "Token:       &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "71a164670f5f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 500,
+      "snippet": "Token: &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c6a41563ac2d",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 543,
+      "snippet": "Token:       &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e4f17d021ea9",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 557,
+      "snippet": "Token: &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b1e2547ee39f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 585,
+      "snippet": "Token:  &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f5ff1fc9ab10",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 602,
+      "snippet": "Token:  &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5aeccaf5e61e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 616,
+      "snippet": "Token:  &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4196e0fd7f4f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/bootstraptoken/v1/utils_test.go",
+      "line": 634,
+      "snippet": "Token:       &BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a53072d48b7b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/v1beta3/doc.go",
+      "line": 166,
+      "snippet": "//\t- token: \"9a08jv.c0izixklcxtmnze7\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "29b3001076ee",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/v1beta3/doc.go",
+      "line": 169,
+      "snippet": "//\t- token: \"783bde.3f89s0fje9f38fhf\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7951494b3b49",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/v1beta4/doc.go",
+      "line": 158,
+      "snippet": "//\t- token: \"9a08jv.c0izixklcxtmnze7\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2297bd770197",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/v1beta4/doc.go",
+      "line": 161,
+      "snippet": "//\t- token: \"783bde.3f89s0fje9f38fhf\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a209490e558e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/validation/validation_test.go",
+      "line": 597,
+      "snippet": "Token: \"abcdef.1234567890123456@foobar\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "65b12be8f8e2",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/validation/validation_test.go",
+      "line": 608,
+      "snippet": "Token:             \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a5874b32a718",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/validation/validation_test.go",
+      "line": 623,
+      "snippet": "Token:             \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0c936268dfd2",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/validation/validation_test.go",
+      "line": 644,
+      "snippet": "Token:             \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a8f746432bf7",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/validation/validation_test.go",
+      "line": 665,
+      "snippet": "Token:             \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2d88c981fa46",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/validation/validation_test.go",
+      "line": 863,
+      "snippet": "Token: \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "523d11c0ce5d",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/validation/validation_test.go",
+      "line": 900,
+      "snippet": "Token: \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "43d5e22df5be",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/validation/validation_test.go",
+      "line": 907,
+      "snippet": "Token:                    \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4ddf329f065c",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/validation/validation_test.go",
+      "line": 916,
+      "snippet": "Token:                    \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "cd8d2de1ec2e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/kubeadm/validation/validation_test.go",
+      "line": 926,
+      "snippet": "Token:                    \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "76939f740235",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/apis/output/fuzzer/fuzzer.go",
+      "line": 42,
+      "snippet": "obj.Token = &bootstraptokenv1.BootstrapTokenString{ID: \"uvxdac\", Secret: \"fq35fuyue3kd4gda\"}",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c607f54b88e4",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/init_test.go",
+      "line": 43,
+      "snippet": "- token: \"abcdef.0123456789abcdef\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5ff815ad8cfa",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/init_test.go",
+      "line": 126,
+      "snippet": "Token:  &bootstraptokenv1.BootstrapTokenString{ID: \"abcdef\", Secret: \"0123456789abcdef\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a9786525434e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/join_test.go",
+      "line": 230,
+      "snippet": "Token:                    \"abcdef.0123456789abcdef\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b917408fbac2",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/token_test.go",
+      "line": 111,
+      "snippet": "token:         \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e5705d2e4d6e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/token_test.go",
+      "line": 118,
+      "snippet": "token:         \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "721ccfcd4829",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/token_test.go",
+      "line": 125,
+      "snippet": "token:         \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b4bdd60837e4",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/token_test.go",
+      "line": 132,
+      "snippet": "token:         \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "031cecbd1d7b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/token_test.go",
+      "line": 139,
+      "snippet": "token:         \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b987eaf7b119",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/token_test.go",
+      "line": 146,
+      "snippet": "token:         \"abcdef.1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e69a016d791e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/token_test.go",
+      "line": 355,
+      "snippet": "secret:       \"1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c9015562dbe9",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/token_test.go",
+      "line": 378,
+      "snippet": "secret:       \"1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "10ccd7f788e8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/token_test.go",
+      "line": 397,
+      "snippet": "secret:       \"1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1ffe5cc62bc5",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/token_test.go",
+      "line": 408,
+      "snippet": "secret:       \"1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7a7a0c5a4602",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/cmd/token_test.go",
+      "line": 420,
+      "snippet": "secret:       \"1234567890123456\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7d51c3f80615",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/discovery/discovery_test.go",
+      "line": 66,
+      "snippet": "Token: \"foo.bar@foobar\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "68e0ef1ce8d5",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/discovery/token/token_test.go",
+      "line": 93,
+      "snippet": "Token:        \"123456.abcdef1234567890\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "503deaba3f70",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/discovery/token/token_test.go",
+      "line": 110,
+      "snippet": "Token:        \"123456.abcdef1234567890\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "8dea17edfbf2",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/discovery/token/token_test.go",
+      "line": 126,
+      "snippet": "Token: \"123456.abcdef1234567890\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "112120d6b549",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/discovery/token/token_test.go",
+      "line": 155,
+      "snippet": "Token: \"123456.abcdef1234567890\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "088914837c29",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/discovery/token/token_test.go",
+      "line": 170,
+      "snippet": "Token: \"123456.abcdef1234567890\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "8bb478a1b96f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/discovery/token/token_test.go",
+      "line": 188,
+      "snippet": "Token: \"123456.abcdef1234567890\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1eadef3a9951",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/discovery/token/token_test.go",
+      "line": 205,
+      "snippet": "Token:        \"123456.abcdef1234567890\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1884b994f7d5",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/util/config/initconfiguration.go",
+      "line": 54,
+      "snippet": "Secret: \"0123456789abcdef\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "dc34da0a36e6",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/util/marshal_test.go",
+      "line": 126,
+      "snippet": "Token: &bootstraptokenv1.BootstrapTokenString{ID: \"abcdef\", Secret: \"abcdef0123456789\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b81586f94038",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/util/users/users_linux_test.go",
+      "line": 526,
+      "snippet": "passwd         = \"root:x:0:0:::/bin/bash\\nkubeadm-etcd:x:101:102:::/bin/false\\n\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7d6e7ddc60b2",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/util/users/users_linux_test.go",
+      "line": 551,
+      "snippet": "passwd         = \"root:x:0:0:::/bin/bash\\nkubeadm-etcd:x:101:102:::/bin/false\\n\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c9c2afa1892f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 79,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ae88bb47e0b8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 88,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "178499fb1834",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 104,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5830d4a0c6ab",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 113,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0c3e7291f838",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 129,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "34109b5d01fa",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 138,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "cfa9a8675e34",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 154,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2871720e3aa5",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 163,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "134757d491a8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 179,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "83008933e584",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 188,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "945b5f3d3486",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 204,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c232eb364e33",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 213,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0085fde9fa35",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 271,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "be35011f97a4",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 280,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "6f2662054a56",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 499,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0cbff35bef40",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 516,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4b1047d7a726",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 533,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f8645efa2ba8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 588,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c199ebf342df",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 597,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1d6ca2e0a7c9",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 641,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5cc91090b95e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 650,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "be7e23e00289",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 694,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f2132821a758",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 703,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "029962ddea3c",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 747,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "064aac9cf5a7",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/plugin/plugin_test.go",
+      "line": 756,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "78e6240d9081",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/secrets/secrets_test.go",
+      "line": 63,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3e86edd9fbd2",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/secrets/secrets_test.go",
+      "line": 83,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c3a0794e78af",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/secrets/secrets_test.go",
+      "line": 103,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1e7de23169e3",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/secrets/secrets_test.go",
+      "line": 123,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ddd28fa1fc05",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/secrets/secrets_test.go",
+      "line": 165,
+      "snippet": "Password: \"default-password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "9033a6ebf189",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/secrets/secrets_test.go",
+      "line": 180,
+      "snippet": "Password: \"default-password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "09687f591d00",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/secrets/secrets_test.go",
+      "line": 192,
+      "snippet": "Password: \"default-password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "34b6709fc50a",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/secrets/secrets_test.go",
+      "line": 207,
+      "snippet": "Password: \"default-password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0ec1873ae66d",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/secrets/secrets_test.go",
+      "line": 219,
+      "snippet": "Password: \"default-password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "088bdf5c5459",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/secrets/secrets_test.go",
+      "line": 227,
+      "snippet": "Password: \"default-password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "278c90c7e9c6",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/secrets/secrets_test.go",
+      "line": 239,
+      "snippet": "Password: \"default-password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "31a08aeb53b1",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/secrets/secrets_test.go",
+      "line": 254,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "206eb61739b7",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/credentialprovider/secrets/secrets_test.go",
+      "line": 258,
+      "snippet": "Password: \"default-password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "474fbbd8cba5",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/kubelet/kuberuntime/kuberuntime_image_test.go",
+      "line": 278,
+      "snippet": "\"index.docker.io/v1/\": {Username: \"built-in\", Password: \"password\", Provider: nil},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7ebe01287678",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/kubelet/kuberuntime/kuberuntime_image_test.go",
+      "line": 280,
+      "snippet": "&runtimeapi.AuthConfig{Username: \"built-in\", Password: \"password\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7a6afff84376",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/kubelet/kuberuntime/kuberuntime_image_test.go",
+      "line": 286,
+      "snippet": "\"extraneous\": {Username: \"built-in\", Password: \"password\", Provider: nil},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c8c5056832f6",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/kubelet/kuberuntime/kuberuntime_image_test.go",
+      "line": 294,
+      "snippet": "\"index.docker.io/v1/\": {Username: \"built-in\", Password: \"password\", Provider: nil},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d1287a95bf7c",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/kubelet/kuberuntime/kuberuntime_image_test.go",
+      "line": 296,
+      "snippet": "&runtimeapi.AuthConfig{Username: \"passed-user\", Password: \"passed-password\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "98595f6c18a4",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/kubelet/kuberuntime/kuberuntime_image_test.go",
+      "line": 302,
+      "snippet": "\"index.docker.io/v1/\": {Username: \"built-in\", Password: \"password\", Provider: nil},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "450ed35b197f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "pkg/kubelet/kuberuntime/kuberuntime_image_test.go",
+      "line": 304,
+      "snippet": "&runtimeapi.AuthConfig{Username: \"passed-user\", Password: \"passed-password\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "6fedeff87b27",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugin/pkg/auth/authorizer/node/node_authorizer_test.go",
+      "line": 405,
+      "snippet": "{User: node1, Decision: authorizer.DecisionAllow, Secret: \"node1-only\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "681469aebe5e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugin/pkg/auth/authorizer/node/node_authorizer_test.go",
+      "line": 406,
+      "snippet": "{User: node1, Decision: authorizer.DecisionAllow, Secret: \"node1-node2-only\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f1e4f69b0b54",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugin/pkg/auth/authorizer/node/node_authorizer_test.go",
+      "line": 407,
+      "snippet": "{User: node1, Decision: authorizer.DecisionAllow, Secret: \"shared-all\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "28489d273ede",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugin/pkg/auth/authorizer/node/node_authorizer_test.go",
+      "line": 409,
+      "snippet": "{User: node2, Decision: authorizer.DecisionNoOpinion, Secret: \"node1-only\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "bfce1950217c",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugin/pkg/auth/authorizer/node/node_authorizer_test.go",
+      "line": 410,
+      "snippet": "{User: node2, Decision: authorizer.DecisionAllow, Secret: \"node1-node2-only\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "305c3563f50e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugin/pkg/auth/authorizer/node/node_authorizer_test.go",
+      "line": 411,
+      "snippet": "{User: node2, Decision: authorizer.DecisionAllow, Secret: \"shared-all\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7555e8855db8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugin/pkg/auth/authorizer/node/node_authorizer_test.go",
+      "line": 413,
+      "snippet": "{User: node3, Decision: authorizer.DecisionNoOpinion, Secret: \"node1-only\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f742bab1a9e6",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugin/pkg/auth/authorizer/node/node_authorizer_test.go",
+      "line": 414,
+      "snippet": "{User: node3, Decision: authorizer.DecisionNoOpinion, Secret: \"node1-node2-only\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "35d4478f2c14",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugin/pkg/auth/authorizer/node/node_authorizer_test.go",
+      "line": 415,
+      "snippet": "{User: node3, Decision: authorizer.DecisionAllow, Secret: \"shared-all\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "deb0056c6994",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/apis/config/validation/validation_test.go",
+      "line": 60,
+      "snippet": "Secret: \"A/j5CnrWGB83ylcPkuUhm/6TSyrQtsNJtDPwPHNOj4Q=\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0a693a017745",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/apis/config/validation/validation_test.go",
+      "line": 88,
+      "snippet": "Secret: \"A/j5CnrWGB83ylcPkuUhm/6TSyrQtsNJtDPwPHNOj4Q=\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "122f51bace4a",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/apis/config/validation/validation_test.go",
+      "line": 94,
+      "snippet": "Secret: \"A/j5CnrWGB83ylcPkuUhm/6TSyrQtsNJtDPwPHNOj4Q=\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "76bb3cda05e2",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/apis/config/validation/validation_test.go",
+      "line": 107,
+      "snippet": "Secret: \"A/j5CnrWGB83ylcPkuUhm/6TSyrQtsNJtDPwPHNOj4Q=\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7463c8bcb134",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/apis/config/validation/validation_test.go",
+      "line": 113,
+      "snippet": "Secret: \"A/j5CnrWGB83ylcPkuUhm/6TSyrQtsNJtDPwPHNOj4Q=\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1825e98d46cf",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/apis/config/validation/validation_test.go",
+      "line": 128,
+      "snippet": "Secret: \"A/j5CnrWGB83ylcPkuUhm/6TSyrQtsNJtDPwPHNOj4Q=\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "fa493ee66585",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/apis/config/validation/validation_test.go",
+      "line": 940,
+      "snippet": "in:   config.Key{Name: \"foo\", Secret: \"c2VjcmV0IGlzIHNlY3VyZQ==\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "77694e41bf88",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/apis/config/validation/validation_test.go",
+      "line": 944,
+      "snippet": "in:   config.Key{Secret: \"c2VjcmV0IGlzIHNlY3VyZQ==\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "9516f0049231",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/apis/config/validation/validation_test.go",
+      "line": 956,
+      "snippet": "in:   config.Key{Name: \"foo\", Secret: \"P@ssword\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3c6c11511d0a",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/apis/config/validation/validation_test.go",
+      "line": 962,
+      "snippet": "in:   config.Key{Name: \"foo\", Secret: \"cGFzc3dvcmQK\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "28a9151b6aaf",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/server/options/encryptionconfig/config_test.go",
+      "line": 158,
+      "snippet": "{Name: \"key1\", Secret: \"c2VjcmV0IGlzIHNlY3VyZQ==\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5c0860a09277",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/server/options/encryptionconfig/config_test.go",
+      "line": 159,
+      "snippet": "{Name: \"key2\", Secret: \"dGhpcyBpcyBwYXNzd29yZA==\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "517117553f0d",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/server/options/encryptionconfig/config_test.go",
+      "line": 171,
+      "snippet": "{Name: \"key1\", Secret: \"c2VjcmV0IGlzIHNlY3VyZQ==\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "88176d48b071",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/server/options/encryptionconfig/config_test.go",
+      "line": 172,
+      "snippet": "{Name: \"key2\", Secret: \"dGhpcyBpcyBwYXNzd29yZA==\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d9af951c3846",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/server/options/encryptionconfig/config_test.go",
+      "line": 177,
+      "snippet": "{Name: \"key1\", Secret: \"YWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXoxMjM0NTY=\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ee35d920c341",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/authentication_test.go",
+      "line": 61,
+      "snippet": "\"*.com\":   {Token: \"foo-star\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "97c78f4e43b2",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/authentication_test.go",
+      "line": 96,
+      "snippet": "\"*.com\":   {Token: \"foo-star\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "340b14119c31",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/authentication_test.go",
+      "line": 145,
+      "snippet": "\"*\":                     {Token: \"fallback\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "798e375b10a1",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/authentication_test.go",
+      "line": 155,
+      "snippet": "\"*.two.three.com:443\": {Token: \"first-with-port\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "76400727883c",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/authentication_test.go",
+      "line": 159,
+      "snippet": "\"*\":                   {Token: \"fallback\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "380b8fdf49d8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/authentication_test.go",
+      "line": 172,
+      "snippet": "\"*\":               {Token: \"fallback\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ba895a48378e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/authentication_test.go",
+      "line": 186,
+      "snippet": "\"*\":                      {Token: \"fallback\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3be1795b694a",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/authentication_test.go",
+      "line": 196,
+      "snippet": "\"*.two.three.com:8443\": {Token: \"first-with-port\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e8a566dee9f7",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/authentication_test.go",
+      "line": 197,
+      "snippet": "\"one.two.three.com\":    {Token: \"first-without-port\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "42184c506def",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/authentication_test.go",
+      "line": 201,
+      "snippet": "\"*\":                    {Token: \"fallback\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c24ea0fa8f8b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/authentication_test.go",
+      "line": 211,
+      "snippet": "\"one.two.three.com\": {Token: \"first-without-port\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0b2d94207afa",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/pkg/util/webhook/authentication_test.go",
+      "line": 215,
+      "snippet": "\"*\":                 {Token: \"fallback\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f92ec3eb9e97",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/plugin/pkg/authenticator/token/oidc/oidc_test.go",
+      "line": 1483,
+      "snippet": "const token = \"96bb299a-02e9-11e8-8673-54ee7553240e\" // Fake token for testing.",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "9f5a937f21ea",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/plugin/pkg/authenticator/token/webhook/webhook_v1_test.go",
+      "line": 636,
+      "snippet": "token: \"an0th3r_t0k3n\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ecb2240f9dc8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/plugin/pkg/authenticator/token/webhook/webhook_v1_test.go",
+      "line": 647,
+      "snippet": "token: \"an0th3r_t0k3n\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5111db71a206",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/plugin/pkg/authenticator/token/webhook/webhook_v1_test.go",
+      "line": 658,
+      "snippet": "token: \"an0th3r_t0k3n\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "03508862803f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/plugin/pkg/authenticator/token/webhook/webhook_v1_test.go",
+      "line": 669,
+      "snippet": "token: \"an0th3r_t0k3n\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "206d38492e1b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/plugin/pkg/authenticator/token/webhook/webhook_v1beta1_test.go",
+      "line": 633,
+      "snippet": "token: \"an0th3r_t0k3n\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "07b1889ff5d4",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/plugin/pkg/authenticator/token/webhook/webhook_v1beta1_test.go",
+      "line": 644,
+      "snippet": "token: \"an0th3r_t0k3n\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2ac88b50b658",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/plugin/pkg/authenticator/token/webhook/webhook_v1beta1_test.go",
+      "line": 655,
+      "snippet": "token: \"an0th3r_t0k3n\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "38c70b8c964f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/apiserver/plugin/pkg/authenticator/token/webhook/webhook_v1beta1_test.go",
+      "line": 666,
+      "snippet": "token: \"an0th3r_t0k3n\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c09824bcfabe",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/api/helpers.go",
+      "line": 103,
+      "snippet": "authInfo.Token = \"REDACTED\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "93b6a3c30ee8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/api/helpers_test.go",
+      "line": 44,
+      "snippet": "\"red-user\":  {Token: \"red-token\", ClientCertificateData: []byte(certContent), ClientKeyData: []byte(keyContent)},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "9e91653bab5c",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/api/helpers_test.go",
+      "line": 45,
+      "snippet": "\"blue-user\": {Token: \"blue-token\", ClientCertificate: certFile, ClientKey: keyFile}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d17b65489384",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/api/types_test.go",
+      "line": 61,
+      "snippet": "Token: \"my-secret-token\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a09b2bb308b8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/client_config_test.go",
+      "line": 117,
+      "snippet": "token  = \"the-token\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "db34d8a5413b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/client_config_test.go",
+      "line": 716,
+      "snippet": "Token: \"https://host-from-overrides.com\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "052296956e43",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/client_config_test.go",
+      "line": 733,
+      "snippet": "Token: \"https://host-from-overrides.com\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5d526561ef26",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/client_config_test.go",
+      "line": 751,
+      "snippet": "Token: \"https://host-from-overrides.com\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a7a1303dfdf7",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/client_config_test.go",
+      "line": 762,
+      "snippet": "Token: \"https://host-from-overrides.com\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c9f1c3ee63d3",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/client_config_test.go",
+      "line": 773,
+      "snippet": "Token:     \"token-from-override\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "55ee74356569",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/loader_test.go",
+      "line": 44,
+      "snippet": "\"red-user\": {Token: \"red-token\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5d72156ef5f6",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/loader_test.go",
+      "line": 52,
+      "snippet": "\"black-user\": {Token: \"black-token\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3f23f8e1390d",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/loader_test.go",
+      "line": 60,
+      "snippet": "\"green-user\": {Token: \"green-token\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "16c046d821a0",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/loader_test.go",
+      "line": 68,
+      "snippet": "\"blue-user\": {Token: \"blue-token\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0fbafbc0c9b3",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/loader_test.go",
+      "line": 77,
+      "snippet": "\"red-user\":    {Token: \"a-different-red-token\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "6ba3c486e54b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/loader_test.go",
+      "line": 78,
+      "snippet": "\"yellow-user\": {Token: \"yellow-token\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b2b0df9531e9",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/validation_test.go",
+      "line": 75,
+      "snippet": "Token: \"any-value\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "12a7668ae0cc",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/tools/clientcmd/validation_test.go",
+      "line": 382,
+      "snippet": "Token: \"any-value\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a3bab2b6e2c4",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/client-go/transport/cache_test.go",
+      "line": 33,
+      "snippet": "\"basic\":          {Username: \"bob\", Password: \"password\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f0b58174b65b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 83,
+      "snippet": "{token: \"1234567890123456789012\", expected: false},   // invalid parcel size",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3ce56a3c47c2",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 84,
+      "snippet": "{token: \"12345.1234567890123456\", expected: false},   // invalid parcel size",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f835085e9c32",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 85,
+      "snippet": "{token: \".1234567890123456\", expected: false},        // invalid parcel size",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c128009a7610",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 87,
+      "snippet": "{token: \"123456:1234567890.123456\", expected: false}, // invalid separation",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "747472de4f55",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 88,
+      "snippet": "{token: \"abcdef:1234567890123456\", expected: false},  // invalid separation",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "11abebef43ac",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 89,
+      "snippet": "{token: \"Abcdef.1234567890123456\", expected: false},  // invalid token id",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4e9a2484e1c2",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 90,
+      "snippet": "{token: \"123456.AABBCCDDEEFFGGHH\", expected: false},  // invalid token secret",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4b7664680526",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 91,
+      "snippet": "{token: \"123456.AABBCCD-EEFFGGHH\", expected: false},  // invalid character",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "46e4404094d5",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 92,
+      "snippet": "{token: \"abc*ef.1234567890123456\", expected: false},  // invalid character",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2dc3a66f8d76",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 93,
+      "snippet": "{token: \"abcdef.1234567890123456\", expected: true},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b931ebd0d3c9",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 94,
+      "snippet": "{token: \"123456.aabbccddeeffgghh\", expected: true},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ea934c1a53f8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 95,
+      "snippet": "{token: \"ABCDEF.abcdef0123456789\", expected: false},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "20a325ba12b3",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 96,
+      "snippet": "{token: \"abcdef.abcdef0123456789\", expected: true},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a20eddddc426",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/cluster-bootstrap/token/util/helpers_test.go",
+      "line": 97,
+      "snippet": "{token: \"123456.1234560123456789\", expected: true},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c114bfe2c550",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/config_test.go",
+      "line": 39,
+      "snippet": "\"red-user\": {Token: \"red-token\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b4cd4d4f5903",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/config_test.go",
+      "line": 139,
+      "snippet": "expectedConfig.AuthInfos[\"red-user\"].Password = \"new-path-value\" // Fake value for testing.",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "10d162a62242",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/set_credentials_test.go",
+      "line": 451,
+      "snippet": "\"cluster-admin\": {Username: \"admin\", Password: \"uXFGweU9l35qcif\"}},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "db444e490bd2",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/view_test.go",
+      "line": 53,
+      "snippet": "Token:         \"notredacted\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2ec338922bb6",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/view_test.go",
+      "line": 55,
+      "snippet": "Password:      \"notredacted\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1084422fbe9d",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/view_test.go",
+      "line": 59,
+      "snippet": "Token:         \"notredacted\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "339fb3d4bf09",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/view_test.go",
+      "line": 61,
+      "snippet": "Password:      \"notredacted\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "467f80a98b01",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/view_test.go",
+      "line": 125,
+      "snippet": "Token:                 \"notredacted\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "92b1aadfe29f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/view_test.go",
+      "line": 127,
+      "snippet": "Password:              \"notredacted\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2ca2afc11f3f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/view_test.go",
+      "line": 132,
+      "snippet": "Token:                 \"notredacted\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a34051f6e2e9",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/view_test.go",
+      "line": 134,
+      "snippet": "Password:              \"notredacted\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c2f48b7084a3",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/view_test.go",
+      "line": 215,
+      "snippet": "Token:         \"notredacted\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "56851b039a01",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/view_test.go",
+      "line": 217,
+      "snippet": "Password:      \"notredacted\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "8afe3960ca8f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/view_test.go",
+      "line": 221,
+      "snippet": "Token:         \"notredacted\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f6fe471e6fc2",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/cmd/config/view_test.go",
+      "line": 223,
+      "snippet": "Password:      \"notredacted\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "fbad4ebcf298",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/legacy-cloud-providers/vsphere/vsphere_test.go",
+      "line": 472,
+      "snippet": "password = \"kube-system\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "263499f6af86",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/legacy-cloud-providers/vsphere/vsphere_test.go",
+      "line": 988,
+      "snippet": "password = \"password\" // Fake value for testing.",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f86fb5d71d75",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/mount-utils/mount_windows.go",
+      "line": 166,
+      "snippet": "if username == \"\" || password == \"\" || remotepath == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "45c6d2074633",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/apiserver/admissionwebhook/client_auth_test.go",
+      "line": 100,
+      "snippet": "token: \"localhost-match-with-port\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0b07812a7035",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/apiserver/admissionwebhook/client_auth_test.go",
+      "line": 103,
+      "snippet": "token: \"localhost-match-without-port\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "03f22a9ef065",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/apiserver/admissionwebhook/client_auth_test.go",
+      "line": 106,
+      "snippet": "token: \"localhost-prefix\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a730306c4e88",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/apiserver/admissionwebhook/client_auth_test.go",
+      "line": 109,
+      "snippet": "token: \"fallback\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "9797499c7e41",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/client/exec_test.go",
+      "line": 326,
+      "snippet": "c.Password = \"unauthorized\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0fd8109afb22",
+      "title": "敏感数据可能写入日志或错误响应",
+      "category": "Sensitive Data Exposure",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "cluster/gce/gci/configure.sh",
+      "line": 162,
+      "snippet": "| python3 -c 'import sys; import json; print(json.loads(sys.stdin.read())[\"access_token\"])'",
+      "evidence": "规则 `sensitive-data-exposure-log` 命中了高风险代码模式。",
+      "recommendation": "脱敏后再记录日志，禁止将密钥、Token、卡号等写入日志或错误响应。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "sensitive-data-exposure-log",
+        "language": "Shell"
+      }
+    },
+    {
+      "finding_id": "3e93af66aebe",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "cmd/kubeadm/app/util/staticpod/utils.go",
+      "line": 21,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "fea03589dee0",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "hack/lib/util.sh",
+      "line": 824,
+      "snippet": "function kube::util::md5() {",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Shell"
+      }
+    },
+    {
+      "finding_id": "cddccfdca664",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "pkg/api/v1/endpoints/util.go",
+      "line": 21,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2a0820c708af",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "pkg/kubelet/config/common.go",
+      "line": 20,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4222897ad3cb",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "pkg/kubelet/volumemanager/reconciler/reconciler_test.go",
+      "line": 20,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "725554c6416a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "pkg/proxy/winkernel/hns.go",
+      "line": 23,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "195ece242995",
+      "title": "敏感数据可能写入日志或错误响应",
+      "category": "Sensitive Data Exposure",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "pkg/volume/csi/csi_mounter.go",
+      "line": 238,
+      "snippet": "return volumetypes.NewTransientOperationFailure(log(\"mounter.SetUpAt failed to get service accoount token attributes: %v\", err))",
+      "evidence": "规则 `sensitive-data-exposure-log` 命中了高风险代码模式。",
+      "recommendation": "脱敏后再记录日志，禁止将密钥、Token、卡号等写入日志或错误响应。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "sensitive-data-exposure-log",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "62063227cca2",
+      "title": "敏感数据可能写入日志或错误响应",
+      "category": "Sensitive Data Exposure",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "pkg/volume/csi/csi_mounter.go",
+      "line": 359,
+      "snippet": "klog.V(5).Infof(log(\"CSIDriver %q not found, not adding service account token information\", c.driverName))",
+      "evidence": "规则 `sensitive-data-exposure-log` 命中了高风险代码模式。",
+      "recommendation": "脱敏后再记录日志，禁止将密钥、Token、卡号等写入日志或错误响应。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "sensitive-data-exposure-log",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e9a9d317d937",
+      "title": "敏感数据可能写入日志或错误响应",
+      "category": "Sensitive Data Exposure",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "pkg/volume/csi/csi_mounter.go",
+      "line": 395,
+      "snippet": "klog.V(4).Infof(log(\"Fetched service account token attrs for CSIDriver %q\", c.driverName))",
+      "evidence": "规则 `sensitive-data-exposure-log` 命中了高风险代码模式。",
+      "recommendation": "脱敏后再记录日志，禁止将密钥、Token、卡号等写入日志或错误响应。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "sensitive-data-exposure-log",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "830c2f282812",
+      "title": "敏感数据可能写入日志或错误响应",
+      "category": "Sensitive Data Exposure",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "pkg/volume/csi/csi_util.go",
+      "line": 49,
+      "snippet": "return credentials, errors.New(log(\"failed to find the secret %s in the namespace %s with error: %v\", secretRef.Name, secretRef.Namespace, err))",
+      "evidence": "规则 `sensitive-data-exposure-log` 命中了高风险代码模式。",
+      "recommendation": "脱敏后再记录日志，禁止将密钥、Token、卡号等写入日志或错误响应。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "sensitive-data-exposure-log",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d22f1611778b",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "pkg/volume/util/attach_limit.go",
+      "line": 20,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2605259822bb",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "pkg/volume/util/attach_limit_test.go",
+      "line": 20,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "859cebc55514",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/csi-translation-lib/plugins/rbd.go",
+      "line": 20,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "911bdf7ee7d4",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/endpointslice/util/controller_utils.go",
+      "line": 20,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "85e037ccb03a",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kms/pkg/service/grpc_service_test.go",
+      "line": 172,
+      "snippet": "if _, err := rand(b); err != nil {",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f39089ef7032",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/kubectl/pkg/util/util.go",
+      "line": 20,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "50579c9f1b13",
+      "title": "敏感数据可能写入日志或错误响应",
+      "category": "Sensitive Data Exposure",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "staging/src/k8s.io/legacy-cloud-providers/azure/auth/azure_auth.go",
+      "line": 157,
+      "snippet": "return nil, fmt.Errorf(\"got error(%v) in getting multi-tenant service principal token\", err)",
+      "evidence": "规则 `sensitive-data-exposure-log` 命中了高风险代码模式。",
+      "recommendation": "脱敏后再记录日志，禁止将密钥、Token、卡号等写入日志或错误响应。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "sensitive-data-exposure-log",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "04f0f7b16c9e",
+      "title": "敏感数据可能写入日志或错误响应",
+      "category": "Sensitive Data Exposure",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "staging/src/k8s.io/legacy-cloud-providers/azure/auth/azure_auth.go",
+      "line": 191,
+      "snippet": "return nil, fmt.Errorf(\"got error(%v) in getting network resources service principal token\", err)",
+      "evidence": "规则 `sensitive-data-exposure-log` 命中了高风险代码模式。",
+      "recommendation": "脱敏后再记录日志，禁止将密钥、Token、卡号等写入日志或错误响应。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "sensitive-data-exposure-log",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "27b4b86bc9aa",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/legacy-cloud-providers/gce/gce_loadbalancer_naming.go",
+      "line": 23,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "6e075f1a0454",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "staging/src/k8s.io/legacy-cloud-providers/vsphere/vclib/connection_test.go",
+      "line": 21,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    }
+  ]
+}

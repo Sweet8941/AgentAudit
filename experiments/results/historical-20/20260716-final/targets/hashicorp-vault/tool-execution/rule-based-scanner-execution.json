@@ -1,0 +1,3768 @@
+{
+  "name": "rule-based-scanner",
+  "status": "completed",
+  "message": "Rule scanner completed with 221 finding(s).",
+  "findings_count": 221,
+  "duration_seconds": 13.989,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\hashicorp-vault\\tool-execution\\rule-based-scanner-execution.json",
+  "findings": [
+    {
+      "finding_id": "f55f9fe0736d",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/credential/aws/backend_test.go",
+      "line": 488,
+      "snippet": "\"access_key\": \"AKIAJBRHKV6EVTTNXDHA\",",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1abf8e3f9d29",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/credential/aws/path_login.go",
+      "line": 1941,
+      "snippet": "//\tCredential=AKIAIOSFODNN7EXAMPLE/20230719/us-east-1/sts/aws4_request,",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "51c2373a778c",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/credential/aws/path_login_test.go",
+      "line": 473,
+      "snippet": "\"Authorization\":             \"AWS4-HMAC-SHA256 Credential=AKIAJPQ466AIIQW4LPSQ/20180910/us-east-1/sts/aws4_request, SignedHeaders=content-length;content-type;host;x-amz-date;x-vault-aws-iam-server-id, Signature=cdef5819b2e97f1ff0f3e898fd2621aa03af00a4ec3e019122c20e5482534bf4\",",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3f6c1e6839e2",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/credential/aws/path_login_test.go",
+      "line": 483,
+      "snippet": "\"Authorization\":  \"AWS4-HMAC-SHA256 Credential=AKIAJPQ466AIIQW4LPSQ/20180910/us-east-1/sts/aws4_request, SignedHeaders=content-length;content-type;host;x-amz-date;x-vault-aws-iam-server-id, Signature=cdef5819b2e97f1ff0f3e898fd2621aa03af00a4ec3e019122c20e5482534bf4\",",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "120f4f21aae4",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/credential/aws/path_login_test.go",
+      "line": 494,
+      "snippet": "\"Authorization\":             \"AWS4-HMAC-SHA256 Credential=AKIAJPQ466AIIQW4LPSQ/20180910/us-east-1/sts/aws4_request, SignedHeaders=content-length;content-type;host;x-amz-date;x-vault-aws-iam-server-id, Signature=cdef5819b2e97f1ff0f3e898fd2621aa03af00a4ec3e019122c20e5482534bf4\",",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "bf67d5c6650f",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/credential/aws/path_login_test.go",
+      "line": 508,
+      "snippet": "\"Authorization\":\"AWS4-HMAC-SHA256 Credential=AKIAJPQ466AIIQW4LPSQ/20180910/us-east-1/sts/aws4_request, SignedHeaders=content-length;content-type;host;x-amz-date;x-vault-aws-iam-server-id, Signature=cdef5819b2e97f1ff0f3e898fd2621aa03af00a4ec3e019122c20e5482534bf4\"",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "fdb14c745a7c",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/credential/aws/path_login_test.go",
+      "line": 519,
+      "snippet": "\"Authorization\":\"AWS4-HMAC-SHA256 Credential=AKIAJPQ466AIIQW4LPSQ/20180910/us-east-1/sts/aws4_request, SignedHeaders=content-length;content-type;host;x-amz-date;x-vault-aws-iam-server-id\"",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "78f88896b80b",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/credential/aws/path_login_test.go",
+      "line": 755,
+      "snippet": "\"Authorization\":             \"AWS4-HMAC-SHA256 Credential=AKIAJPQ466AIIQW4LPSQ/20180910/us-east-1/sts/aws4_request, SignedHeaders=content-length;content-type;host;x-amz-date;x-vault-aws-iam-server-id, Signature=cdef5819b2e97f1ff0f3e898fd2621aa03af00a4ec3e019122c20e5482534bf4\",",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b05bc7281a20",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/credential/aws/path_login_test.go",
+      "line": 766,
+      "snippet": "\"Authorization\":\"AWS4-HMAC-SHA256 Credential=AKIAJPQ466AIIQW4LPSQ/20180910/us-east-1/sts/aws4_request, SignedHeaders=content-length;content-type;host;x-amz-date;x-vault-aws-iam-server-id, Signature=cdef5819b2e97f1ff0f3e898fd2621aa03af00a4ec3e019122c20e5482534bf4\"",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e103eaaf0f00",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/credential/aws/path_login_test.go",
+      "line": 921,
+      "snippet": "min := `{\"Authorization\":[\"AWS4-HMAC-SHA256 Credential=AKIAJPQ466AIIQW4LPSQ/20180907/us-east-1/sts/aws4_request, SignedHeaders=content-length;content-type;host;x-amz-date;x-vault-aws-iam-server-id, Signature=97086b0531854844099fc52733fa2c88a2bfb54b2689600c6e249358a8353b52\"],\"Content-Length\":[\"43\"],\"Content-Type\":[\"application/x-www-form-urlencoded; charset=utf-8\"],\"User-Agent\":[\"aws-sdk-go/1.14.24 (go1.11; darwin; amd64)\"],\"X-Amz-Date\":[\"20180907T222145Z\"],\"X-Vault-Aws-Iam-Server-Id\":[\"VaultAcceptanceTesting\"]}`",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "24c6d8e818da",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/credential/aws/path_login_test.go",
+      "line": 928,
+      "snippet": "min := `{\"Authorization\":[\"AWS4-HMAC-SHA256 Credential=AKIAJPQ466AIIQW4LPSQ/20180907/us-east-1/sts/aws4_request, SignedHeaders=content-length;content-type;host;x-amz-date;x-vault-aws-iam-server-id, Signature=97086b0531854844099fc52733fa2c88a2bfb54b2689600c6e249358a8353b52\"],\"Content-Length\":[\"43\"],\"Content-Type\":[\"application/x-www-form-urlencoded; charset=utf-8\"],\"User-Agent\":[\"aws-sdk-go/1.14.24 (go1.11; darwin; amd64)\"],\"X-Amz-Date\":[\"20180907T222145Z\"]}`",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3fe8aef709b2",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/credential/aws/path_login_test.go",
+      "line": 935,
+      "snippet": "min := `{\"Authorization\":[\"AWS4-HMAC-SHA256 Credential=AKIAJPQ466AIIQW4LPSQ/20180907/us-east-1/sts/aws4_request, SignedHeaders=content-length;content-type;host;x-amz-date;x-vault-aws-iam-server-id\"],\"Content-Length\":[\"43\"],\"Content-Type\":[\"application/x-www-form-urlencoded; charset=utf-8\"],\"User-Agent\":[\"aws-sdk-go/1.14.24 (go1.11; darwin; amd64)\"],\"X-Amz-Date\":[\"20180907T222145Z\"],\"X-Vault-Aws-Iam-Server-Id\":[\"VaultAcceptanceTesting\"]}`",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "27d1648708db",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/credential/aws/pkcs7/decrypt_test.go",
+      "line": 47,
+      "snippet": "-----BEGIN PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4839ba4340e0",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/nomad/backend_test.go",
+      "line": 687,
+      "snippet": "const clientKey = `-----BEGIN PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "14770de1509b",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/pki/backend_test.go",
+      "line": 85,
+      "snippet": "rootCAKeyPEM = `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c475e930690b",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/pki/backend_test.go",
+      "line": 5111,
+      "snippet": "-----BEGIN EC PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2e20d3afd505",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/pki/backend_test.go",
+      "line": 5239,
+      "snippet": "-----BEGIN PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f7a82c941c4f",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/pki/backend_test.go",
+      "line": 5808,
+      "snippet": "-----BEGIN PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "6825298ca75a",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/pki/crl_test.go",
+      "line": 1366,
+      "snippet": "privKey := `-----BEGIN PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "aace2feeb277",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/pki/storage_migrations_test.go",
+      "line": 914,
+      "snippet": "migIntPrivKey = `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "08b940f5c5c9",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/ssh/backend_test.go",
+      "line": 45,
+      "snippet": "-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0c09ab083d97",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/ssh/backend_test.go",
+      "line": 83,
+      "snippet": "testCAPrivateKey = `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e82acae44d1f",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/ssh/backend_test.go",
+      "line": 115,
+      "snippet": "testCAPrivateKeyEd25519 = `-----BEGIN OPENSSH PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "43fb85ada25b",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/ssh/backend_test.go",
+      "line": 856,
+      "snippet": "testKeyToSignPrivate := `-----BEGIN OPENSSH PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "cfa15edb067b",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/ssh/backend_test.go",
+      "line": 1018,
+      "snippet": "testKeyToSignPrivate := `-----BEGIN OPENSSH PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "63b61cf0534f",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/transit/path_sign_verify_test.go",
+      "line": 109,
+      "snippet": "-----BEGIN EC PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b3c6b3a76ce8",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "builtin/logical/transit/path_sign_verify_test.go",
+      "line": 121,
+      "snippet": "-----BEGIN EC PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5a3543aee558",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "command/agent/testing.go",
+      "line": 79,
+      "snippet": "TestECDSAPrivKey string = `-----BEGIN EC PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "eadf11c22bad",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "ui/tests/helpers/pki/values.js",
+      "line": 69,
+      "snippet": "-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "ba58172a71c4",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "ui/tests/integration/components/pki/page/pki-certificate-details-test.js",
+      "line": 49,
+      "snippet": "private_key: '-----BEGIN PRIVATE KEY-----',",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "8675b0fea629",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "ui/tests/integration/components/pki/page/pki-issuer-rotate-root-test.js",
+      "line": 180,
+      "snippet": "private_key: `-----BEGIN RSA PRIVATE KEY-----\\nMIIEogIBAAKCAQEAtc9yU`,",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "cddf0237d07d",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "ui/tests/integration/components/pki/pki-generate-csr-test.js",
+      "line": 102,
+      "snippet": "this.model.privateKey = '-----BEGIN RSA PRIVATE KEY-----...-----END RSA PRIVATE KEY-----';",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "7502269f988f",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "ui/tests/unit/lib/console-helpers-test.js",
+      "line": 21,
+      "snippet": "access_key=AKIAJWVN5Z4FOFT7NLNA \\",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "be45cee15036",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "ui/tests/unit/lib/console-helpers-test.js",
+      "line": 29,
+      "snippet": "'access_key=AKIAJWVN5Z4FOFT7NLNA',",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "429c628bda05",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "ui/tests/unit/lib/console-helpers-test.js",
+      "line": 140,
+      "snippet": "'access_key=AKIAJWVN5Z4FOFT7NLNA',",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "8df253ef49e9",
+      "title": "疑似 AWS Access Key",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "ui/tests/unit/lib/console-helpers-test.js",
+      "line": 147,
+      "snippet": "access_key: 'AKIAJWVN5Z4FOFT7NLNA',",
+      "evidence": "规则 `aws-access-key` 命中了高风险代码模式。",
+      "recommendation": "立即吊销该 Access Key，排查访问日志，并改用最小权限的临时凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "aws-access-key",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "b236f5c7269d",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "vault/testing.go",
+      "line": 75,
+      "snippet": "-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0c47a35c7db5",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "api/client_test.go",
+      "line": 593,
+      "snippet": "token: \"cloneToken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3e1b0a147af9",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "audit/hashstructure_test.go",
+      "line": 274,
+      "snippet": "Token:           \"hmac-sha256:f9320baf0249169e73850cd6156ded0106e2bb6ad8cab01b7bbbebe6d1065317\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f2cd0d7b5476",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/credential/ldap/cli.go",
+      "line": 33,
+      "snippet": "if password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e28e433ab247",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/credential/radius/backend_test.go",
+      "line": 215,
+      "snippet": "if password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a854fd7f21cf",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/credential/radius/backend_test.go",
+      "line": 221,
+      "snippet": "secret = \"testing123\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "85e31a46943a",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/credential/radius/path_login.go",
+      "line": 105,
+      "snippet": "if password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5ea4a5090484",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/credential/userpass/path_login.go",
+      "line": 69,
+      "snippet": "if password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "df80f546021f",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/credential/userpass/path_user_password.go",
+      "line": 71,
+      "snippet": "if password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f44b84bd68a3",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/credential/userpass/path_users.go",
+      "line": 254,
+      "snippet": "if req.Operation == logical.CreateOperation && password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "bb7eeee449af",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/database/backend_test.go",
+      "line": 1388,
+      "snippet": "password: \"yourStrong(!)Password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a43c29ba7473",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/database/path_roles_test.go",
+      "line": 744,
+      "snippet": "if username == \"\" || password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "424f657cb96b",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/database/rotation_test.go",
+      "line": 163,
+      "snippet": "if username == \"\" || password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0d76c2f444e5",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/database/rotation_test.go",
+      "line": 331,
+      "snippet": "if username == \"\" || password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f279cd47262b",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/database/rotation_test.go",
+      "line": 460,
+      "snippet": "if username == \"\" || password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "87d1277e2fdb",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/database/rotation_test.go",
+      "line": 1527,
+      "snippet": "if username == \"\" || password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "11651a6e01c3",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/database/version_wrapper_test.go",
+      "line": 215,
+      "snippet": "Password: \"new_password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7b542d384c1b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/database/version_wrapper_test.go",
+      "line": 230,
+      "snippet": "Password: \"new_password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "6c0bbf5617f8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/database/version_wrapper_test.go",
+      "line": 288,
+      "snippet": "Password: \"new_password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "43a4af99006c",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/database/version_wrapper_test.go",
+      "line": 303,
+      "snippet": "Password: \"new_password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5ed7d22d0043",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/rabbitmq/path_config_connection.go",
+      "line": 79,
+      "snippet": "if password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "8b6b2621fac3",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/rabbitmq/path_config_connection_test.go",
+      "line": 52,
+      "snippet": "Password:         \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c9923e8dacd5",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/rabbitmq/path_config_connection_test.go",
+      "line": 100,
+      "snippet": "Password:         \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5b1328ed7a0f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agent/exec/exec_test.go",
+      "line": 43,
+      "snippet": "password = \"s3cr3t-two\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "01fe34350893",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agent/template/template_test.go",
+      "line": 346,
+      "snippet": "Password: \"passphrase\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "949631fdb8f0",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agent/template/template_test.go",
+      "line": 435,
+      "snippet": "Password: \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ff4877534f44",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/cachememdb/cache_memdb_test.go",
+      "line": 55,
+      "snippet": "Token:         \"test_token\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4fc4eb829e91",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/cachememdb/cache_memdb_test.go",
+      "line": 136,
+      "snippet": "Token:         \"test_token\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "67abf5a61a56",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/cachememdb/cache_memdb_test.go",
+      "line": 153,
+      "snippet": "Token:         \"test_token2\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c3f4db9fd4a7",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/cachememdb/cache_memdb_test.go",
+      "line": 240,
+      "snippet": "Token:         \"test_token\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "62030d7a38b3",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/cachememdb/cache_memdb_test.go",
+      "line": 273,
+      "snippet": "Token:         \"test_token\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "941587aeb286",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/cachememdb/cache_memdb_test.go",
+      "line": 371,
+      "snippet": "Token:       \"test_token\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "03c64b25afef",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/cachememdb/index_test.go",
+      "line": 19,
+      "snippet": "Token:         \"testtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c085fa1f543c",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 186,
+      "snippet": "Token:   \"autoauthtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b4b44395fca9",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 199,
+      "snippet": "Token:   \"autoauthtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "84793f3035bb",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 225,
+      "snippet": "Token:   \"autoauthtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1b9ea755bc7f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 239,
+      "snippet": "Token:   \"autoauthtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a8839719a578",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 669,
+      "snippet": "Token:   \"autoauthtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "fb67875ca905",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 798,
+      "snippet": "token:   \"autoauthtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7581a5adf787",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 806,
+      "snippet": "token:   \"autoauthtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "884fd468f775",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 821,
+      "snippet": "token:   \"testtoken2\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e2b1081498e0",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 836,
+      "snippet": "token:   \"testtoken3\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "feff571002a8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 1022,
+      "snippet": "Token:   \"autoauthtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "8749821cbade",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 1095,
+      "snippet": "token:          \"autoauthtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "edd057951902",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 1102,
+      "snippet": "token:          \"autoauthtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7392c6e38f55",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 1180,
+      "snippet": "token:          \"autoauthtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "6134f03b7c14",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "command/agentproxyshared/cache/lease_cache_test.go",
+      "line": 1189,
+      "snippet": "token:          \"autoauthtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c905c16f8565",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "enos/modules/vault_setup_perf_primary/scripts/configure-vault-pr-primary.sh",
+      "line": 27,
+      "snippet": "$binpath write auth/userpass/users/tester password=\"changeme\" policies=\"superuser\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Shell"
+      }
+    },
+    {
+      "finding_id": "e37defd10e18",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "enos/modules/vault_verify_write_data/scripts/smoke-enable-secrets-kv.sh",
+      "line": 53,
+      "snippet": "retry 5 \"$binpath\" write auth/userpass/users/testuser password=\"passuser1\" policies=\"reguser\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Shell"
+      }
+    },
+    {
+      "finding_id": "f0d110491e28",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "helper/testhelpers/cassandra/cassandrahelper.go",
+      "line": 141,
+      "snippet": "Password: \"cassandra\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "61e8727ceb4b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "internalshared/configutil/encrypt_decrypt_test.go",
+      "line": 22,
+      "snippet": "api_key = \"{{encrypt(foobar)}}\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "847678a7e090",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "physical/consul/consul_test.go",
+      "line": 75,
+      "snippet": "token:           \"deadbeef-cafeefac-deadc0de-feedface\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "86634d1f4bef",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "physical/couchdb/couchdb.go",
+      "line": 174,
+      "snippet": "if password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "638e7652e6d2",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "physical/etcd/etcd3.go",
+      "line": 107,
+      "snippet": "if password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "93d2f5d70947",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "physical/mysql/mysql.go",
+      "line": 276,
+      "snippet": "if !ok || password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "875e88c5916c",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "physical/swift/swift.go",
+      "line": 50,
+      "snippet": "if password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4cf09747de9c",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "physical/swift/swift.go",
+      "line": 52,
+      "snippet": "if password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "dd3c11359965",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/cassandra/cassandra_test.go",
+      "line": 110,
+      "snippet": "Password:   \"bfn985wjAHIh6t\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a434f1fd3fe6",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/cassandra/cassandra_test.go",
+      "line": 133,
+      "snippet": "Password:   \"bfn985wjAHIh6t\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a7528cb24eee",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/cassandra/connection_producer.go",
+      "line": 240,
+      "snippet": "c.Password:  \"[password]\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "cc68ece7b387",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/cassandra/connection_producer_test.go",
+      "line": 195,
+      "snippet": "Password:           \"gh8eruajASDFAsgy89svn\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d404a2d12e0c",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/hana/hana.go",
+      "line": 56,
+      "snippet": "h.Password: \"[password]\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "75a27988a27a",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/hana/hana.go",
+      "line": 223,
+      "snippet": "if username == \"\" || password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "92334316195f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/hana/hana_test.go",
+      "line": 97,
+      "snippet": "Password:   \"AG4qagho_dsvZ\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "9489aa1414c6",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/hana/hana_test.go",
+      "line": 318,
+      "snippet": "const password = \"SuperSecurePa55w0rd!\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1c589de3b17e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/hana/hana_test.go",
+      "line": 364,
+      "snippet": "const password = \"SuperSecurePa55w0rd!\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "43efb2f2c2d9",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/influxdb/connection_producer.go",
+      "line": 242,
+      "snippet": "i.Password:  \"[password]\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "6df57cdbe30d",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/influxdb/influxdb_test.go",
+      "line": 62,
+      "snippet": "Password: \"influx-root\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e1563cfac6d4",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mongodb/connection_producer.go",
+      "line": 149,
+      "snippet": "c.Password: \"[password]\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "46459a928da3",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mongodb/mongodb_test.go",
+      "line": 85,
+      "snippet": "Password:   \"98yq3thgnakjsfhjkl\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a9e53f0369d1",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mongodb/mongodb_test.go",
+      "line": 102,
+      "snippet": "Password:   \"98yq3thgnakjsfhjkl\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "bbce0d5ff7a8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mongodb/mongodb_test.go",
+      "line": 119,
+      "snippet": "Password:   \"98yq3thgnakjsfhjkl\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "fbdfc4997289",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mongodb/mongodb_test.go",
+      "line": 136,
+      "snippet": "Password:   \"98yq3thgnakjsfhjkl\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b2e3645a201b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mssql/mssql.go",
+      "line": 67,
+      "snippet": "m.Password: \"[password]\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f35d8a94830a",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mssql/mssql.go",
+      "line": 355,
+      "snippet": "if username == \"\" || password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "8735f2eded1a",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mssql/mssql.go",
+      "line": 433,
+      "snippet": "ALTER LOGIN [{{username}}] WITH PASSWORD = '{{password}}'",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d4fbca38a50e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mssql/mssql_test.go",
+      "line": 102,
+      "snippet": "Password:   \"AG4qagho-dsvZ\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "59d522f9d78e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mssql/mssql_test.go",
+      "line": 118,
+      "snippet": "Password:   \"AG4qagho-dsvZ\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1007638cb503",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mssql/mssql_test.go",
+      "line": 135,
+      "snippet": "Password:   \"AG4qagho-dsvZ\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7abae8f6280e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mssql/mssql_test.go",
+      "line": 226,
+      "snippet": "\"ALTER LOGIN [{{username}}] WITH PASSWORD = '{{password}}'\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0ca352644c2b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mssql/mssql_test.go",
+      "line": 567,
+      "snippet": "CREATE LOGIN [{{name}}] WITH PASSWORD = '{{password}}';",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "bf2387bed748",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mssql/mssql_test.go",
+      "line": 572,
+      "snippet": "CREATE LOGIN [{{name}}] WITH PASSWORD = '{{password}}';",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "36c6fe20d464",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mssql/mssql_test.go",
+      "line": 576,
+      "snippet": "CREATE LOGIN [{{name}}] WITH PASSWORD = '{{password}}';",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "93de2d93f93f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mysql/connection_producer.go",
+      "line": 223,
+      "snippet": "c.Password: \"[password]\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2670c556367e",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mysql/mysql.go",
+      "line": 212,
+      "snippet": "if username == \"\" || password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "9b9455e2d4f7",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mysql/mysql_test.go",
+      "line": 133,
+      "snippet": "mySQLConfig.Passwd = \"{{password}}\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "39080e4c40ec",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mysql/mysql_test.go",
+      "line": 274,
+      "snippet": "Password:   \"09g8hanbdfkVSM\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5f5303c0d764",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mysql/mysql_test.go",
+      "line": 293,
+      "snippet": "Password:   \"09g8hanbdfkVSM\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "79254c4025b3",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mysql/mysql_test.go",
+      "line": 315,
+      "snippet": "Password:   \"09g8hanbdfkVSM\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c231ab1ad980",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mysql/mysql_test.go",
+      "line": 337,
+      "snippet": "Password:   \"09g8hanbdfkVSM\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "461a364e4d29",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mysql/mysql_test.go",
+      "line": 358,
+      "snippet": "Password:   \"09g8hanbdfkVSM\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d8287ca1e974",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mysql/mysql_test.go",
+      "line": 428,
+      "snippet": "Password:   \"09g8hanbdfkVSM\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4e1d3f4b2703",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mysql/mysql_test.go",
+      "line": 447,
+      "snippet": "Password:   \"09g8hanbdfkVSM\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "09741625573f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mysql/mysql_test.go",
+      "line": 469,
+      "snippet": "Password:   \"09g8hanbdfkVSM\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7353a67ad62d",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mysql/mysql_test.go",
+      "line": 491,
+      "snippet": "Password:   \"09g8hanbdfkVSM\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "04a7b8bf5077",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mysql/mysql_test.go",
+      "line": 512,
+      "snippet": "Password:   \"09g8hanbdfkVSM\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "edd74b6ab5a2",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/postgresql.go",
+      "line": 171,
+      "snippet": "if password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "24ae4172fcf7",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/postgresql.go",
+      "line": 516,
+      "snippet": "p.Password: \"[password]\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b9fa0b669473",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/postgresql_test.go",
+      "line": 270,
+      "snippet": "Password:   \"somesecurepassword\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1a72ae4b560b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/postgresql_test.go",
+      "line": 293,
+      "snippet": "Password:   \"somesecurepassword\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d2108e07b176",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/postgresql_test.go",
+      "line": 318,
+      "snippet": "Password:   \"somesecurepassword\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e1640e71b046",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/postgresql_test.go",
+      "line": 343,
+      "snippet": "Password:   \"somesecurepassword\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "120f115931ec",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/postgresql_test.go",
+      "line": 369,
+      "snippet": "Password:   \"somesecurepassword\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "444daaeef61e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/postgresql_test.go",
+      "line": 395,
+      "snippet": "Password:   \"somesecurepassword\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d2596507f47a",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/postgresql_test.go",
+      "line": 417,
+      "snippet": "Password:   \"somesecurepassword\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "2c3169b9294f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/postgresql_test.go",
+      "line": 437,
+      "snippet": "Password:   \"somesecurepassword\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f7f6b156966e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/postgresql_test.go",
+      "line": 455,
+      "snippet": "Password:   \"somesecurepassword\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f95efb8ede82",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/postgresql_test.go",
+      "line": 1179,
+      "snippet": "Password:   \"myReally-S3curePassword\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3c710aa65faf",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/postgresql_test.go",
+      "line": 1259,
+      "snippet": "Password:   \"myReally-S3curePassword\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b3fbfef97c5a",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/postgresql/scram/scram_test.go",
+      "line": 16,
+      "snippet": "\"simple-password\": {Password: \"password\"},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "cb9f92d72476",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/redshift/redshift.go",
+      "line": 71,
+      "snippet": "r.Password: \"[password]\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "be94c01948c3",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/redshift/redshift.go",
+      "line": 264,
+      "snippet": "if username == \"\" || password == \"\" {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4f51898a5bed",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/redshift/redshift_test.go",
+      "line": 147,
+      "snippet": "const password = \"SuperSecurePa55w0rd!\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c366651fe28e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/redshift/redshift_test.go",
+      "line": 200,
+      "snippet": "const password = \"SuperSecurePa55w0rd!\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "fd0144b9c054",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/redshift/redshift_test.go",
+      "line": 246,
+      "snippet": "const password = \"SuperSecurePa55w0rd!\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ff813e27fb34",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/redshift/redshift_test.go",
+      "line": 366,
+      "snippet": "const password = \"SuperSecretPa55word!\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "08878a06c93b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/redshift/redshift_test.go",
+      "line": 434,
+      "snippet": "const password = \"SuperSecurePa55w0rd!\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b7c7bc4cda66",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "plugins/database/redshift/redshift_test.go",
+      "line": 486,
+      "snippet": "const password = \"SuperSecurePa55w0rd!\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "45dbd87aafa9",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "scripts/deps_upgrade.py",
+      "line": 13,
+      "snippet": "os.system(\"go get \" + name + \"@latest\")",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "43af4a61c92b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "sdk/database/dbplugin/v5/conversions_test.go",
+      "line": 67,
+      "snippet": "Password:       \"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e294fa9ffbb9",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "sdk/database/dbplugin/v5/grpc_client_test.go",
+      "line": 140,
+      "snippet": "Password:   \"njkvcb8y934u90grsnkjl\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "be40c86ae75e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "sdk/database/dbplugin/v5/grpc_client_test.go",
+      "line": 151,
+      "snippet": "Password:   \"njkvcb8y934u90grsnkjl\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "fa2fe8f061d0",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "sdk/database/dbplugin/v5/grpc_client_test.go",
+      "line": 162,
+      "snippet": "Password:   \"njkvcb8y934u90grsnkjl\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d9c2a233c0ec",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "sdk/database/dbplugin/v5/grpc_client_test.go",
+      "line": 175,
+      "snippet": "Password:   \"njkvcb8y934u90grsnkjl\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1b5b4998f148",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "sdk/database/helper/connutil/sql.go",
+      "line": 236,
+      "snippet": "c.Password: \"[password]\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "fbb9f8e78b17",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "sdk/helper/pluginutil/run_config_test.go",
+      "line": 130,
+      "snippet": "Token: \"testtoken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0c471ade8210",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "sdk/helper/roottoken/encode_test.go",
+      "line": 21,
+      "snippet": "token:               \"someToken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1908d5f35a1a",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "sdk/helper/roottoken/encode_test.go",
+      "line": 28,
+      "snippet": "token:               \"someToken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "32c8b30a820b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "sdk/helper/roottoken/encode_test.go",
+      "line": 35,
+      "snippet": "token:               \"someToken\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0dca6f49b546",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "serviceregistration/consul/consul_service_registration_test.go",
+      "line": 253,
+      "snippet": "token:           \"deadbeef-cafeefac-deadc0de-feedface\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f61f7515a477",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/app/adapters/cluster.js",
+      "line": 183,
+      "snippet": "token: 'lookup-self',",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "6caa4b42024e",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/app/components/get-credentials-card.js",
+      "line": 42,
+      "snippet": "if (this.args.type === 'secret') {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "a78b12fbccbf",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/app/components/get-credentials-card.js",
+      "line": 84,
+      "snippet": "if (this.args.type === 'secret') {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "199e7fcbda1b",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/app/components/mount-backend-form.js",
+      "line": 61,
+      "snippet": "if (!this.args.mountType === 'secret') return;",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "e8d1be84bb69",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/app/controllers/vault/cluster/secrets/backend/list.js",
+      "line": 53,
+      "snippet": "if (type === 'secret') {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "1f57423fb4f8",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/app/routes/vault/cluster/policy/show.js",
+      "line": 17,
+      "snippet": "if (policyType === 'acl' && params.policy_name === 'root') {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "ad65684113af",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/app/routes/vault/cluster/secrets/backend/create-root.js",
+      "line": 50,
+      "snippet": "if (modelType !== 'secret' && modelType !== 'secret-v2') {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "8b36868cc7b4",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/app/routes/vault/cluster/secrets/backend/secret-edit.js",
+      "line": 206,
+      "snippet": "if (!capabilities.get('canUpdate') && modelType === 'secret') {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "0de84d73f0b6",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/app/routes/vault/cluster/secrets/backend/secret-edit.js",
+      "line": 255,
+      "snippet": "if (err.httpStatus === 403 && (modelType === 'secret-v2' || modelType === 'secret')) {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "4992a261b0e4",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/lib/core/addon/utils/client-count-utils.js",
+      "line": 42,
+      "snippet": "if (ns['namespace_id'] === 'root') ns['namespace_path'] = 'root';",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "154ada79e2bc",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/mirage/factories/ldap-credential.js",
+      "line": 12,
+      "snippet": "password: 'fQ428N5JVeB2MbINwBCIbPh2ffhkJP0jZT3SfopZO0xRmbOaKRa6bwtAw3d2m4DR',",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "01a6947ac4e2",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/mirage/factories/ldap-credential.js",
+      "line": 25,
+      "snippet": "password: 'YE2qe1vpiBtEvjCSr7BmI0NhSPPmrizngNYxa3lEebMFvAussxHf3PWfDVJPxXj1',",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "b269bde2bd45",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/acceptance/auth-list-test.js",
+      "line": 22,
+      "snippet": "password: '[data-test-textarea]',",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "07d3a879470c",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/acceptance/cluster-test.js",
+      "line": 52,
+      "snippet": "const password = 'mypassword';",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "2c7adb0d1d07",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/acceptance/cluster-test.js",
+      "line": 56,
+      "snippet": "await consoleComponent.runCommands([`write auth/${path}/users/end-user password=\"${password}\"`]);",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "d07ce67d48b0",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/acceptance/mfa-setup-test.js",
+      "line": 18,
+      "snippet": "const PASSWORD = 'mypassword';",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "c57164c49dd6",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/acceptance/oidc-provider-test.js",
+      "line": 56,
+      "snippet": "`write auth/${path}/users/end-user password=\"${USER_PASSWORD}\"`,",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "02fcf76d6e03",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/acceptance/secrets/backend/database/secret-test.js",
+      "line": 379,
+      "snippet": "{ label: 'Password', name: 'password', password: 'so-secure', hideOnShow: true },",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "b1a6a7a3fef3",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/acceptance/secrets/backend/kv/kv-v2-workflow-edge-cases-test.js",
+      "line": 352,
+      "snippet": "const secret = 'my-create-secret';",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "89d528df6ba7",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/acceptance/secrets/backend/kv/kv-v2-workflow-edge-cases-test.js",
+      "line": 402,
+      "snippet": "const secret = 'my-delete-secret';",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "047682bd1d40",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/integration/components/ldap/page/library/check-out-test.js",
+      "line": 22,
+      "snippet": "password: 'password',",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "a1fef24397a5",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/integration/components/transit-key-actions-test.js",
+      "line": 251,
+      "snippet": "this.set('storeService.rootKeyActionReturnVal', { wrap_info: { token: 'wrapped-token' } });",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "b4b6ffa90b96",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/integration/services/auth-test.js",
+      "line": 294,
+      "snippet": "data: { username: USERPASS_RESPONSE.auth.metadata.username, password: 'passoword' },",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "4d0a08f94c51",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/unit/adapters/cluster-test.js",
+      "line": 51,
+      "snippet": "data = { token: 'token', password: 'password', username: 'username' };",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "81a5a109a51b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/unit/adapters/cluster-test.js",
+      "line": 66,
+      "snippet": "{ data: { password: 'password', token: 'token' }, unauthenticated: true },",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "cf2cb5722453",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/unit/adapters/cluster-test.js",
+      "line": 85,
+      "snippet": "data = { token: 'token', password: 'password', username: 'username', path: 'path' };",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "74b82fd8eb9d",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/unit/adapters/cluster-test.js",
+      "line": 93,
+      "snippet": "data = { password: 'password', username: 'username' };",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "643bd277ee1d",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/unit/adapters/cluster-test.js",
+      "line": 99,
+      "snippet": "{ data: { password: 'password' }, unauthenticated: true },",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "3906db12db79",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/unit/adapters/cluster-test.js",
+      "line": 108,
+      "snippet": "{ data: { password: 'password' }, unauthenticated: true },",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "385e82510b12",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/unit/adapters/cluster-test.js",
+      "line": 117,
+      "snippet": "{ data: { password: 'password' }, unauthenticated: true },",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "f563994da36b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/unit/adapters/cluster-test.js",
+      "line": 122,
+      "snippet": "data = { password: 'password', username: 'username', nonce: 'uuid' };",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "ac324cb7df6c",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/unit/adapters/cluster-test.js",
+      "line": 127,
+      "snippet": "{ data: { password: 'password', nonce: 'uuid' }, unauthenticated: true },",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "bde38aea27cf",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/unit/adapters/cluster-test.js",
+      "line": 133,
+      "snippet": "data = { password: 'password', username: 'username', path: 'path' };",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "35729652c4eb",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/unit/adapters/cluster-test.js",
+      "line": 141,
+      "snippet": "data = { password: 'password', username: 'username', path: 'path', nonce: 'uuid' };",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "00b01bd40d08",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/unit/adapters/kv/data-test.js",
+      "line": 41,
+      "snippet": "token: 'some-token',",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "498452775b25",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "ui/tests/unit/lib/console-helpers-test.js",
+      "line": 147,
+      "snippet": "access_key: 'AKIAJWVN5Z4FOFT7NLNA',",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "81ad2732ca01",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "builtin/credential/aws/pkcs7/pkcs7.go",
+      "line": 17,
+      "snippet": "_ \"crypto/sha1\" // for crypto.SHA1",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ff723a68dfc0",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "builtin/logical/transit/path_import.go",
+      "line": 9,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "34993bb7db49",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "helper/storagepacker/storagepacker.go",
+      "line": 8,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "de00a5083d97",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "helper/testhelpers/certhelpers/cert_helpers.go",
+      "line": 11,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b9008bf9a726",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "physical/gcs/gcs.go",
+      "line": 8,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "32f593e0a198",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "physical/raft/raft_test.go",
+      "line": 9,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1eacfbf286e1",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "plugins/database/mongodb/cert_helpers_test.go",
+      "line": 11,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d8744df6be75",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "sdk/helper/certutil/helpers.go",
+      "line": 15,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a2392847db85",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "sdk/helper/keysutil/consts.go",
+      "line": 8,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a5fb52e6dc7b",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "sdk/helper/salt/salt.go",
+      "line": 9,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "9e46e5685ddc",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "sdk/helper/salt/salt_test.go",
+      "line": 8,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "94859ec4d0e2",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "ui/app/initializers/disable-ember-inspector.js",
+      "line": 13,
+      "snippet": "window.NO_EMBER_DEBUG = true;",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "d80e38344782",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "ui/mirage/factories/mfa-login-enforcement.js",
+      "line": 21,
+      "snippet": "record.update('name', (Math.random() + 1).toString(36).substring(2));",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "b7dda083058a",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "ui/mirage/factories/mfa-login-enforcement.js",
+      "line": 36,
+      "snippet": "const method = methods.length ? methods[Math.floor(Math.random() * methods.length)] : null;",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "5ba39e6cd7d8",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "ui/mirage/handlers/clients.js",
+      "line": 42,
+      "snippet": "return Math.floor(Math.random() * (max - min + 1) + min);",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "25a4b1f9b1f2",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "ui/mirage/handlers/clients.js",
+      "line": 60,
+      "snippet": "namespace_id: ns?.namespace_id || (idx === 0 ? 'root' : Math.random().toString(36).slice(2, 7) + idx),",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "f10f29771765",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "ui/mirage/handlers/kubernetes.js",
+      "line": 48,
+      "snippet": "const status = Math.random() > 0.5 ? 204 : 404;",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "64eed617313e",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "ui/tests/acceptance/enterprise-kmip-test.js",
+      "line": 22,
+      "snippet": "let a = Math.floor(100000 + Math.random() * 900000);",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "bc0ee882d986",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "vault/external_tests/raft/raft_test.go",
+      "line": 9,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    }
+  ]
+}

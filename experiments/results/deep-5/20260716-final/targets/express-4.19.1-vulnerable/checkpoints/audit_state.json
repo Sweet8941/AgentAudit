@@ -1,0 +1,45 @@
+{
+  "stage": "SCANNING",
+  "target_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\express-vulnerable",
+  "finding_ids": [
+    "32f4a8cae209",
+    "0205d3066a0e",
+    "6b9030acb0f6",
+    "a8c38ab22694",
+    "9d31856615fa",
+    "44fca7af5aec"
+  ],
+  "completed_steps": [
+    "INIT",
+    "RECON"
+  ],
+  "checkpoint_data": {},
+  "error": "",
+  "completed_finding_ids": [],
+  "tool_results_cache": {},
+  "budget_spent_cny": 0.0,
+  "llm_call_count": 0,
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T09:40:03.036743+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 6 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T09:43:29.033278+00:00"
+    }
+  ],
+  "saved_at": "2026-07-16T09:43:29.033323+00:00"
+}

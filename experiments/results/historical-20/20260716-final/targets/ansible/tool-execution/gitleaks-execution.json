@@ -1,0 +1,79 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 4 finding(s).",
+  "findings_count": 4,
+  "duration_seconds": 1.88,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\ansible\\tool-execution\\gitleaks-execution.json",
+  "findings": [
+    {
+      "finding_id": "3e4e3512b14a",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/integration/targets/git/vars/main.yml",
+      "line": 51,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/ansible-devel/test/integration/targets/git/vars/main.yml:private-key:51"
+      }
+    },
+    {
+      "finding_id": "71fa83959d28",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/units/module_utils/urls/fixtures/client.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/ansible-devel/test/units/module_utils/urls/fixtures/client.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "16b9e5f1d355",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/units/plugins/connection/test_psrp.py",
+      "line": 37,
+      "snippet": "credssp_auth_mechanism\", \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/ansible-devel/test/units/plugins/connection/test_psrp.py:generic-api-key:37"
+      }
+    },
+    {
+      "finding_id": "183387747d68",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "test/units/module_utils/urls/fixtures/multipart.txt",
+      "line": 106,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/ansible-devel/test/units/module_utils/urls/fixtures/multipart.txt:private-key:106"
+      }
+    }
+  ]
+}

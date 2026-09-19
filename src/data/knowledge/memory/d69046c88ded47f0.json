@@ -1,0 +1,311 @@
+{
+  "project_fingerprint": "d69046c88ded47f0",
+  "project_root": "E:\\Code\\semester6\\AgentAudit\\test\\flask-main",
+  "scan_timestamp": "2026-07-16T03:51:30.632090+00:00",
+  "mode": "research",
+  "languages": {
+    "Python": 62,
+    "Shell": 1
+  },
+  "frameworks": [
+    "Flask"
+  ],
+  "source_file_count": 63,
+  "confirmed_findings": [],
+  "rejected_findings": [
+    {
+      "finding_id": "c85c63c14192",
+      "category": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "severity": "High",
+      "file_path": ".github/workflows/publish.yaml",
+      "line": 49,
+      "title": "Using variable interpolation `${{...}}` with `github` context data in a `run:` step could allow an attacker to inject their own code into the runner. This would allow them to steal secrets and code. `github` context data can have arbitrary user input and should be treated as untrusted. Instead, use an intermediate environment variable with `env:` to store the data and use the environment variable in the `run:` script. Be sure to use double-quotes the environment variable, like this: \"$ENVVAR\"."
+    }
+  ],
+  "pending_findings": [
+    {
+      "finding_id": "831de18daa0e",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/flask/cli.py",
+      "line": 963,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "824276b345f4",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/flask/config.py",
+      "line": 187,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "category": "CWE-829: Inclusion of Functionality from Untrusted Control Sphere",
+      "severity": "Medium",
+      "file_path": ".github/dependabot.yml",
+      "line": 3,
+      "title": "This Dependabot configuration does not set a cooldown period. Newly published packages can be malicious or unstable. Add a `cooldown` block with `default-days: 7` to each `package-ecosystem` entry under `updates` to wait 7 days before proposing updates to newly published package versions. Reference: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown"
+    },
+    {
+      "finding_id": "d87ab830fba3",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "file_path": "src/flask/app.py",
+      "line": 804,
+      "title": "Debug 模式或宽松 CORS 配置"
+    },
+    {
+      "finding_id": "5d4d2b557c3e",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "file_path": "src/flask/config.py",
+      "line": 46,
+      "title": "Debug 模式或宽松 CORS 配置"
+    },
+    {
+      "finding_id": "4d5d8f0432d7",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "src/flask/json/tag.py",
+      "line": 187,
+      "title": "Detected explicitly unescaped content using 'Markup()'. This permits the unescaped data to include unescaped HTML which could result in cross-site scripting. Ensure this data is not externally controlled, or consider rewriting to not use 'Markup()'."
+    },
+    {
+      "finding_id": "050e588bcaf5",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "file_path": "src/flask/scaffold.py",
+      "line": 873,
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code."
+    }
+  ],
+  "evidence_summary": [
+    {
+      "finding_id": "831de18daa0e",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "824276b345f4",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "c85c63c14192",
+      "decision": "Rejected",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "d87ab830fba3",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "配置值不安全（如 Debug=True、CORS=*）"
+      ]
+    },
+    {
+      "finding_id": "5d4d2b557c3e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "配置值不安全（如 Debug=True、CORS=*）"
+      ]
+    },
+    {
+      "finding_id": "4d5d8f0432d7",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "050e588bcaf5",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "831de18daa0e",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "824276b345f4",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "c85c63c14192",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "d87ab830fba3",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。"
+    },
+    {
+      "finding_id": "5d4d2b557c3e",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。"
+    },
+    {
+      "finding_id": "4d5d8f0432d7",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "050e588bcaf5",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 71,
+    "total_cost_cny": 0.3272,
+    "total_input_tokens": 125738,
+    "total_output_tokens": 32438,
+    "soft_limit_cny": 40.0,
+    "hard_limit_cny": 40.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {
+      "astron-code-latest": {
+        "calls": 24,
+        "input_tokens": 16324,
+        "output_tokens": 10272,
+        "cost_cny": 0.0
+      },
+      "deepseek-v4-flash": {
+        "calls": 24,
+        "input_tokens": 43855,
+        "output_tokens": 11563,
+        "cost_cny": 0.067
+      },
+      "deepseek-v4-pro": {
+        "calls": 23,
+        "input_tokens": 65559,
+        "output_tokens": 10603,
+        "cost_cny": 0.2602
+      }
+    },
+    "by_role": {
+      "xfyun:auditor": {
+        "calls": 24,
+        "input_tokens": 16324,
+        "output_tokens": 10272,
+        "cost_cny": 0.0
+      },
+      "deepseek:critic": {
+        "calls": 24,
+        "input_tokens": 43855,
+        "output_tokens": 11563,
+        "cost_cny": 0.067
+      },
+      "deepseek:judge": {
+        "calls": 23,
+        "input_tokens": 65559,
+        "output_tokens": 10603,
+        "cost_cny": 0.2602
+      }
+    }
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:49:17.667845+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 8 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:49:34.443730+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:49:34.444552+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 8, ledger entries: 59",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:51:30.627532+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:51:30.629034+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:51:30.629043+00:00"
+    }
+  ]
+}

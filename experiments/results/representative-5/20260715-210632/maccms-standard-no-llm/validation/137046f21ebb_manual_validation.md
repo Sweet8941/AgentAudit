@@ -1,0 +1,22 @@
+# Manual Validation Template
+
+Finding: `137046f21ebb`
+Location: `application/common.php:1028`
+Category: `CWE-697: Incorrect Comparison`
+
+Code context:
+
+```text
+1025:             $n++;
+1026:         }
+1027:         else{
+1028:             if (substr($a, 0, 1) == 0) {
+1029:                 $r[] = substr($str, $i, 1);
+1030:             }else if (substr($a, 0, 3) == 110) {
+1031:                 $r[] = substr($str, $i, 2);
+```
+
+1. Identify source, propagation path, and sink.
+2. Check sanitization, authorization, and runtime boundaries.
+3. Build a minimal local reproduction using synthetic data.
+4. Record whether the candidate is confirmed, refuted, or unresolved.

@@ -1,0 +1,11 @@
+2026-07-16T01:18:53 batch-agent:started Starting target Apache Struts.
+2026-07-16T01:18:53 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\struts-main.
+2026-07-16T01:19:15 recon-agent:completed Detected 1939 source files.
+2026-07-16T01:19:15 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:19:19 scanner-agent:completed rule-based-scanner finished with 23 finding(s) in 4.85s. Rule scanner completed with 23 finding(s).
+2026-07-16T01:19:19 scanner-agent:started semgrep started.
+2026-07-16T01:20:00 scanner-agent:completed semgrep finished with 67 finding(s) in 40.76s. Semgrep completed with 67 finding(s).
+2026-07-16T01:20:00 scanner-agent:started gitleaks started.
+2026-07-16T01:20:01 scanner-agent:completed gitleaks finished with 0 finding(s) in 1.00s. Gitleaks completed with 0 finding(s).
+2026-07-16T01:20:01 filter-agent:completed Raw findings: 90, After filtering: 75, After dedup: 73, Security: 70, Quality: 3
+2026-07-16T01:20:02 batch-agent:completed Apache Struts completed with 70 finding(s).

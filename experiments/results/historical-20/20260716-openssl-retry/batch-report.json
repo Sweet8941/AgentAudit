@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-07-15T17:48:32.095010+00:00",
+  "manifest_path": "targets\\evaluation-historical-openssl-retry.json",
+  "output_dir": "experiments\\results\\historical-20\\20260716-openssl-retry",
+  "total_targets": 1,
+  "scanned_targets": 1,
+  "skipped_targets": 0,
+  "failed_targets": 0,
+  "total_findings": 69,
+  "severity_counts": {
+    "Critical": 0,
+    "High": 11,
+    "Medium": 58,
+    "Low": 0,
+    "Info": 0
+  },
+  "scanner_status_counts": {
+    "semgrep:completed": 1
+  },
+  "target_results": [
+    {
+      "name": "OpenSSL",
+      "status": "scanned",
+      "message": "Scan completed.",
+      "url": "https://github.com/openssl/openssl",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\openssl-master",
+      "report_dir": "experiments\\results\\historical-20\\20260716-openssl-retry\\targets\\openssl",
+      "json_report": "experiments\\results\\historical-20\\20260716-openssl-retry\\targets\\openssl\\audit-report.json",
+      "markdown_report": "experiments\\results\\historical-20\\20260716-openssl-retry\\targets\\openssl\\audit-report.md",
+      "html_report": "experiments\\results\\historical-20\\20260716-openssl-retry\\targets\\openssl\\audit-report.html",
+      "source_files": 1803,
+      "findings": 69,
+      "reviews": 0,
+      "validations": 0,
+      "scanner_statuses": {
+        "semgrep": "completed"
+      },
+      "scanner_findings": {
+        "semgrep": 83
+      },
+      "severity_counts": {
+        "Critical": 0,
+        "High": 11,
+        "Medium": 58,
+        "Low": 0,
+        "Info": 0
+      }
+    }
+  ],
+  "llm_budget": {
+    "total_calls": 0,
+    "total_cost_cny": 0.0,
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "soft_limit_cny": 120.0,
+    "hard_limit_cny": 150.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {},
+    "by_role": {}
+  }
+}

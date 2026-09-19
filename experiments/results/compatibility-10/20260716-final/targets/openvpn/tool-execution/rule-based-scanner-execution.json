@@ -1,0 +1,3615 @@
+{
+  "name": "rule-based-scanner",
+  "status": "completed",
+  "message": "Rule scanner completed with 212 finding(s).",
+  "findings_count": 212,
+  "duration_seconds": 2.069,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\compatibility-10\\20260716-final\\targets\\openvpn\\tool-execution\\rule-based-scanner-execution.json",
+  "findings": [
+    {
+      "finding_id": "ba1363ff24da",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/unit_tests/openvpn/cert_data.h",
+      "line": 55,
+      "snippet": "static const char *const privkey1 = \"-----BEGIN PRIVATE KEY-----\\n\"",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "599c824d7252",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/unit_tests/openvpn/cert_data.h",
+      "line": 106,
+      "snippet": "static const char *const privkey3 = \"-----BEGIN PRIVATE KEY-----\\n\"",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "b60ce11781c8",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/unit_tests/openvpn/test_ssl.c",
+      "line": 110,
+      "snippet": "\"-----BEGIN PRIVATE KEY-----\\n\"",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "32720e79be6d",
+      "title": "服务端请求 URL 可能由外部输入控制",
+      "category": "SSRF",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "dev-tools/gerrit-send-mail.py",
+      "line": 34,
+      "snippet": "r = requests.get(f\"{args.url}/changes/{args.changeid}\", params=params)",
+      "evidence": "规则 `ssrf-url-fetch` 命中了高风险代码模式。",
+      "recommendation": "对请求 URL 做白名单校验，禁止访问内网地址和云元数据服务。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "ssrf-url-fetch",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "022b0cc2a819",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/auth_token.c",
+      "line": 355,
+      "snippet": "strcpy(up->username, \"\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "056602532be1",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/crypto.c",
+      "line": 1923,
+      "snippet": "const char *secret = \"tls1-prf-test-secret\";",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "9ddfea2b45de",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/crypto_openssl.c",
+      "line": 726,
+      "snippet": "strcpy(mode_str, \"-CBC\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "85c63ea5395e",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/env_set.c",
+      "line": 334,
+      "snippet": "strcpy(tmpname, name);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "3abeae626974",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/init.c",
+      "line": 782,
+      "snippet": "strcpy(up.username, \"Please insert your cryptographic token\"); /* put the high-level message in up.username */",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "b64e96dcf92f",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/init.c",
+      "line": 1607,
+      "snippet": "getsockname(c->c2.link_sockets[0]->sd, &local.addr.sa, &sa_len);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "34222124a4e6",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/manage.c",
+      "line": 2080,
+      "snippet": "if (!getsockname(man->connection.sd_top, (struct sockaddr *)&addr, &addrlen))",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "1a9a1a2293cb",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/manage.c",
+      "line": 2396,
+      "snippet": "strcpy(up.username, \"tunmethod\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "e8dad680f45a",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/misc.c",
+      "line": 248,
+      "snippet": "strcpy(up->password, \"ok\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "a0df6d813dd8",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/networking_sitnl.c",
+      "line": 217,
+      "snippet": "if (getsockname(fd, (struct sockaddr *)&local, &addr_len) < 0)",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "0b3b9cf98c30",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/networking_sitnl.c",
+      "line": 219,
+      "snippet": "msg(M_WARN | M_ERRNO, \"%s: cannot getsockname\", __func__);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "4d0b3aaebfad",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/options_parse.c",
+      "line": 249,
+      "snippet": "strcat(line, \"\\n\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "1351ab0416e2",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/ps.c",
+      "line": 342,
+      "snippet": "&& !getsockname(cp->sd, (struct sockaddr *)&to.addr.sa, &dlen))",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "ee20a9422f6a",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/push_util.c",
+      "line": 86,
+      "snippet": "strcpy(ret, src);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "e758a3ec9785",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/route.c",
+      "line": 3099,
+      "snippet": "strcpy(rgi->iface, \"android-gw\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "361b747fbfb7",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/route.c",
+      "line": 3119,
+      "snippet": "strcpy(rgi6->iface, \"android-gw\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "65f0fbdd140c",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/socket.c",
+      "line": 423,
+      "snippet": "if (getsockopt(sd, SOL_SOCKET, SO_SNDBUF, (void *)&val, &len) == 0 && len == sizeof(val))",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "a68b58569129",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/socket.c",
+      "line": 445,
+      "snippet": "if (getsockopt(sd, SOL_SOCKET, SO_RCVBUF, (void *)&val, &len) == 0 && len == sizeof(val))",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "b62f0dfee960",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/socket.c",
+      "line": 1042,
+      "snippet": "if (getsockopt(sd, SOL_SOCKET, SO_ERROR, (void *)&val, &len) == 0",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "2a979394b2ae",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/socket.c",
+      "line": 3101,
+      "snippet": "if (getsockopt(sd, SOL_SOCKET, SO_PEERCRED, &peercred, &so_len) == -1)",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "31ccf6803d83",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/socks.c",
+      "line": 327,
+      "snippet": "service = getservbyname(servname, NULL);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "1b4636d0f797",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/ssl_openssl.c",
+      "line": 609,
+      "snippet": "token = \"prime256v1\";",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "2f5708c6a4c5",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/status.c",
+      "line": 237,
+      "snippet": "strcat(buf, \"\\n\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "76219a4ce77b",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/tun.c",
+      "line": 3021,
+      "snippet": "if (getsockopt(fd, SYSPROTO_CONTROL, UTUN_OPT_IFNAME, utunname, &utunname_len))",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "dad9c5664249",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/win32.c",
+      "line": 913,
+      "snippet": "strcpy(p, e->string);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "1203d8fde65e",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/win32.c",
+      "line": 926,
+      "snippet": "strcpy(p, force_path);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "e7960b983ad9",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpn/win32.c",
+      "line": 971,
+      "snippet": "strcpy(work, arg);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "56eb0393ce0c",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpnserv/interactive.c",
+      "line": 2095,
+      "snippet": "strcpy(addr_list + offset, addresses[j]);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "12e3c1878f19",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/openvpnserv/interactive.c",
+      "line": 2769,
+      "snippet": "strcpy(pos, addresses[i]);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "c0bd52b55972",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/plugins/auth-pam/auth-pam.c",
+      "line": 347,
+      "snippet": "strcpy(up->password, tmp); /* tmp is guaranteed to fit in up->password */",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "7fc4c96c3d7f",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/plugins/auth-pam/utils.c",
+      "line": 82,
+      "snippet": "strcat(temp, replacewith);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "d6c037cefa2b",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 112,
+      "snippet": "strcpy(ctx->up.username, \"test user name\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "aae9bbe3ca18",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 113,
+      "snippet": "strcpy(ctx->up.password, \"ignored\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "5e4c60da81d6",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 145,
+      "snippet": "strcpy(ctx->up.password, ctx->multi.auth_token);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "5dd95a4d53cb",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 155,
+      "snippet": "strcpy(ctx->up.password, ctx->multi.auth_token);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "fa577e93d7be",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 188,
+      "snippet": "strcpy(ctx->up.password, ctx->multi.auth_token);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "0c6dc65c491f",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 224,
+      "snippet": "strcpy(ctx->up.password, ctx->multi.auth_token);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "2e102c283fc6",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 262,
+      "snippet": "strcpy(ctx->up.password, ctx->multi.auth_token);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "e55fb829e60b",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 287,
+      "snippet": "strcpy(ctx->up.password, ctx->multi.auth_token);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "ceaff85c0789",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 296,
+      "snippet": "strcpy(ctx->up.password, ctx->multi.auth_token);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "0595b54d0304",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 305,
+      "snippet": "strcpy(ctx->up.password, token_sessiona);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "9ebccdf6a3a5",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 319,
+      "snippet": "strcpy(ctx->up.password, ctx->multi.auth_token);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "4620e1ce4d4b",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 325,
+      "snippet": "strcpy(ctx->up.username, \"test user name\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "1cb57e741470",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 331,
+      "snippet": "strcpy(ctx->up.username, \"test user name\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "0662ccea5bb3",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 363,
+      "snippet": "strcpy(ctx->up.password, \"somepassword\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "dddd36c8324e",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 377,
+      "snippet": "strcpy(ctx->up.password, now0key0);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "8e7e1233833a",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 416,
+      "snippet": "strcpy(ctx->up.password, ctx->multi.auth_token);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "2ee43bb7c459",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 454,
+      "snippet": "strcpy(buf, now0key0);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "d80617f7be42",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_auth_token.c",
+      "line": 467,
+      "snippet": "strcpy(ctx->up.password, now0key0);",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "2c6360ec7a11",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_buffer.c",
+      "line": 322,
+      "snippet": "strcpy(buf, \"There is \\x01 a nice 1234 year old tr\\x7f ee!\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "fe9180dbefd2",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_buffer.c",
+      "line": 326,
+      "snippet": "strcpy(buf, \"There is \\x01 a nice 1234 year old tr\\x7f ee!\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "1778fedca651",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_buffer.c",
+      "line": 331,
+      "snippet": "strcpy(buf, \"There is \\x01 a nice 1234 year old tr\\x7f ee!\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "1f2cb678e695",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_buffer.c",
+      "line": 335,
+      "snippet": "strcpy(buf, \"There is \\x01 a nice 1234 year old tr\\x7f ee!\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "7907a81f2bb5",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_buffer.c",
+      "line": 339,
+      "snippet": "strcpy(buf, \"There is \\x01 a nice 1234 year old tr\\x7f ee!\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "ff6c885fa512",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_buffer.c",
+      "line": 343,
+      "snippet": "strcpy(buf, \"There is \\x01 a 'nice' \\\"1234\\\"\\n year old \\ntr\\x7f ee!\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "8a03f3fdd2f8",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_buffer.c",
+      "line": 348,
+      "snippet": "strcpy(buf, \"There is a \\\\'nice\\\\' \\\"1234\\\" [*] year old \\ntree!\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "dc03751a57ba",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_mbuf.c",
+      "line": 109,
+      "snippet": "mbuf_add_item(ms, &mb_item2); /* overflow, first item gets removed */",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "ee25f3f4aeac",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_user_pass.c",
+      "line": 103,
+      "snippet": "strcpy(up->username, \"user\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "378c9b3a71bf",
+      "title": "C/C++ 不安全内存操作函数",
+      "category": "Buffer Overflow",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/unit_tests/openvpn/test_user_pass.c",
+      "line": 104,
+      "snippet": "strcpy(up->password, \"password\");",
+      "evidence": "规则 `buffer-overflow-c-unsafe` 命中了高风险代码模式。",
+      "recommendation": "使用 strncpy/snprintf/fgets 等安全替代，或启用编译器栈保护 (-fstack-protector)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "buffer-overflow-c-unsafe",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "1fa71b91e485",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "sample/sample-plugins/client-connect/sample-client-connect.c",
+      "line": 63,
+      "snippet": "int verb; /* logging verbosity */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "07295a48ba75",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/base64.c",
+      "line": 57,
+      "snippet": "size_t out_size = (size_t)size * 4 / 3 + 4;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "9c3f34d0a586",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/buffer.h",
+      "line": 1152,
+      "snippet": "size_t size;               /* current number of entries */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "4045825302b3",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/buffer.h",
+      "line": 1153,
+      "snippet": "size_t max_size;           /* maximum size list should grow to */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "db565bc500c1",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/console_builtin.c",
+      "line": 69,
+      "snippet": "int orig_stderr = get_orig_stderr(); /* guaranteed to be always valid */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "479b637059d2",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/crypto.c",
+      "line": 1560,
+      "snippet": "int nbits = nkeys * sizeof(struct key) * 8;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "f97655c6b342",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/crypto_epoch.c",
+      "line": 67,
+      "snippet": "size_t out_offset = (block - 1) * digest_size;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "3216439ffaac",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/crypto_mbedtls_legacy.c",
+      "line": 698,
+      "snippet": "size_t s_dst_len = *dst_len;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "9bc93c4f9d58",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/crypto_mbedtls_legacy.c",
+      "line": 713,
+      "snippet": "size_t s_dst_len = *dst_len;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "0448f6af9891",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/cryptoapi.c",
+      "line": 365,
+      "snippet": "int derlen = ecdsa_bin2der(sig, (int)len, *siglen);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "7d80995ce975",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/cryptoapi.c",
+      "line": 408,
+      "snippet": "int saltlen = (int)tbslen; /* digest size by default */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "521faef0a7b0",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/dco_linux.c",
+      "line": 344,
+      "snippet": "int ack_len = sizeof(*nlh) + sizeof(int) + sizeof(*nlh);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "33e91e3b7df4",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/dhcp.c",
+      "line": 67,
+      "snippet": "const int len = p[i + 1]; /* get option length */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "2c1a315f9853",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/dhcp.c",
+      "line": 98,
+      "snippet": "const int len = p[i + 1]; /* get option length */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "f111c792af71",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/dhcp.c",
+      "line": 110,
+      "snippet": "const int owlen = len + 2; /* len of data to overwrite */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "d7f65125c059",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/dhcp.c",
+      "line": 135,
+      "snippet": "const int len = p[i + 1]; /* get option length */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "f1d7f819dd71",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/dhcp.c",
+      "line": 216,
+      "snippet": "const size_t size = len * sizeof(uint32_t);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "a0a64b88882c",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/env_set.c",
+      "line": 332,
+      "snippet": "const size_t tmpname_len = strlen(name) + 5; /* 3 digits counter max */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "e77ee9ec04a7",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/error.c",
+      "line": 51,
+      "snippet": "static int mute_cutoff;        /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "13fc16d1c3c5",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/error.c",
+      "line": 52,
+      "snippet": "static int mute_count;         /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "c6f10b8e84c2",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/error.c",
+      "line": 209,
+      "snippet": "int x_msg_line_num; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "263f5a92e2b2",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/error.c",
+      "line": 597,
+      "snippet": "unsigned int x_cs_info_level;    /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "2336f5289d0c",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/error.c",
+      "line": 598,
+      "snippet": "unsigned int x_cs_verbose_level; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "82588514a2c4",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/error.c",
+      "line": 599,
+      "snippet": "unsigned int x_cs_err_delay_ms;  /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "041f509e6f93",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/event.c",
+      "line": 913,
+      "snippet": "int maxfd;    /* largest fd seen so far, always < capacity */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "63244ec211e6",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/event.c",
+      "line": 914,
+      "snippet": "int capacity; /* fixed largest fd + 1 */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "498dffd11a2a",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/forward.c",
+      "line": 861,
+      "snippet": "const int update_interval = 10; /* seconds */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "c98e89901aa1",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/forward.c",
+      "line": 1432,
+      "snippet": "const int min_ipv6 = ip_hdr_offset + sizeof(struct openvpn_ipv6hdr) + sizeof(uint16_t) * 2;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "28d633b546d9",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/init.c",
+      "line": 426,
+      "snippet": "int ce_changed = true; /* presume the connection entry will be changed */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "f81d62997eb4",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/init.c",
+      "line": 1491,
+      "snippet": "int metric = -1; /* no metric set */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "1c1fda58b455",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/manage.c",
+      "line": 363,
+      "snippet": "static int recursive_level = 0; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "47d5c218f516",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/manage.c",
+      "line": 939,
+      "snippet": "unsigned int count = (*man->persist.callback.remote_entry_count)(man->persist.callback.arg);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "1738707d9209",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/manage.c",
+      "line": 1280,
+      "snippet": "const int nclients = (*man->persist.callback.n_clients)(man->persist.callback.arg);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "52aada1e0a86",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/manage.c",
+      "line": 1411,
+      "snippet": "int fd = (*man->persist.callback.network_change)(man->persist.callback.arg, samenetwork);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "3ff8eba11104",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/manage.c",
+      "line": 3011,
+      "snippet": "const int nclients = (*man->persist.callback.n_clients)(man->persist.callback.arg);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "65f91d8be987",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/manage.h",
+      "line": 241,
+      "snippet": "unsigned int flags; /* MF_x flags */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "97c4a27c5aa0",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/mroute.c",
+      "line": 328,
+      "snippet": "int byte = sizeof(ma->v6.addr) - 1; /* rightmost byte in address */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "e00f81c1ecb9",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/mroute.h",
+      "line": 133,
+      "snippet": "unsigned int cache_generation;           /* incremented when route added */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "521a33e9e006",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/mroute.h",
+      "line": 134,
+      "snippet": "int ageable_ttl_secs;                    /* host route cache entry time-to-live*/",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "3d3e9147c1fe",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/mroute.h",
+      "line": 135,
+      "snippet": "int n_net_len;                           /* length of net_len array */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "3d55b7fcff2b",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/multi.h",
+      "line": 115,
+      "snippet": "int route_count;         /* number of routes (including cached routes) owned by this instance */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "7cb3a1a81bf1",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/multi.h",
+      "line": 140,
+      "snippet": "int n_clients_delta;    /* added to multi_context.n_clients when instance is closed */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "013344260566",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/multi.h",
+      "line": 146,
+      "snippet": "int inotify_watch; /* watch descriptor for acf */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "b5b5ff29f0ef",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/multi.h",
+      "line": 188,
+      "snippet": "int n_clients; /* current number of authenticated clients */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "a82afc5406d2",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/networking_sitnl.c",
+      "line": 463,
+      "snippet": "size_t len = n->nlmsg_len - NLMSG_LENGTH(sizeof(*r));",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "c66113eb73b0",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/occ.h",
+      "line": 75,
+      "snippet": "int op;    /* OCC opcode to send to peer */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "4502ae7f9b35",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/occ.h",
+      "line": 76,
+      "snippet": "int delta; /* determine packet size to send by using",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "e3502237992e",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 299,
+      "snippet": "int occ_op; /* INIT to -1 */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "21a07415cf72",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 307,
+      "snippet": "int original_recv_size;   /* temporary */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "ba5ec24c858b",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 308,
+      "snippet": "int max_recv_size_local;  /* max packet size received */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "af10f10957de",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 309,
+      "snippet": "int max_recv_size_remote; /* max packet size received by remote */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "54df6b32fc45",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 310,
+      "snippet": "int max_send_size_local;  /* max packet size sent */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "efbc2f9b83d9",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 311,
+      "snippet": "int max_send_size_remote; /* max packet size sent by remote */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "1119c7e82408",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/openvpn.h",
+      "line": 454,
+      "snippet": "int inotify_fd; /* descriptor for monitoring file changes */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "a397c183cea2",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.c",
+      "line": 2056,
+      "snippet": "const size_t elem_size = sizeof(*l->array);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "b5dfae44416b",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.c",
+      "line": 4807,
+      "snippet": "static int global_auth_retry; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "fc81097cdda7",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 127,
+      "snippet": "int tun_mtu;          /* MTU of tun device */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "e170858bed7a",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 128,
+      "snippet": "int occ_mtu;          /* if non-null, this is the MTU we announce to peers in OCC */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "a999270b02e4",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 129,
+      "snippet": "int tun_mtu_max;      /* maximum MTU that can be pushed */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "603bce18d834",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 134,
+      "snippet": "int link_mtu;          /* MTU of device over which tunnel packets pass via TCP/UDP */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "510609fca730",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 136,
+      "snippet": "int tls_mtu;           /* Maximum MTU for the control channel messages */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "36ea4e378c5b",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 139,
+      "snippet": "int mtu_discover_type;          /* used if OS supports setting Path MTU discovery options on socket */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "12ba873c4d5b",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 141,
+      "snippet": "int fragment;                   /* internal fragmentation size */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "32329cb36784",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 144,
+      "snippet": "int mssfix;                     /* Upper bound on TCP MSS */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "e42febc5a63c",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 150,
+      "snippet": "int explicit_exit_notification; /* Explicitly tell peer when we are exiting via OCC_EXIT or",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "f948369ebe58",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 324,
+      "snippet": "int topology; /* one of the TOP_x values from proto.h */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "218fa50ff1b8",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 340,
+      "snippet": "int keepalive_ping; /* a proxy for ping/ping-restart */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "b5f8553a842b",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 346,
+      "snippet": "int session_timeout;    /* Force-kill session after n seconds */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "97b3db9ff1b4",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 348,
+      "snippet": "int ping_send_timeout;  /* Send a TCP/UDP ping to remote every n seconds */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "195b2e80e505",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 349,
+      "snippet": "int ping_rec_timeout;   /* Expect a TCP/UDP ping from remote at least once every n seconds */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "67833f6da2e8",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 355,
+      "snippet": "int ping_rec_timeout_action; /* What action to take on ping_rec_timeout (exit or restart)? */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "059562a3de33",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 365,
+      "snippet": "int resolve_retry_seconds; /* If hostname resolve fails, retry for n seconds */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "6313abca05ab",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 470,
+      "snippet": "unsigned int server_netbits_ipv6;    /* IPv6 */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "5cfcc51ad8f8",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 495,
+      "snippet": "int ifconfig_ipv6_pool_netbits;          /* IPv6 */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "f2e7a02ef20e",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 521,
+      "snippet": "int push_ifconfig_ipv6_netbits;            /* IPv6 */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "db69e93fa01d",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 616,
+      "snippet": "int ns_cert_type; /* set to 0, NS_CERT_CHECK_SERVER, or NS_CERT_CHECK_CLIENT */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "8b8e645986cf",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options.h",
+      "line": 623,
+      "snippet": "unsigned int ssl_flags; /* set to SSLF_x flags from ssl.h */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "bbfe07152d5f",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/options_util.c",
+      "line": 234,
+      "snippet": "size_t len = strlen(&line[*i]);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "49899b370ef2",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/otime.h",
+      "line": 124,
+      "snippet": "const int max_usec = max_seconds * 1000000;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "35cf56dd3d90",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/packet_id.h",
+      "line": 119,
+      "snippet": "int time_backtrack;          /* set from --replay-window */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "70a74da87565",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/pkcs11_openssl.c",
+      "line": 175,
+      "snippet": "size_t siglen_max = *siglen;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "42dd56050a62",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/pkcs11_openssl.c",
+      "line": 250,
+      "snippet": "int derlen = ecdsa_bin2der(sig, (int)*siglen, siglen_max);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "1f9733a9347b",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/platform.c",
+      "line": 547,
+      "snippet": "const int max_prefix_len = sizeof(fname) - (sizeof(PACKAGE) + 7 + (2 * 8));",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "7b43c3896ab6",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/plugin.c",
+      "line": 341,
+      "snippet": "const int plugin_needs_version = (*p->min_version_required)();",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "f73b603d5f8a",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/pool.c",
+      "line": 614,
+      "snippet": "int c = *BSTR(&in);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "98dd0ad41f41",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/push.c",
+      "line": 810,
+      "snippet": "const int extra = 84; /* extra space for possible trailing ifconfig and push-continuation */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "3edebe154446",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/reliable.h",
+      "line": 82,
+      "snippet": "size_t n_acks; /* Number of acks received for packets with higher PID.",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "08b28dd5da0d",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/route.c",
+      "line": 3861,
+      "snippet": "const int addrlen = sizeof(in_addr_t) * 8;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "e1724e84a466",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/route.c",
+      "line": 3892,
+      "snippet": "const int addrlen = sizeof(in_addr_t) * 8;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "6fd190d85d48",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/route.h",
+      "line": 69,
+      "snippet": "int remote_host_local; /* TLA_x value */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "7758580d8329",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/route.h",
+      "line": 97,
+      "snippet": "unsigned int flags; /* RG_x flags */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "a9b1331a8175",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/route.h",
+      "line": 113,
+      "snippet": "unsigned int flags; /* RG_x flags, see route_option-list */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "d4438bd1e7cb",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/route.h",
+      "line": 136,
+      "snippet": "unsigned int flags; /* RT_ flags, see route_ipv4 */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "06b6dc2022b7",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/route.h",
+      "line": 184,
+      "snippet": "int n_addrs;                                         /* len of addrs, may be 0 */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "5a3f561cf892",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/route.h",
+      "line": 223,
+      "snippet": "int n_addrs;                /* len of addrs, may be 0 */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "d1c6819a5d06",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/route.h",
+      "line": 238,
+      "snippet": "unsigned int flags;            /* RG_x flags */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "e92bd1da6ac8",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/route.h",
+      "line": 245,
+      "snippet": "unsigned int iflags;                  /* RL_ flags, see route_list */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "2fb7ff612fca",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/route.h",
+      "line": 247,
+      "snippet": "unsigned int spec_flags;              /* RTSA_ flags, route_special_addr */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "7a502ecc1cf0",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/route.h",
+      "line": 254,
+      "snippet": "unsigned int flags;                  /* RG_x flags, see route_option_list */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "9c7b35811a38",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/route.h",
+      "line": 403,
+      "snippet": "const int addrlen = sizeof(in_addr_t) * 8;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "a695f1e572c4",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/run_command.c",
+      "line": 39,
+      "snippet": "static int script_security_level = SSEC_BUILT_IN; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "f416874d37eb",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/schedule.h",
+      "line": 46,
+      "snippet": "unsigned int pri;              /* random treap priority */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "5f34f8b86371",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/shaper.h",
+      "line": 159,
+      "snippet": "const int new_bandwidth = orig_bandwidth + (orig_bandwidth * pct / 100);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "0489040dacc7",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/sig.c",
+      "line": 389,
+      "snippet": "static int signal_mode; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "5c6a36b4fe5c",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/socket.c",
+      "line": 950,
+      "snippet": "int v6only = ipv6only ? 1 : 0; /* setsockopt must have an \"int\" */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "41ef69097fdd",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/socket.h",
+      "line": 95,
+      "snippet": "int mtu_changed; /* Set to true when mtu value is changed */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "df810acba3cc",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/socket.h",
+      "line": 207,
+      "snippet": "int mtu; /* OS discovered MTU, or 0 if unknown */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "b8d52ecff1f5",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/socket_util.c",
+      "line": 602,
+      "snippet": "const int fail_wait_interval = 5; /* seconds */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "3a686581624f",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl.c",
+      "line": 71,
+      "snippet": "static int tls_handshake_success; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "a27df0eb6cd1",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl.c",
+      "line": 72,
+      "snippet": "static int tls_handshake_error;   /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "f307a2da0fcb",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl.c",
+      "line": 73,
+      "snippet": "static int tls_packets_generated; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "800b777e64a9",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl.c",
+      "line": 74,
+      "snippet": "static int tls_packets_sent;      /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "9364a422fea1",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl.c",
+      "line": 2192,
+      "snippet": "const size_t len = (size * 2) + 2;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "9a499032c6ae",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl.c",
+      "line": 2648,
+      "snippet": "int maxlen = max_pkt_len * rel_avail;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "7f9faa1eff4c",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl_common.h",
+      "line": 233,
+      "snippet": "int initial_opcode;                    /* our initial P_ opcode */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "820eda2aaf56",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl_common.h",
+      "line": 503,
+      "snippet": "int initial_opcode;           /* our initial P_ opcode */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "1c71408967b2",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl_common.h",
+      "line": 637,
+      "snippet": "int n_hard_errors; /* errors due to TLS negotiation failure */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "5108ceae592b",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl_common.h",
+      "line": 638,
+      "snippet": "int n_soft_errors; /* errors due to unrecognized or failed-to-authenticate incoming packets */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "19e313bc3e91",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl_openssl.c",
+      "line": 88,
+      "snippet": "int mydata_index; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "753974fd99a4",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl_openssl.c",
+      "line": 2046,
+      "snippet": "static const int biofp_reopen_interval = 600; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "fbf54c3266d2",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl_openssl.h",
+      "line": 59,
+      "snippet": "extern int mydata_index; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "406bc46627a8",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl_verify_mbedtls.c",
+      "line": 222,
+      "snippet": "for (size_t i = 0; i < *bignum_length; i++)",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "2501a21e6251",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/ssl_verify_mbedtls.c",
+      "line": 360,
+      "snippet": "size_t len = cert->serial.len * 3 + 1;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "ba48c1fe20c5",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/tun.c",
+      "line": 205,
+      "snippet": "size_t extra = dstlen ? 2 : 1; /* space for comma and NUL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "f42df7aaeccc",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/tun.h",
+      "line": 159,
+      "snippet": "int dummy; /* not used */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "0a2f96cd82b0",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/tun.h",
+      "line": 183,
+      "snippet": "int type; /* DEV_TYPE_x as defined in proto.h */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "14f8d3ca2b8d",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/tun.h",
+      "line": 186,
+      "snippet": "int topology; /* one of the TOP_x values */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "20e02362d7cd",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/tun.h",
+      "line": 237,
+      "snippet": "int fd; /* file descriptor for TUN/TAP dev */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "6cabb1502f70",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/win32.c",
+      "line": 62,
+      "snippet": "static int tap_metric_v4 = -1; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "65f6473070b4",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/win32.c",
+      "line": 63,
+      "snippet": "static int tap_metric_v6 = -1; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "688224589777",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/xkey_common.h",
+      "line": 166,
+      "snippet": "int emLen = (modBits - 1 + 7) / 8; /* ceil((modBits - 1)/8) */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C/C++"
+      }
+    },
+    {
+      "finding_id": "149805772518",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpn/xkey_helper.c",
+      "line": 73,
+      "snippet": "unsigned int len = (unsigned int)*buflen;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "3914985c8279",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpnmsica/msica_arg.c",
+      "line": 56,
+      "snippet": "size_t argument_size = (wcslen(argument) + 1) * sizeof(WCHAR);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "1a8130168820",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpnmsica/msica_arg.c",
+      "line": 76,
+      "snippet": "size_t argument_size = (wcslen(argument) + 1) * sizeof(WCHAR);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "025e694fc864",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpnmsica/msica_arg.c",
+      "line": 94,
+      "snippet": "size_t size = 2 /*x + zero-terminator*/;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "d629d83a6b9b",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpnmsica/openvpnmsica.c",
+      "line": 1019,
+      "snippet": "for (int i = 1 /*CommandLineToArgvW injects msiexec.exe as szArg[0]*/; i < nArgs; ++i)",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "d0a3ad7130b0",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpnserv/interactive.c",
+      "line": 1017,
+      "snippet": "int timeout = 30000; /* in msec */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "6f93c0fe9bd4",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpnserv/interactive.c",
+      "line": 1043,
+      "snippet": "size_t ncmdline = wcslen(fmt) + 11 /*if_index*/ + wcslen(action) + wcslen(addr)",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "65e7527ee473",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpnserv/interactive.c",
+      "line": 1402,
+      "snippet": "size_t length = (wcslen(string) + 1) * sizeof(wchar_t);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "58da7d6ae1db",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpnserv/interactive.c",
+      "line": 2287,
+      "snippet": "const size_t glyph_size = sizeof(*domains);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "6d1dafe49b29",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/openvpnserv/validate.c",
+      "line": 263,
+      "snippet": "int nloop = 0; /* a counter used to not get stuck in the do .. while() */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "6033635cdea1",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/plugins/auth-pam/auth-pam.c",
+      "line": 431,
+      "snippet": "const int base = base_parms + i * 2;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "717fba7bd653",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/plugins/auth-pam/auth-pam.c",
+      "line": 690,
+      "snippet": "int j; /* checked after loop */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "9de0b42d6c48",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/plugins/auth-pam/utils.c",
+      "line": 51,
+      "snippet": "size_t templen = tosearchlen * replacewithlen;",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "b191d6140357",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/tapctl/error.c",
+      "line": 25,
+      "snippet": "unsigned int x_debug_level; /* GLOBAL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "3e3cb082821d",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/tapctl/tap.c",
+      "line": 1178,
+      "snippet": "size_t hwid_size = (wcszlen(szzDeviceHardwareIDs) + 1) * sizeof(WCHAR);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "949c5501aede",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/tapctl/tap.c",
+      "line": 1179,
+      "snippet": "size_t name_size = (wcslen(szName) + 1) * sizeof(WCHAR);",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "138b63f4d3c9",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "tests/unit_tests/openvpn/test_cryptoapi.c",
+      "line": 107,
+      "snippet": "int valid;                       /* nonzero if certificate has not expired */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    },
+    {
+      "finding_id": "7f8f2a69e098",
+      "title": "整数运算可能溢出",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "tests/unit_tests/openvpn/test_cryptoapi.c",
+      "line": 193,
+      "snippet": "int len = i2d_PKCS12(p12, &blob.pbData); /* pbData will be allocated by OpenSSL */",
+      "evidence": "规则 `integer-overflow` 命中了高风险代码模式。",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "integer-overflow",
+        "language": "C"
+      }
+    }
+  ]
+}

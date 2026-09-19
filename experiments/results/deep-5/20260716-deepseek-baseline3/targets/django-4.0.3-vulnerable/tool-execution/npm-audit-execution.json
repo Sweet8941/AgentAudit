@@ -1,0 +1,10 @@
+{
+  "name": "npm-audit",
+  "status": "completed",
+  "message": "npm audit completed with 0 finding(s).",
+  "findings_count": 0,
+  "duration_seconds": 4.033,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\deep-5\\20260716-deepseek-baseline3\\targets\\django-4.0.3-vulnerable\\tool-execution\\npm-audit-execution.json",
+  "findings": []
+}

@@ -1,0 +1,10 @@
+{
+  "name": "osv",
+  "status": "failed",
+  "message": "osv-scanner produced no JSON output. Exit code: 128. Details: Scanning dir E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\express-vulnerable\nStarting filesystem walk for root: E:\\\nEnd status: 1 dirs visited, 1 inodes visited, 0 Extract calls, 1.5387ms elapsed, 1.5387ms wall time\nNo package sources found, --help for usage information.",
+  "findings_count": 0,
+  "duration_seconds": 0.151,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\deep-5\\20260716-final\\targets\\express-4.19.1-vulnerable\\tool-execution\\osv-execution.json",
+  "findings": []
+}

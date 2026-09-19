@@ -1,0 +1,14 @@
+2026-07-17T04:27:31+08:00
+system=Sandyaa official CLI
+model=deepseek-v4-pro[1m]
+status=compatibility-failed
+formal_emulator_substitution=forbidden
+
+Failure details:
+- All 6 targets exited with code 1
+- express-patched ran for 9331s before ContextAnalyzer failure
+- Other 5 targets failed within 16-38s (Claude CLI init failure)
+- Root cause: DeepSeek V4 Pro Anthropic-compatible endpoint returns
+  natural language (Markdown) instead of structured JSON that Sandyaa expects
+- Sandyaa strategy analysis consistently fails: "Could not parse model response as JSON"
+- Claude CLI exits with code 1 during context analysis phase

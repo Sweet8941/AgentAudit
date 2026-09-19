@@ -1,0 +1,266 @@
+{
+  "name": "rule-based-scanner",
+  "status": "completed",
+  "message": "Rule scanner completed with 15 finding(s).",
+  "findings_count": 15,
+  "duration_seconds": 1.645,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-112026\\targets\\fastapi\\tool-execution\\rule-based-scanner-execution.json",
+  "findings": [
+    {
+      "finding_id": "269757c4c370",
+      "title": "execute() 调用使用了字符串拼接的 SQL",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs_src/async_sql_databases/tutorial001.py",
+      "line": 64,
+      "snippet": "last_record_id = await database.execute(query)",
+      "evidence": "规则 `python-sql-execute-concat` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询：execute(query, (param,))，不要将拼接字符串传入 execute()。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-execute-concat",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "69f614f7016a",
+      "title": "JWT 可能使用弱密钥或 none 算法",
+      "category": "JWT Misconfiguration",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs_src/security/tutorial004.py",
+      "line": 85,
+      "snippet": "encoded_jwt = jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)",
+      "evidence": "规则 `jwt-weak-secret` 命中了高风险代码模式。",
+      "recommendation": "使用 RS256 等非对称算法，密钥长度 ≥256 位，禁止 none 算法，校验 issuer/audience。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "jwt-weak-secret",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "93deebd5aed7",
+      "title": "JWT 可能使用弱密钥或 none 算法",
+      "category": "JWT Misconfiguration",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs_src/security/tutorial004.py",
+      "line": 96,
+      "snippet": "payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])",
+      "evidence": "规则 `jwt-weak-secret` 命中了高风险代码模式。",
+      "recommendation": "使用 RS256 等非对称算法，密钥长度 ≥256 位，禁止 none 算法，校验 issuer/audience。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "jwt-weak-secret",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "2cf30be42006",
+      "title": "JWT 可能使用弱密钥或 none 算法",
+      "category": "JWT Misconfiguration",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs_src/security/tutorial005.py",
+      "line": 100,
+      "snippet": "encoded_jwt = jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)",
+      "evidence": "规则 `jwt-weak-secret` 命中了高风险代码模式。",
+      "recommendation": "使用 RS256 等非对称算法，密钥长度 ≥256 位，禁止 none 算法，校验 issuer/audience。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "jwt-weak-secret",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "4956685f330a",
+      "title": "JWT 可能使用弱密钥或 none 算法",
+      "category": "JWT Misconfiguration",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs_src/security/tutorial005.py",
+      "line": 117,
+      "snippet": "payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])",
+      "evidence": "规则 `jwt-weak-secret` 命中了高风险代码模式。",
+      "recommendation": "使用 RS256 等非对称算法，密钥长度 ≥256 位，禁止 none 算法，校验 issuer/audience。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "jwt-weak-secret",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "ba059176ec26",
+      "title": "文件路径参数可能来自用户请求输入",
+      "category": "Path Traversal",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "docs_src/wsgi/tutorial001.py",
+      "line": 10,
+      "snippet": "name = request.args.get(\"name\", \"World\")",
+      "evidence": "规则 `python-path-traversal-file-param` 命中了高风险代码模式。",
+      "recommendation": "使用 os.path.realpath 规范化路径并校验是否在允许目录内，拒绝 .. 穿越。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-path-traversal-file-param",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "4abba272c0f4",
+      "title": "服务端请求 URL 可能由外部输入控制",
+      "category": "SSRF",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "scripts/gitter_releases_bot.py",
+      "line": 35,
+      "snippet": "response = requests.post(url, json={\"query\": github_graphql}, headers=headers)",
+      "evidence": "规则 `ssrf-url-fetch` 命中了高风险代码模式。",
+      "recommendation": "对请求 URL 做白名单校验，禁止访问内网地址和云元数据服务。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "ssrf-url-fetch",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "1e6ee1aaff15",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/test_filter_pydantic_sub_model.py",
+      "line": 32,
+      "snippet": "return ModelC(username=\"test-user\", password=\"test-password\")",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "07bfaa007d38",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/test_tutorial/test_security/test_tutorial005.py",
+      "line": 316,
+      "snippet": "username=\"alice\", password=\"secretalice\", scope=\"me\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "afb8fe2dfba5",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "docs_src/request_files/tutorial002.py",
+      "line": 23,
+      "snippet": "<form action=\"/files/\" enctype=\"multipart/form-data\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "b6518594389d",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "docs_src/request_files/tutorial002.py",
+      "line": 27,
+      "snippet": "<form action=\"/uploadfiles/\" enctype=\"multipart/form-data\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "fd6910db4eeb",
+      "title": "敏感数据可能写入日志或错误响应",
+      "category": "Sensitive Data Exposure",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "fastapi/security/oauth2.py",
+      "line": 21,
+      "snippet": "print(data.password)",
+      "evidence": "规则 `sensitive-data-exposure-log` 命中了高风险代码模式。",
+      "recommendation": "脱敏后再记录日志，禁止将密钥、Token、卡号等写入日志或错误响应。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "sensitive-data-exposure-log",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "acd6f2c251aa",
+      "title": "敏感数据可能写入日志或错误响应",
+      "category": "Sensitive Data Exposure",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "fastapi/security/oauth2.py",
+      "line": 27,
+      "snippet": "print(data.client_secret)",
+      "evidence": "规则 `sensitive-data-exposure-log` 命中了高风险代码模式。",
+      "recommendation": "脱敏后再记录日志，禁止将密钥、Token、卡号等写入日志或错误响应。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "sensitive-data-exposure-log",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "6195c3fa709f",
+      "title": "敏感数据可能写入日志或错误响应",
+      "category": "Sensitive Data Exposure",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "fastapi/security/oauth2.py",
+      "line": 71,
+      "snippet": "print(data.password)",
+      "evidence": "规则 `sensitive-data-exposure-log` 命中了高风险代码模式。",
+      "recommendation": "脱敏后再记录日志，禁止将密钥、Token、卡号等写入日志或错误响应。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "sensitive-data-exposure-log",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "466d98830545",
+      "title": "敏感数据可能写入日志或错误响应",
+      "category": "Sensitive Data Exposure",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "fastapi/security/oauth2.py",
+      "line": 77,
+      "snippet": "print(data.client_secret)",
+      "evidence": "规则 `sensitive-data-exposure-log` 命中了高风险代码模式。",
+      "recommendation": "脱敏后再记录日志，禁止将密钥、Token、卡号等写入日志或错误响应。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "sensitive-data-exposure-log",
+        "language": "Python"
+      }
+    }
+  ]
+}

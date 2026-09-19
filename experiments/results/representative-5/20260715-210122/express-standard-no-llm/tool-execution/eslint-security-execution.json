@@ -1,0 +1,10 @@
+{
+  "name": "eslint-security",
+  "status": "failed",
+  "message": "ESLint security produced no output.",
+  "findings_count": 0,
+  "duration_seconds": 2.686,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\representative-5\\20260715-210122\\express-standard-no-llm\\tool-execution\\eslint-security-execution.json",
+  "findings": []
+}

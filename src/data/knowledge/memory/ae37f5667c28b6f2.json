@@ -1,0 +1,251 @@
+{
+  "project_fingerprint": "ae37f5667c28b6f2",
+  "project_root": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\struts-patched",
+  "scan_timestamp": "2026-07-16T15:57:59.744990+00:00",
+  "mode": "research",
+  "languages": {
+    "Java": 2592,
+    "JavaScript": 14
+  },
+  "frameworks": [
+    "Express",
+    "Spring"
+  ],
+  "source_file_count": 2606,
+  "confirmed_findings": [],
+  "rejected_findings": [
+    {
+      "finding_id": "4f1b6be38903",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "apps/showcase/src/main/java/org/apache/struts2/showcase/hangman/PropertiesVocabSource.java",
+      "line": 55,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "2a19b361a041",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/Constants.java",
+      "line": 81,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "f8c951b4fc68",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/compiler/PageInfo.java",
+      "line": 60,
+      "title": "整数运算可能溢出"
+    }
+  ],
+  "pending_findings": [
+    {
+      "finding_id": "9ce3a923ae65",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "core/src/main/resources/org/apache/struts2/static/domTT.js",
+      "line": 46,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "caecb9cd3296",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/xmlparser/XMLStringBuffer.java",
+      "line": 138,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "f04002be2a54",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "plugins/embeddedjsp/src/main/java/org/apache/struts2/jasper/xmlparser/XMLStringBuffer.java",
+      "line": 157,
+      "title": "整数运算可能溢出"
+    }
+  ],
+  "evidence_summary": [
+    {
+      "finding_id": "9ce3a923ae65",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "4f1b6be38903",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "2a19b361a041",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "f8c951b4fc68",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "caecb9cd3296",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "f04002be2a54",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "9ce3a923ae65",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "4f1b6be38903",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "2a19b361a041",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "f8c951b4fc68",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "caecb9cd3296",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "f04002be2a54",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 240,
+    "total_cost_cny": 2.3866,
+    "total_input_tokens": 536353,
+    "total_output_tokens": 129559,
+    "soft_limit_cny": 40.0,
+    "hard_limit_cny": 50.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {
+      "deepseek-v4-pro": {
+        "calls": 240,
+        "input_tokens": 536353,
+        "output_tokens": 129559,
+        "cost_cny": 2.3866
+      }
+    },
+    "by_role": {
+      "deepseek:auditor": {
+        "calls": 40,
+        "input_tokens": 32289,
+        "output_tokens": 13089,
+        "cost_cny": 0.1755
+      },
+      "deepseek:critic": {
+        "calls": 105,
+        "input_tokens": 222026,
+        "output_tokens": 72335,
+        "cost_cny": 1.1002
+      },
+      "deepseek:judge": {
+        "calls": 95,
+        "input_tokens": 282038,
+        "output_tokens": 44135,
+        "cost_cny": 1.1109
+      }
+    }
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T15:35:43.773961+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 6 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T15:53:53.598784+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T15:53:53.599765+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 6, ledger entries: 31",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T15:57:59.740329+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T15:57:59.741414+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T15:57:59.741429+00:00"
+    }
+  ]
+}

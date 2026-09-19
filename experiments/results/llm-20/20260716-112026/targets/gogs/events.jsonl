@@ -1,0 +1,49 @@
+2026-07-16T12:13:51 batch-agent:started Starting target Gogs.
+2026-07-16T12:13:51 memory-agent:retrieved Retrieved historical audit memory: 57 findings from 2026-07-15T13:12:25.182646+00:00. Confirmed: 0, Rejected: 0, Pending: 57.
+2026-07-16T12:13:51 recon-agent:started Analyzing repository E:\Code\semester6\AgentAudit\test\gogs-main.
+2026-07-16T12:14:12 recon-agent:completed Detected 440 source files, 0 entry points, languages={'Go': 265, 'JavaScript': 169, 'SQL': 1, 'Shell': 5}.
+2026-07-16T12:14:12 scanner-agent:started rule-based-scanner started.
+2026-07-16T12:14:40 scanner-agent:completed rule-based-scanner finished with 92 finding(s) in 27.89s. Rule scanner completed with 92 finding(s).
+2026-07-16T12:14:40 scanner-agent:started semgrep started.
+2026-07-16T12:15:58 scanner-agent:completed semgrep finished with 297 finding(s) in 78.20s. Semgrep completed with 297 finding(s).
+2026-07-16T12:15:58 scanner-agent:started gitleaks started.
+2026-07-16T12:16:00 scanner-agent:completed gitleaks finished with 0 finding(s) in 1.96s. Gitleaks completed with 0 finding(s).
+2026-07-16T12:16:00 filter-agent:completed Raw findings: 389, After filtering: 88, After dedup: 85, Security: 83, Quality: 2
+2026-07-16T12:16:00 evidence-planner:started Iterative evidence loop for 83 findings (budget: 3/finding, 15 total).
+2026-07-16T12:16:00 evidence-planner:iteration 309a49599abc iter 1: safe_validation → verification
+2026-07-16T12:16:00 evidence-planner:iteration 97b1d35edcf4 iter 1: llm_multi_round → propagation
+2026-07-16T12:16:35 evidence-planner:iteration 8c8a5aa48efe iter 1: llm_multi_round → propagation
+2026-07-16T12:17:13 evidence-planner:iteration a168a3b0aa66 iter 1: llm_multi_round → propagation
+2026-07-16T12:17:47 evidence-planner:iteration a168a3b0aa66 iter 2: rag_lookup → missing_guard
+2026-07-16T12:17:47 evidence-planner:iteration a168a3b0aa66 iter 3: llm_review → propagation
+2026-07-16T12:18:23 evidence-planner:iteration 8feed6dddd59 iter 1: ast_analysis → controllable_source
+2026-07-16T12:18:23 evidence-planner:iteration 8feed6dddd59 iter 2: rag_lookup → missing_guard
+2026-07-16T12:18:23 evidence-planner:iteration 8feed6dddd59 iter 3: heuristic_review → propagation
+2026-07-16T12:18:23 evidence-planner:iteration f731483471e0 iter 1: ast_analysis → controllable_source
+2026-07-16T12:18:23 evidence-planner:iteration f731483471e0 iter 2: rag_lookup → missing_guard
+2026-07-16T12:18:23 evidence-planner:iteration f731483471e0 iter 3: heuristic_review → propagation
+2026-07-16T12:18:23 evidence-planner:iteration 94d51f5ebb3b iter 1: ast_analysis → controllable_source
+2026-07-16T12:18:23 evidence-planner:iteration 94d51f5ebb3b iter 2: rag_lookup → missing_guard
+2026-07-16T12:18:23 evidence-planner:iteration 94d51f5ebb3b iter 3: heuristic_review → propagation
+2026-07-16T12:18:23 evidence-planner:completed Iterative loop done: 15 iterations, 6 reviews, 1 validations.
+2026-07-16T12:18:23 evidence-planner:search-capped Finite-depth search capped at 3 of 5 eligible candidates.
+2026-07-16T12:18:23 beam-search:started Beam Search for 97b1d35edcf4 (severity=High, coverage=0.50).
+2026-07-16T12:18:23 beam-search:expand 97b1d35edcf4 d1: safe_validation
+2026-07-16T12:18:23 beam-search:completed 97b1d35edcf4: not converged, reward=-0.5, coverage=0.50, path=['safe_validation'].
+2026-07-16T12:18:23 mcts:started MCTS for 97b1d35edcf4 (severity=High, coverage=0.50).
+2026-07-16T12:18:23 mcts:expand 97b1d35edcf4 sim 1 d1: safe_validation
+2026-07-16T12:18:23 mcts:completed 97b1d35edcf4: not converged, reward=-0.5, coverage=0.50, path=['safe_validation'].
+2026-07-16T12:18:23 beam-search:started Beam Search for 8c8a5aa48efe (severity=High, coverage=0.50).
+2026-07-16T12:18:23 beam-search:expand 8c8a5aa48efe d1: safe_validation
+2026-07-16T12:18:23 beam-search:completed 8c8a5aa48efe: not converged, reward=-0.5, coverage=0.50, path=['safe_validation'].
+2026-07-16T12:18:23 mcts:started MCTS for 8c8a5aa48efe (severity=High, coverage=0.50).
+2026-07-16T12:18:23 mcts:expand 8c8a5aa48efe sim 1 d1: safe_validation
+2026-07-16T12:18:23 mcts:completed 8c8a5aa48efe: not converged, reward=-0.5, coverage=0.50, path=['safe_validation'].
+2026-07-16T12:18:23 beam-search:started Beam Search for a168a3b0aa66 (severity=High, coverage=0.67).
+2026-07-16T12:18:23 beam-search:expand a168a3b0aa66 d1: safe_validation
+2026-07-16T12:18:23 beam-search:completed a168a3b0aa66: not converged, reward=-7.2, coverage=0.50, path=['safe_validation'].
+2026-07-16T12:18:23 mcts:started MCTS for a168a3b0aa66 (severity=High, coverage=0.67).
+2026-07-16T12:18:23 mcts:expand a168a3b0aa66 sim 1 d1: safe_validation
+2026-07-16T12:18:23 mcts:completed a168a3b0aa66: not converged, reward=-7.2, coverage=0.50, path=['safe_validation'].
+2026-07-16T12:18:23 memory-agent:completed Audit memory saved to E:\Code\semester6\AgentAudit\1\AgentAudit\src\data\knowledge\memory\8338a97ea43508c6.json
+2026-07-16T12:18:25 batch-agent:completed Gogs completed with 83 finding(s).

@@ -1,0 +1,31 @@
+{
+  "target": "Gogs-0.13.4-patched",
+  "pair": "gogs",
+  "role": "patched",
+  "project_id": "883ce27b-c364-413e-a93a-a9cf57480eee",
+  "task_id": "da4b98de-4167-4df2-ab83-ce0fc7544fce",
+  "status": "completed",
+  "findings_count": 11,
+  "summary": {
+    "task_id": "da4b98de-4167-4df2-ab83-ce0fc7544fce",
+    "status": "completed",
+    "security_score": 0,
+    "total_findings": 11,
+    "verified_findings": 0,
+    "severity_distribution": {
+      "medium": 4,
+      "high": 4,
+      "low": 3
+    },
+    "vulnerability_types": {
+      "command_injection": 7,
+      "sql_injection": 1,
+      "path_traversal": 1,
+      "xss": 1,
+      "ssrf": 1
+    },
+    "duration_seconds": 484,
+    "phases_completed": []
+  },
+  "has_report": true
+}

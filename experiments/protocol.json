@@ -1,0 +1,139 @@
+{
+  "title": "AgentAudit-LookSec Evaluation Protocol",
+  "version": "1.2",
+  "date": "2026-07-16",
+  "environment": {
+    "os": "Windows 11 + WSL2 Ubuntu",
+    "python": "3.13.11",
+    "docker": "29.5.3"
+  },
+  "tool_versions": {
+    "agentaudit": "0.1.0",
+    "semgrep": "latest",
+    "bandit": "latest",
+    "gitleaks": "8.30.1",
+    "osv-scanner": "latest",
+    "pip-audit": "latest",
+    "codeql": "latest",
+    "joern": "4.x"
+  },
+  "llm_config": {
+    "auditor": {"profile": "xfyun", "model": "astron-code-latest", "temperature": 0.1, "max_tokens": 2400},
+    "critic": {"profile": "deepseek", "model": "deepseek-v4-flash", "temperature": 0.1, "max_tokens": 1500, "thinking": false},
+    "judge": {"profile": "deepseek", "model": "deepseek-v4-pro", "temperature": 0.1, "max_tokens": 1200, "thinking": false}
+  },
+  "budget": {
+    "scope": "shared campaign budget",
+    "soft_limit_cny": 40,
+    "hard_limit_cny": 40
+  },
+  "experiment_groups": {
+    "fast-20": {
+      "description": "20 projects, fast scan mode, no LLM",
+      "scanners": ["rules", "semgrep", "gitleaks", "osv", "pip-audit"],
+      "mode": "fast",
+      "review": false,
+      "validate": false,
+      "llm": false,
+      "runtime_execute": false,
+      "metrics": ["success_rate", "duration_seconds", "findings_count", "failure_reasons", "report_generation_rate"]
+    },
+    "llm-20": {
+      "description": "20 pinned historical projects through the unified research orchestrator and role-routed LLM review",
+      "manifest": "targets/evaluation-historical-20.json",
+      "scanners": ["rules", "semgrep", "gitleaks"],
+      "mode": "research",
+      "review": true,
+      "validate": true,
+      "llm": true,
+      "llm_profile": "xfyun",
+      "llm_rounds": 1,
+      "llm_top_n_per_project": 3,
+      "evidence_iterations_per_finding": 3,
+      "evidence_iterations_per_project": 15,
+      "search": "mcts",
+      "search_candidate_cap_per_project": 3,
+      "runtime_execute": false,
+      "metrics": [
+        "success_rate", "scanner_success_rate", "findings_count", "high_plus_count",
+        "evidence_graph_count", "evidence_coverage", "iterations_per_finding",
+        "search_trigger_count", "decision_distribution", "verified_count",
+        "llm_calls", "llm_tokens_total", "llm_cost_cny", "report_generation_rate"
+      ],
+      "accuracy_gate": "Only baseline_eligibility=verified targets with patched negative controls may contribute to precision/recall/F1"
+    },
+    "deep-5": {
+      "description": "Five official vulnerable/patched source pairs (10 pinned targets), role-routed multi-round audit, CodeQL and bounded Joern",
+      "manifest": "targets/evaluation-deep-5-pairs.json",
+      "projects": ["Django", "Express", "Apache Struts", "Gogs", "Apache HTTP Server"],
+      "target_count": 10,
+      "scanners": ["rules", "semgrep", "gitleaks", "bandit", "osv", "pip-audit", "npm-audit", "gosec", "codeql", "joern"],
+      "mode": "research",
+      "review": true,
+      "validate": true,
+      "llm": true,
+      "llm_profile": "role-routed",
+      "llm_rounds": 3,
+      "llm_top_n": 5,
+      "evidence_iterations_per_finding": 5,
+      "evidence_iterations_per_project": 30,
+      "search": "mcts",
+      "runtime_execute": false,
+      "docker_patch_oracle": "tests/ground_truth_harnesses/pairs.json",
+      "budget_soft_cny": 16,
+      "budget_hard_cny": 20,
+      "metrics": [
+        "codeql_success_rate", "joern_success_or_explicit_skip_rate",
+        "llm_review_concordance", "evidence_completeness",
+        "verified_count", "likely_count", "rejected_count",
+        "llm_cost_cny", "llm_tokens_total",
+        "iterations_per_finding", "search_trigger_count",
+        "known_cve_hit_rate", "patched_negative_control_false_positive_rate"
+      ],
+      "accuracy_gate": "Patch-boundary Docker oracle is required but does not count as runtime exploitation. Precision/recall/F1 require finding-level truth labels."
+    },
+    "runtime-3": {
+      "description": "3 projects with Docker runtime execution",
+      "projects": ["Flask", "Express", "MacCMS v10"],
+      "scanners": ["rules", "semgrep"],
+      "mode": "standard",
+      "review": true,
+      "validate": true,
+      "llm": false,
+      "runtime_execute": true,
+      "metrics": [
+        "docker_build_success", "container_start_success",
+        "health_check_success", "http_probe_success",
+        "log_collection_success", "container_cleanup_success"
+      ]
+    }
+  },
+  "baseline_tools": {
+    "description": "Tool-type baselines: run standalone for fair comparison",
+    "tools": ["semgrep", "bandit", "gitleaks", "osv-scanner"],
+    "output_dir": "experiments/results/baselines"
+  },
+  "output_structure": {
+    "base": "experiments/results/{group_name}/{project_name}/",
+    "files": [
+      "audit-report.json",
+      "audit-report.md",
+      "audit-report.html",
+      "tool-execution/*.json",
+      "runtime/runtime-execution.json",
+      "runtime/docker-logs.txt",
+      "rewards.jsonl",
+      "llm-usage.jsonl"
+    ]
+  },
+  "reproducibility": {
+    "source_code_fixed": true,
+    "tool_versions_pinned": true,
+    "model_versions_pinned": true,
+    "temperature_fixed": true,
+    "commit_sha_required": true,
+    "source_hash_algorithm": "sha256",
+    "network_required": ["osv-scanner", "codeql-pack-download"],
+    "timeout_per_project_seconds": 1800
+  }
+}

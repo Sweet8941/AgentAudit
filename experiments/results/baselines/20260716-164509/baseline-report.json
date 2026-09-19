@@ -1,0 +1,213 @@
+{
+  "run_id": "20260716-164509",
+  "model": "deepseek-v4-pro",
+  "systems": [
+    "agentstalker",
+    "esaa",
+    "opensecurity",
+    "sandyaa"
+  ],
+  "targets": [
+    "express-master",
+    "flask-main",
+    "maccms10-master"
+  ],
+  "total_runs": 12,
+  "timestamp": "2026-07-16T16:45:13.224399",
+  "results_summary": [
+    {
+      "system": "agentstalker",
+      "target": "express-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.67,
+      "error": "DEEPSEEK_API_KEY is not configured."
+    },
+    {
+      "system": "agentstalker",
+      "target": "flask-main",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.24,
+      "error": "DEEPSEEK_API_KEY is not configured."
+    },
+    {
+      "system": "agentstalker",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.31,
+      "error": "DEEPSEEK_API_KEY is not configured."
+    },
+    {
+      "system": "esaa-security",
+      "target": "express-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.17,
+      "error": "DEEPSEEK_API_KEY is not configured."
+    },
+    {
+      "system": "esaa-security",
+      "target": "flask-main",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.2,
+      "error": "DEEPSEEK_API_KEY is not configured."
+    },
+    {
+      "system": "esaa-security",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.25,
+      "error": "DEEPSEEK_API_KEY is not configured."
+    },
+    {
+      "system": "opensecurity",
+      "target": "express-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.18,
+      "error": "DEEPSEEK_API_KEY is not configured."
+    },
+    {
+      "system": "opensecurity",
+      "target": "flask-main",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.19,
+      "error": "DEEPSEEK_API_KEY is not configured."
+    },
+    {
+      "system": "opensecurity",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.26,
+      "error": "DEEPSEEK_API_KEY is not configured."
+    },
+    {
+      "system": "sandyaa",
+      "target": "express-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.17,
+      "error": "DEEPSEEK_API_KEY is not configured."
+    },
+    {
+      "system": "sandyaa",
+      "target": "flask-main",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.18,
+      "error": "DEEPSEEK_API_KEY is not configured."
+    },
+    {
+      "system": "sandyaa",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.25,
+      "error": "DEEPSEEK_API_KEY is not configured."
+    }
+  ],
+  "detailed_results": [
+    {
+      "system": "agentstalker",
+      "target": "express-master",
+      "status": "failed",
+      "findings": [],
+      "error": "DEEPSEEK_API_KEY is not configured.",
+      "elapsed_seconds": 0.67
+    },
+    {
+      "system": "agentstalker",
+      "target": "flask-main",
+      "status": "failed",
+      "findings": [],
+      "error": "DEEPSEEK_API_KEY is not configured.",
+      "elapsed_seconds": 0.24
+    },
+    {
+      "system": "agentstalker",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings": [],
+      "error": "DEEPSEEK_API_KEY is not configured.",
+      "elapsed_seconds": 0.31
+    },
+    {
+      "system": "esaa-security",
+      "target": "express-master",
+      "status": "failed",
+      "findings": [],
+      "error": "DEEPSEEK_API_KEY is not configured.",
+      "elapsed_seconds": 0.17
+    },
+    {
+      "system": "esaa-security",
+      "target": "flask-main",
+      "status": "failed",
+      "findings": [],
+      "error": "DEEPSEEK_API_KEY is not configured.",
+      "elapsed_seconds": 0.2
+    },
+    {
+      "system": "esaa-security",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings": [],
+      "error": "DEEPSEEK_API_KEY is not configured.",
+      "elapsed_seconds": 0.25
+    },
+    {
+      "system": "opensecurity",
+      "target": "express-master",
+      "status": "failed",
+      "findings": [],
+      "error": "DEEPSEEK_API_KEY is not configured.",
+      "elapsed_seconds": 0.18
+    },
+    {
+      "system": "opensecurity",
+      "target": "flask-main",
+      "status": "failed",
+      "findings": [],
+      "error": "DEEPSEEK_API_KEY is not configured.",
+      "elapsed_seconds": 0.19
+    },
+    {
+      "system": "opensecurity",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings": [],
+      "error": "DEEPSEEK_API_KEY is not configured.",
+      "elapsed_seconds": 0.26
+    },
+    {
+      "system": "sandyaa",
+      "target": "express-master",
+      "status": "failed",
+      "findings": [],
+      "error": "DEEPSEEK_API_KEY is not configured.",
+      "elapsed_seconds": 0.17
+    },
+    {
+      "system": "sandyaa",
+      "target": "flask-main",
+      "status": "failed",
+      "findings": [],
+      "error": "DEEPSEEK_API_KEY is not configured.",
+      "elapsed_seconds": 0.18
+    },
+    {
+      "system": "sandyaa",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings": [],
+      "error": "DEEPSEEK_API_KEY is not configured.",
+      "elapsed_seconds": 0.25
+    }
+  ]
+}

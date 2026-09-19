@@ -1,0 +1,202 @@
+
+  ███████╗ █████╗ ███╗   ██╗██████╗ ██╗   ██╗ █████╗  █████╗ 
+  ██╔════╝██╔══██╗████╗  ██║██╔══██╗╚██╗ ██╔╝██╔══██╗██╔══██╗
+  ███████╗███████║██╔██╗ ██║██║  ██║ ╚████╔╝ ███████║███████║
+  ╚════██║██╔══██║██║╚██╗██║██║  ██║  ╚██╔╝  ██╔══██║██╔══██║
+  ███████║██║  ██║██║ ╚████║██████╔╝   ██║   ██║  ██║██║  ██║
+  ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝    ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝
+
+╭────────────────────────────────────────────────────╮
+│ ✵ Welcome to Sandyaa                               │
+│                                                    │
+│   Autonomous security bug hunter                   │
+│   no API key  ·  powered by Claude Code            │
+│                                                    │
+│ …datasets/ground-truth/checkouts/django-vulnerable │
+│   v1.0.0                                           │
+╰────────────────────────────────────────────────────╯
+
+→ Forcing all Claude tasks to: OPUS
+  (1M context — chunks can be larger; cost is ~5× sonnet)
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+[MODEL REGISTRY] No GEMINI_API_KEY — using static Gemini defaults
+Target: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable
+Mode: complete
+
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+Findings will be saved to: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/experiments/results/baselines/sandyaa-official/20260717-011207-v4pro-baseline6-r1/django-vulnerable/findings/django-vulnerable-<hash>
+Target boundary: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable
+⚡ Scanning codebase...    ⚡ Scanning codebase...                                                                                    Found 6585 files
+                                                  ✓ Found 2,817 files
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+Files to process: 2817
+
+
+  ✽ SANDYAA — Security Bug Hunter
+  Target: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable
+  ──────────────────────────────────────────────────
+
+  · Codebase Mapping
+
+🤖 [PROVIDER CONFIG]
+   Mode:       STATIC
+   Primary:    CLAUDE
+   Fallback:   NONE
+   Auto-Switch: DISABLED
+   Claude Model: opus
+   Gemini Model: pro
+
+      ⚡ Analyzing git history for recent changes...fatal: not a git repository: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable/E:/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/sources/django/.git/worktrees/django-vulnerable
+                                                                                    ⚡ AI-powered file prioritization (analyzing 2817 files)...🚀 [EXECUTING] CLAUDE (opus)...
+                                                                                                        ⚠ AI prioritization failed: Claude CLI exited with code 1
+Error: {"type":"system","subtype":"init","cwd":"/mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable","session_id":"a48ca71f-37
+    → Using heuristic prioritization instead
+Prioritized 196 targets
+
+Phase 1: High-priority targets (196 files)
+
+
+[high-priority] Chunk 1 (15 files | ~14 chunks remaining)
+  Starting with 15 files/chunk (baseline from config, will adapt)
+  · Chunking Files
+    04:08:22 Chunk 1: analyzing 15 files
+  Planning: examining 15 files...     DEBUG: First input file: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable/tests/validation/test_error_messages.py
+    DEBUG: Base path: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable
+    DEBUG: First absolute file: /mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable/tests/validation/test_error_messages.py
+    DEBUG: First relative file: tests/validation/test_error_messages.py
+    ✓ All 15 files validated
+    🎯 Filtering 15 files for security relevance...
+    ✓ Filtered to 9/15 security-relevant files (40% reduction)
+    Patterns: authentication(5), user_input(4), network_ops(4)
+  → Planning: examining 9 files to determine needed analyses...
+      ⚡ Planning analyses (examining 9 files)...🚀 [EXECUTING] CLAUDE (opus)...
+[retry] Claude CLI rate_limit error for task cfde007c-247f-4939-9a96-6eb7c1ed2ba9 — attempt 1, waiting 2000ms
+[retry] Claude CLI rate_limit error for task cfde007c-247f-4939-9a96-6eb7c1ed2ba9 — attempt 2, waiting 4000ms
+                                                                                                          ⚠ Planning failed: Claude CLI exited with code 1
+Error: {"type":"system","subtype":"init","cwd":"/mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable","session_id":"27297cf2-2727-44da-9653-f46c57d68a5b","tools":["Task","Bash","CronCreate","CronDelete","CronList","DesignSync","Edit","EnterWorktree","ExitWorktree","NotebookEdit","Read","ReportFindings","ScheduleWakeup","SendMessage","Skill","TaskCreate","TaskGet","TaskList","TaskOutput","TaskStop","TaskUpdate","WebFetch","WebSearch","Workflow","Write"],"mcp_se...
+Debug files: .sandyaa/tasks/cfde007c-247f-4939-9a96-6eb7c1ed2ba9-stderr.txt, .sandyaa/tasks/cfde007c-247f-4939-9a96-6eb7c1ed2ba9-stdout-debug.txt
+    Plan: comprehensive-security-analysis-with-learnings
+    Reasoning: Comprehensive analysis with accumulated learnings (planning failed but using research data)
+
+  → Reading files and mapping data flows...
+🚀 [EXECUTING] CLAUDE (opus)...
+Error: Error: Context analysis failed: Claude CLI exited with code 1
+Error: {"type":"system","subtype":"init","cwd":"/mnt/e/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable","session_id":"7579890b-09ee-4adb-962f-ef3030810c11","tools":["Task","Bash","CronCreate","CronDelete","CronList","DesignSync","Edit","EnterWorktree","ExitWorktree","NotebookEdit","Read","ReportFindings","ScheduleWakeup","SendMessage","Skill","TaskCreate","TaskGet","TaskList","TaskOutput","TaskStop","TaskUpdate","WebFetch","WebSearch","Workflow","Write"],"mcp_se...
+Debug files: .sandyaa/tasks/4c4242e7-c633-4ad5-91d3-acbf607e31df-stderr.txt, .sandyaa/tasks/4c4242e7-c633-4ad5-91d3-acbf607e31df-stdout-debug.txt
+    at ContextAnalyzer.analyze (file:///mnt/e/Code/semester6/AgentAudit/Sandyaa/sandyaa-main/dist/analyzer/context-analyzer.js:333:19)
+    at async Orchestrator.run (file:///mnt/e/Code/semester6/AgentAudit/Sandyaa/sandyaa-main/dist/orchestrator/orchestrator.js:220:35)
+    at async Command.<anonymous> (file:///mnt/e/Code/semester6/AgentAudit/Sandyaa/sandyaa-main/dist/index.js:109:9)

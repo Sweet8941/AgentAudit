@@ -1,0 +1,29 @@
+{
+  "target": "Django-4.0.4-patched",
+  "pair": "django",
+  "role": "patched",
+  "project_id": "1b7999c8-b371-47c6-8e00-6ab8bce1b957",
+  "task_id": "d77a2f7d-11b2-4436-bf56-d138144725b0",
+  "status": "completed",
+  "findings_count": 19,
+  "summary": {
+    "task_id": "d77a2f7d-11b2-4436-bf56-d138144725b0",
+    "status": "completed",
+    "security_score": 0,
+    "total_findings": 19,
+    "verified_findings": 0,
+    "severity_distribution": {
+      "high": 8,
+      "medium": 9,
+      "low": 2
+    },
+    "vulnerability_types": {
+      "other": 12,
+      "xss": 2,
+      "sql_injection": 5
+    },
+    "duration_seconds": 435,
+    "phases_completed": []
+  },
+  "has_report": true
+}

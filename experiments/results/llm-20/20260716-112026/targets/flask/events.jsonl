@@ -1,0 +1,47 @@
+2026-07-16T11:37:36 batch-agent:started Starting target Flask.
+2026-07-16T11:37:36 recon-agent:started Analyzing repository E:\Code\semester6\AgentAudit\test\flask-main.
+2026-07-16T11:37:37 recon-agent:completed Detected 63 source files, 10 entry points, languages={'Python': 62, 'Shell': 1}.
+2026-07-16T11:37:37 scanner-agent:started rule-based-scanner started.
+2026-07-16T11:37:38 scanner-agent:completed rule-based-scanner finished with 13 finding(s) in 0.55s. Rule scanner completed with 13 finding(s).
+2026-07-16T11:37:38 scanner-agent:started semgrep started.
+2026-07-16T11:37:52 scanner-agent:completed semgrep finished with 17 finding(s) in 14.83s. Semgrep completed with 17 finding(s).
+2026-07-16T11:37:52 scanner-agent:started gitleaks started.
+2026-07-16T11:37:53 scanner-agent:completed gitleaks finished with 6 finding(s) in 0.70s. Gitleaks completed with 6 finding(s).
+2026-07-16T11:37:53 filter-agent:completed Raw findings: 36, After filtering: 10, After dedup: 8, Security: 8, Quality: 0
+2026-07-16T11:37:53 evidence-planner:started Iterative evidence loop for 8 findings (budget: 3/finding, 15 total).
+2026-07-16T11:37:53 evidence-planner:iteration 831de18daa0e iter 1: llm_multi_round → propagation
+2026-07-16T11:38:31 evidence-planner:iteration 831de18daa0e iter 2: rag_lookup → missing_guard
+2026-07-16T11:38:31 evidence-planner:iteration 831de18daa0e iter 3: llm_review → propagation
+2026-07-16T11:39:17 evidence-planner:iteration 824276b345f4 iter 1: llm_multi_round → propagation
+2026-07-16T11:39:58 evidence-planner:iteration c85c63c14192 iter 1: llm_multi_round → propagation
+2026-07-16T11:40:37 evidence-planner:iteration 2f4cfea556d6 iter 1: ast_analysis → controllable_source
+2026-07-16T11:40:37 evidence-planner:iteration 2f4cfea556d6 iter 2: rag_lookup → missing_guard
+2026-07-16T11:40:37 evidence-planner:iteration 2f4cfea556d6 iter 3: heuristic_review → propagation
+2026-07-16T11:40:37 evidence-planner:iteration d87ab830fba3 iter 1: safe_validation → verification
+2026-07-16T11:40:37 evidence-planner:iteration 5d4d2b557c3e iter 1: safe_validation → verification
+2026-07-16T11:40:37 evidence-planner:iteration 4d5d8f0432d7 iter 1: rag_lookup → missing_guard
+2026-07-16T11:40:37 evidence-planner:iteration 4d5d8f0432d7 iter 2: heuristic_review → propagation
+2026-07-16T11:40:37 evidence-planner:iteration 4d5d8f0432d7 iter 3: safe_validation → verification
+2026-07-16T11:40:37 evidence-planner:iteration 050e588bcaf5 iter 1: rag_lookup → missing_guard
+2026-07-16T11:40:37 evidence-planner:iteration 050e588bcaf5 iter 2: heuristic_review → propagation
+2026-07-16T11:40:37 evidence-planner:completed Iterative loop done: 15 iterations, 6 reviews, 3 validations.
+2026-07-16T11:40:37 beam-search:started Beam Search for 824276b345f4 (severity=High, coverage=0.50).
+2026-07-16T11:40:37 beam-search:expand 824276b345f4 d1: safe_validation
+2026-07-16T11:40:37 beam-search:completed 824276b345f4: not converged, reward=-0.5, coverage=0.50, path=['safe_validation'].
+2026-07-16T11:40:37 mcts:started MCTS for 824276b345f4 (severity=High, coverage=0.50).
+2026-07-16T11:40:37 mcts:expand 824276b345f4 sim 1 d1: safe_validation
+2026-07-16T11:40:37 mcts:completed 824276b345f4: not converged, reward=-0.5, coverage=0.50, path=['safe_validation'].
+2026-07-16T11:40:37 beam-search:started Beam Search for c85c63c14192 (severity=High, coverage=0.33).
+2026-07-16T11:40:37 beam-search:expand c85c63c14192 d1: ast_analysis
+2026-07-16T11:40:37 beam-search:expand c85c63c14192 d1: safe_validation
+2026-07-16T11:40:37 beam-search:expand c85c63c14192 d2: safe_validation
+2026-07-16T11:40:37 beam-search:expand c85c63c14192 d2: ast_analysis
+2026-07-16T11:40:37 beam-search:completed c85c63c14192: not converged, reward=-1.0, coverage=0.33, path=['ast_analysis', 'safe_validation'].
+2026-07-16T11:40:37 mcts:started MCTS for c85c63c14192 (severity=High, coverage=0.33).
+2026-07-16T11:40:37 mcts:expand c85c63c14192 sim 1 d1: ast_analysis
+2026-07-16T11:40:37 mcts:expand c85c63c14192 sim 2 d1: safe_validation
+2026-07-16T11:40:37 mcts:expand c85c63c14192 sim 3 d2: safe_validation
+2026-07-16T11:40:37 mcts:expand c85c63c14192 sim 4 d2: ast_analysis
+2026-07-16T11:40:37 mcts:completed c85c63c14192: not converged, reward=-0.5, coverage=0.33, path=['ast_analysis'].
+2026-07-16T11:40:37 memory-agent:completed Audit memory saved to E:\Code\semester6\AgentAudit\1\AgentAudit\src\data\knowledge\memory\d69046c88ded47f0.json
+2026-07-16T11:40:37 batch-agent:completed Flask completed with 8 finding(s).

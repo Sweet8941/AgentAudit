@@ -1,0 +1,18 @@
+{
+  "task_id": "52887068-6a3b-41d3-b83f-77da217d29ce",
+  "status": "completed",
+  "security_score": 0,
+  "total_findings": 20,
+  "verified_findings": 3,
+  "severity_distribution": {
+    "high": 11,
+    "medium": 8,
+    "low": 1
+  },
+  "vulnerability_types": {
+    "other": 18,
+    "path_traversal": 2
+  },
+  "duration_seconds": 292,
+  "phases_completed": []
+}

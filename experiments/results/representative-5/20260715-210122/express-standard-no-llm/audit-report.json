@@ -1,0 +1,1932 @@
+{
+  "generated_at": "2026-07-15T13:02:07.763173+00:00",
+  "mode": "standard",
+  "repository": {
+    "root": "E:\\Code\\semester6\\AgentAudit\\test\\express-master",
+    "languages": {
+      "JavaScript": 98
+    },
+    "frameworks": [
+      "Express"
+    ],
+    "dependency_files": [
+      "package.json"
+    ],
+    "source_file_count": 98,
+    "entry_points": [
+      {
+        "type": "Express route",
+        "file": "lib/application.js",
+        "line": 353,
+        "signature": "// app.get(setting)"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/application.js",
+        "line": 474,
+        "signature": "// app.get(setting)"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/request.js",
+        "line": 231,
+        "signature": "var queryparse = this.app.get('query parser fn');"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/request.js",
+        "line": 301,
+        "signature": "var trust = this.app.get('trust proxy fn');"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/request.js",
+        "line": 341,
+        "signature": "var trust = this.app.get('trust proxy fn');"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/request.js",
+        "line": 358,
+        "signature": "var trust = this.app.get('trust proxy fn');"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/request.js",
+        "line": 388,
+        "signature": "var offset = this.app.get('subdomain offset');"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/request.js",
+        "line": 419,
+        "signature": "var trust = this.app.get('trust proxy fn');"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/response.js",
+        "line": 162,
+        "signature": "var etagFn = app.get('etag fn')"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/response.js",
+        "line": 237,
+        "signature": "var escape = app.get('json escape')"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/response.js",
+        "line": 238,
+        "signature": "var replacer = app.get('json replacer');"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/response.js",
+        "line": 239,
+        "signature": "var spaces = app.get('json spaces');"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/response.js",
+        "line": 265,
+        "signature": "var escape = app.get('json escape')"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/response.js",
+        "line": 266,
+        "signature": "var replacer = app.get('json replacer');"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/response.js",
+        "line": 267,
+        "signature": "var spaces = app.get('json spaces');"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/response.js",
+        "line": 269,
+        "signature": "var callback = this.req.query[app.get('jsonp callback name')];"
+      },
+      {
+        "type": "Express route",
+        "file": "lib/response.js",
+        "line": 357,
+        "signature": "*     app.get('/user/:uid/photos/:file', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/Router.js",
+        "line": 77,
+        "signature": "router.get('/foo', function (req, res, next) { next(new Error('should not run')) })"
+      },
+      {
+        "type": "Express route",
+        "file": "test/Router.js",
+        "line": 98,
+        "signature": "router.get('/thing' + i, handler)"
+      },
+      {
+        "type": "Express route",
+        "file": "test/Router.js",
+        "line": 101,
+        "signature": "router.get('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/Router.js",
+        "line": 113,
+        "signature": "router.get('/foo', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/Router.js",
+        "line": 119,
+        "signature": "router.get('/foo', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/Router.js",
+        "line": 125,
+        "signature": "router.get('/foo', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/Router.js",
+        "line": 212,
+        "signature": "router.get('/foo', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/Router.js",
+        "line": 216,
+        "signature": "router.get('/bar', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/Router.js",
+        "line": 235,
+        "signature": "router.get('/foo/:id', function () {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/Router.js",
+        "line": 519,
+        "signature": "router.get('/foo/:id/bar', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.head.js",
+        "line": 11,
+        "signature": "app.get('/tobi', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.head.js",
+        "line": 24,
+        "signature": "app.get('/tobi', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.head.js",
+        "line": 56,
+        "signature": "app.get('/tobi', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.js",
+        "line": 118,
+        "signature": "assert.strictEqual(app.get('env'), 'development')"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 10,
+        "signature": "app.post('/', function(){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 11,
+        "signature": "app.get('/users', function(req, res){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 12,
+        "signature": "app.put('/users', function(req, res){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 23,
+        "signature": "app.delete('/', function(){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 24,
+        "signature": "app.get('/users', function(req, res){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 25,
+        "signature": "app.put('/users', function(req, res){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 26,
+        "signature": "app.get('/users', function(req, res){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 37,
+        "signature": "app.get('/', function(){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 38,
+        "signature": "app.get('/users', function(req, res){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 39,
+        "signature": "app.put('/users', function(req, res){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 55,
+        "signature": "app.get('/users', function(req, res){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 66,
+        "signature": "router.get('/users', function(req, res){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 68,
+        "signature": "app.get('/other', function(req, res){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 81,
+        "signature": "router.get('/users', function(req, res){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 108,
+        "signature": "app.get('/users', function(req, res){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.options.js",
+        "line": 109,
+        "signature": "app.put('/users', function(req, res){});"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 18,
+        "signature": "app.get('/post/:id', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 23,
+        "signature": "app.get('/user/:uid', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 50,
+        "signature": "app.get('/user/:id', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 71,
+        "signature": "app.get('/foo/:user', function(req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 75,
+        "signature": "app.get('/foo/:user', function(req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 99,
+        "signature": "app.get('/:user/bob', function(req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 103,
+        "signature": "app.get('/foo/:user', function(req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 124,
+        "signature": "app.get('/:user', function(req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 127,
+        "signature": "app.get('/:user', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 148,
+        "signature": "app.post('/:user', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 152,
+        "signature": "app.get('/:thing', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 169,
+        "signature": "app.get('/user/:name', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 186,
+        "signature": "app.get('/user/:id', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 207,
+        "signature": "app.get('/user/:id', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 224,
+        "signature": "app.get('/user/:id', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 229,
+        "signature": "app.get('/:name/123', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 250,
+        "signature": "app.get('/user/:id', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 254,
+        "signature": "app.get('/user/new', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 275,
+        "signature": "app.get('/:user/bob', function(req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 279,
+        "signature": "app.get('/foo/:user', function(req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 306,
+        "signature": "app.get('/:user/bob', function(req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.param.js",
+        "line": 310,
+        "signature": "app.get('/foo/:user', function(req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 30,
+        "signature": "app.get('/user/:id', handler1, router, handler2);"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 75,
+        "signature": "app.delete('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 98,
+        "signature": "app.get('/:name', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 110,
+        "signature": "app.get('/:name', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 122,
+        "signature": "app.get('/:name', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 134,
+        "signature": "app.get('/:name', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 154,
+        "signature": "app.get('/', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 173,
+        "signature": "app.get(/^\\/user\\/[0-9]+$/, function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 185,
+        "signature": "app.get(/^\\/user\\/([0-9]+)\\/(view|edit)?$/, function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 201,
+        "signature": "app.get(re, function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 247,
+        "signature": "app.get('/user', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 262,
+        "signature": "app.get('/uSer', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 276,
+        "signature": "app.get('/uSer', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 292,
+        "signature": "router.get('/:action', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 307,
+        "signature": "router.get('/:action', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 323,
+        "signature": "router.get('/:thing', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 339,
+        "signature": "router.get(/^\\/(.*)\\.(.*)/, function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 355,
+        "signature": "router.get(/\\/(.*)/, function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 371,
+        "signature": "router.get(/\\/name:(\\w+)/, function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 387,
+        "signature": "router.get('/:name', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 406,
+        "signature": "router.get(/\\/user:(\\w+)\\//, function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 427,
+        "signature": "app.get('/user', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 442,
+        "signature": "app.get('/user/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 461,
+        "signature": "app.get('/user/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 481,
+        "signature": "app.get('/user/test/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 496,
+        "signature": "app.get('/user', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 552,
+        "signature": "app.get('/user/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 566,
+        "signature": "app.get('/user', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 580,
+        "signature": "app.get('/api/users/:from..:to', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 596,
+        "signature": "app.get('/user/:user', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 608,
+        "signature": "app.get('/user/:user', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 620,
+        "signature": "app.get('/user/:user/:op', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 633,
+        "signature": "app.get('/user{s}/:user/:op', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 649,
+        "signature": "app.get('/:user\\\\(:op\\\\)', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 662,
+        "signature": "app.get(['/user/:user/poke', '/user/:user/pokes'], function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 680,
+        "signature": "app.get('/user/:user{/:op}', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 693,
+        "signature": "app.get('/user/:user{/:op}', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 708,
+        "signature": "app.get('/user/*user', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 720,
+        "signature": "app.get('/user/*user', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 732,
+        "signature": "app.get('/user{/*user}', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 746,
+        "signature": "app.get('/user/*user', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 758,
+        "signature": "app.get('/user/*user', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 770,
+        "signature": "app.get('/user/*user', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 785,
+        "signature": "app.get('/:name.:format', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 804,
+        "signature": "app.get('/:name{.:format}', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 823,
+        "signature": "app.get('/foo{/:bar}', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 828,
+        "signature": "app.get('/bar', function () {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 832,
+        "signature": "app.get('/foo', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 837,
+        "signature": "app.get('/foo', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 857,
+        "signature": "app.get('/foo', fn, function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 861,
+        "signature": "app.get('/foo', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 882,
+        "signature": "router.get('/foo', fn, function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 886,
+        "signature": "router.get('/foo', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 892,
+        "signature": "app.get('/foo', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 908,
+        "signature": "app.get('/foo{/:bar}', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 913,
+        "signature": "app.get('/bar', function () {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 917,
+        "signature": "app.get('/foo', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 922,
+        "signature": "app.get('/foo', function () {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 953,
+        "signature": "app.get('/foo', fn1, fn2, fn3);"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 1100,
+        "signature": "app.get('/account/edit', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 1106,
+        "signature": "app.get('/user/:id/edit', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 1119,
+        "signature": "app.get('/*path', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 1124,
+        "signature": "app.get('/user/:id', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 1139,
+        "signature": "app.get('/*splat', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 1156,
+        "signature": "assert.strictEqual(app.get('/', function () { }), app)"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.router.js",
+        "line": 1174,
+        "signature": "app.get('/', function (req, res, next) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.routes.error.js",
+        "line": 16,
+        "signature": "app.get('/bar', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/app.routes.error.js",
+        "line": 33,
+        "signature": "app.get('/', function(req, res, next){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 11,
+        "signature": "assert.equal(app.get('foo'), 'bar');"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 17,
+        "signature": "assert.strictEqual(app.get('hasOwnProperty'), 42)"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 51,
+        "signature": "assert.equal(app.get('etag fn'), fn)"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 60,
+        "signature": "assert.equal(app.get('trust proxy fn'), fn)"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 68,
+        "signature": "assert.strictEqual(app.get('foo'), undefined);"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 73,
+        "signature": "assert.strictEqual(app.get('hasOwnProperty'), undefined)"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 79,
+        "signature": "assert.equal(app.get('foo'), 'bar');"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 110,
+        "signature": "assert.equal(app.get('trust proxy'), fn);"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 111,
+        "signature": "assert.equal(app.get('trust proxy fn'), fn);"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 127,
+        "signature": "assert.equal(app.get('trust proxy'), fn1);"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 128,
+        "signature": "assert.equal(app.get('trust proxy fn'), fn1);"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 136,
+        "signature": "assert.equal(app.get('trust proxy'), fn1);"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 137,
+        "signature": "assert.equal(app.get('trust proxy fn'), fn1);"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 148,
+        "signature": "assert.strictEqual(app.get('tobi'), true);"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 154,
+        "signature": "assert.strictEqual(app.get('hasOwnProperty'), true)"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 162,
+        "signature": "assert.strictEqual(app.get('tobi'), false);"
+      },
+      {
+        "type": "Express route",
+        "file": "test/config.js",
+        "line": 168,
+        "signature": "assert.strictEqual(app.get('hasOwnProperty'), false)"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.json.js",
+        "line": 62,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.json.js",
+        "line": 79,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.json.js",
+        "line": 536,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.json.js",
+        "line": 735,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.raw.js",
+        "line": 33,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.raw.js",
+        "line": 71,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.raw.js",
+        "line": 361,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.raw.js",
+        "line": 504,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.text.js",
+        "line": 32,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.text.js",
+        "line": 66,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.text.js",
+        "line": 393,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.text.js",
+        "line": 561,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.urlencoded.js",
+        "line": 33,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.urlencoded.js",
+        "line": 68,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.urlencoded.js",
+        "line": 639,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/express.urlencoded.js",
+        "line": 817,
+        "signature": "app.post('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/regression.js",
+        "line": 10,
+        "signature": "app.get('/', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.acceptsEncodings.js",
+        "line": 11,
+        "signature": "app.get('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.acceptsEncodings.js",
+        "line": 27,
+        "signature": "app.get('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.acceptsLanguages.js",
+        "line": 11,
+        "signature": "app.get('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.acceptsLanguages.js",
+        "line": 27,
+        "signature": "app.get('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.acceptsLanguages.js",
+        "line": 43,
+        "signature": "app.get('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.baseUrl.js",
+        "line": 11,
+        "signature": "app.get('/:a', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.ip.js",
+        "line": 45,
+        "signature": "app.get('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.route.js",
+        "line": 11,
+        "signature": "app.get('/user/:id{/:op}', function(req, res, next){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.route.js",
+        "line": 16,
+        "signature": "app.get('/user/:id/edit', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.secure.js",
+        "line": 12,
+        "signature": "app.get('/', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.secure.js",
+        "line": 28,
+        "signature": "app.get('/', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.secure.js",
+        "line": 43,
+        "signature": "app.get('/', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.secure.js",
+        "line": 58,
+        "signature": "app.get('/', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.secure.js",
+        "line": 73,
+        "signature": "app.get('/', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.secure.js",
+        "line": 89,
+        "signature": "app.get('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/req.xhr.js",
+        "line": 10,
+        "signature": "this.app.get('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/res.download.js",
+        "line": 34,
+        "signature": "app.get('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/res.download.js",
+        "line": 47,
+        "signature": "app.get('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/res.format.js",
+        "line": 162,
+        "signature": "router.get('/', function (req, res) {"
+      },
+      {
+        "type": "Express route",
+        "file": "test/res.json.js",
+        "line": 24,
+        "signature": "app.get('/', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/res.json.js",
+        "line": 109,
+        "signature": "assert.strictEqual(app.get('json escape'), undefined)"
+      },
+      {
+        "type": "Express route",
+        "file": "test/res.json.js",
+        "line": 167,
+        "signature": "assert(undefined === app.get('json spaces'));"
+      },
+      {
+        "type": "Express route",
+        "file": "test/res.jsonp.js",
+        "line": 133,
+        "signature": "app.get('/', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/res.jsonp.js",
+        "line": 148,
+        "signature": "app.get('/', function(req, res){"
+      },
+      {
+        "type": "Express route",
+        "file": "test/res.jsonp.js",
+        "line": 253,
+        "signature": "assert.strictEqual(app.get('json escape'), undefined)"
+      },
+      {
+        "type": "Express route",
+        "file": "test/res.jsonp.js",
+        "line": 311,
+        "signature": "assert(undefined === app.get('json spaces'));"
+      }
+    ],
+    "symbols_count": 210,
+    "runtime": {
+      "kind": "unknown",
+      "framework": "Express",
+      "start_command": "",
+      "port": 0,
+      "confidence": "Low",
+      "evidence": [
+        "No reliable service startup command was detected."
+      ],
+      "docker_available": true,
+      "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+    }
+  },
+  "scanner_runs": [
+    {
+      "name": "rule-based-scanner",
+      "status": "completed",
+      "message": "Rule scanner completed with 2 finding(s).",
+      "findings_count": 2,
+      "duration_seconds": 0.289,
+      "artifacts": [
+        "experiments\\results\\representative-5\\20260715-210122\\express-standard-no-llm\\tool-execution\\rule-based-scanner-execution.json"
+      ]
+    },
+    {
+      "name": "semgrep",
+      "status": "completed",
+      "message": "Semgrep completed with 45 finding(s).",
+      "findings_count": 45,
+      "duration_seconds": 11.931,
+      "artifacts": [
+        "experiments\\results\\representative-5\\20260715-210122\\express-standard-no-llm\\tool-execution\\semgrep-execution.json"
+      ]
+    },
+    {
+      "name": "eslint-security",
+      "status": "failed",
+      "message": "ESLint security produced no output.",
+      "findings_count": 0,
+      "duration_seconds": 2.686,
+      "artifacts": [
+        "experiments\\results\\representative-5\\20260715-210122\\express-standard-no-llm\\tool-execution\\eslint-security-execution.json"
+      ]
+    },
+    {
+      "name": "gitleaks",
+      "status": "completed",
+      "message": "Gitleaks completed with 0 finding(s).",
+      "findings_count": 0,
+      "duration_seconds": 0.436,
+      "artifacts": [
+        "experiments\\results\\representative-5\\20260715-210122\\express-standard-no-llm\\tool-execution\\gitleaks-execution.json"
+      ]
+    },
+    {
+      "name": "npm-audit",
+      "status": "completed",
+      "message": "npm audit completed with 0 finding(s).",
+      "findings_count": 0,
+      "duration_seconds": 1.794,
+      "artifacts": [
+        "experiments\\results\\representative-5\\20260715-210122\\express-standard-no-llm\\tool-execution\\npm-audit-execution.json"
+      ]
+    }
+  ],
+  "agent_steps": [
+    {
+      "agent": "memory-agent",
+      "action": "audit_memory_retrieved",
+      "status": "skipped",
+      "detail": "未检索到该项目的审计历史记忆。"
+    },
+    {
+      "agent": "recon-agent",
+      "action": "repository_analysis",
+      "status": "completed",
+      "detail": "识别 98 个源码文件、1 个依赖文件、197 个入口点。"
+    },
+    {
+      "agent": "runtime-agent",
+      "action": "startup_detection",
+      "status": "needs_manual_config",
+      "detail": "运行时: unknown / Express; 启动命令: 未识别; Docker: 可用"
+    },
+    {
+      "agent": "scanner-agent",
+      "action": "static_scan",
+      "status": "completed",
+      "detail": "产生 2 个候选风险。"
+    },
+    {
+      "agent": "ast-analysis-agent",
+      "action": "ast_analysis",
+      "status": "no_evidence",
+      "detail": "target=controllable_source; cost=low; no new evidence was produced"
+    },
+    {
+      "agent": "knowledge-base-agent",
+      "action": "rag_lookup",
+      "status": "completed",
+      "detail": "target=missing_guard; cost=low; evidence_entries=3"
+    },
+    {
+      "agent": "heuristic-review-agent",
+      "action": "heuristic_review",
+      "status": "completed",
+      "detail": "target=propagation; cost=low; review=needs_manual_review/Low"
+    },
+    {
+      "agent": "evidence-planner",
+      "action": "iterative_verification",
+      "status": "completed",
+      "detail": "2f4cfea556d6: 3 轮迭代，覆盖率 0.50，裁决 Needs Review。"
+    },
+    {
+      "agent": "ast-analysis-agent",
+      "action": "ast_analysis",
+      "status": "no_evidence",
+      "detail": "target=controllable_source; cost=low; no new evidence was produced"
+    },
+    {
+      "agent": "knowledge-base-agent",
+      "action": "rag_lookup",
+      "status": "completed",
+      "detail": "target=missing_guard; cost=low; evidence_entries=3"
+    },
+    {
+      "agent": "heuristic-review-agent",
+      "action": "heuristic_review",
+      "status": "completed",
+      "detail": "target=propagation; cost=low; review=needs_manual_review/Low"
+    },
+    {
+      "agent": "evidence-planner",
+      "action": "iterative_verification",
+      "status": "completed",
+      "detail": "de8da19246a9: 3 轮迭代，覆盖率 0.50，裁决 Needs Review。"
+    },
+    {
+      "agent": "report-agent",
+      "action": "structured_report",
+      "status": "ready",
+      "detail": "审计结果已具备 JSON、Markdown、HTML 报告所需数据。"
+    }
+  ],
+  "summary": {
+    "total": 2,
+    "critical": 0,
+    "high": 0,
+    "medium": 2,
+    "low": 0,
+    "info": 0,
+    "candidate": 0,
+    "likely": 0,
+    "reviewed": 0,
+    "verified": 0,
+    "confirmed": 0,
+    "needs_verification": 0,
+    "needs_review": 2,
+    "rejected": 0,
+    "priority": 0,
+    "review_queue": 0,
+    "context": 2
+  },
+  "findings": [
+    {
+      "finding_id": "2f4cfea556d6",
+      "title": "This Dependabot configuration does not set a cooldown period. Newly published packages can be malicious or unstable. Add a `cooldown` block with `default-days: 7` to each `package-ecosystem` entry under `updates` to wait 7 days before proposing updates to newly published package versions. Reference: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown",
+      "category": "CWE-829: Inclusion of Functionality from Untrusted Control Sphere",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/dependabot.yml",
+      "line": 3,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown",
+        "semgrep_metadata": {
+          "category": "security",
+          "technology": [
+            "dependabot"
+          ],
+          "cwe": [
+            "CWE-829: Inclusion of Functionality from Untrusted Control Sphere"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures"
+          ],
+          "confidence": "HIGH",
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "subcategory": [
+            "audit"
+          ],
+          "vulnerability_class": [
+            "Insecure Configuration"
+          ],
+          "references": [
+            "https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "source": "https://semgrep.dev/r/package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown",
+          "shortlink": "https://sg.run/5WvGK"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "de8da19246a9",
+      "title": "This Dependabot configuration does not set a cooldown period. Newly published packages can be malicious or unstable. Add a `cooldown` block with `default-days: 7` to each `package-ecosystem` entry under `updates` to wait 7 days before proposing updates to newly published package versions. Reference: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown",
+      "category": "CWE-829: Inclusion of Functionality from Untrusted Control Sphere",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/dependabot.yml",
+      "line": 8,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown",
+        "semgrep_metadata": {
+          "category": "security",
+          "technology": [
+            "dependabot"
+          ],
+          "cwe": [
+            "CWE-829: Inclusion of Functionality from Untrusted Control Sphere"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures"
+          ],
+          "confidence": "HIGH",
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "subcategory": [
+            "audit"
+          ],
+          "vulnerability_class": [
+            "Insecure Configuration"
+          ],
+          "references": [
+            "https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "source": "https://semgrep.dev/r/package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown",
+          "shortlink": "https://sg.run/5WvGK"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "finding_id": "2f4cfea556d6",
+      "reviewer": "heuristic-review-agent",
+      "verdict": "needs_manual_review",
+      "confidence": "Low",
+      "rationale": "当前复核器无法仅凭规则类型判断是否真实可利用，需要人工或 LLM 深入分析。",
+      "evidence_chain": [
+        "扫描器 `semgrep` 在 `.github/dependabot.yml:3` 报告候选风险。",
+        "需要结合调用链、输入来源和运行环境继续判断。"
+      ],
+      "validation_plan": [
+        "读取上下文代码，识别数据来源、传播路径和危险 sink。",
+        "确认是否存在校验、编码、鉴权或沙箱边界。",
+        "生成最小无害复现步骤并记录结果。"
+      ],
+      "false_positive_notes": [
+        "缺少调用链和输入来源时，不应直接判定为真实漏洞。"
+      ],
+      "risk_adjustment": "暂不调整，等待人工或 LLM 复核。"
+    },
+    {
+      "finding_id": "de8da19246a9",
+      "reviewer": "heuristic-review-agent",
+      "verdict": "needs_manual_review",
+      "confidence": "Low",
+      "rationale": "当前复核器无法仅凭规则类型判断是否真实可利用，需要人工或 LLM 深入分析。",
+      "evidence_chain": [
+        "扫描器 `semgrep` 在 `.github/dependabot.yml:8` 报告候选风险。",
+        "需要结合调用链、输入来源和运行环境继续判断。"
+      ],
+      "validation_plan": [
+        "读取上下文代码，识别数据来源、传播路径和危险 sink。",
+        "确认是否存在校验、编码、鉴权或沙箱边界。",
+        "生成最小无害复现步骤并记录结果。"
+      ],
+      "false_positive_notes": [
+        "缺少调用链和输入来源时，不应直接判定为真实漏洞。"
+      ],
+      "risk_adjustment": "暂不调整，等待人工或 LLM 复核。"
+    }
+  ],
+  "validations": [],
+  "evidence_graphs": [
+    {
+      "finding_id": "2f4cfea556d6",
+      "vulnerability_type": "CWE-829: Inclusion of Functionality from Untrusted Control Sphere",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/dependabot.yml:3"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "heuristic-review-agent",
+          "detail": "当前复核器无法仅凭规则类型判断是否真实可利用，需要人工或 LLM 深入分析。"
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Supported",
+          "source": "knowledge-base-agent",
+          "detail": "CWE-36: r they have been checked. Use an application firewall that can detect attacks against this weakness. It can be beneficial in cases in which the code cannot be fixed (because it is controlled by a thir"
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "de8da19246a9",
+      "vulnerability_type": "CWE-829: Inclusion of Functionality from Untrusted Control Sphere",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/dependabot.yml:8"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "heuristic-review-agent",
+          "detail": "当前复核器无法仅凭规则类型判断是否真实可利用，需要人工或 LLM 深入分析。"
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Supported",
+          "source": "knowledge-base-agent",
+          "detail": "CWE-36: r they have been checked. Use an application firewall that can detect attacks against this weakness. It can be beneficial in cases in which the code cannot be fixed (because it is controlled by a thir"
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "具备可复现验证或安全复核结果"
+      ]
+    }
+  ],
+  "evidence_ledger": [
+    {
+      "finding_id": "2f4cfea556d6",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/dependabot.yml:3",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "node_id": "propagation",
+      "status": "Unknown",
+      "producer": "heuristic-review-agent",
+      "evidence": "当前复核器无法仅凭规则类型判断是否真实可利用，需要人工或 LLM 深入分析。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "node_id": "missing_guard",
+      "status": "Unknown",
+      "producer": "heuristic-review-agent",
+      "evidence": "复核智能体给出误报条件和风险调整建议。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-1351: A hardware device, or the firmware running on it, is\n                missing or has incorrect protection features to maintain\n                goals of security primitives when the device is cooled bel",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-521: on requires a\n\t\t\t   password to be changed within a fixed time window (such\n\t\t\t   as every 90 days). However, this approach has\n\t\t\t   significant limitations in the current threat\n\t\t\t   landscape, and",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-36: r they have been checked. Use an application firewall that can detect attacks against this weakness. It can be beneficial in cases in which the code cannot be fixed (because it is controlled by a thir",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "de8da19246a9",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/dependabot.yml:8",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "de8da19246a9",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "de8da19246a9",
+      "node_id": "propagation",
+      "status": "Unknown",
+      "producer": "heuristic-review-agent",
+      "evidence": "当前复核器无法仅凭规则类型判断是否真实可利用，需要人工或 LLM 深入分析。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "de8da19246a9",
+      "node_id": "missing_guard",
+      "status": "Unknown",
+      "producer": "heuristic-review-agent",
+      "evidence": "复核智能体给出误报条件和风险调整建议。",
+      "cost": "medium",
+      "reproducible": true
+    },
+    {
+      "finding_id": "de8da19246a9",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-1351: A hardware device, or the firmware running on it, is\n                missing or has incorrect protection features to maintain\n                goals of security primitives when the device is cooled bel",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "de8da19246a9",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-521: on requires a\n\t\t\t   password to be changed within a fixed time window (such\n\t\t\t   as every 90 days). However, this approach has\n\t\t\t   significant limitations in the current threat\n\t\t\t   landscape, and",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "de8da19246a9",
+      "node_id": "missing_guard",
+      "status": "Supported",
+      "producer": "knowledge-base-agent",
+      "evidence": "CWE-36: r they have been checked. Use an application firewall that can detect attacks against this weakness. It can be beneficial in cases in which the code cannot be fixed (because it is controlled by a thir",
+      "cost": "low",
+      "reproducible": true
+    }
+  ],
+  "iterations": [
+    {
+      "finding_id": "2f4cfea556d6",
+      "iteration": 1,
+      "action_type": "ast_analysis",
+      "target_node": "controllable_source",
+      "coverage_before": 0.33,
+      "coverage_after": 0.33,
+      "reward": 0.0,
+      "detail": "AST 数据流分析追踪 Source 到 Sink 路径"
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "iteration": 2,
+      "action_type": "rag_lookup",
+      "target_node": "missing_guard",
+      "coverage_before": 0.33,
+      "coverage_after": 0.5,
+      "reward": 0.17,
+      "detail": "RAG 检索 CWE 缓解模式和 OWASP 防护指南"
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "iteration": 3,
+      "action_type": "heuristic_review",
+      "target_node": "propagation",
+      "coverage_before": 0.5,
+      "coverage_after": 0.5,
+      "reward": 0.0,
+      "detail": "启发式复核快速判断传播路径和防护缺失"
+    },
+    {
+      "finding_id": "de8da19246a9",
+      "iteration": 1,
+      "action_type": "ast_analysis",
+      "target_node": "controllable_source",
+      "coverage_before": 0.33,
+      "coverage_after": 0.33,
+      "reward": 0.0,
+      "detail": "AST 数据流分析追踪 Source 到 Sink 路径"
+    },
+    {
+      "finding_id": "de8da19246a9",
+      "iteration": 2,
+      "action_type": "rag_lookup",
+      "target_node": "missing_guard",
+      "coverage_before": 0.33,
+      "coverage_after": 0.5,
+      "reward": 0.17,
+      "detail": "RAG 检索 CWE 缓解模式和 OWASP 防护指南"
+    },
+    {
+      "finding_id": "de8da19246a9",
+      "iteration": 3,
+      "action_type": "heuristic_review",
+      "target_node": "propagation",
+      "coverage_before": 0.5,
+      "coverage_after": 0.5,
+      "reward": 0.0,
+      "detail": "启发式复核快速判断传播路径和防护缺失"
+    }
+  ],
+  "search_results": [],
+  "filtering_stats": {
+    "raw": 47,
+    "after_filter": 2,
+    "after_dedup": 2,
+    "security": 2,
+    "quality": 0,
+    "priority": 0,
+    "review": 0,
+    "context": 2
+  },
+  "llm_budget": {
+    "total_calls": 0,
+    "total_cost_cny": 0.0,
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "soft_limit_cny": 120.0,
+    "hard_limit_cny": 150.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {},
+    "by_role": {}
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-15T13:01:47.558256+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 2 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-15T13:02:07.461285+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-15T13:02:07.462033+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 2, ledger entries: 14",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-15T13:02:07.739597+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-15T13:02:07.740706+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-15T13:02:07.740718+00:00"
+    }
+  ],
+  "memory_hits": []
+}

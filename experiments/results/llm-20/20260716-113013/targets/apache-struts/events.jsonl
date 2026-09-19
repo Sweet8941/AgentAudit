@@ -1,0 +1,54 @@
+2026-07-16T12:15:05 batch-agent:started Starting target Apache Struts.
+2026-07-16T12:15:05 memory-agent:retrieved Retrieved historical audit memory: 70 findings from 2026-07-16T04:13:50.093014+00:00. Confirmed: 1, Rejected: 2, Pending: 67.
+2026-07-16T12:15:05 recon-agent:started Analyzing repository E:\Code\semester6\AgentAudit\test\struts-main.
+2026-07-16T12:15:12 recon-agent:completed Detected 1939 source files, 0 entry points, languages={'Java': 1925, 'JavaScript': 14}.
+2026-07-16T12:15:12 scanner-agent:started rule-based-scanner started.
+2026-07-16T12:15:20 scanner-agent:completed rule-based-scanner finished with 23 finding(s) in 7.26s. Rule scanner completed with 23 finding(s).
+2026-07-16T12:15:20 scanner-agent:started semgrep started.
+2026-07-16T12:16:03 scanner-agent:completed semgrep finished with 67 finding(s) in 43.63s. Semgrep completed with 67 finding(s).
+2026-07-16T12:16:03 scanner-agent:started gitleaks started.
+2026-07-16T12:16:04 scanner-agent:completed gitleaks finished with 0 finding(s) in 1.15s. Gitleaks completed with 0 finding(s).
+2026-07-16T12:16:04 filter-agent:completed Raw findings: 90, After filtering: 75, After dedup: 73, Security: 70, Quality: 3
+2026-07-16T12:16:04 evidence-planner:started Iterative evidence loop for 70 findings (budget: 3/finding, 15 total).
+2026-07-16T12:17:38 evidence-planner:iteration 9ce3a923ae65 iter 1: ast_analysis → controllable_source
+2026-07-16T12:17:38 evidence-planner:iteration 2b7372d9fdc1 iter 1: ast_analysis → controllable_source
+2026-07-16T12:17:38 evidence-planner:iteration bfd59bb5ba20 iter 1: ast_analysis → controllable_source
+2026-07-16T12:17:38 evidence-planner:iteration bfd59bb5ba20 iter 2: rag_lookup → missing_guard
+2026-07-16T12:17:38 evidence-planner:iteration bfd59bb5ba20 iter 3: heuristic_review → propagation
+2026-07-16T12:17:38 evidence-planner:iteration 666149ddf958 iter 1: ast_analysis → controllable_source
+2026-07-16T12:17:38 evidence-planner:iteration 666149ddf958 iter 2: rag_lookup → missing_guard
+2026-07-16T12:17:38 evidence-planner:iteration 666149ddf958 iter 3: heuristic_review → propagation
+2026-07-16T12:17:38 evidence-planner:iteration 6bada9dcb744 iter 1: ast_analysis → controllable_source
+2026-07-16T12:17:38 evidence-planner:iteration 6bada9dcb744 iter 2: rag_lookup → missing_guard
+2026-07-16T12:17:38 evidence-planner:iteration 6bada9dcb744 iter 3: heuristic_review → propagation
+2026-07-16T12:17:38 evidence-planner:iteration 4f1b6be38903 iter 1: safe_validation → verification
+2026-07-16T12:17:38 evidence-planner:iteration 89063aef5fc8 iter 1: ast_analysis → controllable_source
+2026-07-16T12:17:38 evidence-planner:iteration 89063aef5fc8 iter 2: rag_lookup → missing_guard
+2026-07-16T12:17:38 evidence-planner:iteration 89063aef5fc8 iter 3: heuristic_review → propagation
+2026-07-16T12:17:38 evidence-planner:completed Iterative loop done: 15 iterations, 6 reviews, 1 validations.
+2026-07-16T12:17:38 beam-search:started Beam Search for 2b7372d9fdc1 (severity=Critical, coverage=0.33).
+2026-07-16T12:17:38 beam-search:expand 2b7372d9fdc1 d1: ast_analysis
+2026-07-16T12:17:38 beam-search:expand 2b7372d9fdc1 d1: safe_validation
+2026-07-16T12:17:38 beam-search:expand 2b7372d9fdc1 d2: safe_validation
+2026-07-16T12:17:38 beam-search:expand 2b7372d9fdc1 d2: ast_analysis
+2026-07-16T12:17:38 beam-search:completed 2b7372d9fdc1: not converged, reward=-1.0, coverage=0.33, path=['ast_analysis', 'safe_validation'].
+2026-07-16T12:17:38 mcts:started MCTS for 2b7372d9fdc1 (severity=Critical, coverage=0.33).
+2026-07-16T12:17:38 mcts:expand 2b7372d9fdc1 sim 1 d1: ast_analysis
+2026-07-16T12:17:38 mcts:expand 2b7372d9fdc1 sim 2 d1: safe_validation
+2026-07-16T12:17:38 mcts:expand 2b7372d9fdc1 sim 3 d2: safe_validation
+2026-07-16T12:17:38 mcts:expand 2b7372d9fdc1 sim 4 d2: ast_analysis
+2026-07-16T12:17:38 mcts:completed 2b7372d9fdc1: not converged, reward=-0.5, coverage=0.33, path=['ast_analysis'].
+2026-07-16T12:17:38 beam-search:started Beam Search for 9ce3a923ae65 (severity=High, coverage=0.33).
+2026-07-16T12:17:38 beam-search:expand 9ce3a923ae65 d1: ast_analysis
+2026-07-16T12:17:38 beam-search:expand 9ce3a923ae65 d1: safe_validation
+2026-07-16T12:17:38 beam-search:expand 9ce3a923ae65 d2: safe_validation
+2026-07-16T12:17:38 beam-search:expand 9ce3a923ae65 d2: ast_analysis
+2026-07-16T12:17:38 beam-search:completed 9ce3a923ae65: not converged, reward=-1.0, coverage=0.33, path=['ast_analysis', 'safe_validation'].
+2026-07-16T12:17:38 mcts:started MCTS for 9ce3a923ae65 (severity=High, coverage=0.33).
+2026-07-16T12:17:38 mcts:expand 9ce3a923ae65 sim 1 d1: ast_analysis
+2026-07-16T12:17:38 mcts:expand 9ce3a923ae65 sim 2 d1: safe_validation
+2026-07-16T12:17:38 mcts:expand 9ce3a923ae65 sim 3 d2: safe_validation
+2026-07-16T12:17:38 mcts:expand 9ce3a923ae65 sim 4 d2: ast_analysis
+2026-07-16T12:17:38 mcts:completed 9ce3a923ae65: not converged, reward=-0.5, coverage=0.33, path=['ast_analysis'].
+2026-07-16T12:17:38 memory-agent:completed Audit memory saved to E:\Code\semester6\AgentAudit\1\AgentAudit\src\data\knowledge\memory\6be1461227f94240.json
+2026-07-16T12:17:39 batch-agent:completed Apache Struts completed with 70 finding(s).

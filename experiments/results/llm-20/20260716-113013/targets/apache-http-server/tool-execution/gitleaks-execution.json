@@ -1,0 +1,79 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 4 finding(s).",
+  "findings_count": 4,
+  "duration_seconds": 1.889,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-113013\\targets\\apache-http-server\\tool-execution\\gitleaks-execution.json",
+  "findings": [
+    {
+      "finding_id": "071bdc314b38",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/manual/mod/mod_ssl.html.en",
+      "line": 1941,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/httpd-trunk/docs/manual/mod/mod_ssl.html.en:private-key:1941"
+      }
+    },
+    {
+      "finding_id": "c90b9e3c51d8",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/manual/mod/mod_ssl.xml",
+      "line": 1843,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/httpd-trunk/docs/manual/mod/mod_ssl.xml:private-key:1843"
+      }
+    },
+    {
+      "finding_id": "7a610215b3fc",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "support/config.m4",
+      "line": 1,
+      "snippet": "htpasswd_LTFLAGS=\"\"\r\nREDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/httpd-trunk/support/config.m4:generic-api-key:1"
+      }
+    },
+    {
+      "finding_id": "905a8ed1b398",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "modules/lua/lua_request.c",
+      "line": 2190,
+      "snippet": "key, \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/httpd-trunk/modules/lua/lua_request.c:generic-api-key:2190"
+      }
+    }
+  ]
+}

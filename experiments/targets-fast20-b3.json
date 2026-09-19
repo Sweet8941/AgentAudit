@@ -1,0 +1,40 @@
+{
+  "description": "Fast-20 batch 3: projects 11-15",
+  "targets": [
+    {
+      "name": "Laravel Framework",
+      "url": "https://github.com/laravel/framework",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\framework-13.x",
+      "primary_language": "PHP",
+      "category": "Web Framework"
+    },
+    {
+      "name": "WordPress Develop",
+      "url": "https://github.com/WordPress/wordpress-develop",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\wordpress-develop-trunk",
+      "primary_language": "PHP",
+      "category": "CMS"
+    },
+    {
+      "name": "Spring Framework",
+      "url": "https://github.com/spring-projects/spring-framework",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\spring-framework-main",
+      "primary_language": "Java",
+      "category": "Web Framework"
+    },
+    {
+      "name": "Apache Struts",
+      "url": "https://github.com/apache/struts",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\struts-main",
+      "primary_language": "Java",
+      "category": "Web Framework"
+    },
+    {
+      "name": "Gogs",
+      "url": "https://github.com/gogs/gogs",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\gogs-main",
+      "primary_language": "Go",
+      "category": "Developer Platform"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "go",
+  "framework": "Go",
+  "start_command": "go run ./cmd/cloud-controller-manager",
+  "port": 8080,
+  "confidence": "High",
+  "evidence": [
+    "Found go.mod",
+    "Found cmd/ entry points: cloud-controller-manager",
+    "Selected Go entry point: ./cmd/cloud-controller-manager",
+    "Detected Go startup command: go run ./cmd/cloud-controller-manager"
+  ],
+  "go_entry": "./cmd/cloud-controller-manager",
+  "service_name": "",
+  "runtime_adapter": "",
+  "docker_available": true,
+  "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+}

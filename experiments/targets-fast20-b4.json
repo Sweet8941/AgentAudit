@@ -1,0 +1,40 @@
+{
+  "description": "Fast-20 batch 4: projects 16-20",
+  "targets": [
+    {
+      "name": "Gitea",
+      "url": "https://github.com/go-gitea/gitea",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\gitea-main",
+      "primary_language": "Go",
+      "category": "Developer Platform"
+    },
+    {
+      "name": "Kubernetes",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\kubernetes-master",
+      "primary_language": "Go",
+      "category": "Cloud Native"
+    },
+    {
+      "name": "HashiCorp Vault",
+      "url": "https://github.com/hashicorp/vault",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\vault-main",
+      "primary_language": "Go",
+      "category": "Secrets Management"
+    },
+    {
+      "name": "Ansible",
+      "url": "https://github.com/ansible/ansible",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\ansible-devel",
+      "primary_language": "Python",
+      "category": "Automation"
+    },
+    {
+      "name": "curl",
+      "url": "https://github.com/curl/curl",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\curl-master",
+      "primary_language": "C",
+      "category": "Network Client"
+    }
+  ]
+}

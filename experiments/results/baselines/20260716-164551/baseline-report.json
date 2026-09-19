@@ -1,0 +1,213 @@
+{
+  "run_id": "20260716-164551",
+  "model": "deepseek-v4-pro",
+  "systems": [
+    "agentstalker",
+    "esaa",
+    "opensecurity",
+    "sandyaa"
+  ],
+  "targets": [
+    "express-master",
+    "flask-main",
+    "maccms10-master"
+  ],
+  "total_runs": 12,
+  "timestamp": "2026-07-16T16:45:57.540147",
+  "results_summary": [
+    {
+      "system": "agentstalker",
+      "target": "express-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.94,
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions"
+    },
+    {
+      "system": "agentstalker",
+      "target": "flask-main",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.61,
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions"
+    },
+    {
+      "system": "agentstalker",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.47,
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions"
+    },
+    {
+      "system": "esaa-security",
+      "target": "express-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.34,
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions"
+    },
+    {
+      "system": "esaa-security",
+      "target": "flask-main",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.37,
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions"
+    },
+    {
+      "system": "esaa-security",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.54,
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions"
+    },
+    {
+      "system": "opensecurity",
+      "target": "express-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.34,
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions"
+    },
+    {
+      "system": "opensecurity",
+      "target": "flask-main",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.37,
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions"
+    },
+    {
+      "system": "opensecurity",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.54,
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions"
+    },
+    {
+      "system": "sandyaa",
+      "target": "express-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.33,
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions"
+    },
+    {
+      "system": "sandyaa",
+      "target": "flask-main",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.4,
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions"
+    },
+    {
+      "system": "sandyaa",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings_count": 0,
+      "elapsed_seconds": 0.56,
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions"
+    }
+  ],
+  "detailed_results": [
+    {
+      "system": "agentstalker",
+      "target": "express-master",
+      "status": "failed",
+      "findings": [],
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions",
+      "elapsed_seconds": 0.94
+    },
+    {
+      "system": "agentstalker",
+      "target": "flask-main",
+      "status": "failed",
+      "findings": [],
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions",
+      "elapsed_seconds": 0.61
+    },
+    {
+      "system": "agentstalker",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings": [],
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions",
+      "elapsed_seconds": 0.47
+    },
+    {
+      "system": "esaa-security",
+      "target": "express-master",
+      "status": "failed",
+      "findings": [],
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions",
+      "elapsed_seconds": 0.34
+    },
+    {
+      "system": "esaa-security",
+      "target": "flask-main",
+      "status": "failed",
+      "findings": [],
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions",
+      "elapsed_seconds": 0.37
+    },
+    {
+      "system": "esaa-security",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings": [],
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions",
+      "elapsed_seconds": 0.54
+    },
+    {
+      "system": "opensecurity",
+      "target": "express-master",
+      "status": "failed",
+      "findings": [],
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions",
+      "elapsed_seconds": 0.34
+    },
+    {
+      "system": "opensecurity",
+      "target": "flask-main",
+      "status": "failed",
+      "findings": [],
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions",
+      "elapsed_seconds": 0.37
+    },
+    {
+      "system": "opensecurity",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings": [],
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions",
+      "elapsed_seconds": 0.54
+    },
+    {
+      "system": "sandyaa",
+      "target": "express-master",
+      "status": "failed",
+      "findings": [],
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions",
+      "elapsed_seconds": 0.33
+    },
+    {
+      "system": "sandyaa",
+      "target": "flask-main",
+      "status": "failed",
+      "findings": [],
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions",
+      "elapsed_seconds": 0.4
+    },
+    {
+      "system": "sandyaa",
+      "target": "maccms10-master",
+      "status": "failed",
+      "findings": [],
+      "error": "401 Client Error: Authorization Required for url: https://api.deepseek.com/chat/completions",
+      "elapsed_seconds": 0.56
+    }
+  ]
+}

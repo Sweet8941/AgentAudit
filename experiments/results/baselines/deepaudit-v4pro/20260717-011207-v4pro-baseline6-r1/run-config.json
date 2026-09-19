@@ -1,0 +1,10 @@
+{
+  "run_id": "20260717-011207-v4pro-baseline6-r1",
+  "system": "DeepAudit",
+  "provider": "DeepSeek official",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-v4-pro",
+  "mode": "multi_agent",
+  "target_count": 6,
+  "started_at": "2026-07-17T01:34:41+0800"
+}

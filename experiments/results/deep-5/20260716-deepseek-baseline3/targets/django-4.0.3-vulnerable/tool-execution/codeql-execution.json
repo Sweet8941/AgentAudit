@@ -1,0 +1,10 @@
+{
+  "name": "codeql",
+  "status": "completed",
+  "message": "CodeQL completed with 0 finding(s). Languages: python, javascript-typescript. Build strategy: per-language database creation.",
+  "findings_count": 0,
+  "duration_seconds": 14.031,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\deep-5\\20260716-deepseek-baseline3\\targets\\django-4.0.3-vulnerable\\tool-execution\\codeql-execution.json",
+  "findings": []
+}

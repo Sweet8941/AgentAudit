@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-16T08:29:52.0253180Z",
+  "manifest": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\targets\\evaluation-deep-5-pairs.json",
+  "targets": [
+    {
+      "name": "Django 4.0.3 vulnerable",
+      "pair_id": "django-cve-2022-28346",
+      "version_role": "vulnerable",
+      "tag": "4.0.3",
+      "commit": "a3a5fbdf848bd76ab65d602ed88f41ea648de9cd",
+      "tree_sha": "8c4373bdd4e7936d5ed02c7c8c1ff5459127dcdf",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\django-vulnerable",
+      "advisory": "https://www.djangoproject.com/weblog/2022/apr/11/security-releases/",
+      "clean": true
+    },
+    {
+      "name": "Django 4.0.4 patched",
+      "pair_id": "django-cve-2022-28346",
+      "version_role": "patched",
+      "tag": "4.0.4",
+      "commit": "89807fbde8b7b17d00434bc4695535855e96fe77",
+      "tree_sha": "0905c2e0a06a7461ce75fe20034175afdfb5ff36",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\django-patched",
+      "advisory": "https://www.djangoproject.com/weblog/2022/apr/11/security-releases/",
+      "clean": true
+    },
+    {
+      "name": "Express 4.19.1 vulnerable",
+      "pair_id": "express-cve-2024-29041",
+      "version_role": "vulnerable",
+      "tag": "4.19.1",
+      "commit": "4f0f6cc67d531431c096ea006c2191b92931bbc3",
+      "tree_sha": "ea7b5f11151cc8c82aa764712930bb5990948863",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\express-vulnerable",
+      "advisory": "https://github.com/advisories/GHSA-rv95-896h-c2vc",
+      "clean": true
+    },
+    {
+      "name": "Express 4.19.2 patched",
+      "pair_id": "express-cve-2024-29041",
+      "version_role": "patched",
+      "tag": "4.19.2",
+      "commit": "04bc62787be974874bc1467b23606c36bc9779ba",
+      "tree_sha": "f18a74c2f183fd0ab2bd3b411ddd44b792d4481a",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\express-patched",
+      "advisory": "https://github.com/advisories/GHSA-rv95-896h-c2vc",
+      "clean": true
+    },
+    {
+      "name": "Apache Struts 6.3.0.2 vulnerable",
+      "pair_id": "struts-cve-2024-53677",
+      "version_role": "vulnerable",
+      "tag": "STRUTS_6_3_0_2",
+      "commit": "ad95ab30f284e919d6560cbc396926f43bf8d32b",
+      "tree_sha": "71db4b8899141216f131a5be75028b9cdbcceabc",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\struts-vulnerable",
+      "advisory": "https://cwiki.apache.org/confluence/spaces/WW/pages/327979397/S2-067",
+      "clean": true
+    },
+    {
+      "name": "Apache Struts 6.4.0 patched",
+      "pair_id": "struts-cve-2024-53677",
+      "version_role": "patched",
+      "tag": "STRUTS_6_4_0",
+      "commit": "9c5c80d1731a13af0dc80fc3a04700f9a15dcf2a",
+      "tree_sha": "4be1e852842caaf2163fbeb1df41997750db664a",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\struts-patched",
+      "advisory": "https://cwiki.apache.org/confluence/spaces/WW/pages/327979397/S2-067",
+      "clean": true
+    },
+    {
+      "name": "Gogs 0.13.3 vulnerable",
+      "pair_id": "gogs-cve-2025-64111",
+      "version_role": "vulnerable",
+      "tag": "v0.13.3",
+      "commit": "5084b4a9b77a506f5e287e82e945e1c6882b827a",
+      "tree_sha": "ee5787d07e6107a95c41d05fec2759cb0f57458a",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\gogs-vulnerable",
+      "advisory": "https://github.com/advisories/GHSA-gg64-xxr9-qhjp",
+      "clean": true
+    },
+    {
+      "name": "Gogs 0.13.4 patched",
+      "pair_id": "gogs-cve-2025-64111",
+      "version_role": "patched",
+      "tag": "v0.13.4",
+      "commit": "d958a47a0e9d8747e399c687fdb3ec64a3b1a736",
+      "tree_sha": "8e6123946162ae18e30968aab3f0c6b82066397b",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\gogs-patched",
+      "advisory": "https://github.com/advisories/GHSA-gg64-xxr9-qhjp",
+      "clean": true
+    },
+    {
+      "name": "Apache HTTP 2.4.49 vulnerable",
+      "pair_id": "httpd-cve-2021-41773-42013",
+      "version_role": "vulnerable",
+      "tag": "2.4.49",
+      "commit": "bd351125ec14fa6bd47e2810141109b5754077a9",
+      "tree_sha": "502db436522d0e377bd669168a702a9d0253ccee",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\httpd-vulnerable",
+      "advisory": "https://httpd.apache.org/security/vulnerabilities_24.html",
+      "clean": true
+    },
+    {
+      "name": "Apache HTTP 2.4.51 patched",
+      "pair_id": "httpd-cve-2021-41773-42013",
+      "version_role": "patched",
+      "tag": "2.4.51",
+      "commit": "275f2c2d7f32787eaf858b1acbb99de3616454b7",
+      "tree_sha": "d056ae6a179342ed790ea9a8cc139e4c765556ea",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\httpd-patched",
+      "advisory": "https://httpd.apache.org/security/vulnerabilities_24.html",
+      "clean": true
+    }
+  ]
+}

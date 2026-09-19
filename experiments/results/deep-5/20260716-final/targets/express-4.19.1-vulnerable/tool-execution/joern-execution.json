@@ -1,0 +1,10 @@
+{
+  "name": "joern",
+  "status": "completed",
+  "message": "Joern CPG + queries completed: 0/8 queries returned findings, 0 total finding(s). Query errors: Hardcoded Credentials: skipped because this Joern script adapter supports call queries only.",
+  "findings_count": 0,
+  "duration_seconds": 101.426,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\deep-5\\20260716-final\\targets\\express-4.19.1-vulnerable\\tool-execution\\joern-execution.json",
+  "findings": []
+}

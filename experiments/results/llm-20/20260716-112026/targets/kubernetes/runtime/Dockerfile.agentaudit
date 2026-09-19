@@ -1,0 +1,12 @@
+FROM golang:1.23
+WORKDIR /app
+ENV GOPATH=/opt/agentaudit-go GOMODCACHE=/opt/agentaudit-go/pkg/mod GOCACHE=/tmp/go-build GOTMPDIR=/tmp GOTOOLCHAIN=auto GOROOT_BOOTSTRAP=/usr/local/go
+RUN mkdir -p /tmp/go-build /opt/agentaudit-go/pkg/mod /opt/agentaudit-go/pkg/sumdb && chmod 777 /tmp/go-build
+COPY go.mod /app/
+COPY go.sum /app/
+RUN go version && go mod download
+RUN chmod -R a+rX /opt/agentaudit-go
+COPY . /app
+RUN go build -o /usr/local/bin/agentaudit-target ./cmd/cloud-controller-manager
+EXPOSE 8080
+CMD ["/usr/local/bin/agentaudit-target"]

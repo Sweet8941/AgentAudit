@@ -1,0 +1,11 @@
+2026-07-16T01:29:45 batch-agent:started Starting target HashiCorp Vault.
+2026-07-16T01:29:45 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\vault-main.
+2026-07-16T01:30:30 recon-agent:completed Detected 3613 source files.
+2026-07-16T01:30:30 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:30:44 scanner-agent:completed rule-based-scanner finished with 221 finding(s) in 13.99s. Rule scanner completed with 221 finding(s).
+2026-07-16T01:30:44 scanner-agent:started semgrep started.
+2026-07-16T01:32:36 scanner-agent:completed semgrep finished with 241 finding(s) in 112.03s. Semgrep completed with 241 finding(s).
+2026-07-16T01:32:36 scanner-agent:started gitleaks started.
+2026-07-16T01:32:40 scanner-agent:completed gitleaks finished with 349 finding(s) in 3.11s. Gitleaks completed with 349 finding(s).
+2026-07-16T01:32:40 filter-agent:completed Raw findings: 811, After filtering: 427, After dedup: 380, Security: 372, Quality: 8
+2026-07-16T01:32:43 batch-agent:completed HashiCorp Vault completed with 372 finding(s).

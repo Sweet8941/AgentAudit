@@ -1,0 +1,22 @@
+{
+  "description": "Small local batch manifest for AgentAudit development checks.",
+  "targets": [
+    {
+      "name": "AgentAudit vulnerable Python sample",
+      "url": "",
+      "local_path": "../examples/vulnerable-python",
+      "primary_language": "Python",
+      "category": "Demo",
+      "notes": "Local sample project with intentional findings."
+    },
+    {
+      "name": "Missing local target placeholder",
+      "url": "https://example.invalid/missing/project",
+      "local_path": "../examples/not-present",
+      "primary_language": "Unknown",
+      "category": "Demo",
+      "notes": "Used to demonstrate skipped batch targets."
+    }
+  ]
+}
+

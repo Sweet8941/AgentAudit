@@ -1,0 +1,19 @@
+{
+  "kind": "go",
+  "framework": "Gogs/Gitea",
+  "start_command": "go run ./cmd/gogs web",
+  "port": 22,
+  "confidence": "High",
+  "evidence": [
+    "Found go.mod",
+    "Found cmd/ entry points: gogs",
+    "Selected Go entry point: ./cmd/gogs",
+    "Detected Gogs/Gitea startup command: go run ./cmd/gogs web",
+    "Gogs runtime adapter will create an ephemeral SQLite configuration under /tmp."
+  ],
+  "go_entry": "./cmd/gogs",
+  "service_name": "gogs",
+  "runtime_adapter": "gogs-ephemeral-sqlite",
+  "docker_available": true,
+  "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+}

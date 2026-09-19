@@ -1,0 +1,10 @@
+{
+  "name": "npm-audit",
+  "status": "completed",
+  "message": "npm audit completed with 0 finding(s).",
+  "findings_count": 0,
+  "duration_seconds": 3.886,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\deep-5\\20260716-final\\targets\\django-4.0.3-vulnerable\\tool-execution\\npm-audit-execution.json",
+  "findings": []
+}

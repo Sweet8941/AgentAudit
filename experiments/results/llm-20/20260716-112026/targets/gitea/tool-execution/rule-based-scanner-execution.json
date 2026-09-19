@@ -1,0 +1,725 @@
+{
+  "name": "rule-based-scanner",
+  "status": "completed",
+  "message": "Rule scanner completed with 42 finding(s).",
+  "findings_count": 42,
+  "duration_seconds": 8.643,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-112026\\targets\\gitea\\tool-execution\\rule-based-scanner-execution.json",
+  "findings": [
+    {
+      "finding_id": "8ba2b9911eff",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "models/asymkey/ssh_key_test.go",
+      "line": 195,
+      "snippet": "sshPrivateKey = `-----BEGIN OPENSSH PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "be96a87af1c6",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "models/asymkey/ssh_key_test.go",
+      "line": 237,
+      "snippet": "otherSSHPrivateKey = `-----BEGIN OPENSSH PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "997d13c90eb0",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "models/asymkey/ssh_key_test.go",
+      "line": 280,
+      "snippet": "ed25519PrivateKey = `-----BEGIN OPENSSH PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "511dc302941c",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "modules/util/keypair_test.go",
+      "line": 26,
+      "snippet": "assert.Regexp(t, regexp.MustCompile(\"^-----BEGIN RSA PRIVATE KEY-----.*\"), priv)",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c4efd63e4c18",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/api_httpsig_test.go",
+      "line": 22,
+      "snippet": "httpsigPrivateKey = `-----BEGIN OPENSSH PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "4071944373b3",
+      "title": "疑似私钥材料",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/integration/api_packages_chef_test.go",
+      "line": 45,
+      "snippet": "privPem := `-----BEGIN RSA PRIVATE KEY-----",
+      "evidence": "规则 `private-key-material` 命中了高风险代码模式。",
+      "recommendation": "删除仓库中的私钥，轮换对应证书或密钥，并加入提交前密钥扫描。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "private-key-material",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "03f426ac00ee",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "modules/log/smtp.go",
+      "line": 53,
+      "snippet": "//\t\t\"password:\"password\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "32220d3743b0",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "routers/web/admin/users_test.go",
+      "line": 39,
+      "snippet": "Password:           \"abc123ABC!=$\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a58db5cade2b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "routers/web/admin/users_test.go",
+      "line": 76,
+      "snippet": "Password:           \"abc123ABC!=$\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "abfc9f576e3e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "routers/web/admin/users_test.go",
+      "line": 113,
+      "snippet": "Password:           \"abc123ABC!=$\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "6aa345107d9f",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "routers/web/admin/users_test.go",
+      "line": 143,
+      "snippet": "Password:           \"abc123ABC!=$\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "e95433a42782",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "routers/web/admin/users_test.go",
+      "line": 181,
+      "snippet": "Password:           \"abc123ABC!=$\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "38f6e79e6719",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/integration/auth_ldap_test.go",
+      "line": 41,
+      "snippet": "Password:    \"professor\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ab2a8b5647a0",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/integration/auth_ldap_test.go",
+      "line": 83,
+      "snippet": "Password: \"zoidberg\",",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3b3cbff6639e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/integration/signin_test.go",
+      "line": 50,
+      "snippet": "{username: \"wrongUsername\", password: \"wrongPassword\", message: translation.NewLocale(\"en-US\").Tr(\"form.username_password_incorrect\")},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7cc866539cb1",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/integration/signin_test.go",
+      "line": 51,
+      "snippet": "{username: \"wrongUsername\", password: \"password\", message: translation.NewLocale(\"en-US\").Tr(\"form.username_password_incorrect\")},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "5653d8c69b67",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/integration/signin_test.go",
+      "line": 52,
+      "snippet": "{username: \"user15\", password: \"wrongPassword\", message: translation.NewLocale(\"en-US\").Tr(\"form.username_password_incorrect\")},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c281cf39ecd8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/integration/signin_test.go",
+      "line": 53,
+      "snippet": "{username: \"user1@example.com\", password: \"wrongPassword\", message: translation.NewLocale(\"en-US\").Tr(\"form.username_password_incorrect\")},",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "7a032b0a1359",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "web_src/js/features/org-team.js",
+      "line": 10,
+      "snippet": "if (val === 'admin') {",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "cedb608eb619",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "models/auth/twofactor.go",
+      "line": 7,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "974cb0a1d4ed",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "models/git/commit_status.go",
+      "line": 8,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "d3c39c321b97",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "models/migrations/v1_10/v88.go",
+      "line": 7,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0f9e73a4961b",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "models/migrations/v1_11/v115.go",
+      "line": 7,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0ca7a9932ec1",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "models/user/avatar.go",
+      "line": 8,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "a16b0a960da3",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "modules/auth/password/pwn/pwn.go",
+      "line": 8,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "098ca171d592",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "modules/base/tool.go",
+      "line": 7,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "b00a8e7ca586",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "modules/base/tool.go",
+      "line": 8,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "766641916d5a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "modules/context/xsrf.go",
+      "line": 23,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f148a6ab76eb",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "modules/git/repo_tree_gogit.go",
+      "line": 38,
+      "snippet": "id = SHA1(commitObject.TreeHash)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "32e0b7c6b38e",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "modules/git/sha1_nogogit.go",
+      "line": 10,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "579ed8dd0765",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "modules/markup/camo.go",
+      "line": 8,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "ecf6dd5cd6eb",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "modules/packages/multi_hasher.go",
+      "line": 7,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "de60214482a1",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "modules/packages/multi_hasher.go",
+      "line": 8,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c7e6097db06f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "modules/packages/npm/creator.go",
+      "line": 8,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "6c79a9905491",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "modules/repository/commits_test.go",
+      "line": 7,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "3abf1cedde0d",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "routers/api/packages/chef/auth.go",
+      "line": 9,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "de39e22014fd",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "routers/api/packages/maven/maven.go",
+      "line": 7,
+      "snippet": "\"crypto/md5\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "606d4dc8df06",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "routers/api/packages/maven/maven.go",
+      "line": 8,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "c7ea1e7553ba",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "services/webhook/deliver.go",
+      "line": 9,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "f5fb970e2b05",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "services/webhook/matrix.go",
+      "line": 7,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "0a243f4482d7",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/integration/api_packages_chef_test.go",
+      "line": 13,
+      "snippet": "\"crypto/sha1\"",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Go"
+      }
+    },
+    {
+      "finding_id": "1cefe04835f6",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "web_src/js/features/repo-issue.js",
+      "line": 409,
+      "snippet": "const id = Math.floor(Math.random() * Math.floor(1000000));",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    }
+  ]
+}

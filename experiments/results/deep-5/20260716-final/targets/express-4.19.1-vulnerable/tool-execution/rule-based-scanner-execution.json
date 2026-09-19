@@ -1,0 +1,10 @@
+{
+  "name": "rule-based-scanner",
+  "status": "completed",
+  "message": "Rule scanner completed with 0 finding(s).",
+  "findings_count": 0,
+  "duration_seconds": 0.511,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\deep-5\\20260716-final\\targets\\express-4.19.1-vulnerable\\tool-execution\\rule-based-scanner-execution.json",
+  "findings": []
+}

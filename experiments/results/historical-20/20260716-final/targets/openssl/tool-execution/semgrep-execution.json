@@ -1,0 +1,10 @@
+{
+  "name": "semgrep",
+  "status": "failed",
+  "message": "Semgrep produced no JSON output. Exit code: 124. Details: Command timed out after 180s: C:\\Users\\yayag\\anaconda3\\python.exe -c import sys; sys.argv[0]='semgrep'; from semgrep.console_scripts.pysemgrep import main; main() scan --config auto --json --quiet E:\\Code\\semester6\\AgentAudit\\test\\openssl-master",
+  "findings_count": 0,
+  "duration_seconds": 180.344,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\openssl\\tool-execution\\semgrep-execution.json",
+  "findings": []
+}

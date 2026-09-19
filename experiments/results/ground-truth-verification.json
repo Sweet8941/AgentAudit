@@ -1,0 +1,242 @@
+{
+  "dataset": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\vulnerable-set.json",
+  "declared_status": "provisional",
+  "verified": false,
+  "verified_entries": 0,
+  "total_entries": 20,
+  "entries": [
+    {
+      "id": "CVE-2023-46695",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\django-main",
+      "vulnerable_revision": "4.2.6",
+      "fix_commit": "3bb8f8f65b68a5c0c4a5279a8b077b98b0a88c5c",
+      "verified": false,
+      "problems": [
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "01d95848c529865af4f2ad04682f7b61ee0aad6e3458e1ded8624878fe3a8e70"
+    },
+    {
+      "id": "CVE-2024-53907",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\django-main",
+      "vulnerable_revision": "5.0.8",
+      "fix_commit": "a04ec23e5e9b08c7af9c28e13b9e0e8d9c3e6b8a",
+      "verified": false,
+      "problems": [
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "01d95848c529865af4f2ad04682f7b61ee0aad6e3458e1ded8624878fe3a8e70"
+    },
+    {
+      "id": "CVE-2023-30861",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\flask-main",
+      "vulnerable_revision": "2.3.1",
+      "fix_commit": "8e1a1126a8e7f6a7a8e9b9c0d1e2f3a4b5c6d7e8",
+      "verified": false,
+      "problems": [
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "d69046c88ded47f056f8b61bc54383283c5edf3ec54e47133dee5057681998fa"
+    },
+    {
+      "id": "CVE-2023-40745",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\flask-main",
+      "vulnerable_revision": "2.3.2",
+      "fix_commit": "a3a9bf3c0b3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a",
+      "verified": false,
+      "problems": [
+        "fix_commit looks like a placeholder",
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "d69046c88ded47f056f8b61bc54383283c5edf3ec54e47133dee5057681998fa"
+    },
+    {
+      "id": "CVE-2024-29041",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\express-master",
+      "vulnerable_revision": "4.19.1",
+      "fix_commit": "0b746953c89bd8c5c0e8c3bc8e5b1a3f0e4d5c6b",
+      "verified": false,
+      "problems": [
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "ea5e484133946ae3740b6641d6da316789f39134217ba3120938ff315ed43a35"
+    },
+    {
+      "id": "CVE-2024-53798",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\express-master",
+      "vulnerable_revision": "4.20.0",
+      "fix_commit": "f2b6088a5e0c4d7a8b9c0d1e2f3a4b5c6d7e8f9a",
+      "verified": false,
+      "problems": [
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "ea5e484133946ae3740b6641d6da316789f39134217ba3120938ff315ed43a35"
+    },
+    {
+      "id": "CVE-2024-5594",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\openvpn-master",
+      "vulnerable_revision": "v2.6.8",
+      "fix_commit": "d8a4c0e3f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0",
+      "verified": false,
+      "problems": [
+        "fix_commit looks like a placeholder",
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "58adfc55223a4c505b8124448c62b1addd1f942715c723dda387c6fe57670811"
+    },
+    {
+      "id": "CVE-2023-4633",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\openvpn-master",
+      "vulnerable_revision": "v2.6.6",
+      "fix_commit": "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0",
+      "verified": false,
+      "problems": [
+        "fix_commit looks like a placeholder",
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "58adfc55223a4c505b8124448c62b1addd1f942715c723dda387c6fe57670811"
+    },
+    {
+      "id": "CVE-2023-38545",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\curl-master",
+      "vulnerable_revision": "curl-8_3_0",
+      "fix_commit": "fb4415d8aee6c1045be932a34fe6107c2f5ed147",
+      "verified": false,
+      "problems": [
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "202ee5204e8f0d39d51c77b0f046715b669cd7abf2e608136f001ad51497f3b9"
+    },
+    {
+      "id": "CVE-2023-38039",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\curl-master",
+      "vulnerable_revision": "curl-8_2_1",
+      "fix_commit": "f4a07e4f16e6e5d43e7b3e42a6b7a7b8c9d0e1f2",
+      "verified": false,
+      "problems": [
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "202ee5204e8f0d39d51c77b0f046715b669cd7abf2e608136f001ad51497f3b9"
+    },
+    {
+      "id": "CVE-2024-22201",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\gogs-main",
+      "vulnerable_revision": "v0.12.10",
+      "fix_commit": "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0",
+      "verified": false,
+      "problems": [
+        "fix_commit looks like a placeholder",
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "8338a97ea43508c668adf739cc397fe22bda7f70ca89dc963abeca40404d29ea"
+    },
+    {
+      "id": "CVE-2022-1996",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\gogs-main",
+      "vulnerable_revision": "v0.12.8",
+      "fix_commit": "e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0",
+      "verified": false,
+      "problems": [
+        "fix_commit looks like a placeholder",
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "8338a97ea43508c668adf739cc397fe22bda7f70ca89dc963abeca40404d29ea"
+    },
+    {
+      "id": "CVE-2023-44487",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\spring-framework-main",
+      "vulnerable_revision": "v6.0.12",
+      "fix_commit": "7a3e1c2d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b",
+      "verified": false,
+      "problems": [
+        "fix_commit looks like a placeholder",
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "45f96fae5f091730589aadc92bf18923a7a1cf3683c5e33b7bc9234807e1e6dd"
+    },
+    {
+      "id": "CVE-2024-22243",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\spring-framework-main",
+      "vulnerable_revision": "v6.1.3",
+      "fix_commit": "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0",
+      "verified": false,
+      "problems": [
+        "fix_commit looks like a placeholder",
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "45f96fae5f091730589aadc92bf18923a7a1cf3683c5e33b7bc9234807e1e6dd"
+    },
+    {
+      "id": "CVE-2024-3094",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\openssl-master",
+      "vulnerable_revision": "openssl-3.2.0",
+      "fix_commit": "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0",
+      "verified": false,
+      "problems": [
+        "fix_commit looks like a placeholder",
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "84cba3f3e911ca857c18232883c3e06ec355b8d1e9817a0e4821b0f9d2ddd00a"
+    },
+    {
+      "id": "CVE-2023-5678",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\openssl-master",
+      "vulnerable_revision": "openssl-3.1.3",
+      "fix_commit": "f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0",
+      "verified": false,
+      "problems": [
+        "fix_commit looks like a placeholder",
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "84cba3f3e911ca857c18232883c3e06ec355b8d1e9817a0e4821b0f9d2ddd00a"
+    },
+    {
+      "id": "CVE-2023-43622",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\redis-unstable",
+      "vulnerable_revision": "7.2.0",
+      "fix_commit": "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0",
+      "verified": false,
+      "problems": [
+        "fix_commit looks like a placeholder",
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "24b05723a1189fc098f1e965a4212bc1b4720efc2b36ee6b72e02461d55d83ff"
+    },
+    {
+      "id": "CVE-2024-31449",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\redis-unstable",
+      "vulnerable_revision": "7.2.3",
+      "fix_commit": "b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0",
+      "verified": false,
+      "problems": [
+        "fix_commit looks like a placeholder",
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "24b05723a1189fc098f1e965a4212bc1b4720efc2b36ee6b72e02461d55d83ff"
+    },
+    {
+      "id": "CVE-2024-21762",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\httpd-trunk",
+      "vulnerable_revision": "2.4.58",
+      "fix_commit": "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0",
+      "verified": false,
+      "problems": [
+        "fix_commit looks like a placeholder",
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "a0dff155757191e8805d0f96706a06ecce95d731c346adec237867322e110bf7"
+    },
+    {
+      "id": "CVE-2023-41080",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\httpd-trunk",
+      "vulnerable_revision": "2.4.57",
+      "fix_commit": "e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0",
+      "verified": false,
+      "problems": [
+        "fix_commit looks like a placeholder",
+        "local_path is a source snapshot without .git history"
+      ],
+      "source_path_hash": "a0dff155757191e8805d0f96706a06ecce95d731c346adec237867322e110bf7"
+    }
+  ]
+}

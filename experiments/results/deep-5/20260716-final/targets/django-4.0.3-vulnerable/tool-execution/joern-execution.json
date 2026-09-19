@@ -1,0 +1,10 @@
+{
+  "name": "joern",
+  "status": "skipped",
+  "message": "Joern skipped because this target has 2748 source files, above AGENTAUDIT_JOERN_MAX_SOURCE_FILES=500. Raise the limit or run a narrower source subtree for deep CPG analysis.",
+  "findings_count": 0,
+  "duration_seconds": 0.001,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\deep-5\\20260716-final\\targets\\django-4.0.3-vulnerable\\tool-execution\\joern-execution.json",
+  "findings": []
+}

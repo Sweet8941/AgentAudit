@@ -1,0 +1,18 @@
+{
+  "kind": "go",
+  "framework": "Gogs/Gitea",
+  "start_command": "go run . web",
+  "port": 22,
+  "confidence": "High",
+  "evidence": [
+    "Found go.mod",
+    "Found main.go in project root.",
+    "Selected Go entry point: .",
+    "Detected Gogs/Gitea startup command: go run . web"
+  ],
+  "go_entry": ".",
+  "service_name": "gitea",
+  "runtime_adapter": "",
+  "docker_available": true,
+  "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+}

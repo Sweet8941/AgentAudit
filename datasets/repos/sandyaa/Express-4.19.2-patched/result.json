@@ -1,0 +1,17 @@
+{
+  "target": "Express-4.19.2-patched",
+  "pair": "express",
+  "role": "patched",
+  "language": "JavaScript",
+  "status": "completed",
+  "findings_count": 0,
+  "findings": [],
+  "llm_usage": {
+    "prompt_tokens": 17276,
+    "completion_tokens": 11005
+  },
+  "elapsed_seconds": 68,
+  "provider": "DeepSeek official",
+  "model": "deepseek-chat",
+  "method": "sandyaa-emulator-3round"
+}

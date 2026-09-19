@@ -1,0 +1,11 @@
+{
+  "provider": "openai",
+  "model": "deepseek-v4-pro",
+  "base_url": "https://api.deepseek.com",
+  "temperature": 0.1,
+  "max_tokens": 4096,
+  "agent_timeout": 3600,
+  "sub_agent_timeout": 900,
+  "concurrency": 2,
+  "gap_ms": 500
+}

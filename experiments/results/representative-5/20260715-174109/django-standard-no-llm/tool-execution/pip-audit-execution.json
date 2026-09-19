@@ -1,0 +1,10 @@
+{
+  "name": "pip-audit",
+  "status": "completed",
+  "message": "pip-audit completed with 0 finding(s).",
+  "findings_count": 0,
+  "duration_seconds": 57.786,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\representative-5\\20260715-174109\\django-standard-no-llm\\tool-execution\\pip-audit-execution.json",
+  "findings": []
+}

@@ -1,0 +1,6 @@
+2026-07-16T00:54:27 batch-agent:started Starting target Django.
+2026-07-16T00:54:27 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\django-main.
+2026-07-16T00:55:00 recon-agent:completed Detected 2964 source files.
+2026-07-16T00:55:00 scanner-agent:started rule-based-scanner started.
+2026-07-16T00:55:12 scanner-agent:completed rule-based-scanner finished with 451 finding(s) in 11.37s. Rule scanner completed with 451 finding(s).
+2026-07-16T00:55:12 scanner-agent:started semgrep started.

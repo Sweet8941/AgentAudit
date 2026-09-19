@@ -1,0 +1,10 @@
+{
+  "name": "semgrep",
+  "status": "failed",
+  "message": "Semgrep produced no JSON output. Exit code: 124. Details: Command timed out after 600s: C:\\Users\\yayag\\anaconda3\\python.exe -c import sys; sys.argv[0]='semgrep'; from semgrep.console_scripts.pysemgrep import main; main() scan --config auto --json --quiet E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\django-vulnerable",
+  "findings_count": 0,
+  "duration_seconds": 600.17,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\deep-5\\20260716-deepseek-baseline3\\targets\\django-4.0.3-vulnerable\\tool-execution\\semgrep-execution.json",
+  "findings": []
+}

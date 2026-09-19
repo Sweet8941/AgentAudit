@@ -1,0 +1,5283 @@
+{
+  "name": "codeql",
+  "status": "completed",
+  "message": "CodeQL completed with 60 finding(s). Languages: python, javascript-typescript. Build strategy: per-language database creation.",
+  "findings_count": 60,
+  "duration_seconds": 384.508,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\deep-5\\20260716-final\\targets\\django-4.0.4-patched\\tool-execution\\codeql-execution.json",
+  "findings": [
+    {
+      "finding_id": "da45515d5836",
+      "title": "Binding a socket to all interfaces (using [''](1)) is a security risk.",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/servers/tests.py",
+      "line": 377,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/bind-socket-all-network-interfaces` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/bind-socket-all-network-interfaces",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/servers/tests.py",
+            "line": 377,
+            "message": "ControlFlowNode for StringLiteral"
+          },
+          {
+            "path": "tests/servers/tests.py",
+            "line": 377,
+            "message": "ControlFlowNode for Tuple"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "94af22e8469f",
+      "title": "Cookie is constructed from a [user-supplied input](1).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/views/i18n.py",
+      "line": 56,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/cookie-injection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/cookie-injection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/views/i18n.py",
+            "line": 20,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 48,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 48,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 48,
+            "message": "ControlFlowNode for lang_code"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 56,
+            "message": "ControlFlowNode for lang_code"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "fb0f8c8a7d4d",
+      "title": "Cookie is constructed from a [user-supplied input](1).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/http/response.py",
+      "line": 221,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/cookie-injection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/cookie-injection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/views/i18n.py",
+            "line": 20,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 48,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 48,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 48,
+            "message": "ControlFlowNode for lang_code"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 56,
+            "message": "ControlFlowNode for lang_code"
+          },
+          {
+            "path": "django/http/response.py",
+            "line": 203,
+            "message": "ControlFlowNode for value"
+          },
+          {
+            "path": "django/http/response.py",
+            "line": 221,
+            "message": "ControlFlowNode for value"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "a233ced96aae",
+      "title": "This path depends on a [user-provided value](1).\nThis path depends on a [user-provided value](2).",
+      "category": "correctness",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/views/static.py",
+      "line": 36,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/path-injection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/path-injection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/views/static.py",
+            "line": 18,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 9,
+            "message": "ControlFlowNode for base"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for join()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for abspath()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 35,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for safe_join()"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for fullpath"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 36,
+            "message": "ControlFlowNode for fullpath"
+          },
+          {
+            "path": "django/contrib/staticfiles/views.py",
+            "line": 15,
+            "message": "ControlFlowNode for kwargs"
+          },
+          {
+            "path": "django/contrib/staticfiles/views.py",
+            "line": 39,
+            "message": "ControlFlowNode for kwargs"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 18,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 9,
+            "message": "ControlFlowNode for base"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for join()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for abspath()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 35,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for safe_join()"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for fullpath"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 36,
+            "message": "ControlFlowNode for fullpath"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "661755e7300e",
+      "title": "This path depends on a [user-provided value](1).\nThis path depends on a [user-provided value](2).",
+      "category": "correctness",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/views/static.py",
+      "line": 40,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/path-injection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/path-injection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/views/static.py",
+            "line": 18,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 9,
+            "message": "ControlFlowNode for base"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for join()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for abspath()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 35,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for safe_join()"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for fullpath"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 40,
+            "message": "ControlFlowNode for fullpath"
+          },
+          {
+            "path": "django/contrib/staticfiles/views.py",
+            "line": 15,
+            "message": "ControlFlowNode for kwargs"
+          },
+          {
+            "path": "django/contrib/staticfiles/views.py",
+            "line": 39,
+            "message": "ControlFlowNode for kwargs"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 18,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 9,
+            "message": "ControlFlowNode for base"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for join()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for abspath()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 35,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for safe_join()"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for fullpath"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 40,
+            "message": "ControlFlowNode for fullpath"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "54a2595a710b",
+      "title": "This path depends on a [user-provided value](1).\nThis path depends on a [user-provided value](2).",
+      "category": "correctness",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/views/static.py",
+      "line": 43,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/path-injection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/path-injection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/views/static.py",
+            "line": 18,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 9,
+            "message": "ControlFlowNode for base"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for join()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for abspath()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 35,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for safe_join()"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for fullpath"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 43,
+            "message": "ControlFlowNode for fullpath"
+          },
+          {
+            "path": "django/contrib/staticfiles/views.py",
+            "line": 15,
+            "message": "ControlFlowNode for kwargs"
+          },
+          {
+            "path": "django/contrib/staticfiles/views.py",
+            "line": 39,
+            "message": "ControlFlowNode for kwargs"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 18,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 9,
+            "message": "ControlFlowNode for base"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for join()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for abspath()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 35,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for safe_join()"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for fullpath"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 43,
+            "message": "ControlFlowNode for fullpath"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "735fc6476e6b",
+      "title": "This path depends on a [user-provided value](1).\nThis path depends on a [user-provided value](2).",
+      "category": "correctness",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/views/static.py",
+      "line": 50,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/path-injection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/path-injection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/views/static.py",
+            "line": 18,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 9,
+            "message": "ControlFlowNode for base"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for join()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for abspath()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 35,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for safe_join()"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for fullpath"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 50,
+            "message": "ControlFlowNode for fullpath"
+          },
+          {
+            "path": "django/contrib/staticfiles/views.py",
+            "line": 15,
+            "message": "ControlFlowNode for kwargs"
+          },
+          {
+            "path": "django/contrib/staticfiles/views.py",
+            "line": 39,
+            "message": "ControlFlowNode for kwargs"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 18,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for document_root"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 9,
+            "message": "ControlFlowNode for base"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for join()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for abspath()"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 17,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/utils/_os.py",
+            "line": 35,
+            "message": "ControlFlowNode for final_path"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for safe_join()"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 35,
+            "message": "ControlFlowNode for fullpath"
+          },
+          {
+            "path": "django/views/static.py",
+            "line": 50,
+            "message": "ControlFlowNode for fullpath"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "295fd0beba52",
+      "title": "This path depends on a [user-provided value](1).\nThis path depends on a [user-provided value](1).\nThis path depends on a [user-provided value](2).\nThis path depends on a [user-provided value](2).\nThis path depends on a [user-provided value](3).\nThis path depends on a [user-provided value](4).\nThis path depends on a [user-provided value](5).",
+      "category": "correctness",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/staticfiles_tests/storage.py",
+      "line": 37,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/path-injection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/path-injection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 113,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 114,
+            "message": "ControlFlowNode for BinaryExpr"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 331,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 331,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 335,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "django/core/files/utils.py",
+            "line": 7,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/core/files/utils.py",
+            "line": 24,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 335,
+            "message": "ControlFlowNode for validate_file_name()"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 335,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 336,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 32,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 37,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 26,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 27,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 37,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 37,
+            "message": "ControlFlowNode for BinaryExpr"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 336,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 188,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 188,
+            "message": "ControlFlowNode for result_key"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 191,
+            "message": "ControlFlowNode for result_key"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 43,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 56,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 79,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 84,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 96,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/staticfiles_tests/storage.py",
+            "line": 36,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/staticfiles_tests/storage.py",
+            "line": 37,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/staticfiles_tests/storage.py",
+            "line": 33,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/staticfiles_tests/storage.py",
+            "line": 34,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/staticfiles_tests/storage.py",
+            "line": 37,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 113,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 114,
+            "message": "ControlFlowNode for BinaryExpr"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 331,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 331,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 335,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "django/core/files/utils.py",
+            "line": 7,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/core/files/utils.py",
+            "line": 24,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 335,
+            "message": "ControlFlowNode for validate_file_name()"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 335,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 336,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 120,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 125,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 127,
+            "message": "ControlFlowNode for dirname"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 132,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 132,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 336,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 188,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 188,
+            "message": "ControlFlowNode for result_key"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 191,
+            "message": "ControlFlowNode for result_key"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 43,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 56,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 79,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 84,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 96,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/staticfiles_tests/storage.py",
+            "line": 36,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/staticfiles_tests/storage.py",
+            "line": 37,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/staticfiles_tests/storage.py",
+            "line": 33,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/staticfiles_tests/storage.py",
+            "line": 34,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/staticfiles_tests/storage.py",
+            "line": 37,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 145,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 146,
+            "message": "ControlFlowNode for BinaryExpr"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 331,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 331,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 335,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "django/core/files/utils.py",
+            "line": 7,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/core/files/utils.py",
+            "line": 24,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 335,
+            "message": "ControlFlowNode for validate_file_name()"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 335,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 336,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 32,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 37,
+            "message": "ControlFlowNode for filename"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 26,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 27,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 37,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 37,
+            "message": "ControlFlowNode for BinaryExpr"
+          },
+          {
+            "path": "django/db/models/fields/files.py",
+            "line": 336,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 188,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 188,
+            "message": "ControlFlowNode for result_key"
+          },
+          {
+            "path": "tests/file_storage/test_generate_filename.py",
+            "line": 191,
+            "message": "ControlFlowNode for result_key"
+          },
+          {
+            "path": "django/core/files/storage.py",
+            "line": 43,
+            "message": "ControlFlowNode for name"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "994e2808720a",
+      "title": "This path depends on a [user-provided value](1).",
+      "category": "correctness",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/file_uploads/views.py",
+      "line": 73,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/path-injection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/path-injection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/file_uploads/views.py",
+            "line": 64,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/file_uploads/views.py",
+            "line": 70,
+            "message": "ControlFlowNode for uni_named_file"
+          },
+          {
+            "path": "tests/file_uploads/views.py",
+            "line": 72,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "tests/file_uploads/views.py",
+            "line": 72,
+            "message": "ControlFlowNode for Tuple [Tuple element at index 1]"
+          },
+          {
+            "path": "tests/file_uploads/views.py",
+            "line": 72,
+            "message": "ControlFlowNode for BinaryExpr"
+          },
+          {
+            "path": "tests/file_uploads/views.py",
+            "line": 72,
+            "message": "ControlFlowNode for full_name"
+          },
+          {
+            "path": "tests/file_uploads/views.py",
+            "line": 73,
+            "message": "ControlFlowNode for full_name"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "32db7159b1d7",
+      "title": "This template construction depends on a [user-provided value](1).",
+      "category": "security",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/test_client/views.py",
+      "line": 120,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/template-injection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/template-injection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/test_client/views.py",
+            "line": 112,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 120,
+            "message": "ControlFlowNode for Attribute()"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "82c545e5dd22",
+      "title": "Cross-site scripting vulnerability due to a [user-provided value](1).\nCross-site scripting vulnerability due to a [user-provided value](2).",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/asgi/urls.py",
+      "line": 9,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/reflective-xss` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/reflective-xss",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/asgi/urls.py",
+            "line": 7,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/asgi/urls.py",
+            "line": 8,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "tests/asgi/urls.py",
+            "line": 8,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/asgi/urls.py",
+            "line": 8,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/asgi/urls.py",
+            "line": 9,
+            "message": "ControlFlowNode for BinaryExpr"
+          },
+          {
+            "path": "tests/asgi/urls.py",
+            "line": 19,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/asgi/urls.py",
+            "line": 23,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/asgi/urls.py",
+            "line": 7,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/asgi/urls.py",
+            "line": 8,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "tests/asgi/urls.py",
+            "line": 8,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/asgi/urls.py",
+            "line": 8,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/asgi/urls.py",
+            "line": 9,
+            "message": "ControlFlowNode for BinaryExpr"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "a33a12a8fe35",
+      "title": "Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/servers/views.py",
+      "line": 52,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/reflective-xss` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/reflective-xss",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/servers/views.py",
+            "line": 51,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/servers/views.py",
+            "line": 52,
+            "message": "ControlFlowNode for Attribute"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "c5e76be3d218",
+      "title": "Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/test_client_regress/views.py",
+      "line": 62,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/reflective-xss` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/reflective-xss",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 52,
+            "message": "ControlFlowNode for name"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 62,
+            "message": "ControlFlowNode for BinaryExpr"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "4e420bfb879e",
+      "title": "Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/test_client_regress/views.py",
+      "line": 101,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/reflective-xss` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/reflective-xss",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 99,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 101,
+            "message": "ControlFlowNode for BinaryExpr"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "a5d3f0615db7",
+      "title": "Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/test_client_regress/views.py",
+      "line": 143,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/reflective-xss` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/reflective-xss",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 140,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 143,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 143,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 143,
+            "message": "ControlFlowNode for BinaryExpr"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "193c2bc848f1",
+      "title": "Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/test_client_regress/views.py",
+      "line": 149,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/reflective-xss` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/reflective-xss",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 147,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 149,
+            "message": "ControlFlowNode for Attribute"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "dcf0a3fe47d9",
+      "title": "Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/test_client_regress/views.py",
+      "line": 154,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/reflective-xss` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/reflective-xss",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 152,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 154,
+            "message": "ControlFlowNode for Attribute()"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "2455fe15b4ca",
+      "title": "Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/test_client_regress/views.py",
+      "line": 159,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/reflective-xss` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/reflective-xss",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 157,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 159,
+            "message": "ControlFlowNode for Attribute()"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "26e17662c751",
+      "title": "Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/test_client/views.py",
+      "line": 454,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/reflective-xss` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/reflective-xss",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/test_client/views.py",
+            "line": 452,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 454,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 454,
+            "message": "ControlFlowNode for Attribute()"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "f06b86258309",
+      "title": "Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/admin_views/views.py",
+      "line": 7,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/reflective-xss` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/reflective-xss",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/admin_views/views.py",
+            "line": 6,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/admin_views/views.py",
+            "line": 7,
+            "message": "ControlFlowNode for str()"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "cb920c87d4d1",
+      "title": "Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/admin_views/views.py",
+      "line": 12,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/reflective-xss` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/reflective-xss",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/admin_views/views.py",
+            "line": 11,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/admin_views/views.py",
+            "line": 12,
+            "message": "ControlFlowNode for str()"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "4d88ec7c4b9b",
+      "title": "[Stack trace information](1) flows to this location and may be exposed to an external user.",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/core/handlers/asgi.py",
+      "line": 231,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/stack-trace-exposure` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/stack-trace-exposure",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/core/handlers/asgi.py",
+            "line": 231,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/core/handlers/asgi.py",
+            "line": 231,
+            "message": "ControlFlowNode for IfExp"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "72b04438ca1e",
+      "title": "This expression logs [sensitive data (password)](1) as clear text.\nThis expression logs [sensitive data (password)](1) as clear text.",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/db/backends/oracle/creation.py",
+      "line": 328,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/clear-text-logging-sensitive-data` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/clear-text-logging-sensitive-data",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 286,
+            "message": "ControlFlowNode for StringLiteral"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 286,
+            "message": "ControlFlowNode for set_password"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 287,
+            "message": "ControlFlowNode for set_password"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 287,
+            "message": "ControlFlowNode for List [List element]"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 323,
+            "message": "ControlFlowNode for statements [List element]"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 325,
+            "message": "ControlFlowNode for statements [List element]"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 325,
+            "message": "ControlFlowNode for template"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 326,
+            "message": "ControlFlowNode for stmt"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 328,
+            "message": "ControlFlowNode for stmt"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 286,
+            "message": "ControlFlowNode for StringLiteral"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 286,
+            "message": "ControlFlowNode for set_password"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 287,
+            "message": "ControlFlowNode for set_password"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 287,
+            "message": "ControlFlowNode for List [List element]"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 323,
+            "message": "ControlFlowNode for statements [List element]"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 325,
+            "message": "ControlFlowNode for statements [List element]"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 325,
+            "message": "ControlFlowNode for template"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 326,
+            "message": "ControlFlowNode for stmt"
+          },
+          {
+            "path": "django/db/backends/oracle/creation.py",
+            "line": 328,
+            "message": "ControlFlowNode for stmt"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "6f229fcf42af",
+      "title": "This expression stores [sensitive data (secret)](1) as clear text.",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/middleware/csrf.py",
+      "line": 249,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/clear-text-storage-sensitive-data` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/clear-text-storage-sensitive-data",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 143,
+            "message": "ControlFlowNode for _mask_cipher_secret()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for _sanitize_token()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 240,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 386,
+            "message": "ControlFlowNode for request [Return] [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 133,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 136,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 453,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 455,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 242,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Subscript"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 143,
+            "message": "ControlFlowNode for _mask_cipher_secret()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for _sanitize_token()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 240,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 386,
+            "message": "ControlFlowNode for request [Return] [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "tests/csrf_tests/tests.py",
+            "line": 340,
+            "message": "[post] ControlFlowNode for req [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "tests/csrf_tests/tests.py",
+            "line": 342,
+            "message": "ControlFlowNode for req [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 127,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 136,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 453,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 455,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 242,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Subscript"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 143,
+            "message": "ControlFlowNode for _mask_cipher_secret()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for _sanitize_token()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 240,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 386,
+            "message": "ControlFlowNode for request [Return] [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 133,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 127,
+            "message": "ControlFlowNode for request [Return] [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 134,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 136,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 453,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 455,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 242,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Subscript"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 143,
+            "message": "ControlFlowNode for _mask_cipher_secret()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for _sanitize_token()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 240,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 386,
+            "message": "ControlFlowNode for request [Return] [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "tests/csrf_tests/tests.py",
+            "line": 608,
+            "message": "[post] ControlFlowNode for req [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "tests/csrf_tests/tests.py",
+            "line": 610,
+            "message": "ControlFlowNode for req [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 127,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 136,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 453,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 455,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 242,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Subscript"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "de49905fe830",
+      "title": "This expression stores [sensitive data (secret)](1) as clear text.",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/http/response.py",
+      "line": 221,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/clear-text-storage-sensitive-data` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/clear-text-storage-sensitive-data",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 143,
+            "message": "ControlFlowNode for _mask_cipher_secret()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for _sanitize_token()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 240,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 386,
+            "message": "ControlFlowNode for request [Return] [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 133,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 136,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 453,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 455,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 242,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Subscript"
+          },
+          {
+            "path": "django/http/response.py",
+            "line": 203,
+            "message": "ControlFlowNode for value"
+          },
+          {
+            "path": "django/http/response.py",
+            "line": 221,
+            "message": "ControlFlowNode for value"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 143,
+            "message": "ControlFlowNode for _mask_cipher_secret()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for _sanitize_token()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 240,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 386,
+            "message": "ControlFlowNode for request [Return] [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "tests/csrf_tests/tests.py",
+            "line": 340,
+            "message": "[post] ControlFlowNode for req [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "tests/csrf_tests/tests.py",
+            "line": 342,
+            "message": "ControlFlowNode for req [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 127,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 136,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 453,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 455,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 242,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Subscript"
+          },
+          {
+            "path": "django/http/response.py",
+            "line": 203,
+            "message": "ControlFlowNode for value"
+          },
+          {
+            "path": "django/http/response.py",
+            "line": 221,
+            "message": "ControlFlowNode for value"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 143,
+            "message": "ControlFlowNode for _mask_cipher_secret()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for _sanitize_token()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 240,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 386,
+            "message": "ControlFlowNode for request [Return] [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 133,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 127,
+            "message": "ControlFlowNode for request [Return] [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 134,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 136,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 453,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 455,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 242,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 249,
+            "message": "ControlFlowNode for Subscript"
+          },
+          {
+            "path": "django/http/response.py",
+            "line": 203,
+            "message": "ControlFlowNode for value"
+          },
+          {
+            "path": "django/http/response.py",
+            "line": 221,
+            "message": "ControlFlowNode for value"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 143,
+            "message": "ControlFlowNode for _mask_cipher_secret()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for _sanitize_token()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 234,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 240,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 388,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "ControlFlowNode for csrf_token"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for Attribute [Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 394,
+            "message": "[post] ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 386,
+            "message": "ControlFlowNode for request [Return] [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "tests/csrf_tests/tests.py",
+            "line": 608,
+            "message": "[post] ControlFlowNode for req [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "tests/csrf_tests/tests.py",
+            "line": 610,
+            "message": "ControlFlowNode for req [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 127,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/utils/deprecation.py",
+            "line": 136,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 453,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          },
+          {
+            "path": "django/middleware/csrf.py",
+            "line": 455,
+            "message": "ControlFlowNode for request [Attribute META, Dictionary element at key CSRF_COOKIE]"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "cbd7a322741d",
+      "title": "[Sensitive data (password)](1) is used in a hashing algorithm (SHA1) that is insecure for password hashing, since it is not a computationally expensive hash function.\n[Sensitive data (password)](2) is used in a hashing algorithm (SHA1) that is insecure for password hashing, since it is not a computationally expensive hash function.",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/contrib/auth/hashers.py",
+      "line": 634,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/weak-sensitive-data-hashing` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/weak-sensitive-data-hashing",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 632,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 634,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 646,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 648,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 632,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 634,
+            "message": "ControlFlowNode for Attribute()"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "fd97a7f749fe",
+      "title": "[Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash function.\n[Sensitive data (password)](2) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash function.",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/contrib/auth/hashers.py",
+      "line": 676,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/weak-sensitive-data-hashing` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/weak-sensitive-data-hashing",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 674,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 676,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 688,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 690,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 674,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 676,
+            "message": "ControlFlowNode for Attribute()"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "5cce5efab59d",
+      "title": "[Sensitive data (password)](1) is used in a hashing algorithm (SHA1) that is insecure for password hashing, since it is not a computationally expensive hash function.\n[Sensitive data (password)](2) is used in a hashing algorithm (SHA1) that is insecure for password hashing, since it is not a computationally expensive hash function.",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/contrib/auth/hashers.py",
+      "line": 727,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/weak-sensitive-data-hashing` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/weak-sensitive-data-hashing",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 724,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 727,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 738,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 739,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 724,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 727,
+            "message": "ControlFlowNode for Attribute()"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "3a722ebe1a23",
+      "title": "[Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash function.\n[Sensitive data (password)](2) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash function.",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/contrib/auth/hashers.py",
+      "line": 773,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/weak-sensitive-data-hashing` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/weak-sensitive-data-hashing",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 770,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 773,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 782,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 785,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 770,
+            "message": "ControlFlowNode for password"
+          },
+          {
+            "path": "django/contrib/auth/hashers.py",
+            "line": 773,
+            "message": "ControlFlowNode for Attribute()"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "9d6cb19cba6f",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/views/generic/base.py",
+      "line": 213,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/views/generic/base.py",
+            "line": 210,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 210,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 210,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 210,
+            "message": "ControlFlowNode for args"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 212,
+            "message": "ControlFlowNode for args"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 212,
+            "message": "ControlFlowNode for Tuple [Tuple element at index 1]"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 212,
+            "message": "ControlFlowNode for BinaryExpr"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 212,
+            "message": "ControlFlowNode for url"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 213,
+            "message": "ControlFlowNode for url"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "794311bec50d",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/views/generic/base.py",
+      "line": 219,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/views/generic/base.py",
+            "line": 210,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 210,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 210,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 210,
+            "message": "ControlFlowNode for args"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 212,
+            "message": "ControlFlowNode for args"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 212,
+            "message": "ControlFlowNode for Tuple [Tuple element at index 1]"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 212,
+            "message": "ControlFlowNode for BinaryExpr"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 212,
+            "message": "ControlFlowNode for url"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 213,
+            "message": "ControlFlowNode for url"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 216,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 216,
+            "message": "ControlFlowNode for url"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 219,
+            "message": "ControlFlowNode for url"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "fa292ab5ec9c",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/views/generic/base.py",
+      "line": 221,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/views/generic/base.py",
+            "line": 210,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 210,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 210,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 210,
+            "message": "ControlFlowNode for args"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 212,
+            "message": "ControlFlowNode for args"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 212,
+            "message": "ControlFlowNode for Tuple [Tuple element at index 1]"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 212,
+            "message": "ControlFlowNode for BinaryExpr"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 212,
+            "message": "ControlFlowNode for url"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 213,
+            "message": "ControlFlowNode for url"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 216,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 216,
+            "message": "ControlFlowNode for url"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 221,
+            "message": "ControlFlowNode for url"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "b3d696ac1658",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).\nUntrusted URL redirection depends on a [user-provided value](2).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/views/generic/edit.py",
+      "line": 65,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 82,
+            "message": "ControlFlowNode for IfExp"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 70,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 70,
+            "message": "ControlFlowNode for BoolExpr"
+          },
+          {
+            "path": "django/views/generic/edit.py",
+            "line": 65,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 75,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 75,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 75,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 82,
+            "message": "ControlFlowNode for IfExp"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 70,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 70,
+            "message": "ControlFlowNode for BoolExpr"
+          },
+          {
+            "path": "django/views/generic/edit.py",
+            "line": 65,
+            "message": "ControlFlowNode for Attribute()"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "d4450b0a8792",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/views/i18n.py",
+      "line": 46,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/views/i18n.py",
+            "line": 20,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for next_url"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 46,
+            "message": "ControlFlowNode for next_url"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 20,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 39,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 39,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 39,
+            "message": "ControlFlowNode for next_url"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 46,
+            "message": "ControlFlowNode for next_url"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 20,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for next_url"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 46,
+            "message": "ControlFlowNode for next_url"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "22ebdf7dc3c1",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/views/i18n.py",
+      "line": 53,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/views/i18n.py",
+            "line": 20,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for next_url"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 51,
+            "message": "ControlFlowNode for next_url"
+          },
+          {
+            "path": "django/urls/base.py",
+            "line": 160,
+            "message": "ControlFlowNode for url"
+          },
+          {
+            "path": "django/urls/base.py",
+            "line": 187,
+            "message": "ControlFlowNode for url"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 51,
+            "message": "ControlFlowNode for translate_url()"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 51,
+            "message": "ControlFlowNode for next_trans"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 53,
+            "message": "ControlFlowNode for next_trans"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 20,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 39,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 39,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 39,
+            "message": "ControlFlowNode for next_url"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 51,
+            "message": "ControlFlowNode for next_url"
+          },
+          {
+            "path": "django/urls/base.py",
+            "line": 160,
+            "message": "ControlFlowNode for url"
+          },
+          {
+            "path": "django/urls/base.py",
+            "line": 187,
+            "message": "ControlFlowNode for url"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 51,
+            "message": "ControlFlowNode for translate_url()"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 51,
+            "message": "ControlFlowNode for next_trans"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 53,
+            "message": "ControlFlowNode for next_trans"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 20,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 31,
+            "message": "ControlFlowNode for next_url"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 51,
+            "message": "ControlFlowNode for next_url"
+          },
+          {
+            "path": "django/urls/base.py",
+            "line": 160,
+            "message": "ControlFlowNode for url"
+          },
+          {
+            "path": "django/urls/base.py",
+            "line": 187,
+            "message": "ControlFlowNode for url"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 51,
+            "message": "ControlFlowNode for translate_url()"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 51,
+            "message": "ControlFlowNode for next_trans"
+          },
+          {
+            "path": "django/views/i18n.py",
+            "line": 53,
+            "message": "ControlFlowNode for next_trans"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "c675bc1582c2",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/contrib/flatpages/views.py",
+      "line": 42,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/contrib/flatpages/views.py",
+            "line": 22,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/flatpages/views.py",
+            "line": 42,
+            "message": "ControlFlowNode for BinaryExpr"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "e28b11d3e4fc",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).\nUntrusted URL redirection depends on a [user-provided value](2).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/contrib/auth/views.py",
+      "line": 66,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 82,
+            "message": "ControlFlowNode for IfExp"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 70,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 70,
+            "message": "ControlFlowNode for BoolExpr"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 60,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 60,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 66,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 75,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 75,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 75,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 82,
+            "message": "ControlFlowNode for IfExp"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 70,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 70,
+            "message": "ControlFlowNode for BoolExpr"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 60,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 60,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 66,
+            "message": "ControlFlowNode for redirect_to"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "c739259d5439",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).\nUntrusted URL redirection depends on a [user-provided value](2).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/contrib/auth/views.py",
+      "line": 82,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 82,
+            "message": "ControlFlowNode for IfExp"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 75,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 75,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 75,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 82,
+            "message": "ControlFlowNode for IfExp"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "58464ae2204a",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).\nUntrusted URL redirection depends on a [user-provided value](2).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/contrib/auth/views.py",
+      "line": 99,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 82,
+            "message": "ControlFlowNode for IfExp"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 70,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 70,
+            "message": "ControlFlowNode for BoolExpr"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 99,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 75,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 75,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 75,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 74,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 82,
+            "message": "ControlFlowNode for IfExp"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 70,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 70,
+            "message": "ControlFlowNode for BoolExpr"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 99,
+            "message": "ControlFlowNode for Attribute()"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "312e8e8c11be",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).\nUntrusted URL redirection depends on a [user-provided value](2).\nUntrusted URL redirection depends on a [user-provided value](3).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/contrib/auth/views.py",
+      "line": 131,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 150,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 150,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 150,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 150,
+            "message": "ControlFlowNode for next_page"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 162,
+            "message": "ControlFlowNode for next_page"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 128,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 128,
+            "message": "ControlFlowNode for next_page"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 131,
+            "message": "ControlFlowNode for next_page"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 151,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 151,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 151,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 150,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 150,
+            "message": "ControlFlowNode for next_page"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 162,
+            "message": "ControlFlowNode for next_page"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 128,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 128,
+            "message": "ControlFlowNode for next_page"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 131,
+            "message": "ControlFlowNode for next_page"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 161,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 161,
+            "message": "ControlFlowNode for next_page"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 162,
+            "message": "ControlFlowNode for next_page"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 128,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 128,
+            "message": "ControlFlowNode for next_page"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 131,
+            "message": "ControlFlowNode for next_page"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "2f719bab99ec",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/contrib/auth/views.py",
+      "line": 296,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 293,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 293,
+            "message": "ControlFlowNode for redirect_url"
+          },
+          {
+            "path": "django/contrib/auth/views.py",
+            "line": 296,
+            "message": "ControlFlowNode for redirect_url"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "b07724c54fda",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/test_client_regress/views.py",
+      "line": 84,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 80,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 81,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 81,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 81,
+            "message": "ControlFlowNode for query"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 82,
+            "message": "ControlFlowNode for query"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 84,
+            "message": "ControlFlowNode for query"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 84,
+            "message": "ControlFlowNode for urlencode()"
+          },
+          {
+            "path": "tests/test_client_regress/views.py",
+            "line": 84,
+            "message": "ControlFlowNode for BinaryExpr"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "3acc4f70df78",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/contrib/contenttypes/views.py",
+      "line": 86,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 9,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 47,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/shortcuts.py",
+            "line": 4,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/shortcuts.py",
+            "line": 18,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 10,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 11,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 129,
+            "message": "ControlFlowNode for self"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 131,
+            "message": "ControlFlowNode for self"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 111,
+            "message": "ControlFlowNode for self"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 118,
+            "message": "ControlFlowNode for host"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 127,
+            "message": "ControlFlowNode for host"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 131,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 131,
+            "message": "ControlFlowNode for host"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 140,
+            "message": "ControlFlowNode for host"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 11,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 11,
+            "message": "[post] ControlFlowNode for self [Attribute domain]"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 10,
+            "message": "ControlFlowNode for self [Return] [Attribute domain]"
+          },
+          {
+            "path": "django/contrib/sites/shortcuts.py",
+            "line": 18,
+            "message": "ControlFlowNode for RequestSite() [Attribute domain]"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 47,
+            "message": "ControlFlowNode for get_current_site() [Attribute domain]"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 47,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 47,
+            "message": "ControlFlowNode for object_domain"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 86,
+            "message": "ControlFlowNode for object_domain"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 86,
+            "message": "ControlFlowNode for Tuple [Tuple element at index 1]"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 86,
+            "message": "ControlFlowNode for BinaryExpr"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 9,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 47,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/shortcuts.py",
+            "line": 4,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/shortcuts.py",
+            "line": 18,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 10,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 11,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 129,
+            "message": "ControlFlowNode for self"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 131,
+            "message": "ControlFlowNode for self"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 111,
+            "message": "ControlFlowNode for self"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 120,
+            "message": "ControlFlowNode for host"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 127,
+            "message": "ControlFlowNode for host"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 131,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 131,
+            "message": "ControlFlowNode for host"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 140,
+            "message": "ControlFlowNode for host"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 11,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 11,
+            "message": "[post] ControlFlowNode for self [Attribute domain]"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 10,
+            "message": "ControlFlowNode for self [Return] [Attribute domain]"
+          },
+          {
+            "path": "django/contrib/sites/shortcuts.py",
+            "line": 18,
+            "message": "ControlFlowNode for RequestSite() [Attribute domain]"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 47,
+            "message": "ControlFlowNode for get_current_site() [Attribute domain]"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 47,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 47,
+            "message": "ControlFlowNode for object_domain"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 86,
+            "message": "ControlFlowNode for object_domain"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 86,
+            "message": "ControlFlowNode for Tuple [Tuple element at index 1]"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 86,
+            "message": "ControlFlowNode for BinaryExpr"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 9,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 47,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/shortcuts.py",
+            "line": 4,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/shortcuts.py",
+            "line": 18,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 10,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 11,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 129,
+            "message": "ControlFlowNode for self"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 131,
+            "message": "ControlFlowNode for self"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 111,
+            "message": "ControlFlowNode for self"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 123,
+            "message": "ControlFlowNode for host"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 127,
+            "message": "ControlFlowNode for host"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 131,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 131,
+            "message": "ControlFlowNode for host"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 140,
+            "message": "ControlFlowNode for host"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 11,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 11,
+            "message": "[post] ControlFlowNode for self [Attribute domain]"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 10,
+            "message": "ControlFlowNode for self [Return] [Attribute domain]"
+          },
+          {
+            "path": "django/contrib/sites/shortcuts.py",
+            "line": 18,
+            "message": "ControlFlowNode for RequestSite() [Attribute domain]"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 47,
+            "message": "ControlFlowNode for get_current_site() [Attribute domain]"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 47,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 47,
+            "message": "ControlFlowNode for object_domain"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 86,
+            "message": "ControlFlowNode for object_domain"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 86,
+            "message": "ControlFlowNode for Tuple [Tuple element at index 1]"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 86,
+            "message": "ControlFlowNode for BinaryExpr"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 9,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/contenttypes/views.py",
+            "line": 47,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/shortcuts.py",
+            "line": 4,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/shortcuts.py",
+            "line": 18,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 10,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/contrib/sites/requests.py",
+            "line": 11,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 129,
+            "message": "ControlFlowNode for self"
+          },
+          {
+            "path": "django/http/request.py",
+            "line": 131,
+            "message": "ControlFlowNode for self"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "6ce0e7c8754e",
+      "title": "Untrusted URL redirection depends on a [user-provided value](1).\nUntrusted URL redirection depends on a [user-provided value](2).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/test_client/views.py",
+      "line": 169,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/url-redirection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/url-redirection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/test_client/views.py",
+            "line": 172,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 173,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 166,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 168,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 168,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 168,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 169,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 176,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 177,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 166,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 168,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 168,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 168,
+            "message": "ControlFlowNode for redirect_to"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 169,
+            "message": "ControlFlowNode for redirect_to"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "2ee9c13af7b6",
+      "title": "This [regular expression](1) that depends on a [user-provided value](2) may run slow on strings starting with '{{%' and with many repetitions of '{{%'.\nThis [regular expression](3) that depends on a [user-provided value](2) may run slow on strings starting with '{{{{' and with many repetitions of '{{{{'.\nThis [regular expression](4) that depends on a [user-provided value](2) may run slow on strings starting with '{{#' and with many repetitions of '{{#'.",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/template/base.py",
+      "line": 360,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/polynomial-redos` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/polynomial-redos",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/test_client/views.py",
+            "line": 112,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 120,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 139,
+            "message": "ControlFlowNode for template_string"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 153,
+            "message": "ControlFlowNode for str()"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 153,
+            "message": "[post] ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 154,
+            "message": "ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 179,
+            "message": "ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 187,
+            "message": "ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 187,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 342,
+            "message": "ControlFlowNode for template_string"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 343,
+            "message": "ControlFlowNode for template_string"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 343,
+            "message": "[post] ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 342,
+            "message": "ControlFlowNode for self [Return] [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 187,
+            "message": "ControlFlowNode for DebugLexer() [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 187,
+            "message": "ControlFlowNode for lexer [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 191,
+            "message": "ControlFlowNode for lexer [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 353,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 360,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 360,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 112,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 120,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 139,
+            "message": "ControlFlowNode for template_string"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 153,
+            "message": "ControlFlowNode for str()"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 153,
+            "message": "[post] ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 154,
+            "message": "ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 179,
+            "message": "ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 189,
+            "message": "ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 189,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 342,
+            "message": "ControlFlowNode for template_string"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 343,
+            "message": "ControlFlowNode for template_string"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 343,
+            "message": "[post] ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 342,
+            "message": "ControlFlowNode for self [Return] [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 189,
+            "message": "ControlFlowNode for Lexer() [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 189,
+            "message": "ControlFlowNode for lexer [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 191,
+            "message": "ControlFlowNode for lexer [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 353,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 360,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 360,
+            "message": "ControlFlowNode for Attribute"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "1da04773407d",
+      "title": "This [regular expression](1) that depends on a [user-provided value](2) may run slow on strings starting with '{{%' and with many repetitions of '{{%'.\nThis [regular expression](3) that depends on a [user-provided value](2) may run slow on strings starting with '{{{{' and with many repetitions of '{{{{'.\nThis [regular expression](4) that depends on a [user-provided value](2) may run slow on strings starting with '{{#' and with many repetitions of '{{#'.",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/template/base.py",
+      "line": 405,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/polynomial-redos` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/polynomial-redos",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/test_client/views.py",
+            "line": 112,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 120,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 139,
+            "message": "ControlFlowNode for template_string"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 153,
+            "message": "ControlFlowNode for str()"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 153,
+            "message": "[post] ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 154,
+            "message": "ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 179,
+            "message": "ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 187,
+            "message": "ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 187,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 342,
+            "message": "ControlFlowNode for template_string"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 343,
+            "message": "ControlFlowNode for template_string"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 343,
+            "message": "[post] ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 342,
+            "message": "ControlFlowNode for self [Return] [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 187,
+            "message": "ControlFlowNode for DebugLexer() [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 187,
+            "message": "ControlFlowNode for lexer [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 191,
+            "message": "ControlFlowNode for lexer [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 417,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 428,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 413,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 414,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 403,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 405,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 405,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 112,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 120,
+            "message": "ControlFlowNode for Attribute()"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 139,
+            "message": "ControlFlowNode for template_string"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 153,
+            "message": "ControlFlowNode for str()"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 153,
+            "message": "[post] ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 154,
+            "message": "ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 179,
+            "message": "ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 189,
+            "message": "ControlFlowNode for self [Attribute source]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 189,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 342,
+            "message": "ControlFlowNode for template_string"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 343,
+            "message": "ControlFlowNode for template_string"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 343,
+            "message": "[post] ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 342,
+            "message": "ControlFlowNode for self [Return] [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 189,
+            "message": "ControlFlowNode for Lexer() [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 189,
+            "message": "ControlFlowNode for lexer [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 191,
+            "message": "ControlFlowNode for lexer [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 417,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 428,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 413,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 414,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 403,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 405,
+            "message": "ControlFlowNode for self [Attribute template_string]"
+          },
+          {
+            "path": "django/template/base.py",
+            "line": 405,
+            "message": "ControlFlowNode for Attribute"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "1ca5d6bfe5c6",
+      "title": "XML parsing depends on a [user-provided value](1) without guarding against uncontrolled entity expansion.",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/test_client/views.py",
+      "line": 137,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/xml-bomb` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/xml-bomb",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/test_client/views.py",
+            "line": 133,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/test_client/views.py",
+            "line": 137,
+            "message": "ControlFlowNode for Attribute"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "0aedea17b92b",
+      "title": "The full URL of this request depends on a [user-provided value](1).",
+      "category": "security",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/servers/views.py",
+      "line": 39,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/full-ssrf` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/full-ssrf",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/servers/views.py",
+            "line": 38,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/servers/views.py",
+            "line": 39,
+            "message": "ControlFlowNode for BinaryExpr"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "058aff40f9cf",
+      "title": "The full URL of this request depends on a [user-provided value](1).",
+      "category": "security",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/servers/views.py",
+      "line": 44,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/full-ssrf` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/full-ssrf",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/servers/views.py",
+            "line": 43,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/servers/views.py",
+            "line": 44,
+            "message": "ControlFlowNode for BinaryExpr"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "aab6b2a0acec",
+      "title": "The full URL of this request depends on a [user-provided value](1).",
+      "category": "security",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/servers/views.py",
+      "line": 46,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/full-ssrf` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/full-ssrf",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "tests/servers/views.py",
+            "line": 43,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "tests/servers/views.py",
+            "line": 46,
+            "message": "ControlFlowNode for BinaryExpr"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "632dd94320e2",
+      "title": "This log entry depends on a [user-provided value](1).\nThis log entry depends on a [user-provided value](2).\nThis log entry depends on a [user-provided value](3).\nThis log entry depends on a [user-provided value](4).\nThis log entry depends on a [user-provided value](5).\nThis log entry depends on a [user-provided value](6).\nThis log entry depends on a [user-provided value](7).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/views/generic/base.py",
+      "line": 224,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/log-injection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/log-injection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/views/generic/base.py",
+            "line": 215,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 224,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 228,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 229,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 215,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 224,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 231,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 232,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 215,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 224,
+            "message": "ControlFlowNode for Attribute"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 234,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 235,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 215,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 224,
+            "message": "ControlFlowNode for Attribute"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "632dd94320e2",
+      "title": "This log entry depends on a [user-provided value](1).\nThis log entry depends on a [user-provided value](2).\nThis log entry depends on a [user-provided value](3).\nThis log entry depends on a [user-provided value](4).\nThis log entry depends on a [user-provided value](5).\nThis log entry depends on a [user-provided value](6).\nThis log entry depends on a [user-provided value](7).",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "django/views/generic/base.py",
+      "line": 224,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/log-injection` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/log-injection",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "django/views/generic/base.py",
+            "line": 215,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 224,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 224,
+            "message": "ControlFlowNode for Dict"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 228,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 229,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 215,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 224,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 224,
+            "message": "ControlFlowNode for Dict"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 231,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 232,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 215,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 224,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 224,
+            "message": "ControlFlowNode for Dict"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 234,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 235,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 215,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 224,
+            "message": "ControlFlowNode for request"
+          },
+          {
+            "path": "django/views/generic/base.py",
+            "line": 224,
+            "message": "ControlFlowNode for Dict"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "af59ed97a270",
+      "title": "Overly permissive mask in open sets file to world writable.",
+      "category": "external/cwe/cwe-732",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/core/files/storage.py",
+      "line": 315,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/overly-permissive-file` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/overly-permissive-file",
+        "help_uri": null,
+        "code_flow": []
+      }
+    },
+    {
+      "finding_id": "0d9fa018596b",
+      "title": "Overly permissive mask in chmod sets file to world writable.",
+      "category": "external/cwe/cwe-732",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/template_tests/test_loaders.py",
+      "line": 224,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `py/overly-permissive-file` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "py/overly-permissive-file",
+        "help_uri": null,
+        "code_flow": []
+      }
+    },
+    {
+      "finding_id": "95342a8f17e5",
+      "title": "This replaces only the first occurrence of \"'\".",
+      "category": "correctness",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/contrib/admin/static/admin/js/admin/DateTimeShortcuts.js",
+      "line": 393,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `js/incomplete-sanitization` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "js/incomplete-sanitization",
+        "help_uri": null,
+        "code_flow": []
+      }
+    },
+    {
+      "finding_id": "95342a8f17e5",
+      "title": "This replaces only the first occurrence of '\\t'.",
+      "category": "correctness",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/contrib/admin/static/admin/js/admin/DateTimeShortcuts.js",
+      "line": 393,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `js/incomplete-sanitization` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "js/incomplete-sanitization",
+        "help_uri": null,
+        "code_flow": []
+      }
+    },
+    {
+      "finding_id": "95342a8f17e5",
+      "title": "This replaces only the first occurrence of '\\n'.",
+      "category": "correctness",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/contrib/admin/static/admin/js/admin/DateTimeShortcuts.js",
+      "line": 393,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `js/incomplete-sanitization` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "js/incomplete-sanitization",
+        "help_uri": null,
+        "code_flow": []
+      }
+    },
+    {
+      "finding_id": "95342a8f17e5",
+      "title": "This replaces only the first occurrence of '\\r'.",
+      "category": "correctness",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/contrib/admin/static/admin/js/admin/DateTimeShortcuts.js",
+      "line": 393,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `js/incomplete-sanitization` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "js/incomplete-sanitization",
+        "help_uri": null,
+        "code_flow": []
+      }
+    },
+    {
+      "finding_id": "95342a8f17e5",
+      "title": "This replaces only the first occurrence of '\\\\'.",
+      "category": "correctness",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "django/contrib/admin/static/admin/js/admin/DateTimeShortcuts.js",
+      "line": 393,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `js/incomplete-sanitization` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "js/incomplete-sanitization",
+        "help_uri": null,
+        "code_flow": []
+      }
+    },
+    {
+      "finding_id": "ad47980506e4",
+      "title": "Script loaded from content delivery network with no integrity check.",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "js_tests/tests.html",
+      "line": 160,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `js/functionality-from-untrusted-source` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "js/functionality-from-untrusted-source",
+        "help_uri": null,
+        "code_flow": []
+      }
+    }
+  ]
+}

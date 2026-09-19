@@ -1,0 +1,436 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 25 finding(s).",
+  "findings_count": 25,
+  "duration_seconds": 1.8,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\curl\\tool-execution\\gitleaks-execution.json",
+  "findings": [
+    {
+      "finding_id": "3b0a2dcc29af",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/MANUAL.md",
+      "line": 173,
+      "snippet": "curl supports the `-u`, `-Q` and `--ftp-account` options that can be used to\r\nset up transfers through many FTP proxies. For example, a file can be uploaded\r\nto a remote FTP server using a Blue Coat FTP proxy with the options:\r\n\r\n    curl -u REDACTED\r",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/docs/MANUAL.md:curl-auth-user:173"
+      }
+    },
+    {
+      "finding_id": "8e436fb8afb6",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/MANUAL.md",
+      "line": 874,
+      "snippet": "curl build time for it to be available.\r\n\r\nFirst, get the krb-ticket the normal way, like with the `kinit`/`kauth` tool.\r\nThen use curl in way similar to:\r\n\r\n    curl --krb private ftp://krb4site.com -u REDACTED\r",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/docs/MANUAL.md:curl-auth-user:874"
+      }
+    },
+    {
+      "finding_id": "67d892ec0001",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/examples/usercertinmem.c",
+      "line": 99,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/docs/examples/usercertinmem.c:private-key:99"
+      }
+    },
+    {
+      "finding_id": "6a8849b263aa",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/certs/EdelCurlRoot-ca.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/certs/EdelCurlRoot-ca.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "6d884cfb6abd",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/certs/Server-localhost-firstSAN-sv.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/certs/Server-localhost-firstSAN-sv.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "a3655e94627e",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/certs/Server-localhost-lastSAN-sv.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/certs/Server-localhost-lastSAN-sv.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "4a51ce8dce72",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/certs/Server-localhost-firstSAN-sv.pem",
+      "line": 40,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/certs/Server-localhost-firstSAN-sv.pem:private-key:40"
+      }
+    },
+    {
+      "finding_id": "04e8c5e2fd53",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/certs/Server-localhost-lastSAN-sv.pem",
+      "line": 39,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/certs/Server-localhost-lastSAN-sv.pem:private-key:39"
+      }
+    },
+    {
+      "finding_id": "c7797fb98dd0",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/certs/Server-localhost-sv.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/certs/Server-localhost-sv.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "e8f5fb3cb4de",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/certs/Server-localhost.nn-sv.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/certs/Server-localhost.nn-sv.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "71d336641821",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/certs/Server-localhost-sv.pem",
+      "line": 39,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/certs/Server-localhost-sv.pem:private-key:39"
+      }
+    },
+    {
+      "finding_id": "0225e6d6e40c",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/certs/Server-localhost0h-sv.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/certs/Server-localhost0h-sv.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "063568de3043",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/certs/stunnel-sv.key",
+      "line": 1,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/certs/stunnel-sv.key:private-key:1"
+      }
+    },
+    {
+      "finding_id": "cceaea89633f",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/certs/Server-localhost.nn-sv.pem",
+      "line": 39,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/certs/Server-localhost.nn-sv.pem:private-key:39"
+      }
+    },
+    {
+      "finding_id": "e4419fdca218",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/certs/Server-localhost0h-sv.pem",
+      "line": 40,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/certs/Server-localhost0h-sv.pem:private-key:40"
+      }
+    },
+    {
+      "finding_id": "7043cd104e06",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/certs/stunnel-sv.pem",
+      "line": 39,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/certs/stunnel-sv.pem:private-key:39"
+      }
+    },
+    {
+      "finding_id": "b64325c4377d",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/data/test1284",
+      "line": 61,
+      "snippet": "curl/curl/pull/1242\n<command>\n-H \"Content-Length: 11\" -u REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/data/test1284:curl-auth-user:61"
+      }
+    },
+    {
+      "finding_id": "8be5bbbff5d4",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/data/test1285",
+      "line": 61,
+      "snippet": "curl/curl/pull/1242\n<command>\n-H \"Content-Length: 85\" -u REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/data/test1285:curl-auth-user:61"
+      }
+    },
+    {
+      "finding_id": "6bda7c798221",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/data/test1286",
+      "line": 72,
+      "snippet": "curl/curl/pull/1251\n<command>\n-u REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/data/test1286:curl-auth-user:72"
+      }
+    },
+    {
+      "finding_id": "9c48068c9616",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/data/test2067",
+      "line": 61,
+      "snippet": "curl/curl/pull/1242\n<command>\n-H \"Content-Length: 11\" -u REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/data/test2067:curl-auth-user:61"
+      }
+    },
+    {
+      "finding_id": "3c1a8d6f75f8",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/data/test2069",
+      "line": 61,
+      "snippet": "curl/curl/pull/1242\n<command>\n-H \"Content-Length: 11\" -u REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/data/test2069:curl-auth-user:61"
+      }
+    },
+    {
+      "finding_id": "37a9706895b8",
+      "title": "疑似泄露密钥：Discovered a potential basic authorization token provided in a curl command, which could compromise the curl accessed resource.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/data/test2068",
+      "line": 61,
+      "snippet": "curl/curl/pull/1242\n<command>\n-H \"Content-Length: 11\" -u REDACTED ",
+      "evidence": "Gitleaks rule `curl-auth-user` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "curl-auth-user",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/data/test2068:curl-auth-user:61"
+      }
+    },
+    {
+      "finding_id": "997a66f41e92",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/data/test823",
+      "line": 17,
+      "snippet": "rspauth=REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/data/test823:generic-api-key:17"
+      }
+    },
+    {
+      "finding_id": "7090cd0d292f",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/data/test869",
+      "line": 19,
+      "snippet": "rspauth=REDACTED",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/data/test869:generic-api-key:19"
+      }
+    },
+    {
+      "finding_id": "0c7bf75c95fe",
+      "title": "疑似泄露密钥：Identified a Private Key, which may compromise cryptographic security and sensitive data encryption.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/stunnel.pem",
+      "line": 39,
+      "snippet": "REDACTED",
+      "evidence": "Gitleaks rule `private-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "private-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/curl-master/tests/stunnel.pem:private-key:39"
+      }
+    }
+  ]
+}

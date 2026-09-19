@@ -1,0 +1,2096 @@
+{
+  "project_fingerprint": "45f96fae5f091730",
+  "project_root": "E:\\Code\\semester6\\AgentAudit\\test\\spring-framework-main",
+  "scan_timestamp": "2026-07-16T04:15:03.453904+00:00",
+  "mode": "research",
+  "languages": {
+    "Java": 7434,
+    "JavaScript": 13,
+    "Python": 2,
+    "Ruby": 2,
+    "SQL": 73,
+    "Shell": 10
+  },
+  "frameworks": [
+    "Spring"
+  ],
+  "source_file_count": 7534,
+  "confirmed_findings": [],
+  "rejected_findings": [
+    {
+      "finding_id": "217b7c969daf",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "spring-context/src/testFixtures/java/org/springframework/context/testfixture/AbstractApplicationContextTests.java",
+      "line": 167,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "bf1b5ee52451",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "spring-core/src/testFixtures/java/org/springframework/core/testfixture/io/SerializationTestUtils.java",
+      "line": 64,
+      "title": "不安全反序列化可能触发代码执行"
+    }
+  ],
+  "pending_findings": [
+    {
+      "finding_id": "467472e7eab8",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "spring-core/src/main/java/org/springframework/util/SerializationUtils.java",
+      "line": 66,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "3c65f1e51345",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "spring-core/src/testFixtures/java/org/springframework/core/testfixture/io/SerializationTestUtils.java",
+      "line": 78,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "e268525469ce",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "High",
+      "file_path": "spring-context/src/main/java/org/springframework/remoting/rmi/RmiInvocationHandler.java",
+      "line": 37,
+      "title": "Using an arbitrary object ('RemoteInvocation invocation') with Java RMI is an insecure deserialization vulnerability. This object can be manipulated by a malicious actor allowing them to execute code on your system. Instead, use an integer ID to look up your object, or consider alternative serialization schemes such as JSON."
+    },
+    {
+      "finding_id": "32c4ca8d7792",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "file_path": "spring-orm/src/main/java/org/springframework/orm/jpa/persistenceunit/PersistenceUnitReader.java",
+      "line": 162,
+      "title": "DOCTYPE declarations are enabled for this DocumentBuilderFactory. This is vulnerable to XML external entity attacks. Disable this by setting the feature \"http://apache.org/xml/features/disallow-doctype-decl\" to true. Alternatively, allow DOCTYPE declarations and only prohibit external entities declarations. This can be done by setting the features \"http://xml.org/sax/features/external-general-entities\" and \"http://xml.org/sax/features/external-parameter-entities\" to false."
+    },
+    {
+      "finding_id": "ee0e7100a30d",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "file_path": "spring-oxm/src/main/java/org/springframework/oxm/jibx/JibxMarshaller.java",
+      "line": 359,
+      "title": "DOCTYPE declarations are enabled for this TransformerFactory. This is vulnerable to XML external entity attacks. Disable this by setting the attributes \"accessExternalDTD\" and \"accessExternalStylesheet\" to \"\"."
+    },
+    {
+      "finding_id": "370146dd24fc",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "file_path": "spring-oxm/src/main/java/org/springframework/oxm/jibx/JibxMarshaller.java",
+      "line": 440,
+      "title": "DOCTYPE declarations are enabled for this TransformerFactory. This is vulnerable to XML external entity attacks. Disable this by setting the attributes \"accessExternalDTD\" and \"accessExternalStylesheet\" to \"\"."
+    },
+    {
+      "finding_id": "8172eb1ac497",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "file_path": "spring-web/src/main/java/org/springframework/http/converter/xml/AbstractXmlHttpMessageConverter.java",
+      "line": 105,
+      "title": "DOCTYPE declarations are enabled for this TransformerFactory. This is vulnerable to XML external entity attacks. Disable this by setting the attributes \"accessExternalDTD\" and \"accessExternalStylesheet\" to \"\"."
+    },
+    {
+      "finding_id": "f81cd41e0e79",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "file_path": "spring-web/src/main/java/org/springframework/http/converter/xml/SourceHttpMessageConverter.java",
+      "line": 176,
+      "title": "DOCTYPE declarations are enabled for this DocumentBuilderFactory. This is vulnerable to XML external entity attacks. Disable this by setting the feature \"http://apache.org/xml/features/disallow-doctype-decl\" to true. Alternatively, allow DOCTYPE declarations and only prohibit external entities declarations. This can be done by setting the features \"http://xml.org/sax/features/external-general-entities\" and \"http://xml.org/sax/features/external-parameter-entities\" to false."
+    },
+    {
+      "finding_id": "4574c25c3107",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "file_path": "spring-web/src/main/java/org/springframework/http/converter/xml/SourceHttpMessageConverter.java",
+      "line": 269,
+      "title": "DOCTYPE declarations are enabled for this TransformerFactory. This is vulnerable to XML external entity attacks. Disable this by setting the attributes \"accessExternalDTD\" and \"accessExternalStylesheet\" to \"\"."
+    },
+    {
+      "finding_id": "75a26ae38ab2",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/gradle-wrapper-validation.yml",
+      "line": 9,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "6b4724e52ffb",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/gradle-wrapper-validation.yml",
+      "line": 10,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "058b97841060",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "spring-beans/src/main/java/org/springframework/beans/factory/groovy/GroovyBeanDefinitionReader.java",
+      "line": 270,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "1f252f3d4ecc",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "spring-context/src/main/java/org/springframework/scripting/groovy/GroovyScriptEvaluator.java",
+      "line": 115,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "c37bc38affa1",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "spring-context/src/main/java/org/springframework/scripting/groovy/GroovyScriptEvaluator.java",
+      "line": 118,
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation."
+    },
+    {
+      "finding_id": "b3f9e5c00e87",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "spring-context/src/main/java/org/springframework/scripting/support/StandardScriptEvaluator.java",
+      "line": 140,
+      "title": "Detected potential code injection using ScriptEngine. Ensure user-controlled data cannot enter '.eval()', otherwise, this is a code injection vulnerability."
+    },
+    {
+      "finding_id": "e1da13193f7a",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "spring-context/src/main/java/org/springframework/scripting/support/StandardScriptFactory.java",
+      "line": 189,
+      "title": "Detected potential code injection using ScriptEngine. Ensure user-controlled data cannot enter '.eval()', otherwise, this is a code injection vulnerability."
+    },
+    {
+      "finding_id": "7c42dabcae60",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/ClassWriter.java",
+      "line": 1017,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "c7824ed264e8",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/ClassWriter.java",
+      "line": 1023,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "c0231ee6cb05",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/cglib/core/ReflectUtils.java",
+      "line": 269,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "e53f27a121c2",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/cglib/core/ReflectUtils.java",
+      "line": 275,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "b876502a6dab",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/cglib/core/ReflectUtils.java",
+      "line": 290,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "1253f88be617",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/cglib/core/ReflectUtils.java",
+      "line": 593,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "28110bdcb5a6",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/core/annotation/SynthesizedMergedAnnotationInvocationHandler.java",
+      "line": 319,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "1db8d2c3c968",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/util/ClassUtils.java",
+      "line": 284,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "9da4ed11e93d",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/util/ClassUtils.java",
+      "line": 292,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "153f3094a2bf",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "spring-jcl/src/main/java/org/apache/commons/logging/LogAdapter.java",
+      "line": 107,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "57c5e6d1548a",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "file_path": "spring-jdbc/src/main/java/org/springframework/jdbc/core/support/JdbcBeanDefinitionReader.java",
+      "line": 110,
+      "title": "Detected a string argument from a public method contract in a raw SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'."
+    },
+    {
+      "finding_id": "7a1bd1d8645a",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "spring-jdbc/src/main/java/org/springframework/jdbc/datasource/DriverManagerDataSource.java",
+      "line": 128,
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "a898222f0d28",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "file_path": "spring-jdbc/src/main/java/org/springframework/jdbc/support/incrementer/MySQLMaxValueIncrementer.java",
+      "line": 148,
+      "title": "Detected a formatted string in a SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'."
+    },
+    {
+      "finding_id": "bf4e3214eebf",
+      "category": "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/client/reactive/HttpComponentsClientHttpRequest.java",
+      "line": 154,
+      "title": "A cookie was detected without setting the 'HttpOnly' flag. The 'HttpOnly' flag for cookies instructs the browser to forbid client-side scripts from reading the cookie. Set the 'HttpOnly' flag by calling 'cookie.setHttpOnly(true);'"
+    },
+    {
+      "finding_id": "2860148fd36e",
+      "category": "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/client/reactive/HttpComponentsClientHttpRequest.java",
+      "line": 154,
+      "title": "A cookie was detected without setting the 'secure' flag. The 'secure' flag for cookies prevents the client from transmitting the cookie over insecure channels such as HTTP. Set the 'secure' flag by calling 'clientCookie.setSecure(true);'"
+    },
+    {
+      "finding_id": "c91d1f57c736",
+      "category": "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/server/reactive/ServerHttpResponseDecorator.java",
+      "line": 90,
+      "title": "A cookie was detected without setting the 'HttpOnly' flag. The 'HttpOnly' flag for cookies instructs the browser to forbid client-side scripts from reading the cookie. Set the 'HttpOnly' flag by calling 'cookie.setHttpOnly(true);'"
+    },
+    {
+      "finding_id": "93ab4fb0ea07",
+      "category": "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/server/reactive/ServerHttpResponseDecorator.java",
+      "line": 90,
+      "title": "A cookie was detected without setting the 'secure' flag. The 'secure' flag for cookies prevents the client from transmitting the cookie over insecure channels such as HTTP. Set the 'secure' flag by calling 'cookie.setSecure(true);'"
+    },
+    {
+      "finding_id": "cc5b8e631320",
+      "category": "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/web/util/CookieGenerator.java",
+      "line": 197,
+      "title": "A cookie was detected without setting the 'HttpOnly' flag. The 'HttpOnly' flag for cookies instructs the browser to forbid client-side scripts from reading the cookie. Set the 'HttpOnly' flag by calling 'cookie.setHttpOnly(true);'"
+    },
+    {
+      "finding_id": "2f3c10a40b13",
+      "category": "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/web/util/CookieGenerator.java",
+      "line": 197,
+      "title": "A cookie was detected without setting the 'secure' flag. The 'secure' flag for cookies prevents the client from transmitting the cookie over insecure channels such as HTTP. Set the 'secure' flag by calling 'cookie.setSecure(true);'"
+    },
+    {
+      "finding_id": "a0280a88eca0",
+      "category": "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/web/util/CookieGenerator.java",
+      "line": 222,
+      "title": "A cookie was detected without setting the 'HttpOnly' flag. The 'HttpOnly' flag for cookies instructs the browser to forbid client-side scripts from reading the cookie. Set the 'HttpOnly' flag by calling 'cookie.setHttpOnly(true);'"
+    },
+    {
+      "finding_id": "2ee5c3087cd7",
+      "category": "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/web/util/CookieGenerator.java",
+      "line": 222,
+      "title": "A cookie was detected without setting the 'secure' flag. The 'secure' flag for cookies prevents the client from transmitting the cookie over insecure channels such as HTTP. Set the 'secure' flag by calling 'cookie.setSecure(true);'"
+    },
+    {
+      "finding_id": "950fdf4f365c",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "spring-webflux/src/main/java/org/springframework/web/reactive/result/view/script/ScriptTemplateView.java",
+      "line": 340,
+      "title": "Detected potential code injection using ScriptEngine. Ensure user-controlled data cannot enter '.eval()', otherwise, this is a code injection vulnerability."
+    },
+    {
+      "finding_id": "4213a86c507a",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "file_path": "spring-webmvc/src/main/java/org/springframework/web/servlet/view/script/ScriptTemplateView.java",
+      "line": 395,
+      "title": "Detected potential code injection using ScriptEngine. Ensure user-controlled data cannot enter '.eval()', otherwise, this is a code injection vulnerability."
+    },
+    {
+      "finding_id": "19c350928ccb",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/AnnotationWriter.java",
+      "line": 496,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "f22e192e2f74",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/AnnotationWriter.java",
+      "line": 524,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "6ce3017f2207",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/ByteVector.java",
+      "line": 358,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "517c6de7730d",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/ClassReader.java",
+      "line": 92,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "fb4e24dd4afa",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/ClassReader.java",
+      "line": 3437,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "95301e3fe756",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/ClassWriter.java",
+      "line": 477,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "feb20d49daaa",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/MethodWriter.java",
+      "line": 1643,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "5d88c7cac1e1",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/SymbolTable.java",
+      "line": 409,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "4b96f139e5a4",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/TypePath.java",
+      "line": 197,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "f30b184a6d7e",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/cglib/core/KeyFactory.java",
+      "line": 306,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "588537a1d991",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/core/codec/AbstractDataBufferDecoder.java",
+      "line": 51,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "def9650363fb",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/core/io/buffer/DataBuffer.java",
+      "line": 254,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "a6da8eac2a20",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/core/io/buffer/DataBuffer.java",
+      "line": 268,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "f47a2382af58",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/core/io/buffer/DefaultDataBuffer.java",
+      "line": 50,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "daee23b481fa",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/core/io/buffer/DefaultDataBuffer.java",
+      "line": 418,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "83e939fabdbc",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/util/ConcurrentReferenceHashMap.java",
+      "line": 185,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "12f4214a667a",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/util/ResizableByteArrayOutputStream.java",
+      "line": 86,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "5b7d32b72a20",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/util/StopWatch.java",
+      "line": 322,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "b7342b593335",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/util/StringUtils.java",
+      "line": 1304,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "3d09d7751b9a",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/util/unit/DataSize.java",
+      "line": 68,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "1096602f6848",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/util/unit/DataSize.java",
+      "line": 73,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "f98862896ad5",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/util/unit/DataSize.java",
+      "line": 78,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "3126005617c5",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-expression/src/main/java/org/springframework/expression/spel/ast/ConstructorReference.java",
+      "line": 66,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "067eba002e4b",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-jdbc/src/main/java/org/springframework/jdbc/core/JdbcTemplate.java",
+      "line": 1140,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "144fd3cdda43",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-messaging/src/main/java/org/springframework/messaging/simp/stomp/DefaultStompSession.java",
+      "line": 501,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "8261203b8364",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-messaging/src/main/java/org/springframework/messaging/simp/stomp/StompBrokerRelayMessageHandler.java",
+      "line": 96,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "794d85eaa297",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-messaging/src/main/java/org/springframework/messaging/simp/stomp/StompBrokerRelayMessageHandler.java",
+      "line": 1005,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "81c7da0ed9c8",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-test/src/main/java/org/springframework/mock/web/MockAsyncContext.java",
+      "line": 56,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "f460f2bba557",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/client/Netty4ClientHttpRequestFactory.java",
+      "line": 72,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "adf99e7e0ea7",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/client/Netty4ClientHttpRequestFactory.java",
+      "line": 97,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "d2ffb1032804",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/FormHttpMessageReader.java",
+      "line": 66,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "d61e1d65676c",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/json/AbstractJackson2Decoder.java",
+      "line": 66,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "0f416a3bcfdb",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/multipart/DefaultPartHttpMessageReader.java",
+      "line": 64,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "600b738e7ceb",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/multipart/DefaultPartHttpMessageReader.java",
+      "line": 66,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "548ee5477847",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/multipart/SynchronossPartHttpMessageReader.java",
+      "line": 89,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "0d843ba267d3",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/protobuf/ProtobufDecoder.java",
+      "line": 77,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "d513b8bf585c",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/xml/Jaxb2XmlDecoder.java",
+      "line": 92,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "8d86fea97b6a",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/codec/xml/XmlEventDecoder.java",
+      "line": 94,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "d22bcff8f3f3",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/remoting/httpinvoker/HttpComponentsHttpInvokerRequestExecutor.java",
+      "line": 72,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "8304ee7520ce",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/web/server/session/InMemoryWebSessionStore.java",
+      "line": 311,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "0d4670aca00f",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/web/util/CookieGenerator.java",
+      "line": 238,
+      "title": "Default session middleware settings: `setSecure` not set to true. This ensures that the cookie is sent only over HTTPS to prevent cross-site scripting attacks."
+    },
+    {
+      "finding_id": "56f62aa9be42",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-web/src/testFixtures/java/org/springframework/web/testfixture/servlet/MockAsyncContext.java",
+      "line": 56,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "a14d9349a719",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-webflux/src/main/java/org/springframework/web/reactive/socket/adapter/NettyWebSocketSessionSupport.java",
+      "line": 50,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "a8ff3155712b",
+      "category": "CWE-200: Exposure of Sensitive Information to an Unauthorized Actor",
+      "severity": "Medium",
+      "file_path": "spring-webmvc/src/main/java/org/springframework/web/servlet/tags/UrlTag.java",
+      "line": 268,
+      "title": "URL rewriting has significant security risks. Since session ID appears in the URL, it may be easily seen by third parties."
+    },
+    {
+      "finding_id": "39b4ee0e5a3a",
+      "category": "CWE-200: Exposure of Sensitive Information to an Unauthorized Actor",
+      "severity": "Medium",
+      "file_path": "spring-webmvc/src/main/java/org/springframework/web/servlet/view/RedirectView.java",
+      "line": 611,
+      "title": "URL rewriting has significant security risks. Since session ID appears in the URL, it may be easily seen by third parties."
+    },
+    {
+      "finding_id": "b7151f4c1b94",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/messaging/StompSubProtocolHandler.java",
+      "line": 82,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "c52a44e663a9",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/messaging/StompSubProtocolHandler.java",
+      "line": 100,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "89896f7d7ffc",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/messaging/SubProtocolWebSocketHandler.java",
+      "line": 72,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "8b68d646bbe1",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/messaging/SubProtocolWebSocketHandler.java",
+      "line": 92,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "d81d221912d5",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/messaging/SubProtocolWebSocketHandler.java",
+      "line": 94,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "5949db3fef10",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/messaging/WebSocketStompClient.java",
+      "line": 79,
+      "title": "整数运算可能溢出"
+    },
+    {
+      "finding_id": "6f08c7f67374",
+      "category": "Integer Overflow",
+      "severity": "Medium",
+      "file_path": "spring-websocket/src/main/java/org/springframework/web/socket/sockjs/support/AbstractSockJsService.java",
+      "line": 86,
+      "title": "整数运算可能溢出"
+    }
+  ],
+  "evidence_summary": [
+    {
+      "finding_id": "217b7c969daf",
+      "decision": "Rejected",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "467472e7eab8",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用",
+        "缺少类型校验或沙箱隔离"
+      ]
+    },
+    {
+      "finding_id": "bf1b5ee52451",
+      "decision": "Rejected",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "3c65f1e51345",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用",
+        "缺少类型校验或沙箱隔离"
+      ]
+    },
+    {
+      "finding_id": "e268525469ce",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "32c4ca8d7792",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "ee0e7100a30d",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "370146dd24fc",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8172eb1ac497",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f81cd41e0e79",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4574c25c3107",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "75a26ae38ab2",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6b4724e52ffb",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "058b97841060",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1f252f3d4ecc",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c37bc38affa1",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b3f9e5c00e87",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e1da13193f7a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7c42dabcae60",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c7824ed264e8",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c0231ee6cb05",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e53f27a121c2",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b876502a6dab",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1253f88be617",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "28110bdcb5a6",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1db8d2c3c968",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9da4ed11e93d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "153f3094a2bf",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "57c5e6d1548a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7a1bd1d8645a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a898222f0d28",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "bf4e3214eebf",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2860148fd36e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c91d1f57c736",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "93ab4fb0ea07",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "cc5b8e631320",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2f3c10a40b13",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a0280a88eca0",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2ee5c3087cd7",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "950fdf4f365c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4213a86c507a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "19c350928ccb",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "f22e192e2f74",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "6ce3017f2207",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "517c6de7730d",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "fb4e24dd4afa",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "95301e3fe756",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "feb20d49daaa",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "5d88c7cac1e1",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "4b96f139e5a4",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "f30b184a6d7e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "588537a1d991",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "def9650363fb",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "a6da8eac2a20",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "f47a2382af58",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "daee23b481fa",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "83e939fabdbc",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "12f4214a667a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "5b7d32b72a20",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "b7342b593335",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "3d09d7751b9a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "1096602f6848",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "f98862896ad5",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "3126005617c5",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "067eba002e4b",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "144fd3cdda43",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "8261203b8364",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "794d85eaa297",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "81c7da0ed9c8",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "f460f2bba557",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "adf99e7e0ea7",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "d2ffb1032804",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "d61e1d65676c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "0f416a3bcfdb",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "600b738e7ceb",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "548ee5477847",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "0d843ba267d3",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "d513b8bf585c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "8d86fea97b6a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "d22bcff8f3f3",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "8304ee7520ce",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "0d4670aca00f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "56f62aa9be42",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "a14d9349a719",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "a8ff3155712b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "39b4ee0e5a3a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b7151f4c1b94",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "c52a44e663a9",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "89896f7d7ffc",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "8b68d646bbe1",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "d81d221912d5",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "5949db3fef10",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    },
+    {
+      "finding_id": "6f08c7f67374",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在整型运算操作"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "217b7c969daf",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "467472e7eab8",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "bf1b5ee52451",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "3c65f1e51345",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "e268525469ce",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "32c4ca8d7792",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ee0e7100a30d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "370146dd24fc",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "8172eb1ac497",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f81cd41e0e79",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4574c25c3107",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "75a26ae38ab2",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "6b4724e52ffb",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "058b97841060",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1f252f3d4ecc",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c37bc38affa1",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b3f9e5c00e87",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "e1da13193f7a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7c42dabcae60",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c7824ed264e8",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c0231ee6cb05",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "e53f27a121c2",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b876502a6dab",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1253f88be617",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "28110bdcb5a6",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1db8d2c3c968",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "9da4ed11e93d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "153f3094a2bf",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "57c5e6d1548a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7a1bd1d8645a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a898222f0d28",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "bf4e3214eebf",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2860148fd36e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c91d1f57c736",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "93ab4fb0ea07",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "cc5b8e631320",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2f3c10a40b13",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a0280a88eca0",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2ee5c3087cd7",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "950fdf4f365c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4213a86c507a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "19c350928ccb",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "f22e192e2f74",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "6ce3017f2207",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "517c6de7730d",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "fb4e24dd4afa",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "95301e3fe756",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "feb20d49daaa",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "5d88c7cac1e1",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "4b96f139e5a4",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "f30b184a6d7e",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "588537a1d991",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "def9650363fb",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "a6da8eac2a20",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "f47a2382af58",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "daee23b481fa",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "83e939fabdbc",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "12f4214a667a",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "5b7d32b72a20",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "b7342b593335",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "3d09d7751b9a",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "1096602f6848",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "f98862896ad5",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "3126005617c5",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "067eba002e4b",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "144fd3cdda43",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "8261203b8364",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "794d85eaa297",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "81c7da0ed9c8",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "f460f2bba557",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "adf99e7e0ea7",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "d2ffb1032804",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "d61e1d65676c",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "0f416a3bcfdb",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "600b738e7ceb",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "548ee5477847",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "0d843ba267d3",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "d513b8bf585c",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "8d86fea97b6a",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "d22bcff8f3f3",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "8304ee7520ce",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "0d4670aca00f",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "56f62aa9be42",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "a14d9349a719",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "a8ff3155712b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "39b4ee0e5a3a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b7151f4c1b94",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "c52a44e663a9",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "89896f7d7ffc",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "8b68d646bbe1",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "d81d221912d5",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "5949db3fef10",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    },
+    {
+      "finding_id": "6f08c7f67374",
+      "recommendation": "乘法分配前检查溢出：用 __builtin_mul_overflow (GCC) 或 SafeInt (C++)。"
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 149,
+    "total_cost_cny": 0.6365,
+    "total_input_tokens": 239927,
+    "total_output_tokens": 67234,
+    "soft_limit_cny": 40.0,
+    "hard_limit_cny": 40.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {
+      "astron-code-latest": {
+        "calls": 50,
+        "input_tokens": 33694,
+        "output_tokens": 21001,
+        "cost_cny": 0.0
+      },
+      "deepseek-v4-flash": {
+        "calls": 50,
+        "input_tokens": 81035,
+        "output_tokens": 24393,
+        "cost_cny": 0.1301
+      },
+      "deepseek-v4-pro": {
+        "calls": 49,
+        "input_tokens": 125198,
+        "output_tokens": 21840,
+        "cost_cny": 0.5064
+      }
+    },
+    "by_role": {
+      "xfyun:auditor": {
+        "calls": 50,
+        "input_tokens": 33694,
+        "output_tokens": 21001,
+        "cost_cny": 0.0
+      },
+      "deepseek:critic": {
+        "calls": 50,
+        "input_tokens": 81035,
+        "output_tokens": 24393,
+        "cost_cny": 0.1301
+      },
+      "deepseek:judge": {
+        "calls": 49,
+        "input_tokens": 125198,
+        "output_tokens": 21840,
+        "cost_cny": 0.5064
+      }
+    }
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:09:43.468957+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 93 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:12:13.536605+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:12:13.537764+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 93, ledger entries: 210",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:15:03.449567+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:15:03.450618+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:15:03.450631+00:00"
+    }
+  ]
+}

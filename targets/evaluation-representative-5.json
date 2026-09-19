@@ -1,0 +1,45 @@
+{
+  "description": "Five representative projects for iterative pre-20 evaluation. Exploratory runs only until commit SHA and source hash are fixed.",
+  "targets": [
+    {
+      "name": "Django",
+      "url": "https://github.com/django/django",
+      "local_path": "E:/Code/semester6/AgentAudit/test/django-main",
+      "primary_language": "Python",
+      "category": "Web Framework",
+      "notes": "Python representative; rules, Semgrep, Bandit, pip-audit, Gitleaks and CodeQL."
+    },
+    {
+      "name": "Express",
+      "url": "https://github.com/expressjs/express",
+      "local_path": "E:/Code/semester6/AgentAudit/test/express-master",
+      "primary_language": "JavaScript",
+      "category": "Web Framework",
+      "notes": "JavaScript representative; ESLint Security, npm audit, Semgrep and CodeQL."
+    },
+    {
+      "name": "MacCMS v10",
+      "url": "https://github.com/magicblack/maccms10",
+      "local_path": "E:/Code/semester6/AgentAudit/test/maccms10-master",
+      "primary_language": "PHP",
+      "category": "CMS",
+      "notes": "PHP CMS representative; Composer audit, Semgrep, Joern and complex runtime adaptation."
+    },
+    {
+      "name": "Gogs",
+      "url": "https://github.com/gogs/gogs",
+      "local_path": "E:/Code/semester6/AgentAudit/test/gogs-main",
+      "primary_language": "Go",
+      "category": "Developer Platform",
+      "notes": "Go service representative; Gosec, Semgrep, dependency analysis and runtime adapter."
+    },
+    {
+      "name": "OpenVPN",
+      "url": "https://github.com/OpenVPN/openvpn",
+      "local_path": "E:/Code/semester6/AgentAudit/test/openvpn-master",
+      "primary_language": "C",
+      "category": "VPN",
+      "notes": "C representative; CodeQL, Joern and memory-safety analysis."
+    }
+  ]
+}

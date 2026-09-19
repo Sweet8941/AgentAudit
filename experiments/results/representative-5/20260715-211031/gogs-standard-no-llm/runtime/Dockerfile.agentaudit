@@ -1,0 +1,14 @@
+FROM golang:1.23
+WORKDIR /app
+ENV GOPATH=/opt/agentaudit-go GOMODCACHE=/opt/agentaudit-go/pkg/mod GOCACHE=/tmp/go-build GOTMPDIR=/tmp GOTOOLCHAIN=go1.26.0+auto GOROOT_BOOTSTRAP=/usr/local/go
+RUN mkdir -p /tmp/go-build /opt/agentaudit-go/pkg/mod /opt/agentaudit-go/pkg/sumdb && chmod 777 /tmp/go-build
+COPY go.mod /app/
+COPY go.sum /app/
+RUN go version && go mod download
+RUN chmod -R a+rX /opt/agentaudit-go
+COPY . /app
+RUN go build -o /usr/local/bin/agentaudit-target ./cmd/gogs
+RUN mkdir -p /usr/local/share/agentaudit && printf '%s\n' 'RUN_USER = root' '' '[database]' 'TYPE = sqlite3' 'PATH = /tmp/agentaudit-gogs/data/gogs.db' '' '[repository]' 'ROOT = /tmp/agentaudit-gogs/repositories' '' '[repository.upload]' 'TEMP_PATH = /tmp/agentaudit-gogs/uploads' '' '[server]' 'APP_DATA_PATH = /tmp/agentaudit-gogs/data' 'HTTP_ADDR = 0.0.0.0' 'HTTP_PORT = 22' 'DISABLE_SSH = true' '' '[attachment]' 'PATH = /tmp/agentaudit-gogs/attachments' '' '[picture]' 'AVATAR_UPLOAD_PATH = /tmp/agentaudit-gogs/avatars' 'REPOSITORY_AVATAR_UPLOAD_PATH = /tmp/agentaudit-gogs/repo-avatars' '' '[log]' 'ROOT_PATH = /tmp/agentaudit-gogs/log' 'MODE = console' > /usr/local/share/agentaudit/gogs-app.ini
+RUN printf '%s\n' '#!/bin/sh' 'set -eu' 'mkdir -p /tmp/agentaudit-gogs/custom/conf /tmp/agentaudit-gogs/data /tmp/agentaudit-gogs/repositories /tmp/agentaudit-gogs/log /tmp/agentaudit-gogs/uploads /tmp/agentaudit-gogs/attachments /tmp/agentaudit-gogs/avatars /tmp/agentaudit-gogs/repo-avatars /tmp/agentaudit-gogs/home' 'cp /usr/local/share/agentaudit/gogs-app.ini /tmp/agentaudit-gogs/custom/conf/app.ini' 'secret_key="$(cat /proc/sys/kernel/random/uuid)$(cat /proc/sys/kernel/random/uuid)"' 'printf "\n[security]\nSECRET_KEY = %s\n" "$secret_key" >> /tmp/agentaudit-gogs/custom/conf/app.ini' 'export HOME=/tmp/agentaudit-gogs/home' 'export GOGS_WORK_DIR=/tmp/agentaudit-gogs' 'exec /usr/local/bin/agentaudit-target web --config /tmp/agentaudit-gogs/custom/conf/app.ini' > /usr/local/bin/agentaudit-gogs-entrypoint && chmod 755 /usr/local/bin/agentaudit-gogs-entrypoint
+EXPOSE 22
+CMD ["/usr/local/bin/agentaudit-gogs-entrypoint"]

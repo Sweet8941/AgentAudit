@@ -1,0 +1,11 @@
+2026-07-16T01:21:46 batch-agent:started Starting target Gitea.
+2026-07-16T01:21:46 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\gitea-main.
+2026-07-16T01:22:10 recon-agent:completed Detected 2146 source files.
+2026-07-16T01:22:10 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:22:15 scanner-agent:completed rule-based-scanner finished with 42 finding(s) in 5.68s. Rule scanner completed with 42 finding(s).
+2026-07-16T01:22:15 scanner-agent:started semgrep started.
+2026-07-16T01:23:19 scanner-agent:completed semgrep finished with 199 finding(s) in 63.80s. Semgrep completed with 199 finding(s).
+2026-07-16T01:23:19 scanner-agent:started gitleaks started.
+2026-07-16T01:23:21 scanner-agent:completed gitleaks finished with 58 finding(s) in 1.95s. Gitleaks completed with 58 finding(s).
+2026-07-16T01:23:21 filter-agent:completed Raw findings: 299, After filtering: 188, After dedup: 177, Security: 174, Quality: 3
+2026-07-16T01:23:23 batch-agent:completed Gitea completed with 174 finding(s).

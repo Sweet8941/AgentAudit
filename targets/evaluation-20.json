@@ -1,0 +1,165 @@
+{
+  "description": "Twenty mainstream open-source projects for the course evaluation. Clone each repository locally and fill local_path before running the full batch.",
+  "targets": [
+    {
+      "name": "OpenVPN",
+      "url": "https://github.com/OpenVPN/openvpn",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\openvpn-master",
+      "primary_language": "C",
+      "category": "VPN",
+      "notes": "Course reference target."
+    },
+    {
+      "name": "MacCMS v10",
+      "url": "https://github.com/magicblack/maccms10",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\maccms10-master",
+      "primary_language": "PHP",
+      "category": "CMS",
+      "notes": "Course reference target."
+    },
+    {
+      "name": "Django",
+      "url": "https://github.com/django/django",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\django-main",
+      "primary_language": "Python",
+      "category": "Web Framework",
+      "notes": "Mature Python web framework."
+    },
+    {
+      "name": "Flask",
+      "url": "https://github.com/pallets/flask",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\flask-main",
+      "primary_language": "Python",
+      "category": "Web Framework",
+      "notes": "Python micro web framework."
+    },
+    {
+      "name": "FastAPI",
+      "url": "https://github.com/fastapi/fastapi",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\fastapi-master",
+      "primary_language": "Python",
+      "category": "Web Framework",
+      "notes": "Python API framework."
+    },
+    {
+      "name": "Express",
+      "url": "https://github.com/expressjs/express",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\express-master",
+      "primary_language": "JavaScript",
+      "category": "Web Framework",
+      "notes": "Node.js web framework."
+    },
+    {
+      "name": "Axios",
+      "url": "https://github.com/axios/axios",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\axios-1.x",
+      "primary_language": "JavaScript",
+      "category": "HTTP Client",
+      "notes": "Popular JavaScript HTTP client."
+    },
+    {
+      "name": "Laravel Framework",
+      "url": "https://github.com/laravel/framework",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\framework-13.x",
+      "primary_language": "PHP",
+      "category": "Web Framework",
+      "notes": "PHP web framework."
+    },
+    {
+      "name": "WordPress Develop",
+      "url": "https://github.com/WordPress/wordpress-develop",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\wordpress-develop-trunk",
+      "primary_language": "PHP",
+      "category": "CMS",
+      "notes": "WordPress development repository."
+    },
+    {
+      "name": "Spring Framework",
+      "url": "https://github.com/spring-projects/spring-framework",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\spring-framework-main",
+      "primary_language": "Java",
+      "category": "Web Framework",
+      "notes": "Java application framework."
+    },
+    {
+      "name": "Apache Struts",
+      "url": "https://github.com/apache/struts",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\struts-main",
+      "primary_language": "Java",
+      "category": "Web Framework",
+      "notes": "Java MVC framework."
+    },
+    {
+      "name": "Gogs",
+      "url": "https://github.com/gogs/gogs",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\gogs-main",
+      "primary_language": "Go",
+      "category": "Developer Platform",
+      "notes": "Self-hosted Git service."
+    },
+    {
+      "name": "Gitea",
+      "url": "https://github.com/go-gitea/gitea",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\gitea-main",
+      "primary_language": "Go",
+      "category": "Developer Platform",
+      "notes": "Self-hosted Git service."
+    },
+    {
+      "name": "Kubernetes",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\kubernetes-master",
+      "primary_language": "Go",
+      "category": "Cloud Native",
+      "notes": "Container orchestration platform."
+    },
+    {
+      "name": "HashiCorp Vault",
+      "url": "https://github.com/hashicorp/vault",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\vault-main",
+      "primary_language": "Go",
+      "category": "Secrets Management",
+      "notes": "Secrets and encryption management."
+    },
+    {
+      "name": "Ansible",
+      "url": "https://github.com/ansible/ansible",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\ansible-devel",
+      "primary_language": "Python",
+      "category": "Automation",
+      "notes": "IT automation engine."
+    },
+    {
+      "name": "curl",
+      "url": "https://github.com/curl/curl",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\curl-master",
+      "primary_language": "C",
+      "category": "Network Client",
+      "notes": "Command-line URL transfer tool and library."
+    },
+    {
+      "name": "OpenSSL",
+      "url": "https://github.com/openssl/openssl",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\openssl-master",
+      "primary_language": "C",
+      "category": "Cryptography",
+      "notes": "TLS and cryptography library."
+    },
+    {
+      "name": "Redis",
+      "url": "https://github.com/redis/redis",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\redis-unstable",
+      "primary_language": "C",
+      "category": "Database",
+      "notes": "In-memory data store."
+    },
+    {
+      "name": "Apache HTTP Server",
+      "url": "https://github.com/apache/httpd",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\httpd-trunk",
+      "primary_language": "C",
+      "category": "Web Server",
+      "notes": "HTTP server."
+    }
+  ]
+}

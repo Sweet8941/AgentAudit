@@ -1,0 +1,11 @@
+2026-07-16T01:40:13 batch-agent:started Starting target Apache HTTP Server.
+2026-07-16T01:40:13 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\httpd-trunk.
+2026-07-16T01:40:20 recon-agent:completed Detected 485 source files.
+2026-07-16T01:40:20 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:40:27 scanner-agent:completed rule-based-scanner finished with 487 finding(s) in 6.63s. Rule scanner completed with 487 finding(s).
+2026-07-16T01:40:27 scanner-agent:started semgrep started.
+2026-07-16T01:42:12 scanner-agent:completed semgrep finished with 20 finding(s) in 105.11s. Semgrep completed with 20 finding(s).
+2026-07-16T01:42:12 scanner-agent:started gitleaks started.
+2026-07-16T01:42:14 scanner-agent:completed gitleaks finished with 4 finding(s) in 1.72s. Gitleaks completed with 4 finding(s).
+2026-07-16T01:42:14 filter-agent:completed Raw findings: 511, After filtering: 483, After dedup: 483, Security: 483, Quality: 0
+2026-07-16T01:42:18 batch-agent:completed Apache HTTP Server completed with 483 finding(s).

@@ -1,0 +1,2101 @@
+{
+  "project_fingerprint": "0a70c4e120fb6e3f",
+  "project_root": "E:\\Code\\semester6\\AgentAudit\\test\\framework-13.x",
+  "scan_timestamp": "2026-07-16T04:05:24.701637+00:00",
+  "mode": "research",
+  "languages": {
+    "JavaScript": 1,
+    "PHP": 1444,
+    "SQL": 1,
+    "Shell": 3
+  },
+  "frameworks": [
+    "Express",
+    "Laravel"
+  ],
+  "source_file_count": 1449,
+  "confirmed_findings": [
+    {
+      "finding_id": "cd99449310fb",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Bus/Queueable.php",
+      "line": 193,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "4ebd0eafa34d",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/DynamoDbStore.php",
+      "line": 494,
+      "title": "不安全反序列化可能触发代码执行"
+    }
+  ],
+  "rejected_findings": [],
+  "pending_findings": [
+    {
+      "finding_id": "74f0058d2946",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Auth/Recaller.php",
+      "line": 24,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "a54f154d39d2",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Bus/DatabaseBatchRepository.php",
+      "line": 262,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "a955f2df849a",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/ArrayStore.php",
+      "line": 66,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "2ec5c776aca9",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/DatabaseStore.php",
+      "line": 375,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "5fb143f90666",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/FileStore.php",
+      "line": 223,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "fbf8f8040fab",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/RedisStore.php",
+      "line": 306,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "59073c0012f8",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Encryption/Encrypter.php",
+      "line": 151,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "8acc05327f54",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Events/CallQueuedListener.php",
+      "line": 143,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "6c545e801a0a",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Mail/Events/MessageSent.php",
+      "line": 67,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "ce1975e79815",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Mail/Events/MessageSent.php",
+      "line": 68,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "75507150254f",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Queue/CallQueuedHandler.php",
+      "line": 54,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "a11fb89dd0b6",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Queue/CallQueuedHandler.php",
+      "line": 193,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "43d23d57c14c",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Routing/Route.php",
+      "line": 226,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "3ad3b2eebfd7",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Session/Store.php",
+      "line": 98,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "5f60e5db5384",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/DatabaseStore.php",
+      "line": 107,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "d49871bbda84",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/DatabaseStore.php",
+      "line": 215,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "a2d367f190ea",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/DatabaseStore.php",
+      "line": 369,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "25f9ef642fd2",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/DynamoDbStore.php",
+      "line": 114,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "2708c106476e",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/DynamoDbStore.php",
+      "line": 159,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "d2a6d161ba26",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/DynamoDbStore.php",
+      "line": 484,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "4ae4607f932d",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/RedisStore.php",
+      "line": 56,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "a0479b651b30",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/RedisStore.php",
+      "line": 76,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "8fea6ce81e29",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "file_path": "src/Illuminate/Cache/RedisStore.php",
+      "line": 304,
+      "title": "不安全反序列化可能触发代码执行"
+    },
+    {
+      "finding_id": "b3a18547a3f0",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Broadcasting/Broadcasters/RedisBroadcaster.php",
+      "line": 116,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "0b372935dde1",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Cache/RedisLock.php",
+      "line": 51,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "7733dbbe23fd",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Cache/RedisStore.php",
+      "line": 116,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "141b55c1219e",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Cache/RedisStore.php",
+      "line": 133,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "d04551f6a654",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Console/Scheduling/Schedule.php",
+      "line": 113,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "80688396425d",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Console/Scheduling/Schedule.php",
+      "line": 182,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "6bbf65101955",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Database/Concerns/ManagesTransactions.php",
+      "line": 144,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "8dad2025674a",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Database/Concerns/ManagesTransactions.php",
+      "line": 260,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "0fcbbb62f589",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Database/Connection.php",
+      "line": 513,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "77def8622414",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Database/Connectors/MySqlConnector.php",
+      "line": 27,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "343811da785a",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "file_path": "src/Illuminate/Database/Schema/MySqlSchemaState.php",
+      "line": 70,
+      "title": "疑似硬编码密钥或口令"
+    },
+    {
+      "finding_id": "3106eb676e51",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "file_path": "src/Illuminate/Database/Schema/MySqlSchemaState.php",
+      "line": 86,
+      "title": "疑似硬编码密钥或口令"
+    },
+    {
+      "finding_id": "8ae3824092c8",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Database/SqlServerConnection.php",
+      "line": 33,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "f0fea11c5262",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Database/SqlServerConnection.php",
+      "line": 41,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "f78eadb07eab",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Database/SqlServerConnection.php",
+      "line": 48,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "480d235b283a",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "src/Illuminate/Filesystem/Filesystem.php",
+      "line": 320,
+      "title": "Executing non-constant commands. This can lead to command injection."
+    },
+    {
+      "finding_id": "3b1c7186e091",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Filesystem/Filesystem.php",
+      "line": 320,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "bc08741c3774",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Queue/RedisQueue.php",
+      "line": 77,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "7cd42cd4fa22",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Queue/RedisQueue.php",
+      "line": 124,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "5c68e1d90cea",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Queue/RedisQueue.php",
+      "line": 227,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "e0e0cfeea78c",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Queue/RedisQueue.php",
+      "line": 241,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "b2b32c756421",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Queue/RedisQueue.php",
+      "line": 284,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "d081ba8d80a9",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Queue/RedisQueue.php",
+      "line": 300,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "aaf85913f05a",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Redis/Connections/PhpRedisConnection.php",
+      "line": 406,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "b1d57207228c",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Redis/Connections/PhpRedisConnection.php",
+      "line": 421,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "4d213b230f94",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Redis/Connections/PhpRedisConnection.php",
+      "line": 447,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "b1b28346e88d",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Redis/Limiters/ConcurrencyLimiter.php",
+      "line": 107,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "f30c1e0e3038",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Redis/Limiters/ConcurrencyLimiter.php",
+      "line": 144,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "4a8fba95b33a",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "file_path": "src/Illuminate/Redis/Limiters/DurationLimiter.php",
+      "line": 103,
+      "title": "发现危险动态执行函数"
+    },
+    {
+      "finding_id": "6958c2f511e6",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/tests.yml",
+      "line": 37,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "42e35fb865fd",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/tests.yml",
+      "line": 40,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "f79d5592ed02",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/tests.yml",
+      "line": 48,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "075e8ade4e5c",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/tests.yml",
+      "line": 81,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "57c5ddae61d2",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "file_path": ".github/workflows/tests.yml",
+      "line": 84,
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`."
+    },
+    {
+      "finding_id": "50052b1aa013",
+      "category": "CWE-732: Incorrect Permission Assignment for Critical Resource",
+      "severity": "Medium",
+      "file_path": "docker-compose.yml",
+      "line": 3,
+      "title": "Service 'memcached' allows for privilege escalation via setuid or setgid binaries. Add 'no-new-privileges:true' in 'security_opt' to prevent this."
+    },
+    {
+      "finding_id": "4a6c47cc0d6f",
+      "category": "CWE-732: Incorrect Permission Assignment for Critical Resource",
+      "severity": "Medium",
+      "file_path": "docker-compose.yml",
+      "line": 8,
+      "title": "Service 'mysql' is running with a writable root filesystem. This may allow malicious applications to download and run additional payloads, or modify container files. If an application inside a container has to save something temporarily consider using a tmpfs. Add 'read_only: true' to this service to prevent this."
+    },
+    {
+      "finding_id": "2a2dbd82e893",
+      "category": "CWE-732: Incorrect Permission Assignment for Critical Resource",
+      "severity": "Medium",
+      "file_path": "docker-compose.yml",
+      "line": 17,
+      "title": "Service 'redis' allows for privilege escalation via setuid or setgid binaries. Add 'no-new-privileges:true' in 'security_opt' to prevent this."
+    },
+    {
+      "finding_id": "b684d31ab636",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Database/Connection.php",
+      "line": 331,
+      "title": "Detected string concatenation with a non-literal variable in a Doctrine DBAL query method. This could lead to SQL injection if the variable is user-controlled and not properly sanitized. In order to prevent SQL injection, use parameterized queries or prepared statements instead."
+    },
+    {
+      "finding_id": "097462720aee",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Database/Connection.php",
+      "line": 360,
+      "title": "Detected string concatenation with a non-literal variable in a Doctrine DBAL query method. This could lead to SQL injection if the variable is user-controlled and not properly sanitized. In order to prevent SQL injection, use parameterized queries or prepared statements instead."
+    },
+    {
+      "finding_id": "74f42970ee01",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Database/Connection.php",
+      "line": 458,
+      "title": "Detected string concatenation with a non-literal variable in a Doctrine DBAL query method. This could lead to SQL injection if the variable is user-controlled and not properly sanitized. In order to prevent SQL injection, use parameterized queries or prepared statements instead."
+    },
+    {
+      "finding_id": "870eafc24278",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Database/Connection.php",
+      "line": 485,
+      "title": "Detected string concatenation with a non-literal variable in a Doctrine DBAL query method. This could lead to SQL injection if the variable is user-controlled and not properly sanitized. In order to prevent SQL injection, use parameterized queries or prepared statements instead."
+    },
+    {
+      "finding_id": "442522b83343",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Filesystem/Filesystem.php",
+      "line": 270,
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to."
+    },
+    {
+      "finding_id": "f9cec54c4c5f",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Foundation/ComposerScripts.php",
+      "line": 58,
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to."
+    },
+    {
+      "finding_id": "11c89a264346",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Foundation/ComposerScripts.php",
+      "line": 62,
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to."
+    },
+    {
+      "finding_id": "4b81f86b3784",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Foundation/Console/ClearCompiledCommand.php",
+      "line": 31,
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to."
+    },
+    {
+      "finding_id": "0f0daaf60306",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Foundation/Console/ClearCompiledCommand.php",
+      "line": 35,
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to."
+    },
+    {
+      "finding_id": "57952405b1d1",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Foundation/Console/UpCommand.php",
+      "line": 38,
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to."
+    },
+    {
+      "finding_id": "fa3a8aeeca36",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Foundation/Console/UpCommand.php",
+      "line": 41,
+      "title": "Using user input when deleting files with `unlink()` is potentially dangerous. A malicious actor could use this to modify or access files they have no right to."
+    },
+    {
+      "finding_id": "222d822ee347",
+      "category": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Routing/Router.php",
+      "line": 259,
+      "title": "The `redirect()` method does not check its destination in any way. If you redirect to a URL provided by end-users, your application may be open to the unvalidated redirects security vulnerability. Consider using literal values or an allowlist to validate URLs."
+    },
+    {
+      "finding_id": "c2967ce89a2e",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Auth/Notifications/VerifyEmail.php",
+      "line": 66,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "0350946a4183",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Auth/SessionGuard.php",
+      "line": 728,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "375c11d40b35",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Auth/SessionGuard.php",
+      "line": 738,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "3ce96b1e334b",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Cache/FileStore.php",
+      "line": 256,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "fcdf6350b1d4",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Cache/RedisTaggedCache.php",
+      "line": 128,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "cf791ee60fb7",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Cache/TaggedCache.php",
+      "line": 102,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "0bbc48efa4ce",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Console/Scheduling/CallbackEvent.php",
+      "line": 159,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "d1ed219bf644",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Console/Scheduling/Event.php",
+      "line": 210,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "c6d6f00211c9",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Console/Scheduling/Event.php",
+      "line": 464,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "b1e64747768f",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Foundation/AliasLoader.php",
+      "line": 103,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "7556b3acb320",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Http/Middleware/SetCacheHeaders.php",
+      "line": 33,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "c35e8a30a08c",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Http/Request.php",
+      "line": 552,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "eb2e68f13018",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Routing/Middleware/ThrottleRequests.php",
+      "line": 98,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "e061a9d0013f",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Routing/Middleware/ThrottleRequests.php",
+      "line": 171,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "76752ece708e",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/Routing/Middleware/ThrottleRequests.php",
+      "line": 173,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "3ae34cea9942",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/View/Compilers/Compiler.php",
+      "line": 51,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "ae4df671f32e",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/View/Compilers/Concerns/CompilesComponents.php",
+      "line": 48,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "9f20fc4c4dc8",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/View/Component.php",
+      "line": 102,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "25b0f923228c",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "src/Illuminate/View/Concerns/ManagesLayouts.php",
+      "line": 171,
+      "title": "使用弱加密算法或不安全哈希"
+    }
+  ],
+  "evidence_summary": [
+    {
+      "finding_id": "74f0058d2946",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用",
+        "缺少类型校验或沙箱隔离"
+      ]
+    },
+    {
+      "finding_id": "a54f154d39d2",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用",
+        "缺少类型校验或沙箱隔离"
+      ]
+    },
+    {
+      "finding_id": "cd99449310fb",
+      "decision": "Likely",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用",
+        "Source 到 Sink 传播路径可解释",
+        "缺少类型校验或沙箱隔离"
+      ]
+    },
+    {
+      "finding_id": "a955f2df849a",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用",
+        "缺少类型校验或沙箱隔离"
+      ]
+    },
+    {
+      "finding_id": "2ec5c776aca9",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用",
+        "缺少类型校验或沙箱隔离"
+      ]
+    },
+    {
+      "finding_id": "4ebd0eafa34d",
+      "decision": "Likely",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用",
+        "Source 到 Sink 传播路径可解释",
+        "缺少类型校验或沙箱隔离"
+      ]
+    },
+    {
+      "finding_id": "5fb143f90666",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "fbf8f8040fab",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "59073c0012f8",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "8acc05327f54",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "6c545e801a0a",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "ce1975e79815",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "75507150254f",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "a11fb89dd0b6",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "43d23d57c14c",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "3ad3b2eebfd7",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "5f60e5db5384",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "d49871bbda84",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "a2d367f190ea",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "25f9ef642fd2",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "2708c106476e",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "d2a6d161ba26",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "4ae4607f932d",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "a0479b651b30",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "8fea6ce81e29",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在反序列化函数调用"
+      ]
+    },
+    {
+      "finding_id": "b3a18547a3f0",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0b372935dde1",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7733dbbe23fd",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "141b55c1219e",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d04551f6a654",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "80688396425d",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6bbf65101955",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8dad2025674a",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0fcbbb62f589",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "77def8622414",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "343811da785a",
+      "decision": "Needs Review",
+      "coverage": 0.6,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "值形态符合密钥、Token、密码或私钥特征",
+        "需要轮换或迁移到密钥管理"
+      ]
+    },
+    {
+      "finding_id": "3106eb676e51",
+      "decision": "Needs Review",
+      "coverage": 0.6,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "值形态符合密钥、Token、密码或私钥特征",
+        "需要轮换或迁移到密钥管理"
+      ]
+    },
+    {
+      "finding_id": "8ae3824092c8",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f0fea11c5262",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f78eadb07eab",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "480d235b283a",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3b1c7186e091",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "bc08741c3774",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7cd42cd4fa22",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5c68e1d90cea",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e0e0cfeea78c",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b2b32c756421",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d081ba8d80a9",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "aaf85913f05a",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b1d57207228c",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4d213b230f94",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b1b28346e88d",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f30c1e0e3038",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4a8fba95b33a",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6958c2f511e6",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "42e35fb865fd",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f79d5592ed02",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "075e8ade4e5c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "57c5ddae61d2",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "50052b1aa013",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4a6c47cc0d6f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2a2dbd82e893",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b684d31ab636",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "097462720aee",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "74f42970ee01",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "870eafc24278",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "442522b83343",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f9cec54c4c5f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "11c89a264346",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4b81f86b3784",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0f0daaf60306",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "57952405b1d1",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "fa3a8aeeca36",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "222d822ee347",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在重定向函数调用"
+      ]
+    },
+    {
+      "finding_id": "c2967ce89a2e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "0350946a4183",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "375c11d40b35",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "3ce96b1e334b",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "fcdf6350b1d4",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "cf791ee60fb7",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "0bbc48efa4ce",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "d1ed219bf644",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "c6d6f00211c9",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "b1e64747768f",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "7556b3acb320",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "c35e8a30a08c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "eb2e68f13018",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "e061a9d0013f",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "76752ece708e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "3ae34cea9942",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "ae4df671f32e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "9f20fc4c4dc8",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "25b0f923228c",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "74f0058d2946",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "a54f154d39d2",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "cd99449310fb",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "a955f2df849a",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "2ec5c776aca9",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "4ebd0eafa34d",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "5fb143f90666",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "fbf8f8040fab",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "59073c0012f8",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "8acc05327f54",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "6c545e801a0a",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "ce1975e79815",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "75507150254f",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "a11fb89dd0b6",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "43d23d57c14c",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "3ad3b2eebfd7",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "5f60e5db5384",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "d49871bbda84",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "a2d367f190ea",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "25f9ef642fd2",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "2708c106476e",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "d2a6d161ba26",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "4ae4607f932d",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "a0479b651b30",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "8fea6ce81e29",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。"
+    },
+    {
+      "finding_id": "b3a18547a3f0",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "0b372935dde1",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "7733dbbe23fd",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "141b55c1219e",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "d04551f6a654",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "80688396425d",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "6bbf65101955",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "8dad2025674a",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "0fcbbb62f589",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "77def8622414",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "343811da785a",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。"
+    },
+    {
+      "finding_id": "3106eb676e51",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。"
+    },
+    {
+      "finding_id": "8ae3824092c8",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "f0fea11c5262",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "f78eadb07eab",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "480d235b283a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3b1c7186e091",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "bc08741c3774",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "7cd42cd4fa22",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "5c68e1d90cea",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "e0e0cfeea78c",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "b2b32c756421",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "d081ba8d80a9",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "aaf85913f05a",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "b1d57207228c",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "4d213b230f94",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "b1b28346e88d",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "f30c1e0e3038",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "4a8fba95b33a",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。"
+    },
+    {
+      "finding_id": "6958c2f511e6",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "42e35fb865fd",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f79d5592ed02",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "075e8ade4e5c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "57c5ddae61d2",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "50052b1aa013",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4a6c47cc0d6f",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2a2dbd82e893",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b684d31ab636",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "097462720aee",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "74f42970ee01",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "870eafc24278",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "442522b83343",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f9cec54c4c5f",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "11c89a264346",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4b81f86b3784",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0f0daaf60306",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "57952405b1d1",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "fa3a8aeeca36",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "222d822ee347",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c2967ce89a2e",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "0350946a4183",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "375c11d40b35",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "3ce96b1e334b",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "fcdf6350b1d4",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "cf791ee60fb7",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "0bbc48efa4ce",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "d1ed219bf644",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "c6d6f00211c9",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "b1e64747768f",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "7556b3acb320",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "c35e8a30a08c",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "eb2e68f13018",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "e061a9d0013f",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "76752ece708e",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "3ae34cea9942",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "ae4df671f32e",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "9f20fc4c4dc8",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "25b0f923228c",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 125,
+    "total_cost_cny": 0.5298,
+    "total_input_tokens": 199231,
+    "total_output_tokens": 56984,
+    "soft_limit_cny": 40.0,
+    "hard_limit_cny": 40.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {
+      "astron-code-latest": {
+        "calls": 42,
+        "input_tokens": 28141,
+        "output_tokens": 17695,
+        "cost_cny": 0.0
+      },
+      "deepseek-v4-flash": {
+        "calls": 42,
+        "input_tokens": 67916,
+        "output_tokens": 20857,
+        "cost_cny": 0.1099
+      },
+      "deepseek-v4-pro": {
+        "calls": 41,
+        "input_tokens": 103174,
+        "output_tokens": 18432,
+        "cost_cny": 0.4199
+      }
+    },
+    "by_role": {
+      "xfyun:auditor": {
+        "calls": 42,
+        "input_tokens": 28141,
+        "output_tokens": 17695,
+        "cost_cny": 0.0
+      },
+      "deepseek:critic": {
+        "calls": 42,
+        "input_tokens": 67916,
+        "output_tokens": 20857,
+        "cost_cny": 0.1099
+      },
+      "deepseek:judge": {
+        "calls": 41,
+        "input_tokens": 103174,
+        "output_tokens": 18432,
+        "cost_cny": 0.4199
+      }
+    }
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:58:03.579983+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 93 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:58:38.339776+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:58:38.340777+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 93, ledger entries: 216",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:05:24.697702+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:05:24.698650+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:05:24.698660+00:00"
+    }
+  ]
+}

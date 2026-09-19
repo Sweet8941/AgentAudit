@@ -1,0 +1,113 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 6 finding(s).",
+  "findings_count": 6,
+  "duration_seconds": 0.666,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\fastapi\\tool-execution\\gitleaks-execution.json",
+  "findings": [
+    {
+      "finding_id": "b83984792ac4",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/zh/docs/tutorial/security/oauth2-jwt.md",
+      "line": 16,
+      "snippet": "REDACTED\r",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/fastapi-master/docs/zh/docs/tutorial/security/oauth2-jwt.md:jwt:16"
+      }
+    },
+    {
+      "finding_id": "59c67984931a",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/en/docs/tutorial/security/oauth2-jwt.md",
+      "line": 16,
+      "snippet": "REDACTED\r",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/fastapi-master/docs/en/docs/tutorial/security/oauth2-jwt.md:jwt:16"
+      }
+    },
+    {
+      "finding_id": "a523d9357bc5",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs_src/security/tutorial005.py",
+      "line": 16,
+      "snippet": "SECRET_KEY = \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/fastapi-master/docs_src/security/tutorial005.py:generic-api-key:16"
+      }
+    },
+    {
+      "finding_id": "4b896a7c8669",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs_src/security/tutorial004.py",
+      "line": 12,
+      "snippet": "SECRET_KEY = \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/fastapi-master/docs_src/security/tutorial004.py:generic-api-key:12"
+      }
+    },
+    {
+      "finding_id": "816fb16d2b59",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/test_tutorial/test_security/test_tutorial005.py",
+      "line": 272,
+      "snippet": "REDACTED\"",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/fastapi-master/tests/test_tutorial/test_security/test_tutorial005.py:jwt:272"
+      }
+    },
+    {
+      "finding_id": "9a91a31633e1",
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/test_tutorial/test_security/test_tutorial005.py",
+      "line": 306,
+      "snippet": "REDACTED\"",
+      "evidence": "Gitleaks rule `jwt` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "jwt",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/fastapi-master/tests/test_tutorial/test_security/test_tutorial005.py:jwt:306"
+      }
+    }
+  ]
+}

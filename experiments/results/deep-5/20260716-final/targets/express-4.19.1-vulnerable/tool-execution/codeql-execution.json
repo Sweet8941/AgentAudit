@@ -1,0 +1,117 @@
+{
+  "name": "codeql",
+  "status": "completed",
+  "message": "CodeQL completed with 5 finding(s). Languages: javascript-typescript. Build strategy: per-language database creation.",
+  "findings_count": 5,
+  "duration_seconds": 81.592,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\deep-5\\20260716-final\\targets\\express-4.19.1-vulnerable\\tool-execution\\codeql-execution.json",
+  "findings": [
+    {
+      "finding_id": "78511ddc916b",
+      "title": "This logs sensitive data returned by [an access to password](1) as clear text.",
+      "category": "security",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "examples/auth/index.js",
+      "line": 61,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `js/clear-text-logging` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "js/clear-text-logging",
+        "help_uri": null,
+        "code_flow": [
+          {
+            "path": "examples/auth/index.js",
+            "line": 105,
+            "message": "req.body.password"
+          },
+          {
+            "path": "examples/auth/index.js",
+            "line": 60,
+            "message": "pass"
+          },
+          {
+            "path": "examples/auth/index.js",
+            "line": 61,
+            "message": "pass"
+          }
+        ]
+      }
+    },
+    {
+      "finding_id": "c67dd8515032",
+      "title": "Sensitive cookie sent without enforcing SSL encryption.",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "examples/auth/index.js",
+      "line": 22,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `js/clear-text-cookie` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "js/clear-text-cookie",
+        "help_uri": null,
+        "code_flow": []
+      }
+    },
+    {
+      "finding_id": "6153174d9e75",
+      "title": "Sensitive cookie sent without enforcing SSL encryption.",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "examples/mvc/index.js",
+      "line": 40,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `js/clear-text-cookie` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "js/clear-text-cookie",
+        "help_uri": null,
+        "code_flow": []
+      }
+    },
+    {
+      "finding_id": "7601ff47dee8",
+      "title": "Sensitive cookie sent without enforcing SSL encryption.",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "examples/session/index.js",
+      "line": 16,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `js/clear-text-cookie` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "js/clear-text-cookie",
+        "help_uri": null,
+        "code_flow": []
+      }
+    },
+    {
+      "finding_id": "2e1350aed0bc",
+      "title": "Sensitive cookie sent without enforcing SSL encryption.",
+      "category": "security",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "examples/session/redis.js",
+      "line": 20,
+      "snippet": "",
+      "evidence": "codeql SARIF rule `js/clear-text-cookie` reported this location.",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。",
+      "scanner": "codeql",
+      "metadata": {
+        "rule_id": "js/clear-text-cookie",
+        "help_uri": null,
+        "code_flow": []
+      }
+    }
+  ]
+}

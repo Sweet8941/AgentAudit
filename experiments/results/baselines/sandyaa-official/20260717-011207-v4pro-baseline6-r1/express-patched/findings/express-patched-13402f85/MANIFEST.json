@@ -1,0 +1,30 @@
+[
+  {
+    "id": "EXP-001-res-download-path-traversal",
+    "type": "path-traversal-via-resolve-bypass",
+    "severity": "critical",
+    "verificationStatus": "contradicted",
+    "confidence": "low",
+    "needsManualReview": true,
+    "hasPOC": false,
+    "pocValidated": false,
+    "location": "lib/response.js:595",
+    "attackerControlled": true,
+    "blindspot": false,
+    "timestamp": "2026-07-16T20:07:18.311Z"
+  },
+  {
+    "id": "EXP-004-protocol-unvalidated-header-injection",
+    "type": "unvalidated-forwarded-proto-spoofing",
+    "severity": "high",
+    "verificationStatus": "contradicted",
+    "confidence": "low",
+    "needsManualReview": true,
+    "hasPOC": false,
+    "pocValidated": false,
+    "location": "lib/request.js:318",
+    "attackerControlled": true,
+    "blindspot": false,
+    "timestamp": "2026-07-16T20:07:18.323Z"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "kind": "python",
+  "framework": "Django",
+  "start_command": "python manage.py runserver 0.0.0.0:8000",
+  "port": 8000,
+  "confidence": "Medium",
+  "evidence": [
+    "Found manage.py or Django dependency/code signal."
+  ],
+  "docker_available": true,
+  "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+}

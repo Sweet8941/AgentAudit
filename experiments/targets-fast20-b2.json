@@ -1,0 +1,40 @@
+{
+  "description": "Fast-20 batch 2: projects 6-10",
+  "targets": [
+    {
+      "name": "Django",
+      "url": "https://github.com/django/django",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\django-main",
+      "primary_language": "Python",
+      "category": "Web Framework"
+    },
+    {
+      "name": "Flask",
+      "url": "https://github.com/pallets/flask",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\flask-main",
+      "primary_language": "Python",
+      "category": "Web Framework"
+    },
+    {
+      "name": "FastAPI",
+      "url": "https://github.com/fastapi/fastapi",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\fastapi-master",
+      "primary_language": "Python",
+      "category": "Web Framework"
+    },
+    {
+      "name": "Express",
+      "url": "https://github.com/expressjs/express",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\express-master",
+      "primary_language": "JavaScript",
+      "category": "Web Framework"
+    },
+    {
+      "name": "Axios",
+      "url": "https://github.com/axios/axios",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\axios-1.x",
+      "primary_language": "JavaScript",
+      "category": "HTTP Client"
+    }
+  ]
+}

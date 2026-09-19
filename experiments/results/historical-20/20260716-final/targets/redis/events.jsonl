@@ -1,0 +1,11 @@
+2026-07-16T01:39:20 batch-agent:started Starting target Redis.
+2026-07-16T01:39:20 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\redis-unstable.
+2026-07-16T01:39:26 recon-agent:completed Detected 610 source files.
+2026-07-16T01:39:26 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:39:32 scanner-agent:completed rule-based-scanner finished with 1069 finding(s) in 5.72s. Rule scanner completed with 1069 finding(s).
+2026-07-16T01:39:32 scanner-agent:started semgrep started.
+2026-07-16T01:40:02 scanner-agent:completed semgrep finished with 164 finding(s) in 30.23s. Semgrep completed with 164 finding(s).
+2026-07-16T01:40:02 scanner-agent:started gitleaks started.
+2026-07-16T01:40:03 scanner-agent:completed gitleaks finished with 0 finding(s) in 0.92s. Gitleaks completed with 0 finding(s).
+2026-07-16T01:40:04 filter-agent:completed Raw findings: 1233, After filtering: 964, After dedup: 964, Security: 964, Quality: 0
+2026-07-16T01:40:13 batch-agent:completed Redis completed with 964 finding(s).

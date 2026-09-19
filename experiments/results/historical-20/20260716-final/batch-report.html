@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgentAudit-LookSec 批量评测报告</title>
+  <style>
+    body { margin: 0; background: #f6f7f9; color: #1d252d; font: 14px/1.55 "Segoe UI", "Microsoft YaHei", Arial, sans-serif; }
+    header { background: #202a33; color: #fff; padding: 22px 28px; border-bottom: 4px solid #116a7b; }
+    main { max-width: 1280px; margin: 0 auto; padding: 22px; }
+    h1 { margin: 0; font-size: 24px; letter-spacing: 0; }
+    .metrics { display: grid; grid-template-columns: repeat(6, minmax(120px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .metric, .panel, table { background: #fff; border: 1px solid #d9e0e7; border-radius: 8px; box-shadow: 0 12px 30px rgba(29, 37, 45, 0.08); }
+    .metric { padding: 14px 16px; }
+    .metric span { display: block; color: #607080; font-size: 12px; }
+    .metric strong { font-size: 26px; }
+    .panel { padding: 14px 16px; margin-bottom: 18px; }
+    table { width: 100%; border-collapse: collapse; overflow: hidden; }
+    th, td { padding: 10px; border-bottom: 1px solid #d9e0e7; text-align: left; vertical-align: top; }
+    th { background: #f0f3f6; color: #607080; }
+    a { color: #116a7b; font-weight: 700; }
+    @media (max-width: 860px) { .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
+</head>
+<body>
+  <header><h1>AgentAudit-LookSec 批量评测报告</h1></header>
+  <main>
+    <section class="metrics">
+      <div class="metric"><span>目标总数</span><strong>20</strong></div>
+      <div class="metric"><span>已扫描</span><strong>20</strong></div>
+      <div class="metric"><span>已跳过</span><strong>0</strong></div>
+      <div class="metric"><span>失败</span><strong>0</strong></div>
+      <div class="metric"><span>候选风险</span><strong>5542</strong></div>
+      <div class="metric"><span>High+</span><strong>1444</strong></div>
+    </section>
+    <section class="panel">
+      <h2>扫描器状态</h2>
+      <ul><li><strong>gitleaks:completed</strong>: 20</li><li><strong>rule-based-scanner:completed</strong>: 20</li><li><strong>semgrep:completed</strong>: 19</li><li><strong>semgrep:failed</strong>: 1</li></ul>
+    </section>
+    <table>
+      <thead>
+        <tr><th>状态</th><th>项目</th><th>源码文件</th><th>风险</th><th>Critical</th><th>High</th><th>Medium</th><th>Low</th><th>复核</th><th>验证</th><th>报告</th><th>说明</th></tr>
+      </thead>
+      <tbody><tr><td>scanned</td><td>OpenVPN</td><td>298</td><td>224</td><td>1</td><td>38</td><td>185</td><td>0</td><td>0</td><td>0</td><td><a href="targets/openvpn/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>MacCMS v10</td><td>511</td><td>424</td><td>9</td><td>121</td><td>294</td><td>0</td><td>0</td><td>0</td><td><a href="targets/maccms-v10/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>Django</td><td>2802</td><td>600</td><td>8</td><td>126</td><td>411</td><td>55</td><td>0</td><td>0</td><td><a href="targets/django/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>Flask</td><td>63</td><td>8</td><td>0</td><td>3</td><td>5</td><td>0</td><td>0</td><td>0</td><td><a href="targets/flask/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>FastAPI</td><td>561</td><td>44</td><td>2</td><td>15</td><td>27</td><td>0</td><td>0</td><td>0</td><td><a href="targets/fastapi/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>Express</td><td>109</td><td>6</td><td>0</td><td>0</td><td>6</td><td>0</td><td>0</td><td>0</td><td><a href="targets/express/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>Axios</td><td>151</td><td>38</td><td>0</td><td>3</td><td>34</td><td>1</td><td>0</td><td>0</td><td><a href="targets/axios/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>Laravel Framework</td><td>1449</td><td>93</td><td>25</td><td>29</td><td>39</td><td>0</td><td>0</td><td>0</td><td><a href="targets/laravel-framework/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>WordPress Develop</td><td>2757</td><td>447</td><td>19</td><td>110</td><td>318</td><td>0</td><td>0</td><td>0</td><td><a href="targets/wordpress-develop/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>Spring Framework</td><td>7534</td><td>93</td><td>4</td><td>7</td><td>82</td><td>0</td><td>0</td><td>0</td><td><a href="targets/spring-framework/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>Apache Struts</td><td>1939</td><td>70</td><td>1</td><td>4</td><td>65</td><td>0</td><td>0</td><td>0</td><td><a href="targets/apache-struts/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>Gogs</td><td>440</td><td>83</td><td>0</td><td>8</td><td>75</td><td>0</td><td>0</td><td>0</td><td><a href="targets/gogs/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>Gitea</td><td>2146</td><td>174</td><td>1</td><td>21</td><td>152</td><td>0</td><td>0</td><td>0</td><td><a href="targets/gitea/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>Kubernetes</td><td>10402</td><td>270</td><td>23</td><td>29</td><td>192</td><td>26</td><td>0</td><td>0</td><td><a href="targets/kubernetes/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>HashiCorp Vault</td><td>3613</td><td>372</td><td>151</td><td>91</td><td>130</td><td>0</td><td>0</td><td>0</td><td><a href="targets/hashicorp-vault/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>Ansible</td><td>1741</td><td>149</td><td>3</td><td>77</td><td>69</td><td>0</td><td>0</td><td>0</td><td><a href="targets/ansible/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>curl</td><td>769</td><td>442</td><td>0</td><td>94</td><td>348</td><td>0</td><td>0</td><td>0</td><td><a href="targets/curl/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>OpenSSL</td><td>1803</td><td>558</td><td>16</td><td>119</td><td>423</td><td>0</td><td>0</td><td>0</td><td><a href="targets/openssl/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>Redis</td><td>610</td><td>964</td><td>0</td><td>170</td><td>794</td><td>0</td><td>0</td><td>0</td><td><a href="targets/redis/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr>
+<tr><td>scanned</td><td>Apache HTTP Server</td><td>485</td><td>483</td><td>2</td><td>114</td><td>367</td><td>0</td><td>0</td><td>0</td><td><a href="targets/apache-http-server/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr></tbody>
+    </table>
+  </main>
+</body>
+</html>

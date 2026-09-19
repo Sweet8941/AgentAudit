@@ -1,0 +1,11 @@
+2026-07-16T01:12:34 batch-agent:started Starting target Axios.
+2026-07-16T01:12:34 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\axios-1.x.
+2026-07-16T01:12:36 recon-agent:completed Detected 151 source files.
+2026-07-16T01:12:36 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:12:36 scanner-agent:completed rule-based-scanner finished with 20 finding(s) in 0.39s. Rule scanner completed with 20 finding(s).
+2026-07-16T01:12:36 scanner-agent:started semgrep started.
+2026-07-16T01:12:50 scanner-agent:completed semgrep finished with 52 finding(s) in 13.72s. Semgrep completed with 52 finding(s).
+2026-07-16T01:12:50 scanner-agent:started gitleaks started.
+2026-07-16T01:12:51 scanner-agent:completed gitleaks finished with 2 finding(s) in 0.62s. Gitleaks completed with 2 finding(s).
+2026-07-16T01:12:51 filter-agent:completed Raw findings: 74, After filtering: 39, After dedup: 39, Security: 38, Quality: 1
+2026-07-16T01:12:51 batch-agent:completed Axios completed with 38 finding(s).

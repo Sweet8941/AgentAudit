@@ -1,0 +1,2249 @@
+{
+  "name": "semgrep",
+  "status": "completed",
+  "message": "Semgrep completed with 46 finding(s).",
+  "findings_count": 46,
+  "duration_seconds": 70.918,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\spring-framework\\tool-execution\\semgrep-execution.json",
+  "findings": [
+    {
+      "finding_id": "75a26ae38ab2",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/gradle-wrapper-validation.yml",
+      "line": 9,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "6b4724e52ffb",
+      "title": "GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.",
+      "category": "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/gradle-wrapper-validation.yml",
+      "line": 10,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-1357: Reliance on Insufficiently Trustworthy Component",
+            "CWE-353: Missing Support for Integrity Check"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software and Data Integrity Failures"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cryptographic Issues",
+            "Other"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag",
+          "shortlink": "https://sg.run/2LgAL"
+        }
+      }
+    },
+    {
+      "finding_id": "058b97841060",
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation.",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-beans/src/main/java/org/springframework/beans/factory/groovy/GroovyBeanDefinitionReader.java",
+      "line": 270,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.dangerous-groovy-shell.dangerous-groovy-shell` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.dangerous-groovy-shell.dangerous-groovy-shell",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-94: Improper Control of Generation of Code ('Code Injection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#GROOVY_SHELL",
+          "category": "security",
+          "technology": [
+            "groovy"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.dangerous-groovy-shell.dangerous-groovy-shell",
+          "shortlink": "https://sg.run/58LK"
+        }
+      }
+    },
+    {
+      "finding_id": "4fa995a92206",
+      "title": "Using a non-primitive class with Java RMI may be an insecure deserialization vulnerability. Depending on the underlying implementation. This object could be manipulated by a malicious actor allowing them to execute code on your system. Instead, use an integer ID to look up your object, or consider alternative serialization schemes such as JSON.",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-context/src/main/java/org/springframework/remoting/rmi/RmiInvocationHandler.java",
+      "line": 37,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.rmi.security.server-dangerous-class-deserialization.server-dangerous-class-deserialization` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.rmi.security.server-dangerous-class-deserialization.server-dangerous-class-deserialization",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "references": [
+            "https://mogwailabs.de/blog/2019/03/attacking-java-rmi-services-after-jep-290/"
+          ],
+          "category": "security",
+          "technology": [
+            "rmi"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/java.rmi.security.server-dangerous-class-deserialization.server-dangerous-class-deserialization",
+          "shortlink": "https://sg.run/oxg6"
+        }
+      }
+    },
+    {
+      "finding_id": "e268525469ce",
+      "title": "Using an arbitrary object ('RemoteInvocation invocation') with Java RMI is an insecure deserialization vulnerability. This object can be manipulated by a malicious actor allowing them to execute code on your system. Instead, use an integer ID to look up your object, or consider alternative serialization schemes such as JSON.",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "spring-context/src/main/java/org/springframework/remoting/rmi/RmiInvocationHandler.java",
+      "line": 37,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.rmi.security.server-dangerous-object-deserialization.server-dangerous-object-deserialization` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.rmi.security.server-dangerous-object-deserialization.server-dangerous-object-deserialization",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "references": [
+            "https://frohoff.github.io/appseccali-marshalling-pickles/",
+            "https://book.hacktricks.xyz/network-services-pentesting/1099-pentesting-java-rmi",
+            "https://youtu.be/t_aw1mDNhzI",
+            "https://github.com/qtc-de/remote-method-guesser",
+            "https://github.com/openjdk/jdk/blob/master/src/java.rmi/share/classes/sun/rmi/server/UnicastRef.java#L303C4-L331"
+          ],
+          "category": "security",
+          "technology": [
+            "rmi"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/java.rmi.security.server-dangerous-object-deserialization.server-dangerous-object-deserialization",
+          "shortlink": "https://sg.run/zvnl"
+        }
+      }
+    },
+    {
+      "finding_id": "1f252f3d4ecc",
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation.",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-context/src/main/java/org/springframework/scripting/groovy/GroovyScriptEvaluator.java",
+      "line": 115,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.dangerous-groovy-shell.dangerous-groovy-shell` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.dangerous-groovy-shell.dangerous-groovy-shell",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-94: Improper Control of Generation of Code ('Code Injection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#GROOVY_SHELL",
+          "category": "security",
+          "technology": [
+            "groovy"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.dangerous-groovy-shell.dangerous-groovy-shell",
+          "shortlink": "https://sg.run/58LK"
+        }
+      }
+    },
+    {
+      "finding_id": "c37bc38affa1",
+      "title": "A expression is built with a dynamic value. The source of the value(s) should be verified to avoid that unfiltered values fall into this risky code evaluation.",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-context/src/main/java/org/springframework/scripting/groovy/GroovyScriptEvaluator.java",
+      "line": 118,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.dangerous-groovy-shell.dangerous-groovy-shell` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.dangerous-groovy-shell.dangerous-groovy-shell",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-94: Improper Control of Generation of Code ('Code Injection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#GROOVY_SHELL",
+          "category": "security",
+          "technology": [
+            "groovy"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.dangerous-groovy-shell.dangerous-groovy-shell",
+          "shortlink": "https://sg.run/58LK"
+        }
+      }
+    },
+    {
+      "finding_id": "b3f9e5c00e87",
+      "title": "Detected potential code injection using ScriptEngine. Ensure user-controlled data cannot enter '.eval()', otherwise, this is a code injection vulnerability.",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-context/src/main/java/org/springframework/scripting/support/StandardScriptEvaluator.java",
+      "line": 140,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.script-engine-injection.script-engine-injection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.script-engine-injection.script-engine-injection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-94: Improper Control of Generation of Code ('Code Injection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#SCRIPT_ENGINE_INJECTION",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.script-engine-injection.script-engine-injection",
+          "shortlink": "https://sg.run/gLqn"
+        }
+      }
+    },
+    {
+      "finding_id": "e1da13193f7a",
+      "title": "Detected potential code injection using ScriptEngine. Ensure user-controlled data cannot enter '.eval()', otherwise, this is a code injection vulnerability.",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-context/src/main/java/org/springframework/scripting/support/StandardScriptFactory.java",
+      "line": 189,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.script-engine-injection.script-engine-injection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.script-engine-injection.script-engine-injection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-94: Improper Control of Generation of Code ('Code Injection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#SCRIPT_ENGINE_INJECTION",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.script-engine-injection.script-engine-injection",
+          "shortlink": "https://sg.run/gLqn"
+        }
+      }
+    },
+    {
+      "finding_id": "483417424ead",
+      "title": "Found object deserialization using ObjectInputStream. Deserializing entire Java objects is dangerous because malicious actors can create Java object streams with unintended consequences. Ensure that the objects being deserialized are not user-controlled. If this must be done, consider using HMACs to sign the data stream to make sure it is not tampered with, or consider only transmitting object fields and populating a new object.",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-context/src/testFixtures/java/org/springframework/context/testfixture/AbstractApplicationContextTests.java",
+      "line": 167,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.object-deserialization.object-deserialization` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.object-deserialization.object-deserialization",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#OBJECT_DESERIALIZATION",
+          "references": [
+            "https://www.owasp.org/index.php/Deserialization_of_untrusted_data",
+            "https://www.oracle.com/java/technologies/javase/seccodeguide.html#8"
+          ],
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.object-deserialization.object-deserialization",
+          "shortlink": "https://sg.run/Ek0A"
+        }
+      }
+    },
+    {
+      "finding_id": "7c42dabcae60",
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner.",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/ClassWriter.java",
+      "line": 1017,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.unsafe-reflection.unsafe-reflection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://owasp.org/www-community/vulnerabilities/Unsafe_use_of_Reflection",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+          "shortlink": "https://sg.run/R8X8"
+        }
+      }
+    },
+    {
+      "finding_id": "c7824ed264e8",
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner.",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/asm/ClassWriter.java",
+      "line": 1023,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.unsafe-reflection.unsafe-reflection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://owasp.org/www-community/vulnerabilities/Unsafe_use_of_Reflection",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+          "shortlink": "https://sg.run/R8X8"
+        }
+      }
+    },
+    {
+      "finding_id": "c0231ee6cb05",
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner.",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/cglib/core/ReflectUtils.java",
+      "line": 269,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.unsafe-reflection.unsafe-reflection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://owasp.org/www-community/vulnerabilities/Unsafe_use_of_Reflection",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+          "shortlink": "https://sg.run/R8X8"
+        }
+      }
+    },
+    {
+      "finding_id": "e53f27a121c2",
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner.",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/cglib/core/ReflectUtils.java",
+      "line": 275,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.unsafe-reflection.unsafe-reflection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://owasp.org/www-community/vulnerabilities/Unsafe_use_of_Reflection",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+          "shortlink": "https://sg.run/R8X8"
+        }
+      }
+    },
+    {
+      "finding_id": "b876502a6dab",
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner.",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/cglib/core/ReflectUtils.java",
+      "line": 290,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.unsafe-reflection.unsafe-reflection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://owasp.org/www-community/vulnerabilities/Unsafe_use_of_Reflection",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+          "shortlink": "https://sg.run/R8X8"
+        }
+      }
+    },
+    {
+      "finding_id": "1253f88be617",
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner.",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/cglib/core/ReflectUtils.java",
+      "line": 593,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.unsafe-reflection.unsafe-reflection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://owasp.org/www-community/vulnerabilities/Unsafe_use_of_Reflection",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+          "shortlink": "https://sg.run/R8X8"
+        }
+      }
+    },
+    {
+      "finding_id": "28110bdcb5a6",
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner.",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/core/annotation/SynthesizedMergedAnnotationInvocationHandler.java",
+      "line": 319,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.unsafe-reflection.unsafe-reflection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://owasp.org/www-community/vulnerabilities/Unsafe_use_of_Reflection",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+          "shortlink": "https://sg.run/R8X8"
+        }
+      }
+    },
+    {
+      "finding_id": "1db8d2c3c968",
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner.",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/util/ClassUtils.java",
+      "line": 284,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.unsafe-reflection.unsafe-reflection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://owasp.org/www-community/vulnerabilities/Unsafe_use_of_Reflection",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+          "shortlink": "https://sg.run/R8X8"
+        }
+      }
+    },
+    {
+      "finding_id": "9da4ed11e93d",
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner.",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/util/ClassUtils.java",
+      "line": 292,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.unsafe-reflection.unsafe-reflection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://owasp.org/www-community/vulnerabilities/Unsafe_use_of_Reflection",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+          "shortlink": "https://sg.run/R8X8"
+        }
+      }
+    },
+    {
+      "finding_id": "e1a3b52aa372",
+      "title": "Found object deserialization using ObjectInputStream. Deserializing entire Java objects is dangerous because malicious actors can create Java object streams with unintended consequences. Ensure that the objects being deserialized are not user-controlled. If this must be done, consider using HMACs to sign the data stream to make sure it is not tampered with, or consider only transmitting object fields and populating a new object.",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/main/java/org/springframework/util/SerializationUtils.java",
+      "line": 66,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.object-deserialization.object-deserialization` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.object-deserialization.object-deserialization",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#OBJECT_DESERIALIZATION",
+          "references": [
+            "https://www.owasp.org/index.php/Deserialization_of_untrusted_data",
+            "https://www.oracle.com/java/technologies/javase/seccodeguide.html#8"
+          ],
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.object-deserialization.object-deserialization",
+          "shortlink": "https://sg.run/Ek0A"
+        }
+      }
+    },
+    {
+      "finding_id": "d49b6b6a7454",
+      "title": "Found object deserialization using ObjectInputStream. Deserializing entire Java objects is dangerous because malicious actors can create Java object streams with unintended consequences. Ensure that the objects being deserialized are not user-controlled. If this must be done, consider using HMACs to sign the data stream to make sure it is not tampered with, or consider only transmitting object fields and populating a new object.",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/testFixtures/java/org/springframework/core/testfixture/io/SerializationTestUtils.java",
+      "line": 64,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.object-deserialization.object-deserialization` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.object-deserialization.object-deserialization",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#OBJECT_DESERIALIZATION",
+          "references": [
+            "https://www.owasp.org/index.php/Deserialization_of_untrusted_data",
+            "https://www.oracle.com/java/technologies/javase/seccodeguide.html#8"
+          ],
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.object-deserialization.object-deserialization",
+          "shortlink": "https://sg.run/Ek0A"
+        }
+      }
+    },
+    {
+      "finding_id": "e920df687ef0",
+      "title": "Found object deserialization using ObjectInputStream. Deserializing entire Java objects is dangerous because malicious actors can create Java object streams with unintended consequences. Ensure that the objects being deserialized are not user-controlled. If this must be done, consider using HMACs to sign the data stream to make sure it is not tampered with, or consider only transmitting object fields and populating a new object.",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-core/src/testFixtures/java/org/springframework/core/testfixture/io/SerializationTestUtils.java",
+      "line": 78,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.object-deserialization.object-deserialization` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.object-deserialization.object-deserialization",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-502: Deserialization of Untrusted Data"
+          ],
+          "owasp": [
+            "A08:2017 - Insecure Deserialization",
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#OBJECT_DESERIALIZATION",
+          "references": [
+            "https://www.owasp.org/index.php/Deserialization_of_untrusted_data",
+            "https://www.oracle.com/java/technologies/javase/seccodeguide.html#8"
+          ],
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Insecure Deserialization "
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.object-deserialization.object-deserialization",
+          "shortlink": "https://sg.run/Ek0A"
+        }
+      }
+    },
+    {
+      "finding_id": "153f3094a2bf",
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner.",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-jcl/src/main/java/org/apache/commons/logging/LogAdapter.java",
+      "line": 107,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.unsafe-reflection.unsafe-reflection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://owasp.org/www-community/vulnerabilities/Unsafe_use_of_Reflection",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+          "shortlink": "https://sg.run/R8X8"
+        }
+      }
+    },
+    {
+      "finding_id": "57c5e6d1548a",
+      "title": "Detected a string argument from a public method contract in a raw SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'.",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-jdbc/src/main/java/org/springframework/jdbc/core/support/JdbcBeanDefinitionReader.java",
+      "line": 110,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.spring.security.audit.spring-sqli.spring-sqli` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.spring.security.audit.spring-sqli.spring-sqli",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "category": "security",
+          "technology": [
+            "spring"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "MEDIUM",
+          "impact": "MEDIUM",
+          "confidence": "MEDIUM",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.spring.security.audit.spring-sqli.spring-sqli",
+          "shortlink": "https://sg.run/1Z3x"
+        }
+      }
+    },
+    {
+      "finding_id": "7a1bd1d8645a",
+      "title": "If an attacker can supply values that the application then uses to determine which class to instantiate or which method to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner.",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-jdbc/src/main/java/org/springframework/jdbc/datasource/DriverManagerDataSource.java",
+      "line": 128,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.unsafe-reflection.unsafe-reflection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://owasp.org/www-community/vulnerabilities/Unsafe_use_of_Reflection",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.unsafe-reflection.unsafe-reflection",
+          "shortlink": "https://sg.run/R8X8"
+        }
+      }
+    },
+    {
+      "finding_id": "a898222f0d28",
+      "title": "Detected a formatted string in a SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'.",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-jdbc/src/main/java/org/springframework/jdbc/support/incrementer/MySQLMaxValueIncrementer.java",
+      "line": 148,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "category": "security",
+          "technology": [
+            "jdbc"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+          "shortlink": "https://sg.run/AvkL"
+        }
+      }
+    },
+    {
+      "finding_id": "32c4ca8d7792",
+      "title": "DOCTYPE declarations are enabled for this DocumentBuilderFactory. This is vulnerable to XML external entity attacks. Disable this by setting the feature \"http://apache.org/xml/features/disallow-doctype-decl\" to true. Alternatively, allow DOCTYPE declarations and only prohibit external entities declarations. This can be done by setting the features \"http://xml.org/sax/features/external-general-entities\" and \"http://xml.org/sax/features/external-parameter-entities\" to false.",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "spring-orm/src/main/java/org/springframework/orm/jpa/persistenceunit/PersistenceUnitReader.java",
+      "line": 162,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.xxe.documentbuilderfactory-disallow-doctype-decl-missing.documentbuilderfactory-disallow-doctype-decl-missing` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.xxe.documentbuilderfactory-disallow-doctype-decl-missing.documentbuilderfactory-disallow-doctype-decl-missing",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-611: Improper Restriction of XML External Entity Reference"
+          ],
+          "owasp": [
+            "A04:2017 - XML External Entities (XXE)",
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "asvs": {
+            "control_id": "5.5.2 Insecue XML Deserialization",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x13-V5-Validation-Sanitization-Encoding.md#v55-deserialization-prevention",
+            "section": "V5 Validation, Sanitization and Encoding",
+            "version": "4"
+          },
+          "references": [
+            "https://semgrep.dev/blog/2022/xml-security-in-java",
+            "https://semgrep.dev/docs/cheat-sheets/java-xxe/",
+            "https://blog.sonarsource.com/secure-xml-processor",
+            "https://xerces.apache.org/xerces2-j/features.html"
+          ],
+          "category": "security",
+          "technology": [
+            "java",
+            "xml"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "XML Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.xxe.documentbuilderfactory-disallow-doctype-decl-missing.documentbuilderfactory-disallow-doctype-decl-missing",
+          "shortlink": "https://sg.run/PYBz"
+        }
+      }
+    },
+    {
+      "finding_id": "ee0e7100a30d",
+      "title": "DOCTYPE declarations are enabled for this TransformerFactory. This is vulnerable to XML external entity attacks. Disable this by setting the attributes \"accessExternalDTD\" and \"accessExternalStylesheet\" to \"\".",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "spring-oxm/src/main/java/org/springframework/oxm/jibx/JibxMarshaller.java",
+      "line": 359,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.xxe.transformerfactory-dtds-not-disabled.transformerfactory-dtds-not-disabled` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.xxe.transformerfactory-dtds-not-disabled.transformerfactory-dtds-not-disabled",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-611: Improper Restriction of XML External Entity Reference"
+          ],
+          "owasp": [
+            "A04:2017 - XML External Entities (XXE)",
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "asvs": {
+            "control_id": "5.5.2 Insecue XML Deserialization",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x13-V5-Validation-Sanitization-Encoding.md#v55-deserialization-prevention",
+            "section": "V5 Validation, Sanitization and Encoding",
+            "version": "4"
+          },
+          "references": [
+            "https://semgrep.dev/blog/2022/xml-security-in-java",
+            "https://semgrep.dev/docs/cheat-sheets/java-xxe/",
+            "https://blog.sonarsource.com/secure-xml-processor",
+            "https://xerces.apache.org/xerces2-j/features.html"
+          ],
+          "category": "security",
+          "technology": [
+            "java",
+            "xml"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "XML Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.xxe.transformerfactory-dtds-not-disabled.transformerfactory-dtds-not-disabled",
+          "shortlink": "https://sg.run/1wyQ"
+        }
+      }
+    },
+    {
+      "finding_id": "370146dd24fc",
+      "title": "DOCTYPE declarations are enabled for this TransformerFactory. This is vulnerable to XML external entity attacks. Disable this by setting the attributes \"accessExternalDTD\" and \"accessExternalStylesheet\" to \"\".",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "spring-oxm/src/main/java/org/springframework/oxm/jibx/JibxMarshaller.java",
+      "line": 440,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.xxe.transformerfactory-dtds-not-disabled.transformerfactory-dtds-not-disabled` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.xxe.transformerfactory-dtds-not-disabled.transformerfactory-dtds-not-disabled",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-611: Improper Restriction of XML External Entity Reference"
+          ],
+          "owasp": [
+            "A04:2017 - XML External Entities (XXE)",
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "asvs": {
+            "control_id": "5.5.2 Insecue XML Deserialization",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x13-V5-Validation-Sanitization-Encoding.md#v55-deserialization-prevention",
+            "section": "V5 Validation, Sanitization and Encoding",
+            "version": "4"
+          },
+          "references": [
+            "https://semgrep.dev/blog/2022/xml-security-in-java",
+            "https://semgrep.dev/docs/cheat-sheets/java-xxe/",
+            "https://blog.sonarsource.com/secure-xml-processor",
+            "https://xerces.apache.org/xerces2-j/features.html"
+          ],
+          "category": "security",
+          "technology": [
+            "java",
+            "xml"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "XML Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.xxe.transformerfactory-dtds-not-disabled.transformerfactory-dtds-not-disabled",
+          "shortlink": "https://sg.run/1wyQ"
+        }
+      }
+    },
+    {
+      "finding_id": "bf4e3214eebf",
+      "title": "A cookie was detected without setting the 'HttpOnly' flag. The 'HttpOnly' flag for cookies instructs the browser to forbid client-side scripts from reading the cookie. Set the 'HttpOnly' flag by calling 'cookie.setHttpOnly(true);'",
+      "category": "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/client/reactive/HttpComponentsClientHttpRequest.java",
+      "line": 154,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.cookie-missing-httponly.cookie-missing-httponly` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.cookie-missing-httponly.cookie-missing-httponly",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#HTTPONLY_COOKIE",
+          "asvs": {
+            "control_id": "3.4.2 Missing Cookie Attribute",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x12-V3-Session-management.md#v34-cookie-based-session-management",
+            "section": "V3: Session Management Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A05_2021-Security_Misconfiguration"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cookie Security"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.cookie-missing-httponly.cookie-missing-httponly",
+          "shortlink": "https://sg.run/b7Be"
+        }
+      }
+    },
+    {
+      "finding_id": "2860148fd36e",
+      "title": "A cookie was detected without setting the 'secure' flag. The 'secure' flag for cookies prevents the client from transmitting the cookie over insecure channels such as HTTP. Set the 'secure' flag by calling 'clientCookie.setSecure(true);'",
+      "category": "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/client/reactive/HttpComponentsClientHttpRequest.java",
+      "line": 154,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.cookie-missing-secure-flag.cookie-missing-secure-flag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.cookie-missing-secure-flag.cookie-missing-secure-flag",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#INSECURE_COOKIE",
+          "asvs": {
+            "control_id": "3.4.1 Missing Cookie Attribute",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x12-V3-Session-management.md#v34-cookie-based-session-management",
+            "section": "V3: Session Management Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A05_2021-Security_Misconfiguration"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cookie Security"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.cookie-missing-secure-flag.cookie-missing-secure-flag",
+          "shortlink": "https://sg.run/kXoK"
+        }
+      }
+    },
+    {
+      "finding_id": "8172eb1ac497",
+      "title": "DOCTYPE declarations are enabled for this TransformerFactory. This is vulnerable to XML external entity attacks. Disable this by setting the attributes \"accessExternalDTD\" and \"accessExternalStylesheet\" to \"\".",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/converter/xml/AbstractXmlHttpMessageConverter.java",
+      "line": 105,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.xxe.transformerfactory-dtds-not-disabled.transformerfactory-dtds-not-disabled` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.xxe.transformerfactory-dtds-not-disabled.transformerfactory-dtds-not-disabled",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-611: Improper Restriction of XML External Entity Reference"
+          ],
+          "owasp": [
+            "A04:2017 - XML External Entities (XXE)",
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "asvs": {
+            "control_id": "5.5.2 Insecue XML Deserialization",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x13-V5-Validation-Sanitization-Encoding.md#v55-deserialization-prevention",
+            "section": "V5 Validation, Sanitization and Encoding",
+            "version": "4"
+          },
+          "references": [
+            "https://semgrep.dev/blog/2022/xml-security-in-java",
+            "https://semgrep.dev/docs/cheat-sheets/java-xxe/",
+            "https://blog.sonarsource.com/secure-xml-processor",
+            "https://xerces.apache.org/xerces2-j/features.html"
+          ],
+          "category": "security",
+          "technology": [
+            "java",
+            "xml"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "XML Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.xxe.transformerfactory-dtds-not-disabled.transformerfactory-dtds-not-disabled",
+          "shortlink": "https://sg.run/1wyQ"
+        }
+      }
+    },
+    {
+      "finding_id": "f81cd41e0e79",
+      "title": "DOCTYPE declarations are enabled for this DocumentBuilderFactory. This is vulnerable to XML external entity attacks. Disable this by setting the feature \"http://apache.org/xml/features/disallow-doctype-decl\" to true. Alternatively, allow DOCTYPE declarations and only prohibit external entities declarations. This can be done by setting the features \"http://xml.org/sax/features/external-general-entities\" and \"http://xml.org/sax/features/external-parameter-entities\" to false.",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/converter/xml/SourceHttpMessageConverter.java",
+      "line": 176,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.xxe.documentbuilderfactory-disallow-doctype-decl-missing.documentbuilderfactory-disallow-doctype-decl-missing` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.xxe.documentbuilderfactory-disallow-doctype-decl-missing.documentbuilderfactory-disallow-doctype-decl-missing",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-611: Improper Restriction of XML External Entity Reference"
+          ],
+          "owasp": [
+            "A04:2017 - XML External Entities (XXE)",
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "asvs": {
+            "control_id": "5.5.2 Insecue XML Deserialization",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x13-V5-Validation-Sanitization-Encoding.md#v55-deserialization-prevention",
+            "section": "V5 Validation, Sanitization and Encoding",
+            "version": "4"
+          },
+          "references": [
+            "https://semgrep.dev/blog/2022/xml-security-in-java",
+            "https://semgrep.dev/docs/cheat-sheets/java-xxe/",
+            "https://blog.sonarsource.com/secure-xml-processor",
+            "https://xerces.apache.org/xerces2-j/features.html"
+          ],
+          "category": "security",
+          "technology": [
+            "java",
+            "xml"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "XML Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.xxe.documentbuilderfactory-disallow-doctype-decl-missing.documentbuilderfactory-disallow-doctype-decl-missing",
+          "shortlink": "https://sg.run/PYBz"
+        }
+      }
+    },
+    {
+      "finding_id": "4574c25c3107",
+      "title": "DOCTYPE declarations are enabled for this TransformerFactory. This is vulnerable to XML external entity attacks. Disable this by setting the attributes \"accessExternalDTD\" and \"accessExternalStylesheet\" to \"\".",
+      "category": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/converter/xml/SourceHttpMessageConverter.java",
+      "line": 269,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.xxe.transformerfactory-dtds-not-disabled.transformerfactory-dtds-not-disabled` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.xxe.transformerfactory-dtds-not-disabled.transformerfactory-dtds-not-disabled",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-611: Improper Restriction of XML External Entity Reference"
+          ],
+          "owasp": [
+            "A04:2017 - XML External Entities (XXE)",
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "asvs": {
+            "control_id": "5.5.2 Insecue XML Deserialization",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x13-V5-Validation-Sanitization-Encoding.md#v55-deserialization-prevention",
+            "section": "V5 Validation, Sanitization and Encoding",
+            "version": "4"
+          },
+          "references": [
+            "https://semgrep.dev/blog/2022/xml-security-in-java",
+            "https://semgrep.dev/docs/cheat-sheets/java-xxe/",
+            "https://blog.sonarsource.com/secure-xml-processor",
+            "https://xerces.apache.org/xerces2-j/features.html"
+          ],
+          "category": "security",
+          "technology": [
+            "java",
+            "xml"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "XML Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.xxe.transformerfactory-dtds-not-disabled.transformerfactory-dtds-not-disabled",
+          "shortlink": "https://sg.run/1wyQ"
+        }
+      }
+    },
+    {
+      "finding_id": "c91d1f57c736",
+      "title": "A cookie was detected without setting the 'HttpOnly' flag. The 'HttpOnly' flag for cookies instructs the browser to forbid client-side scripts from reading the cookie. Set the 'HttpOnly' flag by calling 'cookie.setHttpOnly(true);'",
+      "category": "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/server/reactive/ServerHttpResponseDecorator.java",
+      "line": 90,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.cookie-missing-httponly.cookie-missing-httponly` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.cookie-missing-httponly.cookie-missing-httponly",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#HTTPONLY_COOKIE",
+          "asvs": {
+            "control_id": "3.4.2 Missing Cookie Attribute",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x12-V3-Session-management.md#v34-cookie-based-session-management",
+            "section": "V3: Session Management Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A05_2021-Security_Misconfiguration"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cookie Security"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.cookie-missing-httponly.cookie-missing-httponly",
+          "shortlink": "https://sg.run/b7Be"
+        }
+      }
+    },
+    {
+      "finding_id": "93ab4fb0ea07",
+      "title": "A cookie was detected without setting the 'secure' flag. The 'secure' flag for cookies prevents the client from transmitting the cookie over insecure channels such as HTTP. Set the 'secure' flag by calling 'cookie.setSecure(true);'",
+      "category": "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/http/server/reactive/ServerHttpResponseDecorator.java",
+      "line": 90,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.cookie-missing-secure-flag.cookie-missing-secure-flag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.cookie-missing-secure-flag.cookie-missing-secure-flag",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#INSECURE_COOKIE",
+          "asvs": {
+            "control_id": "3.4.1 Missing Cookie Attribute",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x12-V3-Session-management.md#v34-cookie-based-session-management",
+            "section": "V3: Session Management Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A05_2021-Security_Misconfiguration"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cookie Security"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.cookie-missing-secure-flag.cookie-missing-secure-flag",
+          "shortlink": "https://sg.run/kXoK"
+        }
+      }
+    },
+    {
+      "finding_id": "cc5b8e631320",
+      "title": "A cookie was detected without setting the 'HttpOnly' flag. The 'HttpOnly' flag for cookies instructs the browser to forbid client-side scripts from reading the cookie. Set the 'HttpOnly' flag by calling 'cookie.setHttpOnly(true);'",
+      "category": "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/web/util/CookieGenerator.java",
+      "line": 197,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.cookie-missing-httponly.cookie-missing-httponly` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.cookie-missing-httponly.cookie-missing-httponly",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#HTTPONLY_COOKIE",
+          "asvs": {
+            "control_id": "3.4.2 Missing Cookie Attribute",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x12-V3-Session-management.md#v34-cookie-based-session-management",
+            "section": "V3: Session Management Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A05_2021-Security_Misconfiguration"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cookie Security"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.cookie-missing-httponly.cookie-missing-httponly",
+          "shortlink": "https://sg.run/b7Be"
+        }
+      }
+    },
+    {
+      "finding_id": "2f3c10a40b13",
+      "title": "A cookie was detected without setting the 'secure' flag. The 'secure' flag for cookies prevents the client from transmitting the cookie over insecure channels such as HTTP. Set the 'secure' flag by calling 'cookie.setSecure(true);'",
+      "category": "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/web/util/CookieGenerator.java",
+      "line": 197,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.cookie-missing-secure-flag.cookie-missing-secure-flag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.cookie-missing-secure-flag.cookie-missing-secure-flag",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#INSECURE_COOKIE",
+          "asvs": {
+            "control_id": "3.4.1 Missing Cookie Attribute",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x12-V3-Session-management.md#v34-cookie-based-session-management",
+            "section": "V3: Session Management Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A05_2021-Security_Misconfiguration"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cookie Security"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.cookie-missing-secure-flag.cookie-missing-secure-flag",
+          "shortlink": "https://sg.run/kXoK"
+        }
+      }
+    },
+    {
+      "finding_id": "a0280a88eca0",
+      "title": "A cookie was detected without setting the 'HttpOnly' flag. The 'HttpOnly' flag for cookies instructs the browser to forbid client-side scripts from reading the cookie. Set the 'HttpOnly' flag by calling 'cookie.setHttpOnly(true);'",
+      "category": "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/web/util/CookieGenerator.java",
+      "line": 222,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.cookie-missing-httponly.cookie-missing-httponly` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.cookie-missing-httponly.cookie-missing-httponly",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#HTTPONLY_COOKIE",
+          "asvs": {
+            "control_id": "3.4.2 Missing Cookie Attribute",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x12-V3-Session-management.md#v34-cookie-based-session-management",
+            "section": "V3: Session Management Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A05_2021-Security_Misconfiguration"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cookie Security"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.cookie-missing-httponly.cookie-missing-httponly",
+          "shortlink": "https://sg.run/b7Be"
+        }
+      }
+    },
+    {
+      "finding_id": "2ee5c3087cd7",
+      "title": "A cookie was detected without setting the 'secure' flag. The 'secure' flag for cookies prevents the client from transmitting the cookie over insecure channels such as HTTP. Set the 'secure' flag by calling 'cookie.setSecure(true);'",
+      "category": "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/web/util/CookieGenerator.java",
+      "line": 222,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.cookie-missing-secure-flag.cookie-missing-secure-flag` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.cookie-missing-secure-flag.cookie-missing-secure-flag",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute"
+          ],
+          "owasp": [
+            "A05:2021 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#INSECURE_COOKIE",
+          "asvs": {
+            "control_id": "3.4.1 Missing Cookie Attribute",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x12-V3-Session-management.md#v34-cookie-based-session-management",
+            "section": "V3: Session Management Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A05_2021-Security_Misconfiguration"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cookie Security"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.cookie-missing-secure-flag.cookie-missing-secure-flag",
+          "shortlink": "https://sg.run/kXoK"
+        }
+      }
+    },
+    {
+      "finding_id": "0d4670aca00f",
+      "title": "Default session middleware settings: `setSecure` not set to true. This ensures that the cookie is sent only over HTTPS to prevent cross-site scripting attacks.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-web/src/main/java/org/springframework/web/util/CookieGenerator.java",
+      "line": 238,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.servlets.security.cookie-issecure-false.cookie-issecure-false` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.servlets.security.cookie-issecure-false.cookie-issecure-false",
+        "semgrep_metadata": {
+          "vulnerability": "Insecure Transport",
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "references": [
+            "https://docs.oracle.com/javaee/6/api/javax/servlet/http/Cookie.html#setSecure(boolean)",
+            "https://owasp.org/www-community/controls/SecureCookieAttribute"
+          ],
+          "category": "security",
+          "technology": [
+            "java",
+            "cookie"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/java.servlets.security.cookie-issecure-false.cookie-issecure-false",
+          "shortlink": "https://sg.run/pxn0"
+        }
+      }
+    },
+    {
+      "finding_id": "950fdf4f365c",
+      "title": "Detected potential code injection using ScriptEngine. Ensure user-controlled data cannot enter '.eval()', otherwise, this is a code injection vulnerability.",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-webflux/src/main/java/org/springframework/web/reactive/result/view/script/ScriptTemplateView.java",
+      "line": 340,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.script-engine-injection.script-engine-injection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.script-engine-injection.script-engine-injection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-94: Improper Control of Generation of Code ('Code Injection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#SCRIPT_ENGINE_INJECTION",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.script-engine-injection.script-engine-injection",
+          "shortlink": "https://sg.run/gLqn"
+        }
+      }
+    },
+    {
+      "finding_id": "a8ff3155712b",
+      "title": "URL rewriting has significant security risks. Since session ID appears in the URL, it may be easily seen by third parties.",
+      "category": "CWE-200: Exposure of Sensitive Information to an Unauthorized Actor",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-webmvc/src/main/java/org/springframework/web/servlet/tags/UrlTag.java",
+      "line": 268,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.url-rewriting.url-rewriting` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.url-rewriting.url-rewriting",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-200: Exposure of Sensitive Information to an Unauthorized Actor"
+          ],
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#URL_REWRITING",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.url-rewriting.url-rewriting",
+          "shortlink": "https://sg.run/3x7b"
+        }
+      }
+    },
+    {
+      "finding_id": "39b4ee0e5a3a",
+      "title": "URL rewriting has significant security risks. Since session ID appears in the URL, it may be easily seen by third parties.",
+      "category": "CWE-200: Exposure of Sensitive Information to an Unauthorized Actor",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-webmvc/src/main/java/org/springframework/web/servlet/view/RedirectView.java",
+      "line": 611,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.url-rewriting.url-rewriting` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.url-rewriting.url-rewriting",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-200: Exposure of Sensitive Information to an Unauthorized Actor"
+          ],
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#URL_REWRITING",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.url-rewriting.url-rewriting",
+          "shortlink": "https://sg.run/3x7b"
+        }
+      }
+    },
+    {
+      "finding_id": "4213a86c507a",
+      "title": "Detected potential code injection using ScriptEngine. Ensure user-controlled data cannot enter '.eval()', otherwise, this is a code injection vulnerability.",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "spring-webmvc/src/main/java/org/springframework/web/servlet/view/script/ScriptTemplateView.java",
+      "line": 395,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `java.lang.security.audit.script-engine-injection.script-engine-injection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "java.lang.security.audit.script-engine-injection.script-engine-injection",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-94: Improper Control of Generation of Code ('Code Injection')"
+          ],
+          "owasp": [
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "source-rule-url": "https://find-sec-bugs.github.io/bugs.htm#SCRIPT_ENGINE_INJECTION",
+          "category": "security",
+          "technology": [
+            "java"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "LOW",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Code Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.script-engine-injection.script-engine-injection",
+          "shortlink": "https://sg.run/gLqn"
+        }
+      }
+    },
+    {
+      "finding_id": "f27853d370dd",
+      "title": "Insecure WebSocket Detected. WebSocket Secure (wss) should be used for all WebSocket connections.",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/docs/asciidoc/web/websocket.adoc",
+      "line": 782,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-319: Cleartext Transmission of Sensitive Information"
+          ],
+          "asvs": {
+            "control_id": "13.5.1 Insecure WebSocket",
+            "control_url": "https://github.com/OWASP/ASVS/blob/master/4.0/en/0x21-V13-API.md#v135-websocket-security-requirements",
+            "section": "V13: API and Web Service Verification Requirements",
+            "version": "4"
+          },
+          "category": "security",
+          "technology": [
+            "regex"
+          ],
+          "owasp": [
+            "A03:2017 - Sensitive Data Exposure",
+            "A02:2021 - Cryptographic Failures",
+            "A04:2025 - Cryptographic Failures"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "references": [
+            "https://owasp.org/Top10/A02_2021-Cryptographic_Failures"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Mishandled Sensitive Information"
+          ],
+          "source": "https://semgrep.dev/r/javascript.lang.security.detect-insecure-websocket.detect-insecure-websocket",
+          "shortlink": "https://sg.run/GWyz"
+        }
+      }
+    }
+  ]
+}

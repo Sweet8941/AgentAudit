@@ -1,0 +1,10 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 0 finding(s).",
+  "findings_count": 0,
+  "duration_seconds": 0.767,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\laravel-framework\\tool-execution\\gitleaks-execution.json",
+  "findings": []
+}

@@ -1,0 +1,11 @@
+2026-07-16T01:13:30 batch-agent:started Starting target WordPress Develop.
+2026-07-16T01:13:30 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\wordpress-develop-trunk.
+2026-07-16T01:14:15 recon-agent:completed Detected 2757 source files.
+2026-07-16T01:14:15 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:14:35 scanner-agent:completed rule-based-scanner finished with 300 finding(s) in 20.65s. Rule scanner completed with 300 finding(s).
+2026-07-16T01:14:35 scanner-agent:started semgrep started.
+2026-07-16T01:15:51 scanner-agent:completed semgrep finished with 234 finding(s) in 75.35s. Semgrep completed with 234 finding(s).
+2026-07-16T01:15:51 scanner-agent:started gitleaks started.
+2026-07-16T01:15:53 scanner-agent:completed gitleaks finished with 1 finding(s) in 2.68s. Gitleaks completed with 1 finding(s).
+2026-07-16T01:15:53 filter-agent:completed Raw findings: 535, After filtering: 480, After dedup: 457, Security: 447, Quality: 10
+2026-07-16T01:15:58 batch-agent:completed WordPress Develop completed with 447 finding(s).

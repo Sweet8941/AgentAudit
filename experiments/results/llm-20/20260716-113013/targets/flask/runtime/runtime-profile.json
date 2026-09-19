@@ -1,0 +1,19 @@
+{
+  "kind": "python",
+  "framework": "Flask",
+  "start_command": "python -m flask --app src.flask.app:make_config run --host 0.0.0.0 --port 8000",
+  "port": 8000,
+  "confidence": "High",
+  "evidence": [
+    "Found Flask application or route signal: src/flask/app.py",
+    "Detected Flask application factory: make_config()"
+  ],
+  "entry": {
+    "file": "src/flask/app.py",
+    "module": "src.flask.app",
+    "route_count": 2,
+    "factory": "make_config"
+  },
+  "docker_available": true,
+  "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+}

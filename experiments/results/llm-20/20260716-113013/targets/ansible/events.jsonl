@@ -1,0 +1,54 @@
+2026-07-16T12:47:22 batch-agent:started Starting target Ansible.
+2026-07-16T12:47:22 recon-agent:started Analyzing repository E:\Code\semester6\AgentAudit\test\ansible-devel.
+2026-07-16T12:47:38 recon-agent:completed Detected 1741 source files, 77 entry points, languages={'C#': 13, 'Go': 1, 'Python': 1503, 'Shell': 224}.
+2026-07-16T12:47:38 scanner-agent:started rule-based-scanner started.
+2026-07-16T12:47:47 scanner-agent:completed rule-based-scanner finished with 179 finding(s) in 9.47s. Rule scanner completed with 179 finding(s).
+2026-07-16T12:47:47 scanner-agent:started semgrep started.
+2026-07-16T12:48:44 scanner-agent:completed semgrep finished with 54 finding(s) in 56.21s. Semgrep completed with 54 finding(s).
+2026-07-16T12:48:44 scanner-agent:started gitleaks started.
+2026-07-16T12:48:45 scanner-agent:completed gitleaks finished with 4 finding(s) in 1.85s. Gitleaks completed with 4 finding(s).
+2026-07-16T12:48:45 filter-agent:completed Raw findings: 237, After filtering: 181, After dedup: 148, Security: 148, Quality: 0
+2026-07-16T12:48:45 evidence-planner:started Iterative evidence loop for 148 findings (budget: 3/finding, 15 total).
+2026-07-16T12:50:33 evidence-planner:iteration a274afcae23f iter 1: rag_lookup → missing_guard
+2026-07-16T12:50:33 evidence-planner:iteration 0fee91272144 iter 1: rag_lookup → missing_guard
+2026-07-16T12:50:33 evidence-planner:iteration 67ca767f976a iter 1: ast_analysis → controllable_source
+2026-07-16T12:50:33 evidence-planner:iteration f6b4b28c68b7 iter 1: rag_lookup → missing_guard
+2026-07-16T12:50:33 evidence-planner:iteration f6b4b28c68b7 iter 2: safe_validation → verification
+2026-07-16T12:50:33 evidence-planner:iteration b73fe0ff2626 iter 1: ast_analysis → controllable_source
+2026-07-16T12:50:33 evidence-planner:iteration b73fe0ff2626 iter 2: rag_lookup → missing_guard
+2026-07-16T12:50:33 evidence-planner:iteration b73fe0ff2626 iter 3: safe_validation → verification
+2026-07-16T12:50:33 evidence-planner:iteration 2dab812ef68f iter 1: rag_lookup → missing_guard
+2026-07-16T12:50:33 evidence-planner:iteration 2dab812ef68f iter 2: safe_validation → verification
+2026-07-16T12:50:33 evidence-planner:iteration 08f9c1b0fd22 iter 1: rag_lookup → missing_guard
+2026-07-16T12:50:33 evidence-planner:iteration 08f9c1b0fd22 iter 2: safe_validation → verification
+2026-07-16T12:50:33 evidence-planner:iteration 6058b7d31468 iter 1: ast_analysis → controllable_source
+2026-07-16T12:50:33 evidence-planner:iteration 6058b7d31468 iter 2: rag_lookup → missing_guard
+2026-07-16T12:50:33 evidence-planner:iteration 6058b7d31468 iter 3: heuristic_review → propagation
+2026-07-16T12:50:33 evidence-planner:completed Iterative loop done: 15 iterations, 4 reviews, 4 validations.
+2026-07-16T12:50:33 evidence-planner:search-capped Finite-depth search capped at 3 of 68 eligible candidates.
+2026-07-16T12:50:33 beam-search:started Beam Search for a274afcae23f (severity=Critical, coverage=0.67).
+2026-07-16T12:50:33 beam-search:expand a274afcae23f d1: safe_validation
+2026-07-16T12:50:33 beam-search:completed a274afcae23f: not converged, reward=-7.2, coverage=0.50, path=['safe_validation'].
+2026-07-16T12:50:33 mcts:started MCTS for a274afcae23f (severity=Critical, coverage=0.67).
+2026-07-16T12:50:33 mcts:expand a274afcae23f sim 1 d1: safe_validation
+2026-07-16T12:50:33 mcts:completed a274afcae23f: not converged, reward=-7.2, coverage=0.50, path=['safe_validation'].
+2026-07-16T12:50:33 beam-search:started Beam Search for 0fee91272144 (severity=Critical, coverage=0.67).
+2026-07-16T12:50:33 beam-search:expand 0fee91272144 d1: safe_validation
+2026-07-16T12:50:33 beam-search:completed 0fee91272144: not converged, reward=-7.2, coverage=0.50, path=['safe_validation'].
+2026-07-16T12:50:33 mcts:started MCTS for 0fee91272144 (severity=Critical, coverage=0.67).
+2026-07-16T12:50:33 mcts:expand 0fee91272144 sim 1 d1: safe_validation
+2026-07-16T12:50:33 mcts:completed 0fee91272144: not converged, reward=-7.2, coverage=0.50, path=['safe_validation'].
+2026-07-16T12:50:33 beam-search:started Beam Search for 67ca767f976a (severity=Critical, coverage=0.33).
+2026-07-16T12:50:33 beam-search:expand 67ca767f976a d1: ast_analysis
+2026-07-16T12:50:33 beam-search:expand 67ca767f976a d1: safe_validation
+2026-07-16T12:50:33 beam-search:expand 67ca767f976a d2: safe_validation
+2026-07-16T12:50:33 beam-search:expand 67ca767f976a d2: ast_analysis
+2026-07-16T12:50:33 beam-search:completed 67ca767f976a: not converged, reward=-1.0, coverage=0.33, path=['ast_analysis', 'safe_validation'].
+2026-07-16T12:50:33 mcts:started MCTS for 67ca767f976a (severity=Critical, coverage=0.33).
+2026-07-16T12:50:33 mcts:expand 67ca767f976a sim 1 d1: ast_analysis
+2026-07-16T12:50:33 mcts:expand 67ca767f976a sim 2 d1: safe_validation
+2026-07-16T12:50:33 mcts:expand 67ca767f976a sim 3 d2: safe_validation
+2026-07-16T12:50:33 mcts:expand 67ca767f976a sim 4 d2: ast_analysis
+2026-07-16T12:50:33 mcts:completed 67ca767f976a: not converged, reward=-0.5, coverage=0.33, path=['ast_analysis'].
+2026-07-16T12:50:33 memory-agent:completed Audit memory saved to E:\Code\semester6\AgentAudit\1\AgentAudit\src\data\knowledge\memory\eb87d4b495f32bde.json
+2026-07-16T12:50:35 batch-agent:completed Ansible completed with 148 finding(s).

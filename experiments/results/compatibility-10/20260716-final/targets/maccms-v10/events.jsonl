@@ -1,0 +1,11 @@
+2026-07-16T00:52:03 batch-agent:started Starting target MacCMS v10.
+2026-07-16T00:52:03 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\maccms10-master.
+2026-07-16T00:52:28 recon-agent:completed Detected 877 source files.
+2026-07-16T00:52:28 scanner-agent:started rule-based-scanner started.
+2026-07-16T00:52:40 scanner-agent:completed rule-based-scanner finished with 522 finding(s) in 11.09s. Rule scanner completed with 522 finding(s).
+2026-07-16T00:52:40 scanner-agent:started semgrep started.
+2026-07-16T00:54:20 scanner-agent:completed semgrep finished with 406 finding(s) in 100.15s. Semgrep completed with 406 finding(s).
+2026-07-16T00:54:20 scanner-agent:started gitleaks started.
+2026-07-16T00:54:21 scanner-agent:completed gitleaks finished with 4 finding(s) in 1.22s. Gitleaks completed with 4 finding(s).
+2026-07-16T00:54:21 filter-agent:completed Raw findings: 932, After filtering: 837, After dedup: 732, Security: 681, Quality: 51
+2026-07-16T00:54:27 batch-agent:completed MacCMS v10 completed with 681 finding(s).

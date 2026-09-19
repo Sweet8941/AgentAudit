@@ -1,0 +1,11 @@
+2026-07-16T01:23:23 batch-agent:started Starting target Kubernetes.
+2026-07-16T01:23:23 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\kubernetes-master.
+2026-07-16T01:25:34 recon-agent:completed Detected 10402 source files.
+2026-07-16T01:25:34 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:26:35 scanner-agent:completed rule-based-scanner finished with 306 finding(s) in 61.06s. Rule scanner completed with 306 finding(s).
+2026-07-16T01:26:35 scanner-agent:started semgrep started.
+2026-07-16T01:29:35 scanner-agent:completed semgrep finished with 844 finding(s) in 179.62s. Semgrep completed with 844 finding(s).
+2026-07-16T01:29:35 scanner-agent:started gitleaks started.
+2026-07-16T01:29:42 scanner-agent:completed gitleaks finished with 311 finding(s) in 7.14s. Gitleaks completed with 311 finding(s).
+2026-07-16T01:29:42 filter-agent:completed Raw findings: 1461, After filtering: 303, After dedup: 288, Security: 270, Quality: 18
+2026-07-16T01:29:45 batch-agent:completed Kubernetes completed with 270 finding(s).

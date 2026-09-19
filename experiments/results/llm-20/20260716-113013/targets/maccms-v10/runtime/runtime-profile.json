@@ -1,0 +1,18 @@
+{
+  "kind": "php",
+  "framework": "MacCMS/ThinkPHP",
+  "start_command": "php -S 0.0.0.0:8000 -t .",
+  "port": 8000,
+  "confidence": "High",
+  "evidence": [
+    "Found PHP source. Guessed web root: .",
+    "Found install.php and application/: enabling an ephemeral writable CMS install sandbox."
+  ],
+  "runtime_adapter": "php-install-sandbox",
+  "writable_paths": [
+    "/app/runtime",
+    "/app/application/data"
+  ],
+  "docker_available": true,
+  "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+}

@@ -1,0 +1,8 @@
+{
+  "system": "agentstalker",
+  "target": "express-master",
+  "status": "failed",
+  "findings": [],
+  "error": "DEEPSEEK_API_KEY is not configured.",
+  "elapsed_seconds": 0.67
+}

@@ -1,0 +1,135 @@
+2026-07-16T11:26:42 batch-agent:started Starting target Django.
+2026-07-16T11:26:42 memory-agent:retrieved Retrieved historical audit memory: 945 findings from 2026-07-15T09:46:13.761266+00:00. Confirmed: 34, Rejected: 0, Pending: 911.
+2026-07-16T11:26:42 recon-agent:started Analyzing repository E:\Code\semester6\AgentAudit\test\django-main.
+2026-07-16T11:27:31 recon-agent:completed Detected 2802 source files, 2 entry points, languages={'JavaScript': 45, 'Python': 2756, 'Shell': 1}.
+2026-07-16T11:27:31 scanner-agent:started rule-based-scanner started.
+2026-07-16T11:27:48 scanner-agent:completed rule-based-scanner finished with 401 finding(s) in 17.48s. Rule scanner completed with 401 finding(s).
+2026-07-16T11:27:48 scanner-agent:started semgrep started.
+2026-07-16T11:29:29 scanner-agent:completed semgrep finished with 612 finding(s) in 100.48s. Semgrep completed with 612 finding(s).
+2026-07-16T11:29:29 scanner-agent:started gitleaks started.
+2026-07-16T11:29:31 scanner-agent:completed gitleaks finished with 6 finding(s) in 2.16s. Gitleaks completed with 6 finding(s).
+2026-07-16T11:29:31 filter-agent:completed Raw findings: 1019, After filtering: 667, After dedup: 601, Security: 600, Quality: 1
+2026-07-16T11:29:31 evidence-planner:started Iterative evidence loop for 600 findings (budget: 3/finding, 15 total).
+2026-07-16T11:29:31 evidence-planner:iteration 82e02849a7bf iter 1: llm_multi_round → propagation
+2026-07-16T11:30:27 evidence-planner:iteration 82e02849a7bf iter 2: ast_analysis → controllable_source
+2026-07-16T11:30:27 evidence-planner:iteration 82e02849a7bf iter 3: llm_review → propagation
+2026-07-16T11:31:11 evidence-planner:iteration 1c00888aa56e iter 1: llm_multi_round → propagation
+2026-07-16T11:31:59 evidence-planner:iteration 1c00888aa56e iter 2: ast_analysis → controllable_source
+2026-07-16T11:31:59 evidence-planner:iteration 1c00888aa56e iter 3: llm_review → propagation
+2026-07-16T11:32:35 evidence-planner:iteration a43c9a9869d3 iter 1: llm_multi_round → propagation
+2026-07-16T11:33:29 evidence-planner:iteration a43c9a9869d3 iter 2: ast_analysis → controllable_source
+2026-07-16T11:33:29 evidence-planner:iteration a43c9a9869d3 iter 3: llm_review → propagation
+2026-07-16T11:34:13 evidence-planner:iteration 0d74dc75910f iter 1: ast_analysis → controllable_source
+2026-07-16T11:34:13 evidence-planner:iteration 0d74dc75910f iter 2: rag_lookup → missing_guard
+2026-07-16T11:34:13 evidence-planner:iteration 0d74dc75910f iter 3: heuristic_review → propagation
+2026-07-16T11:34:13 evidence-planner:iteration 02e294ce3224 iter 1: ast_analysis → controllable_source
+2026-07-16T11:34:13 evidence-planner:iteration 02e294ce3224 iter 2: rag_lookup → missing_guard
+2026-07-16T11:34:13 evidence-planner:iteration 02e294ce3224 iter 3: heuristic_review → propagation
+2026-07-16T11:34:13 evidence-planner:completed Iterative loop done: 15 iterations, 5 reviews, 0 validations.
+2026-07-16T11:34:13 evidence-planner:search-capped Finite-depth search capped at 3 of 131 eligible candidates.
+2026-07-16T11:34:13 beam-search:started Beam Search for 82e02849a7bf (severity=Critical, coverage=0.33).
+2026-07-16T11:34:13 beam-search:expand 82e02849a7bf d1: llm_multi_round
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d1: ast_analysis
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d1: heuristic_review
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d1: safe_validation
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d2: llm_multi_round
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d2: heuristic_review
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d2: safe_validation
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d2: llm_multi_round
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d2: ast_analysis
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d2: safe_validation
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d2: llm_multi_round
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d2: ast_analysis
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d2: heuristic_review
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d3: llm_multi_round
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d3: safe_validation
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d3: llm_multi_round
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d3: heuristic_review
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d3: llm_multi_round
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d3: safe_validation
+2026-07-16T11:35:03 beam-search:expand 82e02849a7bf d4: llm_review
+2026-07-16T11:35:55 beam-search:expand 82e02849a7bf d4: llm_review
+2026-07-16T11:35:55 beam-search:expand 82e02849a7bf d4: llm_review
+2026-07-16T11:35:55 beam-search:completed 82e02849a7bf: not converged, reward=-3.0, coverage=0.33, path=['ast_analysis', 'heuristic_review', 'safe_validation', 'llm_review'].
+2026-07-16T11:35:55 mcts:started MCTS for 82e02849a7bf (severity=Critical, coverage=0.33).
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 1 d1: llm_multi_round
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 2 d1: ast_analysis
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 3 d1: heuristic_review
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 4 d1: safe_validation
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 5 d2: llm_multi_round
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 6 d2: llm_multi_round
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 7 d2: llm_multi_round
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 8 d2: heuristic_review
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 9 d2: safe_validation
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 10 d3: llm_multi_round
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 11 d2: ast_analysis
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 12 d2: safe_validation
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 13 d3: llm_multi_round
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 14 d2: ast_analysis
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 15 d2: heuristic_review
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 16 d3: llm_multi_round
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 17 d3: llm_multi_round
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 18 d3: llm_multi_round
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 19 d3: llm_multi_round
+2026-07-16T11:35:55 mcts:expand 82e02849a7bf sim 20 d2: ast_analysis
+2026-07-16T11:35:55 mcts:completed 82e02849a7bf: not converged, reward=-0.5, coverage=0.33, path=['ast_analysis'].
+2026-07-16T11:35:55 beam-search:started Beam Search for 1c00888aa56e (severity=Critical, coverage=0.33).
+2026-07-16T11:35:55 beam-search:expand 1c00888aa56e d1: llm_multi_round
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d1: ast_analysis
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d1: heuristic_review
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d1: safe_validation
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d2: llm_multi_round
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d2: heuristic_review
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d2: safe_validation
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d2: llm_multi_round
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d2: ast_analysis
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d2: safe_validation
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d2: llm_multi_round
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d2: ast_analysis
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d2: heuristic_review
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d3: llm_multi_round
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d3: safe_validation
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d3: llm_multi_round
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d3: heuristic_review
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d3: llm_multi_round
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d3: safe_validation
+2026-07-16T11:36:39 beam-search:expand 1c00888aa56e d4: llm_review
+2026-07-16T11:37:28 beam-search:expand 1c00888aa56e d4: llm_review
+2026-07-16T11:37:28 beam-search:expand 1c00888aa56e d4: llm_review
+2026-07-16T11:37:28 beam-search:completed 1c00888aa56e: not converged, reward=-3.0, coverage=0.33, path=['ast_analysis', 'heuristic_review', 'safe_validation', 'llm_review'].
+2026-07-16T11:37:28 mcts:started MCTS for 1c00888aa56e (severity=Critical, coverage=0.33).
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 1 d1: llm_multi_round
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 2 d1: ast_analysis
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 3 d1: heuristic_review
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 4 d1: safe_validation
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 5 d2: llm_multi_round
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 6 d2: llm_multi_round
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 7 d2: llm_multi_round
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 8 d2: heuristic_review
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 9 d2: safe_validation
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 10 d3: llm_multi_round
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 11 d2: ast_analysis
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 12 d2: safe_validation
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 13 d3: llm_multi_round
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 14 d2: ast_analysis
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 15 d2: heuristic_review
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 16 d3: llm_multi_round
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 17 d3: llm_multi_round
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 18 d3: llm_multi_round
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 19 d3: llm_multi_round
+2026-07-16T11:37:28 mcts:expand 1c00888aa56e sim 20 d2: ast_analysis
+2026-07-16T11:37:28 mcts:completed 1c00888aa56e: not converged, reward=-0.5, coverage=0.33, path=['ast_analysis'].
+2026-07-16T11:37:28 beam-search:started Beam Search for a43c9a9869d3 (severity=Critical, coverage=0.33).
+2026-07-16T11:37:28 beam-search:expand a43c9a9869d3 d1: ast_analysis
+2026-07-16T11:37:28 beam-search:expand a43c9a9869d3 d1: safe_validation
+2026-07-16T11:37:28 beam-search:expand a43c9a9869d3 d2: safe_validation
+2026-07-16T11:37:28 beam-search:expand a43c9a9869d3 d2: ast_analysis
+2026-07-16T11:37:28 beam-search:completed a43c9a9869d3: not converged, reward=-1.0, coverage=0.33, path=['ast_analysis', 'safe_validation'].
+2026-07-16T11:37:28 mcts:started MCTS for a43c9a9869d3 (severity=Critical, coverage=0.33).
+2026-07-16T11:37:28 mcts:expand a43c9a9869d3 sim 1 d1: ast_analysis
+2026-07-16T11:37:28 mcts:expand a43c9a9869d3 sim 2 d1: safe_validation
+2026-07-16T11:37:28 mcts:expand a43c9a9869d3 sim 3 d2: safe_validation
+2026-07-16T11:37:28 mcts:expand a43c9a9869d3 sim 4 d2: ast_analysis
+2026-07-16T11:37:28 mcts:completed a43c9a9869d3: not converged, reward=-0.5, coverage=0.33, path=['ast_analysis'].
+2026-07-16T11:37:28 memory-agent:completed Audit memory saved to E:\Code\semester6\AgentAudit\1\AgentAudit\src\data\knowledge\memory\01d95848c529865a.json
+2026-07-16T11:37:36 batch-agent:completed Django completed with 600 finding(s).

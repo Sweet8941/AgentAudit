@@ -1,0 +1,13 @@
+{
+  "kind": "dockerfile",
+  "framework": "",
+  "start_command": "docker build -t agentaudit-target . && docker run --rm -p 22:22 agentaudit-target",
+  "port": 22,
+  "confidence": "High",
+  "evidence": [
+    "Found project Dockerfile: Dockerfile"
+  ],
+  "dockerfile": "Dockerfile",
+  "docker_available": true,
+  "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+}

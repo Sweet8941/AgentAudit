@@ -1,0 +1,130 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 7 finding(s).",
+  "findings_count": 7,
+  "duration_seconds": 1.869,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\deep-5\\20260716-final\\targets\\django-4.0.3-vulnerable\\tool-execution\\gitleaks-execution.json",
+  "findings": [
+    {
+      "finding_id": "6cc3dd38ce24",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/topics/i18n/timezones.txt",
+      "line": 642,
+      "snippet": "key='REDACTED'",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable/docs/topics/i18n/timezones.txt:generic-api-key:642"
+      }
+    },
+    {
+      "finding_id": "32ecfbfaf2ce",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "docs/topics/i18n/timezones.txt",
+      "line": 666,
+      "snippet": "key='REDACTED'",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable/docs/topics/i18n/timezones.txt:generic-api-key:666"
+      }
+    },
+    {
+      "finding_id": "1a121519fb1b",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/csrf_tests/test_context_processor.py",
+      "line": 10,
+      "snippet": "test_token = \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable/tests/csrf_tests/test_context_processor.py:generic-api-key:10"
+      }
+    },
+    {
+      "finding_id": "fa5227af8d04",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/csrf_tests/tests.py",
+      "line": 41,
+      "snippet": "MASKED_TEST_SECRET1 = \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable/tests/csrf_tests/tests.py:generic-api-key:41"
+      }
+    },
+    {
+      "finding_id": "3d0b807416d1",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/csrf_tests/tests.py",
+      "line": 42,
+      "snippet": "MASKED_TEST_SECRET2 = \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable/tests/csrf_tests/tests.py:generic-api-key:42"
+      }
+    },
+    {
+      "finding_id": "f9def62a2817",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/view_tests/tests/test_debug.py",
+      "line": 1597,
+      "snippet": "api_key\": \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable/tests/view_tests/tests/test_debug.py:generic-api-key:1597"
+      }
+    },
+    {
+      "finding_id": "f5a7283dfd2d",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/view_tests/tests/test_debug.py",
+      "line": 1601,
+      "snippet": "SECRET_KEY\": \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/1/AgentAudit/datasets/ground-truth/checkouts/django-vulnerable/tests/view_tests/tests/test_debug.py:generic-api-key:1601"
+      }
+    }
+  ]
+}

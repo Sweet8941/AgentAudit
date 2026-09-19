@@ -1,0 +1,1349 @@
+{
+  "generated_at": "2026-07-15T17:11:37.612890+00:00",
+  "mode": "standard",
+  "repository": {
+    "root": "E:\\Code\\semester6\\AgentAudit\\test\\flask-main",
+    "languages": {
+      "Python": 62,
+      "Shell": 1
+    },
+    "frameworks": [
+      "Flask"
+    ],
+    "dependency_files": [
+      "pyproject.toml"
+    ],
+    "source_file_count": 63,
+    "entry_points": [
+      {
+        "type": "Flask route",
+        "file": "src/flask/app.py",
+        "line": 1028,
+        "signature": "' example: @app.route(..., methods=[\"POST\"])'"
+      },
+      {
+        "type": "Flask route",
+        "file": "src/flask/app.py",
+        "line": 1596,
+        "signature": ":meth:`@app.route() <route>`, and usually the same name as the"
+      },
+      {
+        "type": "CLI main",
+        "file": "src/flask/cli.py",
+        "line": 1066,
+        "signature": "if __name__ == \"__main__\":"
+      },
+      {
+        "type": "Flask route",
+        "file": "src/flask/ctx.py",
+        "line": 122,
+        "signature": "@app.route('/')"
+      },
+      {
+        "type": "Flask route",
+        "file": "src/flask/ctx.py",
+        "line": 160,
+        "signature": "@app.route('/')"
+      },
+      {
+        "type": "Flask route",
+        "file": "src/flask/helpers.py",
+        "line": 68,
+        "signature": "@app.route('/stream')"
+      },
+      {
+        "type": "Flask route",
+        "file": "src/flask/helpers.py",
+        "line": 81,
+        "signature": "@app.route('/stream')"
+      },
+      {
+        "type": "Flask route",
+        "file": "src/flask/helpers.py",
+        "line": 528,
+        "signature": "@app.route(\"/uploads/<path:name>\")"
+      },
+      {
+        "type": "Flask route",
+        "file": "src/flask/scaffold.py",
+        "line": 417,
+        "signature": "@app.route(\"/\")"
+      },
+      {
+        "type": "Flask route",
+        "file": "src/flask/scaffold.py",
+        "line": 456,
+        "signature": "@app.route(\"/\")"
+      }
+    ],
+    "symbols_count": 500,
+    "runtime": {
+      "kind": "python",
+      "framework": "Flask",
+      "start_command": "python -m flask --app src.flask.app:make_config run --host 0.0.0.0 --port 8000",
+      "port": 8000,
+      "confidence": "High",
+      "evidence": [
+        "Found Flask application or route signal: src/flask/app.py",
+        "Detected Flask application factory: make_config()"
+      ],
+      "entry": {
+        "file": "src/flask/app.py",
+        "module": "src.flask.app",
+        "route_count": 2,
+        "factory": "make_config"
+      },
+      "docker_available": true,
+      "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+    }
+  },
+  "scanner_runs": [
+    {
+      "name": "rule-based-scanner",
+      "status": "completed",
+      "message": "Rule scanner completed with 13 finding(s).",
+      "findings_count": 13,
+      "duration_seconds": 0.483,
+      "artifacts": [
+        "experiments\\results\\historical-20\\20260716-final\\targets\\flask\\tool-execution\\rule-based-scanner-execution.json"
+      ]
+    },
+    {
+      "name": "semgrep",
+      "status": "completed",
+      "message": "Semgrep completed with 17 finding(s).",
+      "findings_count": 17,
+      "duration_seconds": 17.475,
+      "artifacts": [
+        "experiments\\results\\historical-20\\20260716-final\\targets\\flask\\tool-execution\\semgrep-execution.json"
+      ]
+    },
+    {
+      "name": "gitleaks",
+      "status": "completed",
+      "message": "Gitleaks completed with 6 finding(s).",
+      "findings_count": 6,
+      "duration_seconds": 0.575,
+      "artifacts": [
+        "experiments\\results\\historical-20\\20260716-final\\targets\\flask\\tool-execution\\gitleaks-execution.json"
+      ]
+    }
+  ],
+  "agent_steps": [],
+  "summary": {
+    "total": 8,
+    "critical": 0,
+    "high": 3,
+    "medium": 5,
+    "low": 0,
+    "info": 0,
+    "candidate": 3,
+    "likely": 0,
+    "reviewed": 0,
+    "verified": 0,
+    "confirmed": 0,
+    "needs_verification": 1,
+    "needs_review": 4,
+    "rejected": 0,
+    "priority": 2,
+    "review_queue": 1,
+    "context": 5
+  },
+  "findings": [
+    {
+      "finding_id": "831de18daa0e",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "High",
+      "file_path": "src/flask/cli.py",
+      "line": 963,
+      "snippet": "eval(compile(f.read(), startup, \"exec\"), ctx)",
+      "evidence": "rule-based-scanner: 规则 `dangerous-eval` 命中了高风险代码模式。 | semgrep: Semgrep rule `python.lang.security.audit.eval-detected.eval-detected` matched this code location.",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "multi-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "Python",
+        "scanner_sources": [
+          "rule-based-scanner",
+          "semgrep"
+        ],
+        "merged_finding_ids": [
+          "831de18daa0e",
+          "2bf1f2a9312d"
+        ],
+        "evidence_by_scanner": {
+          "rule-based-scanner": "规则 `dangerous-eval` 命中了高风险代码模式。",
+          "semgrep": "Semgrep rule `python.lang.security.audit.eval-detected.eval-detected` matched this code location."
+        },
+        "triage_score": 9,
+        "triage_tier": "priority"
+      }
+    },
+    {
+      "finding_id": "824276b345f4",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "High",
+      "file_path": "src/flask/config.py",
+      "line": 187,
+      "snippet": "exec(compile(config_file.read(), filename, \"exec\"), d.__dict__)",
+      "evidence": "rule-based-scanner: 规则 `dangerous-eval` 命中了高风险代码模式。 | semgrep: Semgrep rule `python.lang.security.audit.exec-detected.exec-detected` matched this code location.",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "multi-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "Python",
+        "scanner_sources": [
+          "rule-based-scanner",
+          "semgrep"
+        ],
+        "merged_finding_ids": [
+          "824276b345f4",
+          "5f135c66de4e"
+        ],
+        "evidence_by_scanner": {
+          "rule-based-scanner": "规则 `dangerous-eval` 命中了高风险代码模式。",
+          "semgrep": "Semgrep rule `python.lang.security.audit.exec-detected.exec-detected` matched this code location."
+        },
+        "triage_score": 9,
+        "triage_tier": "priority"
+      }
+    },
+    {
+      "finding_id": "c85c63c14192",
+      "title": "Using variable interpolation `${{...}}` with `github` context data in a `run:` step could allow an attacker to inject their own code into the runner. This would allow them to steal secrets and code. `github` context data can have arbitrary user input and should be treated as untrusted. Instead, use an intermediate environment variable with `env:` to store the data and use the environment variable in the `run:` script. Be sure to use double-quotes the environment variable, like this: \"$ENVVAR\".",
+      "category": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": ".github/workflows/publish.yaml",
+      "line": 49,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `yaml.github-actions.security.run-shell-injection.run-shell-injection` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "yaml.github-actions.security.run-shell-injection.run-shell-injection",
+        "semgrep_metadata": {
+          "category": "security",
+          "cwe": [
+            "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://docs.github.com/en/actions/learn-github-actions/security-hardening-for-github-actions#understanding-the-risk-of-script-injections",
+            "https://securitylab.github.com/research/github-actions-untrusted-input/"
+          ],
+          "technology": [
+            "github-actions"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "vuln"
+          ],
+          "likelihood": "HIGH",
+          "impact": "HIGH",
+          "confidence": "HIGH",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Command Injection"
+          ],
+          "source": "https://semgrep.dev/r/yaml.github-actions.security.run-shell-injection.run-shell-injection",
+          "shortlink": "https://sg.run/pkzk"
+        },
+        "triage_score": 5,
+        "triage_tier": "review"
+      }
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "title": "This Dependabot configuration does not set a cooldown period. Newly published packages can be malicious or unstable. Add a `cooldown` block with `default-days: 7` to each `package-ecosystem` entry under `updates` to wait 7 days before proposing updates to newly published package versions. Reference: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown",
+      "category": "CWE-829: Inclusion of Functionality from Untrusted Control Sphere",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": ".github/dependabot.yml",
+      "line": 3,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown",
+        "semgrep_metadata": {
+          "category": "security",
+          "technology": [
+            "dependabot"
+          ],
+          "cwe": [
+            "CWE-829: Inclusion of Functionality from Untrusted Control Sphere"
+          ],
+          "owasp": [
+            "A08:2021 - Software and Data Integrity Failures"
+          ],
+          "confidence": "HIGH",
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "subcategory": [
+            "audit"
+          ],
+          "vulnerability_class": [
+            "Insecure Configuration"
+          ],
+          "references": [
+            "https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "source": "https://semgrep.dev/r/package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown",
+          "shortlink": "https://sg.run/5WvGK"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "d87ab830fba3",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/flask/app.py",
+      "line": 804,
+      "snippet": "invoke :meth:`run` with ``debug=True`` and ``use_reloader=False``.",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "Python",
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "5d4d2b557c3e",
+      "title": "Debug 模式或宽松 CORS 配置",
+      "category": "Dangerous Configuration",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/flask/config.py",
+      "line": 46,
+      "snippet": "DEBUG = True",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "recommendation": "生产环境关闭 Debug，限制 CORS 为具体域名，禁止 Allow-Origin: *。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-config-debug",
+        "language": "Python",
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "4d5d8f0432d7",
+      "title": "Detected explicitly unescaped content using 'Markup()'. This permits the unescaped data to include unescaped HTML which could result in cross-site scripting. Ensure this data is not externally controlled, or consider rewriting to not use 'Markup()'.",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/flask/json/tag.py",
+      "line": 187,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.flask.security.xss.audit.explicit-unescape-with-markup.explicit-unescape-with-markup` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.flask.security.xss.audit.explicit-unescape-with-markup.explicit-unescape-with-markup",
+        "semgrep_metadata": {
+          "cwe": [
+            "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+          ],
+          "owasp": [
+            "A07:2017 - Cross-Site Scripting (XSS)",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://tedboy.github.io/flask/generated/generated/flask.Markup.html"
+          ],
+          "category": "security",
+          "technology": [
+            "flask"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Cross-Site-Scripting (XSS)"
+          ],
+          "source": "https://semgrep.dev/r/python.flask.security.xss.audit.explicit-unescape-with-markup.explicit-unescape-with-markup",
+          "shortlink": "https://sg.run/AvZ8"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    },
+    {
+      "finding_id": "050e588bcaf5",
+      "title": "Untrusted user input in `importlib.import_module()` function allows an attacker to load arbitrary code. Avoid dynamic values in `importlib.import_module()` or use a whitelist to prevent running untrusted code.",
+      "category": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/flask/scaffold.py",
+      "line": 873,
+      "snippet": "requires login",
+      "evidence": "Semgrep rule `python.lang.security.audit.non-literal-import.non-literal-import` matched this code location.",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。",
+      "scanner": "semgrep",
+      "metadata": {
+        "check_id": "python.lang.security.audit.non-literal-import.non-literal-import",
+        "semgrep_metadata": {
+          "owasp": [
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "cwe": [
+            "CWE-706: Use of Incorrectly-Resolved Name or Reference"
+          ],
+          "category": "security",
+          "technology": [
+            "python"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A01_2021-Broken_Access_Control"
+          ],
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "Improper Authorization"
+          ],
+          "source": "https://semgrep.dev/r/python.lang.security.audit.non-literal-import.non-literal-import",
+          "shortlink": "https://sg.run/y6Jk"
+        },
+        "triage_score": 3,
+        "triage_tier": "context"
+      }
+    }
+  ],
+  "reviews": [],
+  "validations": [],
+  "evidence_graphs": [
+    {
+      "finding_id": "831de18daa0e",
+      "vulnerability_type": "Unsafe Evaluation",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "multi-scanner",
+          "detail": "src/flask/cli.py:963"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "multi-scanner",
+          "detail": "rule-based-scanner: 规则 `dangerous-eval` 命中了高风险代码模式。 | semgrep: Semgrep rule `python.lang.security.audit.eval-detected.eval-detected` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Supported",
+          "source": "data-flow-agent",
+          "detail": "静态数据流发现输入源进入危险操作：startup(os.environ)。"
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Supported",
+          "source": "data-flow-agent",
+          "detail": "src/flask/cli.py:963 中 `shell_command` 将 startup 传入 `eval`。"
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "missing_nodes": [
+        "缺少参数化、过滤、鉴权或边界校验",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "824276b345f4",
+      "vulnerability_type": "Unsafe Evaluation",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "multi-scanner",
+          "detail": "src/flask/config.py:187"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "multi-scanner",
+          "detail": "rule-based-scanner: 规则 `dangerous-eval` 命中了高风险代码模式。 | semgrep: Semgrep rule `python.lang.security.audit.exec-detected.exec-detected` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Supported",
+          "source": "data-flow-agent",
+          "detail": "静态数据流发现输入源进入危险操作：rv(os.environ), silent(function_parameter)。"
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Supported",
+          "source": "data-flow-agent",
+          "detail": "src/flask/config.py:101 passes externally influenced data from from_envvar into src/flask/config.py:187 from_pyfile(), reaching exec."
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "missing_nodes": [
+        "缺少参数化、过滤、鉴权或边界校验",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "c85c63c14192",
+      "vulnerability_type": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/workflows/publish.yaml:49"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `yaml.github-actions.security.run-shell-injection.run-shell-injection` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "vulnerability_type": "CWE-829: Inclusion of Functionality from Untrusted Control Sphere",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": ".github/dependabot.yml:3"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "missing_nodes": [
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "d87ab830fba3",
+      "vulnerability_type": "Dangerous Configuration",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "rule-based-scanner",
+          "detail": "src/flask/app.py:804"
+        },
+        {
+          "node_id": "config_item",
+          "label": "配置项影响安全行为",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "insecure_value",
+          "label": "配置值不安全（如 Debug=True、CORS=*）",
+          "status": "Supported",
+          "source": "rule-based-scanner",
+          "detail": "规则 `dangerous-config-debug` 命中了高风险代码模式。"
+        },
+        {
+          "node_id": "production_impact",
+          "label": "影响生产环境安全",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "验证危险配置的影响",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "config_item"
+        },
+        {
+          "from": "config_item",
+          "to": "insecure_value"
+        },
+        {
+          "from": "insecure_value",
+          "to": "production_impact"
+        },
+        {
+          "from": "production_impact",
+          "to": "verification"
+        }
+      ],
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "missing_nodes": [
+        "配置项影响安全行为",
+        "影响生产环境安全",
+        "验证危险配置的影响"
+      ]
+    },
+    {
+      "finding_id": "5d4d2b557c3e",
+      "vulnerability_type": "Dangerous Configuration",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "rule-based-scanner",
+          "detail": "src/flask/config.py:46"
+        },
+        {
+          "node_id": "config_item",
+          "label": "配置项影响安全行为",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "insecure_value",
+          "label": "配置值不安全（如 Debug=True、CORS=*）",
+          "status": "Supported",
+          "source": "rule-based-scanner",
+          "detail": "规则 `dangerous-config-debug` 命中了高风险代码模式。"
+        },
+        {
+          "node_id": "production_impact",
+          "label": "影响生产环境安全",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "验证危险配置的影响",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "config_item"
+        },
+        {
+          "from": "config_item",
+          "to": "insecure_value"
+        },
+        {
+          "from": "insecure_value",
+          "to": "production_impact"
+        },
+        {
+          "from": "production_impact",
+          "to": "verification"
+        }
+      ],
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "missing_nodes": [
+        "配置项影响安全行为",
+        "影响生产环境安全",
+        "验证危险配置的影响"
+      ]
+    },
+    {
+      "finding_id": "4d5d8f0432d7",
+      "vulnerability_type": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "src/flask/json/tag.py:187"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `python.flask.security.xss.audit.explicit-unescape-with-markup.explicit-unescape-with-markup` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Supported",
+          "source": "data-flow-agent",
+          "detail": "静态数据流发现输入源进入危险操作：value(function_parameter)。"
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "missing_nodes": [
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "050e588bcaf5",
+      "vulnerability_type": "CWE-706: Use of Incorrectly-Resolved Name or Reference",
+      "nodes": [
+        {
+          "node_id": "location",
+          "label": "定位到具体文件与代码行",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "src/flask/scaffold.py:873"
+        },
+        {
+          "node_id": "risky_sink",
+          "label": "存在危险 Sink 或安全敏感操作",
+          "status": "Supported",
+          "source": "semgrep",
+          "detail": "Semgrep rule `python.lang.security.audit.non-literal-import.non-literal-import` matched this code location."
+        },
+        {
+          "node_id": "controllable_source",
+          "label": "存在外部可控输入或敏感数据来源",
+          "status": "Supported",
+          "source": "data-flow-agent",
+          "detail": "静态数据流发现输入源进入危险操作：loader(function_parameter)。"
+        },
+        {
+          "node_id": "propagation",
+          "label": "Source 到 Sink 的传播路径可解释",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "missing_guard",
+          "label": "缺少参数化、过滤、鉴权或边界校验",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        },
+        {
+          "node_id": "verification",
+          "label": "具备可复现验证或安全复核结果",
+          "status": "Unknown",
+          "source": "",
+          "detail": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "location",
+          "to": "risky_sink"
+        },
+        {
+          "from": "risky_sink",
+          "to": "controllable_source"
+        },
+        {
+          "from": "controllable_source",
+          "to": "propagation"
+        },
+        {
+          "from": "propagation",
+          "to": "missing_guard"
+        },
+        {
+          "from": "missing_guard",
+          "to": "verification"
+        }
+      ],
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "missing_nodes": [
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验",
+        "具备可复现验证或安全复核结果"
+      ]
+    }
+  ],
+  "evidence_ledger": [
+    {
+      "finding_id": "831de18daa0e",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "multi-scanner",
+      "evidence": "src/flask/cli.py:963",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "831de18daa0e",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "multi-scanner",
+      "evidence": "rule-based-scanner: 规则 `dangerous-eval` 命中了高风险代码模式。 | semgrep: Semgrep rule `python.lang.security.audit.eval-detected.eval-detected` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "831de18daa0e",
+      "node_id": "controllable_source",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "静态数据流发现输入源进入危险操作：startup(os.environ)。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "831de18daa0e",
+      "node_id": "propagation",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "src/flask/cli.py:963 中 `shell_command` 将 startup 传入 `eval`。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "824276b345f4",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "multi-scanner",
+      "evidence": "src/flask/config.py:187",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "824276b345f4",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "multi-scanner",
+      "evidence": "rule-based-scanner: 规则 `dangerous-eval` 命中了高风险代码模式。 | semgrep: Semgrep rule `python.lang.security.audit.exec-detected.exec-detected` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "824276b345f4",
+      "node_id": "controllable_source",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "静态数据流发现输入源进入危险操作：filename(function_parameter)。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "824276b345f4",
+      "node_id": "propagation",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "src/flask/config.py:187 中 `from_pyfile` 将 filename 传入 `exec`。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "824276b345f4",
+      "node_id": "controllable_source",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "静态数据流发现输入源进入危险操作：rv(os.environ), silent(function_parameter)。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "824276b345f4",
+      "node_id": "propagation",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "src/flask/config.py:101 passes externally influenced data from from_envvar into src/flask/config.py:187 from_pyfile(), reaching exec.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "c85c63c14192",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/workflows/publish.yaml:49",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "c85c63c14192",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `yaml.github-actions.security.run-shell-injection.run-shell-injection` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": ".github/dependabot.yml:3",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "2f4cfea556d6",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "d87ab830fba3",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "rule-based-scanner",
+      "evidence": "src/flask/app.py:804",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "d87ab830fba3",
+      "node_id": "insecure_value",
+      "status": "Supported",
+      "producer": "rule-based-scanner",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "d87ab830fba3",
+      "node_id": "controllable_source",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "静态数据流发现输入源进入危险操作：value(function_parameter)。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "d87ab830fba3",
+      "node_id": "controllable_source",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "静态数据流发现输入源进入危险操作：value(function_parameter)。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "d87ab830fba3",
+      "node_id": "controllable_source",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "静态数据流发现输入源进入危险操作：import_name(function_parameter), static_folder(function_parameter), static_url_path(function_parameter), template_folder(function_parameter), root_path(function_parameter)。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "5d4d2b557c3e",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "rule-based-scanner",
+      "evidence": "src/flask/config.py:46",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "5d4d2b557c3e",
+      "node_id": "insecure_value",
+      "status": "Supported",
+      "producer": "rule-based-scanner",
+      "evidence": "规则 `dangerous-config-debug` 命中了高风险代码模式。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "5d4d2b557c3e",
+      "node_id": "controllable_source",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "静态数据流发现输入源进入危险操作：defaults(function_parameter)。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "4d5d8f0432d7",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "src/flask/json/tag.py:187",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "4d5d8f0432d7",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `python.flask.security.xss.audit.explicit-unescape-with-markup.explicit-unescape-with-markup` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "4d5d8f0432d7",
+      "node_id": "controllable_source",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "静态数据流发现输入源进入危险操作：value(function_parameter)。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "4d5d8f0432d7",
+      "node_id": "controllable_source",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "静态数据流发现输入源进入危险操作：value(function_parameter)。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "4d5d8f0432d7",
+      "node_id": "controllable_source",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "静态数据流发现输入源进入危险操作：value(function_parameter)。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "050e588bcaf5",
+      "node_id": "location",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "src/flask/scaffold.py:873",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "050e588bcaf5",
+      "node_id": "risky_sink",
+      "status": "Supported",
+      "producer": "semgrep",
+      "evidence": "Semgrep rule `python.lang.security.audit.non-literal-import.non-literal-import` matched this code location.",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "050e588bcaf5",
+      "node_id": "controllable_source",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "静态数据流发现输入源进入危险操作：f(function_parameter)。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "050e588bcaf5",
+      "node_id": "controllable_source",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "静态数据流发现输入源进入危险操作：f(function_parameter)。",
+      "cost": "low",
+      "reproducible": true
+    },
+    {
+      "finding_id": "050e588bcaf5",
+      "node_id": "controllable_source",
+      "status": "Supported",
+      "producer": "data-flow-agent",
+      "evidence": "静态数据流发现输入源进入危险操作：loader(function_parameter)。",
+      "cost": "low",
+      "reproducible": true
+    }
+  ],
+  "iterations": [],
+  "search_results": [],
+  "filtering_stats": {},
+  "llm_budget": {
+    "total_calls": 0,
+    "total_cost_cny": 0.0,
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "soft_limit_cny": 120.0,
+    "hard_limit_cny": 150.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {},
+    "by_role": {}
+  },
+  "transition_log": [],
+  "memory_hits": []
+}

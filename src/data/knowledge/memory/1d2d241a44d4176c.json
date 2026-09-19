@@ -1,0 +1,3909 @@
+{
+  "project_fingerprint": "1d2d241a44d4176c",
+  "project_root": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\datasets\\ground-truth\\checkouts\\gogs-patched",
+  "scan_timestamp": "2026-07-16T17:48:19.237957+00:00",
+  "mode": "research",
+  "languages": {
+    "Go": 283,
+    "JavaScript": 168,
+    "SQL": 1,
+    "Shell": 4
+  },
+  "frameworks": [],
+  "source_file_count": 456,
+  "confirmed_findings": [],
+  "rejected_findings": [],
+  "pending_findings": [
+    {
+      "finding_id": "23fd0d5ec759",
+      "category": "security",
+      "severity": "Critical",
+      "file_path": "internal/route/repo/http.go",
+      "line": 299,
+      "title": "This command depends on a [user-provided value](1)."
+    },
+    {
+      "finding_id": "b9b7655d722c",
+      "category": "security",
+      "severity": "High",
+      "file_path": "internal/cmd/web.go",
+      "line": 318,
+      "title": "This path depends on a [user-provided value](1)."
+    },
+    {
+      "finding_id": "1b2584fdd7e3",
+      "category": "security",
+      "severity": "High",
+      "file_path": "internal/cryptoutil/md5.go",
+      "line": 20,
+      "title": "[Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash function.\n[Sensitive data (password)](2) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash function."
+    },
+    {
+      "finding_id": "44ebf2ea0850",
+      "category": "security",
+      "severity": "High",
+      "file_path": "internal/cryptoutil/sha.go",
+      "line": 23,
+      "title": "[Sensitive data (password)](1) is used in a hashing algorithm (SHA256) that is insecure for password hashing, since it is not a computationally expensive hash function.\n[Sensitive data (password)](2) is used in a hashing algorithm (SHA256) that is insecure for password hashing, since it is not a computationally expensive hash function."
+    },
+    {
+      "finding_id": "5b0067e3fc95",
+      "category": "security",
+      "severity": "High",
+      "file_path": "internal/db/wiki.go",
+      "line": 185,
+      "title": "This path depends on a [user-provided value](1)."
+    },
+    {
+      "finding_id": "857492fa143b",
+      "category": "security",
+      "severity": "High",
+      "file_path": "internal/route/repo/http.go",
+      "line": 386,
+      "title": "This path depends on a [user-provided value](1)."
+    },
+    {
+      "finding_id": "d6f30e8826f0",
+      "category": "security",
+      "severity": "High",
+      "file_path": "internal/tool/tool.go",
+      "line": 118,
+      "title": "[Sensitive data (password)](1) is used in a hashing algorithm (SHA1) that is insecure for password hashing, since it is not a computationally expensive hash function.\n[Sensitive data (password)](2) is used in a hashing algorithm (SHA1) that is insecure for password hashing, since it is not a computationally expensive hash function.\n[Sensitive data (password)](3) is used in a hashing algorithm (SHA1) that is insecure for password hashing, since it is not a computationally expensive hash function.\n[Sensitive data (password)](4) is used in a hashing algorithm (SHA1) that is insecure for password hashing, since it is not a computationally expensive hash function."
+    },
+    {
+      "finding_id": "59a917099235",
+      "category": "security",
+      "severity": "High",
+      "file_path": "public/js/gogs.js",
+      "line": 246,
+      "title": "[DOM text](1) is reinterpreted as HTML without escaping meta-characters."
+    },
+    {
+      "finding_id": "9e5cde92a587",
+      "category": "security",
+      "severity": "High",
+      "file_path": "public/js/gogs.js",
+      "line": 257,
+      "title": "[DOM text](1) is reinterpreted as HTML without escaping meta-characters."
+    },
+    {
+      "finding_id": "fbfb8e5847c6",
+      "category": "security",
+      "severity": "High",
+      "file_path": "public/js/gogs.js",
+      "line": 860,
+      "title": "[DOM text](1) is reinterpreted as HTML without escaping meta-characters."
+    },
+    {
+      "finding_id": "a4a91f75c944",
+      "category": "GoSec G402",
+      "severity": "High",
+      "file_path": "internal/cmd/hook.go",
+      "line": 243,
+      "title": "TLS InsecureSkipVerify set true."
+    },
+    {
+      "finding_id": "9282dc8117de",
+      "category": "GoSec G402",
+      "severity": "High",
+      "file_path": "internal/cmd/web.go",
+      "line": 732,
+      "title": "TLS MinVersion too low."
+    },
+    {
+      "finding_id": "996c04b441bb",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/sha.go",
+      "line": 14,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "a378c44a5bbe",
+      "category": "security",
+      "severity": "High",
+      "file_path": "internal/cmd/hook.go",
+      "line": 243,
+      "title": "InsecureSkipVerify should not be used in production code."
+    },
+    {
+      "finding_id": "ed951fd306bf",
+      "category": "GoSec G404",
+      "severity": "High",
+      "file_path": "internal/avatar/avatar.go",
+      "line": 24,
+      "title": "Use of weak random number generator (math/rand or math/rand/v2 instead of crypto/rand)"
+    },
+    {
+      "finding_id": "97b1d35edcf4",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/cmd/hook.go",
+      "line": 146,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "cd63f13b2eea",
+      "category": "GoSec G204",
+      "severity": "Medium",
+      "file_path": "internal/cmd/hook.go",
+      "line": 146,
+      "title": "Subprocess launched with variable"
+    },
+    {
+      "finding_id": "72f0543b4401",
+      "category": "GoSec G204",
+      "severity": "Medium",
+      "file_path": "internal/cmd/hook.go",
+      "line": 178,
+      "title": "Subprocess launched with a potential tainted input or cmd arguments"
+    },
+    {
+      "finding_id": "8c8a5aa48efe",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/cmd/hook.go",
+      "line": 180,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "9b6217d59fae",
+      "category": "GoSec G204",
+      "severity": "Medium",
+      "file_path": "internal/cmd/hook.go",
+      "line": 180,
+      "title": "Subprocess launched with variable"
+    },
+    {
+      "finding_id": "a168a3b0aa66",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/cmd/hook.go",
+      "line": 264,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "519e11acc734",
+      "category": "GoSec G204",
+      "severity": "Medium",
+      "file_path": "internal/cmd/hook.go",
+      "line": 264,
+      "title": "Subprocess launched with variable"
+    },
+    {
+      "finding_id": "d35d6dc4d622",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/cmd/import.go",
+      "line": 79,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "08cc348466af",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/cmd/import.go",
+      "line": 84,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "7b5db5ae429f",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/cmd/restore.go",
+      "line": 134,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "4dee3811bb98",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/cmd/serv.go",
+      "line": 260,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "291ddeb9129a",
+      "category": "GoSec G204",
+      "severity": "Medium",
+      "file_path": "internal/cmd/serv.go",
+      "line": 260,
+      "title": "Subprocess launched with a potential tainted input or cmd arguments"
+    },
+    {
+      "finding_id": "e34a6c751111",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/cmd/serv.go",
+      "line": 262,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "1359b07b940f",
+      "category": "GoSec G204",
+      "severity": "Medium",
+      "file_path": "internal/cmd/serv.go",
+      "line": 262,
+      "title": "Subprocess launched with variable"
+    },
+    {
+      "finding_id": "7097162ceedb",
+      "category": "GoSec G114",
+      "severity": "Medium",
+      "file_path": "internal/cmd/web.go",
+      "line": 716,
+      "title": "Use of net/http serve function that has no support for setting timeouts"
+    },
+    {
+      "finding_id": "58d8cdcb2c9b",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/cmd/web.go",
+      "line": 733,
+      "title": "integer overflow conversion int -> uint16"
+    },
+    {
+      "finding_id": "0536a6d0e24a",
+      "category": "GoSec G114",
+      "severity": "Medium",
+      "file_path": "internal/cmd/web.go",
+      "line": 770,
+      "title": "Use of net/http serve function that has no support for setting timeouts"
+    },
+    {
+      "finding_id": "b9dd7a9459c1",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/conf/conf.go",
+      "line": 131,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "6757c5e33bd9",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/conf/log.go",
+      "line": 91,
+      "title": "integer overflow conversion int -> uint"
+    },
+    {
+      "finding_id": "f1a4c2d63d87",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/conf/log.go",
+      "line": 145,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "7bd8b60fe522",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/context/notice.go",
+      "line": 27,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "2d0feea2f193",
+      "category": "GoSec G501",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/md5.go",
+      "line": 8,
+      "title": "Blocklisted import crypto/md5: weak cryptographic primitive"
+    },
+    {
+      "finding_id": "741bdb0781c0",
+      "category": "GoSec G401",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/md5.go",
+      "line": 19,
+      "title": "Use of weak cryptographic primitive"
+    },
+    {
+      "finding_id": "fe8ea9c80513",
+      "category": "GoSec G505",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/sha.go",
+      "line": 8,
+      "title": "Blocklisted import crypto/sha1: weak cryptographic primitive"
+    },
+    {
+      "finding_id": "9b1f60419fb5",
+      "category": "GoSec G401",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/sha.go",
+      "line": 15,
+      "title": "Use of weak cryptographic primitive"
+    },
+    {
+      "finding_id": "df41c48cb0b9",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/attachment.go",
+      "line": 64,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "5f6c5dc678c4",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/db/attachment.go",
+      "line": 68,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "c165bcf1ac46",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/backup.go",
+      "line": 35,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "807ba4076775",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/db/backup.go",
+      "line": 59,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "532854a4467a",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/db/backup.go",
+      "line": 126,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "8626dba56d5a",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/db/backup.go",
+      "line": 168,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "4f72388e9505",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/db/backup.go",
+      "line": 264,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "a3c88e2331ab",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/models.go",
+      "line": 103,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "c2628f26963e",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/org.go",
+      "line": 170,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "d7ec3685232d",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/public_keys.go",
+      "line": 47,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "5c6bd54b4654",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/db/public_keys.go",
+      "line": 53,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "fdb608ebbf9f",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/pull.go",
+      "line": 224,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "9a3f21cf815a",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/repo.go",
+      "line": 333,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "bc8e4764b562",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/repo.go",
+      "line": 708,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "40a0bfd4f3c7",
+      "category": "GoSec G306",
+      "severity": "Medium",
+      "file_path": "internal/db/repo.go",
+      "line": 711,
+      "title": "Expect WriteFile permissions to be 0600 or less"
+    },
+    {
+      "finding_id": "a81f04746671",
+      "category": "GoSec G306",
+      "severity": "Medium",
+      "file_path": "internal/db/repo.go",
+      "line": 901,
+      "title": "Expect WriteFile permissions to be 0600 or less"
+    },
+    {
+      "finding_id": "18cdb3086e8e",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/db/repo.go",
+      "line": 976,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "524d2c8174a2",
+      "category": "GoSec G306",
+      "severity": "Medium",
+      "file_path": "internal/db/repo.go",
+      "line": 1001,
+      "title": "Expect WriteFile permissions to be 0600 or less"
+    },
+    {
+      "finding_id": "04311959b3ca",
+      "category": "GoSec G306",
+      "severity": "Medium",
+      "file_path": "internal/db/repo.go",
+      "line": 1021,
+      "title": "Expect WriteFile permissions to be 0600 or less"
+    },
+    {
+      "finding_id": "676549f5975b",
+      "category": "GoSec G306",
+      "severity": "Medium",
+      "file_path": "internal/db/repo.go",
+      "line": 1034,
+      "title": "Expect WriteFile permissions to be 0600 or less"
+    },
+    {
+      "finding_id": "e651323da549",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/repo.go",
+      "line": 1072,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "9e8e8df32f83",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/repo.go",
+      "line": 1477,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "c737ee3c7241",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/db/repo.go",
+      "line": 1593,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "043a0fb1da1d",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/db/repo.go",
+      "line": 1928,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "6afcb1a9ea04",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/repo_editor.go",
+      "line": 186,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "65a0210053ff",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/repo_editor.go",
+      "line": 261,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "9bf43f4a771d",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/repo_editor.go",
+      "line": 418,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "12028df51306",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/db/repo_editor.go",
+      "line": 422,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "136bdebd385d",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/repo_editor.go",
+      "line": 571,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "1e573f96cafc",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/db/ssh_key.go",
+      "line": 330,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "6769fd69b200",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/ssh_key.go",
+      "line": 378,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "15490095e49d",
+      "category": "GoSec G306",
+      "severity": "Medium",
+      "file_path": "internal/db/ssh_key.go",
+      "line": 379,
+      "title": "Expect WriteFile permissions to be 0600 or less"
+    },
+    {
+      "finding_id": "32ee4abdbb1d",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/db/ssh_key.go",
+      "line": 529,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "c30e0ad6ca7c",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/db/ssh_key.go",
+      "line": 532,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "159d7765d69a",
+      "category": "GoSec G306",
+      "severity": "Medium",
+      "file_path": "internal/db/wiki.go",
+      "line": 136,
+      "title": "Expect WriteFile permissions to be 0600 or less"
+    },
+    {
+      "finding_id": "ed80b0bf5c7f",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/httplib/httplib.go",
+      "line": 270,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "65a35fe43220",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/httplib/httplib.go",
+      "line": 397,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "73c521ba761b",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/lfsutil/storage.go",
+      "line": 75,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "457df0b1b714",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/lfsutil/storage.go",
+      "line": 79,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "43639f4f97c2",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/lfsutil/storage.go",
+      "line": 98,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "94d51f5ebb3b",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/process/manager.go",
+      "line": 86,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "5ed00ea83610",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 81,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "6cb33dafedba",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 82,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "df2f63bf5237",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 83,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "5620cd76c185",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 88,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "01bd91f64d70",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 89,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "912673a70cc0",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 90,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "54a6c101b6ce",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 91,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "06ccc98945c7",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 92,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "57d9638ab571",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 95,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "bf706586cc9c",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 96,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "aa2f68842f75",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 97,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "5bc8d142941d",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 98,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "114faa229461",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 99,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "8480f246eccd",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 100,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "c676b659947e",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 101,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "da8fdc1f13af",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 102,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "c5287cdf835c",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 103,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "edffd64fdb07",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 105,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "1818881c6367",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/route/admin/admin.go",
+      "line": 106,
+      "title": "integer overflow conversion uint64 -> int64"
+    },
+    {
+      "finding_id": "db568eba4d6e",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/route/install.go",
+      "line": 246,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "7563dc72ec61",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/route/install.go",
+      "line": 254,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "b53c2f53e4bc",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/route/install.go",
+      "line": 378,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "4196fdf0e3c1",
+      "category": "GoSec G204",
+      "severity": "Medium",
+      "file_path": "internal/route/repo/http.go",
+      "line": 259,
+      "title": "Subprocess launched with a potential tainted input or cmd arguments"
+    },
+    {
+      "finding_id": "add01455a0ad",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/route/repo/repo.go",
+      "line": 299,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "bf6ba97a09ca",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/ssh/ssh.go",
+      "line": 66,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "5e3dc2edc701",
+      "category": "GoSec G204",
+      "severity": "Medium",
+      "file_path": "internal/ssh/ssh.go",
+      "line": 66,
+      "title": "Subprocess launched with a potential tainted input or cmd arguments"
+    },
+    {
+      "finding_id": "11b210c5951c",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/ssh/ssh.go",
+      "line": 181,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "e3d7ec81eee6",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/ssh/ssh.go",
+      "line": 204,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "17bc6a6166e0",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "internal/testutil/exec.go",
+      "line": 22,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "1cc6ebdecbf7",
+      "category": "GoSec G204",
+      "severity": "Medium",
+      "file_path": "internal/testutil/exec.go",
+      "line": 22,
+      "title": "Subprocess launched with a potential tainted input or cmd arguments"
+    },
+    {
+      "finding_id": "bdab957c3a77",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/testutil/golden.go",
+      "line": 42,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "44bcfdf96cf2",
+      "category": "GoSec G306",
+      "severity": "Medium",
+      "file_path": "internal/testutil/golden.go",
+      "line": 47,
+      "title": "Expect WriteFile permissions to be 0600 or less"
+    },
+    {
+      "finding_id": "8be43200677d",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/testutil/golden.go",
+      "line": 53,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "b8ced9cdf5d9",
+      "category": "GoSec G115",
+      "severity": "High",
+      "file_path": "internal/tool/file.go",
+      "line": 56,
+      "title": "integer overflow conversion int64 -> uint64"
+    },
+    {
+      "finding_id": "7cc404752d9f",
+      "category": "GoSec G505",
+      "severity": "Medium",
+      "file_path": "internal/tool/tool.go",
+      "line": 8,
+      "title": "Blocklisted import crypto/sha1: weak cryptographic primitive"
+    },
+    {
+      "finding_id": "a6ce5ff850ed",
+      "category": "GoSec G401",
+      "severity": "Medium",
+      "file_path": "internal/tool/tool.go",
+      "line": 117,
+      "title": "Use of weak cryptographic primitive"
+    },
+    {
+      "finding_id": "e581b14f739a",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/userutil/userutil.go",
+      "line": 71,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "05d7cc3d92f7",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/userutil/userutil.go",
+      "line": 76,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "ef7cc339aca6",
+      "category": "GoSec G301",
+      "severity": "Medium",
+      "file_path": "internal/userutil/userutil.go",
+      "line": 96,
+      "title": "Expect directory permissions to be 0750 or less"
+    },
+    {
+      "finding_id": "21bcf279134f",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "internal/userutil/userutil.go",
+      "line": 101,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "6f1e37e52b72",
+      "category": "GoSec G304",
+      "severity": "Medium",
+      "file_path": "templates/embed.go",
+      "line": 76,
+      "title": "Potential file inclusion via variable"
+    },
+    {
+      "finding_id": "70b66a0e9f24",
+      "category": "GoSec G402",
+      "severity": "High",
+      "file_path": "internal/auth/github/config.go",
+      "line": 31,
+      "title": "TLS InsecureSkipVerify may be true."
+    },
+    {
+      "finding_id": "6d2fc3d0b83c",
+      "category": "GoSec G402",
+      "severity": "High",
+      "file_path": "internal/auth/ldap/config.go",
+      "line": 161,
+      "title": "TLS InsecureSkipVerify may be true."
+    },
+    {
+      "finding_id": "ec783dbc2b19",
+      "category": "GoSec G402",
+      "severity": "High",
+      "file_path": "internal/auth/smtp/config.go",
+      "line": 41,
+      "title": "TLS InsecureSkipVerify may be true."
+    },
+    {
+      "finding_id": "7329f6c79b42",
+      "category": "GoSec G104",
+      "severity": "Low",
+      "file_path": "internal/db/repo.go",
+      "line": 1596,
+      "title": "Errors unhandled"
+    },
+    {
+      "finding_id": "29e4b54bfd6c",
+      "category": "GoSec G104",
+      "severity": "Low",
+      "file_path": "internal/db/repo.go",
+      "line": 1935,
+      "title": "Errors unhandled"
+    },
+    {
+      "finding_id": "b3113c316758",
+      "category": "GoSec G402",
+      "severity": "High",
+      "file_path": "internal/db/webhook.go",
+      "line": 718,
+      "title": "TLS InsecureSkipVerify may be true."
+    },
+    {
+      "finding_id": "0e944ce87620",
+      "category": "GoSec G101",
+      "severity": "High",
+      "file_path": "internal/email/email.go",
+      "line": 26,
+      "title": "Potential hardcoded credentials"
+    },
+    {
+      "finding_id": "71541b41dec4",
+      "category": "GoSec G402",
+      "severity": "High",
+      "file_path": "internal/email/message.go",
+      "line": 109,
+      "title": "TLS InsecureSkipVerify may be true."
+    },
+    {
+      "finding_id": "83d13ccda118",
+      "category": "GoSec G104",
+      "severity": "Low",
+      "file_path": "internal/lfsutil/storage.go",
+      "line": 68,
+      "title": "Errors unhandled"
+    },
+    {
+      "finding_id": "d00b8a5bf5a5",
+      "category": "GoSec G104",
+      "severity": "Low",
+      "file_path": "internal/route/lfs/basic.go",
+      "line": 85,
+      "title": "Errors unhandled"
+    },
+    {
+      "finding_id": "2c7f715a6a07",
+      "category": "GoSec G101",
+      "severity": "High",
+      "file_path": "internal/route/user/auth.go",
+      "line": 34,
+      "title": "Potential hardcoded credentials"
+    },
+    {
+      "finding_id": "7b4dae2bc39b",
+      "category": "GoSec G101",
+      "severity": "High",
+      "file_path": "internal/route/user/auth.go",
+      "line": 35,
+      "title": "Potential hardcoded credentials"
+    },
+    {
+      "finding_id": "865e4eed9403",
+      "category": "CWE-829: Inclusion of Functionality from Untrusted Control Sphere",
+      "severity": "Medium",
+      "file_path": ".github/dependabot.yml",
+      "line": 4,
+      "title": "This Dependabot configuration does not set a cooldown period. Newly published packages can be malicious or unstable. Add a `cooldown` block with `default-days: 7` to each `package-ecosystem` entry under `updates` to wait 7 days before proposing updates to newly published package versions. Reference: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown"
+    },
+    {
+      "finding_id": "76831584bb9d",
+      "category": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "severity": "Medium",
+      "file_path": "internal/db/backup.go",
+      "line": 224,
+      "title": "String-formatted SQL query detected. This could lead to SQL injection if the string is not sanitized properly. Audit this call to ensure the SQL is not manipulable by external data."
+    },
+    {
+      "finding_id": "d544cc94a5fa",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/email/email.go",
+      "line": 59,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "f4a2646d99cb",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/gitutil/diff.go",
+      "line": 36,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "334988ffa25e",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/gitutil/diff.go",
+      "line": 109,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "680fab5edadd",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "internal/route/api/v1/repo/repo.go",
+      "line": 166,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "c47066e34711",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "internal/route/api/v1/repo/repo.go",
+      "line": 271,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "38e30a802bf4",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/route/repo/view.go",
+      "line": 185,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "b5c993c2cbc6",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/route/repo/view.go",
+      "line": 191,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "12cc8697358b",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/route/user/setting.go",
+      "line": 432,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "8768ae90a25e",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/template/template.go",
+      "line": 141,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "4470159210b3",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/template/template.go",
+      "line": 145,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "106308b35720",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "internal/tool/tool.go",
+      "line": 305,
+      "title": "Found a formatted template string passed to 'template.HTML()'. 'template.HTML()' does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability."
+    },
+    {
+      "finding_id": "7b0928237b3b",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "templates/repo/diff/page.tmpl",
+      "line": 19,
+      "title": "Detected template variable interpolation in an HTML tag. This is potentially vulnerable to cross-site scripting (XSS) attacks because a malicious actor has control over HTML but without the need to use escaped characters. Use explicit tags instead."
+    },
+    {
+      "finding_id": "0345dd917c2a",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "internal/auth/github/config.go",
+      "line": 31,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "b8daa930f07d",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "internal/auth/ldap/config.go",
+      "line": 159,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "206095dc4eea",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "internal/auth/smtp/config.go",
+      "line": 40,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "5355e376b9fd",
+      "category": "CWE-338: Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)",
+      "severity": "Medium",
+      "file_path": "internal/avatar/avatar.go",
+      "line": 11,
+      "title": "Do not use `math/rand`. Use `crypto/rand` instead."
+    },
+    {
+      "finding_id": "ab4939628711",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "internal/cmd/hook.go",
+      "line": 242,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "75c94665b1f3",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "Medium",
+      "file_path": "internal/cmd/web.go",
+      "line": 716,
+      "title": "Found an HTTP server without TLS. Use 'http.ListenAndServeTLS' instead. See https://golang.org/pkg/net/http/#ListenAndServeTLS for more information."
+    },
+    {
+      "finding_id": "854db20a1c74",
+      "category": "GoSec G112",
+      "severity": "Medium",
+      "file_path": "internal/cmd/web.go",
+      "line": 730,
+      "title": "Potential Slowloris Attack because ReadHeaderTimeout is not configured in the http.Server"
+    },
+    {
+      "finding_id": "36d18443f518",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/md5.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "20361a3c3990",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/md5.go",
+      "line": 13,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "8ff5e58490ab",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/md5.go",
+      "line": 19,
+      "title": "Detected MD5 hash algorithm which is considered insecure. MD5 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "7d46f36e7212",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/cryptoutil/sha.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "43092e3a44ed",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/db/access_tokens.go",
+      "line": 104,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "778169441899",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/db/repo_editor.go",
+      "line": 61,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "1ea2061cc2e2",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/db/users.go",
+      "line": 414,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "5d46de5d3d60",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "internal/db/webhook.go",
+      "line": 718,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "5ba0b0e9fa7f",
+      "category": "GoSec G203",
+      "severity": "Medium",
+      "file_path": "internal/email/email.go",
+      "line": 59,
+      "title": "The used method does not auto-escape HTML. This can potentially lead to 'Cross-site Scripting' vulnerabilities, in case the attacker controls the input."
+    },
+    {
+      "finding_id": "cd876b45b3a6",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "internal/email/message.go",
+      "line": 108,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "47a8f18e79d3",
+      "category": "GoSec G203",
+      "severity": "Medium",
+      "file_path": "internal/gitutil/diff.go",
+      "line": 36,
+      "title": "The used method does not auto-escape HTML. This can potentially lead to 'Cross-site Scripting' vulnerabilities, in case the attacker controls the input."
+    },
+    {
+      "finding_id": "d9c98e25c0e6",
+      "category": "GoSec G203",
+      "severity": "Medium",
+      "file_path": "internal/gitutil/diff.go",
+      "line": 109,
+      "title": "The used method does not auto-escape HTML. This can potentially lead to 'Cross-site Scripting' vulnerabilities, in case the attacker controls the input."
+    },
+    {
+      "finding_id": "4c1a546c62f8",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/route/repo/tasks.go",
+      "line": 42,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "8cf09210dc4c",
+      "category": "GoSec G203",
+      "severity": "Medium",
+      "file_path": "internal/route/repo/view.go",
+      "line": 185,
+      "title": "The used method does not auto-escape HTML. This can potentially lead to 'Cross-site Scripting' vulnerabilities, in case the attacker controls the input."
+    },
+    {
+      "finding_id": "cf0a64d70f7d",
+      "category": "GoSec G203",
+      "severity": "Medium",
+      "file_path": "internal/route/repo/view.go",
+      "line": 191,
+      "title": "The used method does not auto-escape HTML. This can potentially lead to 'Cross-site Scripting' vulnerabilities, in case the attacker controls the input."
+    },
+    {
+      "finding_id": "865c546247ad",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/route/user/setting.go",
+      "line": 116,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "67f856e4c04c",
+      "category": "GoSec G203",
+      "severity": "Medium",
+      "file_path": "internal/route/user/setting.go",
+      "line": 432,
+      "title": "The used method does not auto-escape HTML. This can potentially lead to 'Cross-site Scripting' vulnerabilities, in case the attacker controls the input."
+    },
+    {
+      "finding_id": "ee7a6257c2f5",
+      "category": "GoSec G203",
+      "severity": "Medium",
+      "file_path": "internal/template/template.go",
+      "line": 141,
+      "title": "The used method does not auto-escape HTML. This can potentially lead to 'Cross-site Scripting' vulnerabilities, in case the attacker controls the input."
+    },
+    {
+      "finding_id": "e05eb142f179",
+      "category": "GoSec G203",
+      "severity": "Medium",
+      "file_path": "internal/template/template.go",
+      "line": 145,
+      "title": "The used method does not auto-escape HTML. This can potentially lead to 'Cross-site Scripting' vulnerabilities, in case the attacker controls the input."
+    },
+    {
+      "finding_id": "21520720c252",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/template/template.go",
+      "line": 154,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "9a96f64e2917",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/tool/tool.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "13f1e4253c6d",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "internal/tool/tool.go",
+      "line": 117,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "498856e93596",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "internal/tool/tool.go",
+      "line": 128,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "99c6fca6c96b",
+      "category": "GoSec G203",
+      "severity": "Medium",
+      "file_path": "internal/tool/tool.go",
+      "line": 305,
+      "title": "The used method does not auto-escape HTML. This can potentially lead to 'Cross-site Scripting' vulnerabilities, in case the attacker controls the input."
+    }
+  ],
+  "evidence_summary": [
+    {
+      "finding_id": "23fd0d5ec759",
+      "decision": "Likely",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "b9b7655d722c",
+      "decision": "Likely",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "1b2584fdd7e3",
+      "decision": "Likely",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "44ebf2ea0850",
+      "decision": "Likely",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "5b0067e3fc95",
+      "decision": "Likely",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "857492fa143b",
+      "decision": "Likely",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "d6f30e8826f0",
+      "decision": "Likely",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "59a917099235",
+      "decision": "Likely",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "9e5cde92a587",
+      "decision": "Likely",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "fbfb8e5847c6",
+      "decision": "Likely",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "a4a91f75c944",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "9282dc8117de",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "996c04b441bb",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "a378c44a5bbe",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "ed951fd306bf",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "97b1d35edcf4",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "cd63f13b2eea",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "72f0543b4401",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8c8a5aa48efe",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9b6217d59fae",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a168a3b0aa66",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "519e11acc734",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d35d6dc4d622",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "08cc348466af",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7b5db5ae429f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4dee3811bb98",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "291ddeb9129a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e34a6c751111",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1359b07b940f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7097162ceedb",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "58d8cdcb2c9b",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0536a6d0e24a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b9dd7a9459c1",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6757c5e33bd9",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f1a4c2d63d87",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7bd8b60fe522",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2d0feea2f193",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "741bdb0781c0",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "fe8ea9c80513",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9b1f60419fb5",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "df41c48cb0b9",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5f6c5dc678c4",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c165bcf1ac46",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "807ba4076775",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "532854a4467a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8626dba56d5a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4f72388e9505",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a3c88e2331ab",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c2628f26963e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d7ec3685232d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5c6bd54b4654",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "fdb608ebbf9f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9a3f21cf815a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "bc8e4764b562",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "40a0bfd4f3c7",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a81f04746671",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "18cdb3086e8e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "524d2c8174a2",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "04311959b3ca",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "676549f5975b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e651323da549",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9e8e8df32f83",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c737ee3c7241",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "043a0fb1da1d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6afcb1a9ea04",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "65a0210053ff",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9bf43f4a771d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "12028df51306",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "136bdebd385d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1e573f96cafc",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6769fd69b200",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "15490095e49d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "32ee4abdbb1d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c30e0ad6ca7c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "159d7765d69a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ed80b0bf5c7f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "65a35fe43220",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "73c521ba761b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "457df0b1b714",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "43639f4f97c2",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "94d51f5ebb3b",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5ed00ea83610",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6cb33dafedba",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "df2f63bf5237",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5620cd76c185",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "01bd91f64d70",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "912673a70cc0",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "54a6c101b6ce",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "06ccc98945c7",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "57d9638ab571",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "bf706586cc9c",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "aa2f68842f75",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5bc8d142941d",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "114faa229461",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8480f246eccd",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c676b659947e",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "da8fdc1f13af",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c5287cdf835c",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "edffd64fdb07",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1818881c6367",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "db568eba4d6e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7563dc72ec61",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b53c2f53e4bc",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4196fdf0e3c1",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "add01455a0ad",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "bf6ba97a09ca",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5e3dc2edc701",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "11b210c5951c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e3d7ec81eee6",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "17bc6a6166e0",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1cc6ebdecbf7",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "bdab957c3a77",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "44bcfdf96cf2",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8be43200677d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b8ced9cdf5d9",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7cc404752d9f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a6ce5ff850ed",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e581b14f739a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "05d7cc3d92f7",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ef7cc339aca6",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "21bcf279134f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6f1e37e52b72",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "70b66a0e9f24",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6d2fc3d0b83c",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ec783dbc2b19",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7329f6c79b42",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "29e4b54bfd6c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b3113c316758",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0e944ce87620",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "71541b41dec4",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "83d13ccda118",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d00b8a5bf5a5",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2c7f715a6a07",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7b4dae2bc39b",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "865e4eed9403",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "76831584bb9d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d544cc94a5fa",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f4a2646d99cb",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "334988ffa25e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "680fab5edadd",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c47066e34711",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "38e30a802bf4",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b5c993c2cbc6",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "12cc8697358b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8768ae90a25e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4470159210b3",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "106308b35720",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7b0928237b3b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0345dd917c2a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b8daa930f07d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "206095dc4eea",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5355e376b9fd",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ab4939628711",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "75c94665b1f3",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "854db20a1c74",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "36d18443f518",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "20361a3c3990",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "8ff5e58490ab",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7d46f36e7212",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "43092e3a44ed",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "778169441899",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "1ea2061cc2e2",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "5d46de5d3d60",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5ba0b0e9fa7f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "cd876b45b3a6",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "47a8f18e79d3",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d9c98e25c0e6",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4c1a546c62f8",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "8cf09210dc4c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "cf0a64d70f7d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "865c546247ad",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "67f856e4c04c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ee7a6257c2f5",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e05eb142f179",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "21520720c252",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "9a96f64e2917",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "13f1e4253c6d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "498856e93596",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "99c6fca6c96b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "23fd0d5ec759",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。"
+    },
+    {
+      "finding_id": "b9b7655d722c",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。"
+    },
+    {
+      "finding_id": "1b2584fdd7e3",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。"
+    },
+    {
+      "finding_id": "44ebf2ea0850",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。"
+    },
+    {
+      "finding_id": "5b0067e3fc95",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。"
+    },
+    {
+      "finding_id": "857492fa143b",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。"
+    },
+    {
+      "finding_id": "d6f30e8826f0",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。"
+    },
+    {
+      "finding_id": "59a917099235",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。"
+    },
+    {
+      "finding_id": "9e5cde92a587",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。"
+    },
+    {
+      "finding_id": "fbfb8e5847c6",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。"
+    },
+    {
+      "finding_id": "a4a91f75c944",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "9282dc8117de",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "996c04b441bb",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "a378c44a5bbe",
+      "recommendation": "复核跨文件调用链、数据源到危险 sink 的可达性，并优先采用参数化、白名单校验或安全 API。"
+    },
+    {
+      "finding_id": "ed951fd306bf",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "97b1d35edcf4",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "cd63f13b2eea",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "72f0543b4401",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "8c8a5aa48efe",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "9b6217d59fae",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "a168a3b0aa66",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "519e11acc734",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "d35d6dc4d622",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "08cc348466af",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "7b5db5ae429f",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "4dee3811bb98",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "291ddeb9129a",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "e34a6c751111",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1359b07b940f",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "7097162ceedb",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "58d8cdcb2c9b",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "0536a6d0e24a",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "b9dd7a9459c1",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "6757c5e33bd9",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "f1a4c2d63d87",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "7bd8b60fe522",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "2d0feea2f193",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "741bdb0781c0",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "fe8ea9c80513",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "9b1f60419fb5",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "df41c48cb0b9",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "5f6c5dc678c4",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "c165bcf1ac46",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "807ba4076775",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "532854a4467a",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "8626dba56d5a",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "4f72388e9505",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "a3c88e2331ab",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "c2628f26963e",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "d7ec3685232d",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "5c6bd54b4654",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "fdb608ebbf9f",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "9a3f21cf815a",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "bc8e4764b562",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "40a0bfd4f3c7",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "a81f04746671",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "18cdb3086e8e",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "524d2c8174a2",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "04311959b3ca",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "676549f5975b",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "e651323da549",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "9e8e8df32f83",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "c737ee3c7241",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "043a0fb1da1d",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "6afcb1a9ea04",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "65a0210053ff",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "9bf43f4a771d",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "12028df51306",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "136bdebd385d",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "1e573f96cafc",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "6769fd69b200",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "15490095e49d",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "32ee4abdbb1d",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "c30e0ad6ca7c",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "159d7765d69a",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "ed80b0bf5c7f",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "65a35fe43220",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "73c521ba761b",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "457df0b1b714",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "43639f4f97c2",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "94d51f5ebb3b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5ed00ea83610",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "6cb33dafedba",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "df2f63bf5237",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "5620cd76c185",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "01bd91f64d70",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "912673a70cc0",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "54a6c101b6ce",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "06ccc98945c7",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "57d9638ab571",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "bf706586cc9c",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "aa2f68842f75",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "5bc8d142941d",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "114faa229461",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "8480f246eccd",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "c676b659947e",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "da8fdc1f13af",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "c5287cdf835c",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "edffd64fdb07",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "1818881c6367",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "db568eba4d6e",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "7563dc72ec61",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "b53c2f53e4bc",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "4196fdf0e3c1",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "add01455a0ad",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "bf6ba97a09ca",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5e3dc2edc701",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "11b210c5951c",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "e3d7ec81eee6",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "17bc6a6166e0",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1cc6ebdecbf7",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "bdab957c3a77",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "44bcfdf96cf2",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "8be43200677d",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "b8ced9cdf5d9",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "7cc404752d9f",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "a6ce5ff850ed",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "e581b14f739a",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "05d7cc3d92f7",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "ef7cc339aca6",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "21bcf279134f",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "6f1e37e52b72",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "70b66a0e9f24",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "6d2fc3d0b83c",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "ec783dbc2b19",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "7329f6c79b42",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "29e4b54bfd6c",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "b3113c316758",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "0e944ce87620",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "71541b41dec4",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "83d13ccda118",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "d00b8a5bf5a5",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "2c7f715a6a07",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "7b4dae2bc39b",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "865e4eed9403",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "76831584bb9d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "d544cc94a5fa",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f4a2646d99cb",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "334988ffa25e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "680fab5edadd",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c47066e34711",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "38e30a802bf4",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b5c993c2cbc6",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "12cc8697358b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "8768ae90a25e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4470159210b3",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "106308b35720",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7b0928237b3b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0345dd917c2a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b8daa930f07d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "206095dc4eea",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5355e376b9fd",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ab4939628711",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "75c94665b1f3",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "854db20a1c74",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "36d18443f518",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "20361a3c3990",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "8ff5e58490ab",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7d46f36e7212",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "43092e3a44ed",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "778169441899",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "1ea2061cc2e2",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "5d46de5d3d60",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5ba0b0e9fa7f",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "cd876b45b3a6",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "47a8f18e79d3",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "d9c98e25c0e6",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "4c1a546c62f8",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "8cf09210dc4c",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "cf0a64d70f7d",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "865c546247ad",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "67f856e4c04c",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "ee7a6257c2f5",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "e05eb142f179",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    },
+    {
+      "finding_id": "21520720c252",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "9a96f64e2917",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "13f1e4253c6d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "498856e93596",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "99c6fca6c96b",
+      "recommendation": "复核该 Go 代码路径，按 gosec 建议修复。"
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 362,
+    "total_cost_cny": 3.4965,
+    "total_input_tokens": 778727,
+    "total_output_tokens": 193405,
+    "soft_limit_cny": 40.0,
+    "hard_limit_cny": 50.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {
+      "deepseek-v4-pro": {
+        "calls": 362,
+        "input_tokens": 778727,
+        "output_tokens": 193405,
+        "cost_cny": 3.4965
+      }
+    },
+    "by_role": {
+      "deepseek:auditor": {
+        "calls": 58,
+        "input_tokens": 46254,
+        "output_tokens": 19256,
+        "cost_cny": 0.2543
+      },
+      "deepseek:critic": {
+        "calls": 159,
+        "input_tokens": 322941,
+        "output_tokens": 107482,
+        "cost_cny": 1.6137
+      },
+      "deepseek:judge": {
+        "calls": 145,
+        "input_tokens": 409532,
+        "output_tokens": 66667,
+        "cost_cny": 1.6285
+      }
+    }
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T17:07:49.676543+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 179 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T17:38:12.878521+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T17:38:12.879880+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 179, ledger entries: 444",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T17:48:19.232425+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T17:48:19.233370+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T17:48:19.233381+00:00"
+    }
+  ]
+}

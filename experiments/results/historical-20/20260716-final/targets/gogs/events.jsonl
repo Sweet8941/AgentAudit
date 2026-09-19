@@ -1,0 +1,11 @@
+2026-07-16T01:20:02 batch-agent:started Starting target Gogs.
+2026-07-16T01:20:02 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\gogs-main.
+2026-07-16T01:20:20 recon-agent:completed Detected 440 source files.
+2026-07-16T01:20:20 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:20:39 scanner-agent:completed rule-based-scanner finished with 92 finding(s) in 19.19s. Rule scanner completed with 92 finding(s).
+2026-07-16T01:20:39 scanner-agent:started semgrep started.
+2026-07-16T01:21:44 scanner-agent:completed semgrep finished with 296 finding(s) in 64.49s. Semgrep completed with 296 finding(s).
+2026-07-16T01:21:44 scanner-agent:started gitleaks started.
+2026-07-16T01:21:45 scanner-agent:completed gitleaks finished with 0 finding(s) in 1.52s. Gitleaks completed with 0 finding(s).
+2026-07-16T01:21:45 filter-agent:completed Raw findings: 388, After filtering: 88, After dedup: 85, Security: 83, Quality: 2
+2026-07-16T01:21:46 batch-agent:completed Gogs completed with 83 finding(s).

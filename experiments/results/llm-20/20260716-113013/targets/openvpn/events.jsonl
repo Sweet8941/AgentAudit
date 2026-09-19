@@ -1,0 +1,49 @@
+2026-07-16T11:30:14 batch-agent:started Starting target OpenVPN.
+2026-07-16T11:30:15 memory-agent:retrieved Retrieved historical audit memory: 224 findings from 2026-07-16T03:20:57.375640+00:00. Confirmed: 0, Rejected: 0, Pending: 224.
+2026-07-16T11:30:15 recon-agent:started Analyzing repository E:\Code\semester6\AgentAudit\test\openvpn-master.
+2026-07-16T11:30:17 recon-agent:completed Detected 298 source files, 3 entry points, languages={'C': 140, 'C/C++': 138, 'Python': 6, 'Shell': 14}.
+2026-07-16T11:30:17 scanner-agent:started rule-based-scanner started.
+2026-07-16T11:30:20 scanner-agent:completed rule-based-scanner finished with 213 finding(s) in 3.33s. Rule scanner completed with 213 finding(s).
+2026-07-16T11:30:20 scanner-agent:started semgrep started.
+2026-07-16T11:30:38 scanner-agent:completed semgrep finished with 38 finding(s) in 17.79s. Semgrep completed with 38 finding(s).
+2026-07-16T11:30:38 scanner-agent:started gitleaks started.
+2026-07-16T11:30:39 scanner-agent:completed gitleaks finished with 15 finding(s) in 0.96s. Gitleaks completed with 15 finding(s).
+2026-07-16T11:30:39 filter-agent:completed Raw findings: 266, After filtering: 224, After dedup: 224, Security: 224, Quality: 0
+2026-07-16T11:30:39 evidence-planner:started Iterative evidence loop for 224 findings (budget: 3/finding, 15 total).
+2026-07-16T11:32:46 evidence-planner:iteration 1d8587cf80f5 iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration 1a8adb241689 iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration 98bd1cec4499 iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration d0b1c4ae1e2e iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration 209b274a47fb iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration ce72a722136b iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration e45fb97b3394 iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration 5ddf85ba09bf iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration e3c8426eaee9 iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration 599d548bbf06 iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration 0807a6aae4e1 iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration bd5ba15a0fd7 iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration 991cea440e7c iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration 879257d7f70f iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:iteration 8a371687be54 iter 1: safe_validation → verification
+2026-07-16T11:32:46 evidence-planner:completed Iterative loop done: 15 iterations, 3 reviews, 15 validations.
+2026-07-16T11:32:46 evidence-planner:search-capped Finite-depth search capped at 3 of 37 eligible candidates.
+2026-07-16T11:32:46 beam-search:started Beam Search for 1a8adb241689 (severity=High, coverage=0.40).
+2026-07-16T11:32:46 beam-search:expand 1a8adb241689 d1: safe_validation
+2026-07-16T11:32:46 beam-search:completed 1a8adb241689: not converged, reward=-0.5, coverage=0.40, path=['safe_validation'].
+2026-07-16T11:32:46 mcts:started MCTS for 1a8adb241689 (severity=High, coverage=0.40).
+2026-07-16T11:32:46 mcts:expand 1a8adb241689 sim 1 d1: safe_validation
+2026-07-16T11:32:46 mcts:completed 1a8adb241689: not converged, reward=-0.5, coverage=0.40, path=['safe_validation'].
+2026-07-16T11:32:46 beam-search:started Beam Search for 98bd1cec4499 (severity=High, coverage=0.40).
+2026-07-16T11:32:46 beam-search:expand 98bd1cec4499 d1: safe_validation
+2026-07-16T11:32:46 beam-search:completed 98bd1cec4499: not converged, reward=-0.5, coverage=0.40, path=['safe_validation'].
+2026-07-16T11:32:46 mcts:started MCTS for 98bd1cec4499 (severity=High, coverage=0.40).
+2026-07-16T11:32:46 mcts:expand 98bd1cec4499 sim 1 d1: safe_validation
+2026-07-16T11:32:46 mcts:completed 98bd1cec4499: not converged, reward=-0.5, coverage=0.40, path=['safe_validation'].
+2026-07-16T11:32:46 beam-search:started Beam Search for d0b1c4ae1e2e (severity=High, coverage=0.40).
+2026-07-16T11:32:46 beam-search:expand d0b1c4ae1e2e d1: safe_validation
+2026-07-16T11:32:46 beam-search:completed d0b1c4ae1e2e: not converged, reward=-0.5, coverage=0.40, path=['safe_validation'].
+2026-07-16T11:32:46 mcts:started MCTS for d0b1c4ae1e2e (severity=High, coverage=0.40).
+2026-07-16T11:32:46 mcts:expand d0b1c4ae1e2e sim 1 d1: safe_validation
+2026-07-16T11:32:46 mcts:completed d0b1c4ae1e2e: not converged, reward=-0.5, coverage=0.40, path=['safe_validation'].
+2026-07-16T11:32:46 memory-agent:completed Audit memory saved to E:\Code\semester6\AgentAudit\1\AgentAudit\src\data\knowledge\memory\58adfc55223a4c50.json
+2026-07-16T11:32:49 batch-agent:completed OpenVPN completed with 224 finding(s).

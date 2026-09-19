@@ -1,0 +1,67 @@
+2026-07-16T12:05:26 batch-agent:started Starting target WordPress Develop.
+2026-07-16T12:05:26 memory-agent:retrieved Retrieved historical audit memory: 446 findings from 2026-07-16T04:02:32.010858+00:00. Confirmed: 0, Rejected: 2, Pending: 444.
+2026-07-16T12:05:26 recon-agent:started Analyzing repository E:\Code\semester6\AgentAudit\test\wordpress-develop-trunk.
+2026-07-16T12:05:43 recon-agent:completed Detected 2757 source files, 300 entry points, languages={'JavaScript': 313, 'PHP': 2439, 'Python': 2, 'SQL': 1, 'Shell': 2}.
+2026-07-16T12:05:43 scanner-agent:started rule-based-scanner started.
+2026-07-16T12:06:07 scanner-agent:completed rule-based-scanner finished with 300 finding(s) in 24.58s. Rule scanner completed with 300 finding(s).
+2026-07-16T12:06:07 scanner-agent:started semgrep started.
+2026-07-16T12:07:29 scanner-agent:completed semgrep finished with 228 finding(s) in 81.50s. Semgrep completed with 228 finding(s).
+2026-07-16T12:07:29 scanner-agent:started gitleaks started.
+2026-07-16T12:07:31 scanner-agent:completed gitleaks finished with 1 finding(s) in 2.61s. Gitleaks completed with 1 finding(s).
+2026-07-16T12:07:32 filter-agent:completed Raw findings: 529, After filtering: 474, After dedup: 451, Security: 441, Quality: 10
+2026-07-16T12:07:32 evidence-planner:started Iterative evidence loop for 441 findings (budget: 3/finding, 15 total).
+2026-07-16T12:09:37 evidence-planner:iteration f9a15bcf619b iter 1: ast_analysis → controllable_source
+2026-07-16T12:09:37 evidence-planner:iteration 9518af0d65d9 iter 1: ast_analysis → controllable_source
+2026-07-16T12:09:37 evidence-planner:iteration 47246171d822 iter 1: ast_analysis → controllable_source
+2026-07-16T12:09:37 evidence-planner:iteration f1c7d4dac94e iter 1: ast_analysis → controllable_source
+2026-07-16T12:09:37 evidence-planner:iteration f1c7d4dac94e iter 2: rag_lookup → missing_guard
+2026-07-16T12:09:37 evidence-planner:iteration f1c7d4dac94e iter 3: heuristic_review → propagation
+2026-07-16T12:09:37 evidence-planner:iteration 3de0a05db546 iter 1: ast_analysis → controllable_source
+2026-07-16T12:09:37 evidence-planner:iteration 3de0a05db546 iter 2: rag_lookup → missing_guard
+2026-07-16T12:09:37 evidence-planner:iteration 3de0a05db546 iter 3: heuristic_review → propagation
+2026-07-16T12:09:37 evidence-planner:iteration edb615116f60 iter 1: ast_analysis → controllable_source
+2026-07-16T12:09:37 evidence-planner:iteration edb615116f60 iter 2: rag_lookup → missing_guard
+2026-07-16T12:09:37 evidence-planner:iteration edb615116f60 iter 3: heuristic_review → propagation
+2026-07-16T12:09:37 evidence-planner:iteration 1a1fb30ce1a4 iter 1: ast_analysis → controllable_source
+2026-07-16T12:09:37 evidence-planner:iteration 1a1fb30ce1a4 iter 2: rag_lookup → missing_guard
+2026-07-16T12:09:37 evidence-planner:iteration 1a1fb30ce1a4 iter 3: heuristic_review → propagation
+2026-07-16T12:09:37 evidence-planner:completed Iterative loop done: 15 iterations, 7 reviews, 0 validations.
+2026-07-16T12:09:37 evidence-planner:search-capped Finite-depth search capped at 3 of 111 eligible candidates.
+2026-07-16T12:09:37 beam-search:started Beam Search for f9a15bcf619b (severity=Critical, coverage=0.33).
+2026-07-16T12:09:37 beam-search:expand f9a15bcf619b d1: ast_analysis
+2026-07-16T12:09:37 beam-search:expand f9a15bcf619b d1: safe_validation
+2026-07-16T12:09:37 beam-search:expand f9a15bcf619b d2: safe_validation
+2026-07-16T12:09:37 beam-search:expand f9a15bcf619b d2: ast_analysis
+2026-07-16T12:09:37 beam-search:completed f9a15bcf619b: not converged, reward=-1.0, coverage=0.33, path=['ast_analysis', 'safe_validation'].
+2026-07-16T12:09:37 mcts:started MCTS for f9a15bcf619b (severity=Critical, coverage=0.33).
+2026-07-16T12:09:37 mcts:expand f9a15bcf619b sim 1 d1: ast_analysis
+2026-07-16T12:09:37 mcts:expand f9a15bcf619b sim 2 d1: safe_validation
+2026-07-16T12:09:37 mcts:expand f9a15bcf619b sim 3 d2: safe_validation
+2026-07-16T12:09:37 mcts:expand f9a15bcf619b sim 4 d2: ast_analysis
+2026-07-16T12:09:37 mcts:completed f9a15bcf619b: not converged, reward=-0.5, coverage=0.33, path=['ast_analysis'].
+2026-07-16T12:09:37 beam-search:started Beam Search for 9518af0d65d9 (severity=Critical, coverage=0.33).
+2026-07-16T12:09:37 beam-search:expand 9518af0d65d9 d1: ast_analysis
+2026-07-16T12:09:37 beam-search:expand 9518af0d65d9 d1: safe_validation
+2026-07-16T12:09:37 beam-search:expand 9518af0d65d9 d2: safe_validation
+2026-07-16T12:09:37 beam-search:expand 9518af0d65d9 d2: ast_analysis
+2026-07-16T12:09:37 beam-search:completed 9518af0d65d9: not converged, reward=-1.0, coverage=0.33, path=['ast_analysis', 'safe_validation'].
+2026-07-16T12:09:37 mcts:started MCTS for 9518af0d65d9 (severity=Critical, coverage=0.33).
+2026-07-16T12:09:37 mcts:expand 9518af0d65d9 sim 1 d1: ast_analysis
+2026-07-16T12:09:37 mcts:expand 9518af0d65d9 sim 2 d1: safe_validation
+2026-07-16T12:09:37 mcts:expand 9518af0d65d9 sim 3 d2: safe_validation
+2026-07-16T12:09:37 mcts:expand 9518af0d65d9 sim 4 d2: ast_analysis
+2026-07-16T12:09:37 mcts:completed 9518af0d65d9: not converged, reward=-0.5, coverage=0.33, path=['ast_analysis'].
+2026-07-16T12:09:37 beam-search:started Beam Search for 47246171d822 (severity=Critical, coverage=0.33).
+2026-07-16T12:09:37 beam-search:expand 47246171d822 d1: ast_analysis
+2026-07-16T12:09:37 beam-search:expand 47246171d822 d1: safe_validation
+2026-07-16T12:09:37 beam-search:expand 47246171d822 d2: safe_validation
+2026-07-16T12:09:37 beam-search:expand 47246171d822 d2: ast_analysis
+2026-07-16T12:09:37 beam-search:completed 47246171d822: not converged, reward=-1.0, coverage=0.33, path=['ast_analysis', 'safe_validation'].
+2026-07-16T12:09:37 mcts:started MCTS for 47246171d822 (severity=Critical, coverage=0.33).
+2026-07-16T12:09:37 mcts:expand 47246171d822 sim 1 d1: ast_analysis
+2026-07-16T12:09:37 mcts:expand 47246171d822 sim 2 d1: safe_validation
+2026-07-16T12:09:37 mcts:expand 47246171d822 sim 3 d2: safe_validation
+2026-07-16T12:09:37 mcts:expand 47246171d822 sim 4 d2: ast_analysis
+2026-07-16T12:09:37 mcts:completed 47246171d822: not converged, reward=-0.5, coverage=0.33, path=['ast_analysis'].
+2026-07-16T12:09:37 memory-agent:completed Audit memory saved to E:\Code\semester6\AgentAudit\1\AgentAudit\src\data\knowledge\memory\5d9a69367b3fcd77.json
+2026-07-16T12:09:43 batch-agent:completed WordPress Develop completed with 441 finding(s).

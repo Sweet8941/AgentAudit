@@ -1,0 +1,11 @@
+2026-07-16T01:34:19 batch-agent:started Starting target curl.
+2026-07-16T01:34:19 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\curl-master.
+2026-07-16T01:34:28 recon-agent:completed Detected 769 source files.
+2026-07-16T01:34:28 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:34:33 scanner-agent:completed rule-based-scanner finished with 537 finding(s) in 4.73s. Rule scanner completed with 537 finding(s).
+2026-07-16T01:34:33 scanner-agent:started semgrep started.
+2026-07-16T01:35:20 scanner-agent:completed semgrep finished with 56 finding(s) in 47.23s. Semgrep completed with 56 finding(s).
+2026-07-16T01:35:20 scanner-agent:started gitleaks started.
+2026-07-16T01:35:22 scanner-agent:completed gitleaks finished with 25 finding(s) in 1.80s. Gitleaks completed with 25 finding(s).
+2026-07-16T01:35:22 filter-agent:completed Raw findings: 618, After filtering: 442, After dedup: 442, Security: 442, Quality: 0
+2026-07-16T01:35:26 batch-agent:completed curl completed with 442 finding(s).

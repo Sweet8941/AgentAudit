@@ -1,0 +1,10 @@
+{
+  "name": "rule-based-scanner",
+  "status": "completed",
+  "message": "Rule scanner completed with 0 finding(s).",
+  "findings_count": 0,
+  "duration_seconds": 0.443,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\historical-20\\20260716-final\\targets\\express\\tool-execution\\rule-based-scanner-execution.json",
+  "findings": []
+}

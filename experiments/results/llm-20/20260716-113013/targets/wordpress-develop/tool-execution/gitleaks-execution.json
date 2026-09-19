@@ -1,0 +1,28 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 1 finding(s).",
+  "findings_count": 1,
+  "duration_seconds": 2.613,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-113013\\targets\\wordpress-develop\\tool-execution\\gitleaks-execution.json",
+  "findings": [
+    {
+      "finding_id": "5b3f852494bf",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "tests/qunit/fixtures/customize-widgets.js",
+      "line": 104,
+      "snippet": "instance_hash_key': 'REDACTED'",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/wordpress-develop-trunk/tests/qunit/fixtures/customize-widgets.js:generic-api-key:104"
+      }
+    }
+  ]
+}

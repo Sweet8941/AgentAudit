@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgentAudit-LookSec 批量评测报告</title>
+  <style>
+    body { margin: 0; background: #f6f7f9; color: #1d252d; font: 14px/1.55 "Segoe UI", "Microsoft YaHei", Arial, sans-serif; }
+    header { background: #202a33; color: #fff; padding: 22px 28px; border-bottom: 4px solid #116a7b; }
+    main { max-width: 1280px; margin: 0 auto; padding: 22px; }
+    h1 { margin: 0; font-size: 24px; letter-spacing: 0; }
+    .metrics { display: grid; grid-template-columns: repeat(6, minmax(120px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .metric, .panel, table { background: #fff; border: 1px solid #d9e0e7; border-radius: 8px; box-shadow: 0 12px 30px rgba(29, 37, 45, 0.08); }
+    .metric { padding: 14px 16px; }
+    .metric span { display: block; color: #607080; font-size: 12px; }
+    .metric strong { font-size: 26px; }
+    .panel { padding: 14px 16px; margin-bottom: 18px; }
+    table { width: 100%; border-collapse: collapse; overflow: hidden; }
+    th, td { padding: 10px; border-bottom: 1px solid #d9e0e7; text-align: left; vertical-align: top; }
+    th { background: #f0f3f6; color: #607080; }
+    a { color: #116a7b; font-weight: 700; }
+    @media (max-width: 860px) { .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
+</head>
+<body>
+  <header><h1>AgentAudit-LookSec 批量评测报告</h1></header>
+  <main>
+    <section class="metrics">
+      <div class="metric"><span>目标总数</span><strong>1</strong></div>
+      <div class="metric"><span>已扫描</span><strong>1</strong></div>
+      <div class="metric"><span>已跳过</span><strong>0</strong></div>
+      <div class="metric"><span>失败</span><strong>0</strong></div>
+      <div class="metric"><span>候选风险</span><strong>69</strong></div>
+      <div class="metric"><span>High+</span><strong>11</strong></div>
+    </section>
+    <section class="panel">
+      <h2>扫描器状态</h2>
+      <ul><li><strong>semgrep:completed</strong>: 1</li></ul>
+    </section>
+    <table>
+      <thead>
+        <tr><th>状态</th><th>项目</th><th>源码文件</th><th>风险</th><th>Critical</th><th>High</th><th>Medium</th><th>Low</th><th>复核</th><th>验证</th><th>报告</th><th>说明</th></tr>
+      </thead>
+      <tbody><tr><td>scanned</td><td>OpenSSL</td><td>1803</td><td>69</td><td>0</td><td>11</td><td>58</td><td>0</td><td>0</td><td>0</td><td><a href="targets/openssl/audit-report.html">打开报告</a></td><td>Scan completed.</td></tr></tbody>
+    </table>
+  </main>
+</body>
+</html>

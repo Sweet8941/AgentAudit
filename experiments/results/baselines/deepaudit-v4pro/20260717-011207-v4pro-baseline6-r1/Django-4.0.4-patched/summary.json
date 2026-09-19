@@ -1,0 +1,20 @@
+{
+  "task_id": "44d4ac0c-0978-4a9b-bdd9-1ad48f20c2ef",
+  "status": "completed",
+  "security_score": 0,
+  "total_findings": 19,
+  "verified_findings": 0,
+  "severity_distribution": {
+    "high": 14,
+    "medium": 3,
+    "low": 2
+  },
+  "vulnerability_types": {
+    "sql_injection": 3,
+    "xss": 2,
+    "other": 11,
+    "path_traversal": 3
+  },
+  "duration_seconds": 651,
+  "phases_completed": []
+}

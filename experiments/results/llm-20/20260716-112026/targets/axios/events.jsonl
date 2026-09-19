@@ -1,0 +1,65 @@
+2026-07-16T11:44:09 batch-agent:started Starting target Axios.
+2026-07-16T11:44:09 recon-agent:started Analyzing repository E:\Code\semester6\AgentAudit\test\axios-1.x.
+2026-07-16T11:44:11 recon-agent:completed Detected 151 source files, 0 entry points, languages={'JavaScript': 145, 'TypeScript': 6}.
+2026-07-16T11:44:11 scanner-agent:started rule-based-scanner started.
+2026-07-16T11:44:11 scanner-agent:completed rule-based-scanner finished with 20 finding(s) in 0.43s. Rule scanner completed with 20 finding(s).
+2026-07-16T11:44:11 scanner-agent:started semgrep started.
+2026-07-16T11:44:26 scanner-agent:completed semgrep finished with 52 finding(s) in 15.23s. Semgrep completed with 52 finding(s).
+2026-07-16T11:44:26 scanner-agent:started gitleaks started.
+2026-07-16T11:44:27 scanner-agent:completed gitleaks finished with 2 finding(s) in 0.80s. Gitleaks completed with 2 finding(s).
+2026-07-16T11:44:27 filter-agent:completed Raw findings: 74, After filtering: 39, After dedup: 39, Security: 38, Quality: 1
+2026-07-16T11:44:27 evidence-planner:started Iterative evidence loop for 38 findings (budget: 3/finding, 15 total).
+2026-07-16T11:44:27 evidence-planner:iteration 76b30beab4ac iter 1: llm_multi_round → propagation
+2026-07-16T11:45:07 evidence-planner:iteration f3e0b845e4ca iter 1: llm_multi_round → propagation
+2026-07-16T11:45:44 evidence-planner:iteration f3e0b845e4ca iter 2: ast_analysis → controllable_source
+2026-07-16T11:45:44 evidence-planner:iteration f3e0b845e4ca iter 3: llm_review → propagation
+2026-07-16T11:46:35 evidence-planner:iteration f8a57212f05c iter 1: llm_multi_round → propagation
+2026-07-16T11:47:24 evidence-planner:iteration 2f4cfea556d6 iter 1: ast_analysis → controllable_source
+2026-07-16T11:47:24 evidence-planner:iteration 2f4cfea556d6 iter 2: rag_lookup → missing_guard
+2026-07-16T11:47:25 evidence-planner:iteration 2f4cfea556d6 iter 3: heuristic_review → propagation
+2026-07-16T11:47:25 evidence-planner:iteration 6b63714ec1df iter 1: ast_analysis → controllable_source
+2026-07-16T11:47:25 evidence-planner:iteration 6b63714ec1df iter 2: rag_lookup → missing_guard
+2026-07-16T11:47:25 evidence-planner:iteration 6b63714ec1df iter 3: heuristic_review → propagation
+2026-07-16T11:47:25 evidence-planner:iteration 9930cf1f691a iter 1: ast_analysis → controllable_source
+2026-07-16T11:47:25 evidence-planner:iteration 9930cf1f691a iter 2: rag_lookup → missing_guard
+2026-07-16T11:47:25 evidence-planner:iteration 9930cf1f691a iter 3: heuristic_review → propagation
+2026-07-16T11:47:25 evidence-planner:iteration 76c8ac64b247 iter 1: ast_analysis → controllable_source
+2026-07-16T11:47:25 evidence-planner:completed Iterative loop done: 15 iterations, 6 reviews, 0 validations.
+2026-07-16T11:47:25 beam-search:started Beam Search for 76b30beab4ac (severity=High, coverage=0.33).
+2026-07-16T11:47:25 beam-search:expand 76b30beab4ac d1: ast_analysis
+2026-07-16T11:47:25 beam-search:expand 76b30beab4ac d1: safe_validation
+2026-07-16T11:47:25 beam-search:expand 76b30beab4ac d2: safe_validation
+2026-07-16T11:47:25 beam-search:expand 76b30beab4ac d2: ast_analysis
+2026-07-16T11:47:25 beam-search:completed 76b30beab4ac: not converged, reward=-1.0, coverage=0.33, path=['ast_analysis', 'safe_validation'].
+2026-07-16T11:47:25 mcts:started MCTS for 76b30beab4ac (severity=High, coverage=0.33).
+2026-07-16T11:47:25 mcts:expand 76b30beab4ac sim 1 d1: ast_analysis
+2026-07-16T11:47:25 mcts:expand 76b30beab4ac sim 2 d1: safe_validation
+2026-07-16T11:47:25 mcts:expand 76b30beab4ac sim 3 d2: safe_validation
+2026-07-16T11:47:25 mcts:expand 76b30beab4ac sim 4 d2: ast_analysis
+2026-07-16T11:47:25 mcts:completed 76b30beab4ac: not converged, reward=-0.5, coverage=0.33, path=['ast_analysis'].
+2026-07-16T11:47:25 beam-search:started Beam Search for f3e0b845e4ca (severity=High, coverage=0.33).
+2026-07-16T11:47:25 beam-search:expand f3e0b845e4ca d1: ast_analysis
+2026-07-16T11:47:25 beam-search:expand f3e0b845e4ca d1: safe_validation
+2026-07-16T11:47:25 beam-search:expand f3e0b845e4ca d2: safe_validation
+2026-07-16T11:47:25 beam-search:expand f3e0b845e4ca d2: ast_analysis
+2026-07-16T11:47:25 beam-search:completed f3e0b845e4ca: not converged, reward=-1.0, coverage=0.33, path=['ast_analysis', 'safe_validation'].
+2026-07-16T11:47:25 mcts:started MCTS for f3e0b845e4ca (severity=High, coverage=0.33).
+2026-07-16T11:47:25 mcts:expand f3e0b845e4ca sim 1 d1: ast_analysis
+2026-07-16T11:47:25 mcts:expand f3e0b845e4ca sim 2 d1: safe_validation
+2026-07-16T11:47:25 mcts:expand f3e0b845e4ca sim 3 d2: safe_validation
+2026-07-16T11:47:25 mcts:expand f3e0b845e4ca sim 4 d2: ast_analysis
+2026-07-16T11:47:25 mcts:completed f3e0b845e4ca: not converged, reward=-0.5, coverage=0.33, path=['ast_analysis'].
+2026-07-16T11:47:25 beam-search:started Beam Search for f8a57212f05c (severity=High, coverage=0.33).
+2026-07-16T11:47:25 beam-search:expand f8a57212f05c d1: ast_analysis
+2026-07-16T11:47:25 beam-search:expand f8a57212f05c d1: safe_validation
+2026-07-16T11:47:25 beam-search:expand f8a57212f05c d2: safe_validation
+2026-07-16T11:47:25 beam-search:expand f8a57212f05c d2: ast_analysis
+2026-07-16T11:47:25 beam-search:completed f8a57212f05c: not converged, reward=-1.0, coverage=0.33, path=['ast_analysis', 'safe_validation'].
+2026-07-16T11:47:25 mcts:started MCTS for f8a57212f05c (severity=High, coverage=0.33).
+2026-07-16T11:47:25 mcts:expand f8a57212f05c sim 1 d1: ast_analysis
+2026-07-16T11:47:25 mcts:expand f8a57212f05c sim 2 d1: safe_validation
+2026-07-16T11:47:25 mcts:expand f8a57212f05c sim 3 d2: safe_validation
+2026-07-16T11:47:25 mcts:expand f8a57212f05c sim 4 d2: ast_analysis
+2026-07-16T11:47:25 mcts:completed f8a57212f05c: not converged, reward=-0.5, coverage=0.33, path=['ast_analysis'].
+2026-07-16T11:47:25 memory-agent:completed Audit memory saved to E:\Code\semester6\AgentAudit\1\AgentAudit\src\data\knowledge\memory\5b5d95765e33e656.json
+2026-07-16T11:47:26 batch-agent:completed Axios completed with 38 finding(s).

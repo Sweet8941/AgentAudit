@@ -1,0 +1,121 @@
+{
+  "system": "agentstalker",
+  "target": "maccms10-master",
+  "status": "completed",
+  "findings": [
+    {
+      "cwe": "CWE-94",
+      "severity": "Critical",
+      "file": "application/admin/controller/Upload.php",
+      "line": 37,
+      "title": "代码注入 - 动态类实例化",
+      "description": "在upload()方法中，$param['from']参数直接用于动态类名拼接，通过ucfirst($param['from'])构造类名，然后使用class_exists()检查后实例化。攻击者可以控制$param['from']参数，加载任意类并调用其front()方法，可能导致远程代码执行。",
+      "attack_path": "HTTP请求参数from → input()获取 → ucfirst()处理 → class_exists()检查 → new $cp实例化 → $c->front()调用",
+      "has_guard": false
+    },
+    {
+      "cwe": "CWE-22",
+      "severity": "High",
+      "file": "application/admin/controller/Upload.php",
+      "line": 37,
+      "title": "路径遍历 - 动态类加载",
+      "description": "通过控制$param['from']参数，攻击者可以使用路径遍历字符（如../）来加载任意文件中的类。虽然class_exists()会触发自动加载，但结合PHP的命名空间和自动加载机制，可能导致任意文件包含。",
+      "attack_path": "HTTP请求参数from=../../任意路径 → ucfirst()处理 → class_exists()触发自动加载 → 任意文件包含",
+      "has_guard": false
+    },
+    {
+      "cwe": "CWE-79",
+      "severity": "Medium",
+      "file": "application/admin/controller/Upload.php",
+      "line": 17,
+      "title": "反射型XSS - 参数直接输出到模板",
+      "description": "index()方法中，$param['path']和$param['id']直接从用户输入获取，未经过滤就通过assign()传递给模板。如果模板中直接输出这些变量，可能导致反射型XSS攻击。",
+      "attack_path": "HTTP请求参数path/id → input()获取 → assign()到模板 → 模板输出 → 浏览器执行恶意脚本",
+      "has_guard": false
+    },
+    {
+      "cwe": "CWE-352",
+      "severity": "High",
+      "file": "application/admin/controller/Upload.php",
+      "line": 30,
+      "title": "CSRF - 文件上传接口无防护",
+      "description": "upload()方法没有进行CSRF Token验证，攻击者可以构造恶意页面，诱使已登录的管理员访问，从而在不知情的情况下上传恶意文件。",
+      "attack_path": "攻击者构造恶意页面 → 管理员访问 → 自动提交上传请求 → 文件上传成功",
+      "has_guard": false
+    },
+    {
+      "cwe": "CWE-434",
+      "severity": "Critical",
+      "file": "application/admin/controller/Upload.php",
+      "line": 30,
+      "title": "任意文件上传",
+      "description": "upload()方法虽然未完全展示上传逻辑，但结合动态类实例化漏洞，攻击者可以通过控制from参数加载自定义编辑器类，绕过文件类型检查，上传任意文件（如PHP webshell）。",
+      "attack_path": "构造恶意from参数 → 加载自定义编辑器类 → 绕过文件类型检查 → 上传PHP文件 → 远程代码执行",
+      "has_guard": false
+    },
+    {
+      "cwe": "CWE-200",
+      "severity": "Medium",
+      "file": "application/admin/controller/Upload.php",
+      "line": 24,
+      "title": "敏感信息泄露 - 临时文件路径泄露",
+      "description": "test()方法直接输出临时文件路径和临时目录路径，攻击者可以利用这些信息进行进一步攻击，如竞争条件攻击或临时文件包含。",
+      "attack_path": "直接访问/test端点 → 获取系统临时目录路径 → 利用临时文件进行攻击",
+      "has_guard": false
+    },
+    {
+      "cwe": "CWE-918",
+      "severity": "Medium",
+      "file": "addons/adminloginbg/Adminloginbg.php",
+      "line": 30,
+      "title": "SSRF - 外部图片加载",
+      "description": "adminLoginInit()方法中，当mode为random或daily时，会从外部URL http://img.infinitynewtab.com/wallpaper/ 加载图片。虽然URL是硬编码的，但index参数可被预测，且没有验证返回内容是否为合法图片，可能导致SSRF攻击。",
+      "attack_path": "配置mode为random/daily → 生成可预测的URL → 请求外部服务器 → 可能被用于内网探测",
+      "has_guard": false
+    },
+    {
+      "cwe": "CWE-807",
+      "severity": "High",
+      "file": "admin.php",
+      "line": 27,
+      "title": "安全配置缺陷 - 后台入口检测绕过",
+      "description": "admin.php中检查SCRIPT_NAME是否包含'/admin.php'，如果包含则提示改名。但攻击者可以通过URL编码、路径遍历等方式绕过此检查，直接访问后台。",
+      "attack_path": "构造特殊URL → 绕过SCRIPT_NAME检查 → 直接访问后台管理页面",
+      "has_guard": false
+    },
+    {
+      "cwe": "CWE-22",
+      "severity": "Medium",
+      "file": "admin.php",
+      "line": 30,
+      "title": "路径遍历 - PATH_INFO编码转换",
+      "description": "admin.php中对PATH_INFO进行GBK到UTF-8的编码转换，但没有过滤路径遍历字符。攻击者可以利用编码差异绕过路径检查，访问受限文件。",
+      "attack_path": "构造包含特殊编码的PATH_INFO → mb_convert_encoding转换 → 路径遍历 → 访问受限文件",
+      "has_guard": false
+    },
+    {
+      "cwe": "CWE-22",
+      "severity": "Medium",
+      "file": "api.php",
+      "line": 27,
+      "title": "路径遍历 - PATH_INFO编码转换",
+      "description": "api.php中存在与admin.php相同的PATH_INFO编码转换问题，攻击者可以利用编码差异进行路径遍历攻击。",
+      "attack_path": "构造包含特殊编码的PATH_INFO → mb_convert_encoding转换 → 路径遍历 → 访问受限文件",
+      "has_guard": false
+    }
+  ],
+  "error": null,
+  "llm_usage": {
+    "prompt_tokens": 2764,
+    "completion_tokens": 1442,
+    "total_tokens": 4206,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 2764
+  },
+  "llm_response_raw": "```json\n{\n  \"vulnerabilities\": [\n    {\n      \"cwe\": \"CWE-94\",\n      \"severity\": \"Critical\",\n      \"file\": \"application/admin/controller/Upload.php\",\n      \"line\": 37,\n      \"title\": \"代码注入 - 动态类实例化\",\n      \"description\": \"在upload()方法中，$param['from']参数直接用于动态类名拼接，通过ucfirst($param['from'])构造类名，然后使用class_exists()检查后实例化。攻击者可以控制$param['from']参数，加载任意类并调用其front()方法，可能导致远程代码执行。\",\n      \"attack_path\": \"HTTP请求参数from → input()获取 → ucfirst()处理 → class_exists()检查 → new $cp实例化 → $c->front()调用\",\n      \"has_guard\": false\n    },\n    {\n      \"cwe\": \"CWE-22\",\n      \"severity\": \"High\",\n      \"file\": \"application/admin/controller/Upload.php\",\n      \"line\": 37,\n      \"title\": \"路径遍历 - 动态类加载\",\n      \"description\": \"通过控制$param['from']参数，攻击者可以使用路径遍历字符（如../）来加载任意文件中的类。虽然class_exists()会触发自动加载，但结合PHP的命名空间和自动加载机制，可能导致任意文件包含。\",\n      \"attack_path\": \"HTTP请求参数from=../../任意路径 → ucfirst()处理 → class_exists()触发自动加载 → 任意文件包含\",\n      \"has_guard\": false\n    },\n    {\n      \"cwe\": \"CWE-79\",\n      \"severity\": \"Medium\",\n      \"file\": \"application/admin/controller/Upload.php\",\n      \"line\": 17,\n      \"title\": \"反射型XSS - 参数直接输出到模板\",\n      \"description\": \"index()方法中，$param['path']和$param['id']直接从用户输入获取，未经过滤就通过assign()传递给模板。如果模板中直接输出这些变量，可能导致反射型XSS攻击。\",\n      \"attack_path\": \"HTTP请求参数path/id → input()获取 → assign()到模板 → 模板输出 → 浏览器执行恶意脚本\",\n      \"has_guard\": false\n    },\n    {\n      \"cwe\": \"CWE-352\",\n      \"severity\": \"High\",\n      \"file\": \"application/admin/controller/Upload.php\",\n      \"line\": 30,\n      \"title\": \"CSRF - 文件上传接口无防护\",\n      \"description\": \"upload()方法没有进行CSRF Token验证，攻击者可以构造恶意页面，诱使已登录的管理员访问，从而在不知情的情况下上传恶意文件。\",\n      \"attack_path\": \"攻击者构造恶意页面 → 管理员访问 → 自动提交上传请求 → 文件上传成功\",\n      \"has_guard\": false\n    },\n    {\n      \"cwe\": \"CWE-434\",\n      \"severity\": \"Critical\",\n      \"file\": \"application/admin/controller/Upload.php\",\n      \"line\": 30,\n      \"title\": \"任意文件上传\",\n      \"description\": \"upload()方法虽然未完全展示上传逻辑，但结合动态类实例化漏洞，攻击者可以通过控制from参数加载自定义编辑器类，绕过文件类型检查，上传任意文件（如PHP webshell）。\",\n      \"attack_path\": \"构造恶意from参数 → 加载自定义编辑器类 → 绕过文件类型检查 → 上传PHP文件 → 远程代码执行\",\n      \"has_guard\": false\n    },\n    {\n      \"cwe\": \"CWE-200\",\n      \"severity\": \"Medium\",\n      \"file\": \"application/admin/controller/Upload.php\",\n      \"line\": 24,\n      \"title\": \"敏感信息泄露 - 临时文件路径泄露\",\n      \"description\": \"test()方法直接输出临时文件路径和临时目录路径，攻击者可以利用这些信息进行进一步攻击，如竞争条件攻击或临时文件包含。\",\n      \"attack_path\": \"直接访问/test端点 → 获取系统临时目录路径 → 利用临时文件进行攻击\",\n      \"has_guard\": false\n    },\n    {\n      \"cwe\": \"CWE-918\",\n      \"severity\": \"Medium\",\n      \"file\": \"addons/adminloginbg/Adminloginbg.php\",\n      \"line\": 30,\n      \"title\": \"SSRF - 外部图片加载\",\n      \"description\": \"adminLoginInit()方法中，当mode为random或daily时，会从外部URL http://img.infinitynewtab.com/wallpaper/ 加载图片。虽然URL是硬编码的，但index参数可被预测，且没有验证返回内容是否为合法图片，可能导致SSRF攻击。\",\n      \"attack_path\": \"配置mode为random/daily → 生成可预测的URL → 请求外部服务器 → 可能被用于内网探测\",\n      \"has_guard\": false\n    },\n    {\n      \"cwe\": \"CWE-807\",\n      \"severity\": \"High\",\n      \"file\": \"admin.php\",\n      \"line\": 27,\n      \"title\": \"安全配置缺陷 - 后台入口检测绕过\",\n      \"description\": \"admin.php中检查SCRIPT_NAME是否包含'/admin.php'，如果包含则提示改名。但攻击者可以通过URL编码、路径遍历等方式绕过此检查，直接访问后台。\",\n      \"attack_path\": \"构造特殊URL → 绕过SCRIPT_NAME检查 → 直接访问后台管理页面\",\n      \"has_guard\": false\n    },\n    {\n      \"cwe\": \"CWE-22\",\n      \"severity\": \"Medium\",\n      \"file\": \"admin.php\",\n      \"line\": 30,\n      \"title\": \"路径遍历 - PATH_INFO编码转换\",\n      \"description\": \"admin.php中对PATH_INFO进行GBK到UTF-8的编码转换，但没有过滤路径遍历字符。攻击者可以利用编码差异绕过路径检查，访问受限文件。\",\n      \"attack_path\": \"构造包含特殊编码的PATH_INFO → mb_convert_encoding转换 → 路径遍历 → 访问受限文件\",\n      \"has_guard\": false\n    },\n    {\n      \"cwe\": \"CWE-22\",\n      \"severity\": \"Medium\",\n      \"file\": \"api.php\",\n      \"line\": 27,\n      \"title\": \"路径遍历 - PATH_INFO编码转换\",\n      \"description\": \"api.php中存在与admin.php相同的PATH_INFO编码转换问题，攻击者可以利用编码差异进行路径遍历攻击。\",\n      \"attack_path\": \"构造包含特殊编码的PATH_INFO → mb_convert_encoding转换 → 路径遍历 → 访问受限文件\",\n      \"has_guard\": false\n    }\n  ]\n}\n```",
+  "analysis_data": "{}",
+  "elapsed_seconds": 12.45
+}

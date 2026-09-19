@@ -1,0 +1,91 @@
+{
+  "stage": "COMPLETED",
+  "target_path": "E:\\Code\\semester6\\AgentAudit\\test\\flask-main",
+  "finding_ids": [
+    "831de18daa0e",
+    "824276b345f4",
+    "c85c63c14192",
+    "2f4cfea556d6",
+    "d87ab830fba3",
+    "5d4d2b557c3e",
+    "4d5d8f0432d7",
+    "050e588bcaf5"
+  ],
+  "completed_steps": [
+    "INIT",
+    "RECON",
+    "SCANNING",
+    "REVIEWING",
+    "EVIDENCE",
+    "REPORTING"
+  ],
+  "checkpoint_data": {},
+  "error": "",
+  "completed_finding_ids": [],
+  "tool_results_cache": {},
+  "budget_spent_cny": 0.0,
+  "llm_call_count": 0,
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:49:17.667845+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 8 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:49:34.443730+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:49:34.444552+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 8, ledger entries: 59",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:51:30.627532+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:51:30.629034+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T03:51:30.629043+00:00"
+    }
+  ],
+  "saved_at": "2026-07-16T03:51:30.629088+00:00"
+}

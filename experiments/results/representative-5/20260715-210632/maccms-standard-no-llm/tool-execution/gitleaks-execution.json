@@ -1,0 +1,79 @@
+{
+  "name": "gitleaks",
+  "status": "completed",
+  "message": "Gitleaks completed with 4 finding(s).",
+  "findings_count": 4,
+  "duration_seconds": 1.388,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\representative-5\\20260715-210632\\maccms-standard-no-llm\\tool-execution\\gitleaks-execution.json",
+  "findings": [
+    {
+      "finding_id": "7a721230f6d8",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "extend/qiniu/src/Qiniu/Zone.php",
+      "line": 134,
+      "snippet": "apiHost = \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/maccms10-master/extend/qiniu/src/Qiniu/Zone.php:generic-api-key:134"
+      }
+    },
+    {
+      "finding_id": "f616ea7a4fbf",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "extend/qiniu/src/Qiniu/Zone.php",
+      "line": 138,
+      "snippet": "apiHost = \"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/maccms10-master/extend/qiniu/src/Qiniu/Zone.php:generic-api-key:138"
+      }
+    },
+    {
+      "finding_id": "586e1bd20515",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "static_new/player/videojs/video.min.js",
+      "line": 12,
+      "snippet": "key:\"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/maccms10-master/static_new/player/videojs/video.min.js:generic-api-key:12"
+      }
+    },
+    {
+      "finding_id": "aac2aa43f79a",
+      "title": "疑似泄露密钥：Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "confidence": "High",
+      "file_path": "static/player/videojs/video.min.js",
+      "line": 12,
+      "snippet": "key:\"REDACTED\"",
+      "evidence": "Gitleaks rule `generic-api-key` detected a secret-like value.",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。",
+      "scanner": "gitleaks",
+      "metadata": {
+        "rule_id": "generic-api-key",
+        "fingerprint": "E:/Code/semester6/AgentAudit/test/maccms10-master/static/player/videojs/video.min.js:generic-api-key:12"
+      }
+    }
+  ]
+}

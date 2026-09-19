@@ -1,0 +1,28 @@
+2026-07-16T17:40:03 batch-agent:started Starting target Express 4.19.1 vulnerable.
+2026-07-16T17:40:03 recon-agent:started Analyzing repository E:\Code\semester6\AgentAudit\1\AgentAudit\datasets\ground-truth\checkouts\express-vulnerable.
+2026-07-16T17:40:06 recon-agent:completed Detected 109 source files, 0 entry points, languages={'JavaScript': 109}.
+2026-07-16T17:40:06 scanner-agent:started rule-based-scanner started.
+2026-07-16T17:40:06 scanner-agent:completed rule-based-scanner finished with 0 finding(s) in 0.51s. Rule scanner completed with 0 finding(s).
+2026-07-16T17:40:06 scanner-agent:started semgrep started.
+2026-07-16T17:40:23 scanner-agent:completed semgrep finished with 48 finding(s) in 16.65s. Semgrep completed with 48 finding(s).
+2026-07-16T17:40:23 scanner-agent:started gitleaks started.
+2026-07-16T17:40:23 scanner-agent:completed gitleaks finished with 0 finding(s) in 0.44s. Gitleaks completed with 0 finding(s).
+2026-07-16T17:40:23 scanner-agent:started bandit started.
+2026-07-16T17:40:23 scanner-agent:skipped bandit finished with 0 finding(s) in 0.00s. No Python source files were found.
+2026-07-16T17:40:23 scanner-agent:started osv started.
+2026-07-16T17:40:23 scanner-agent:failed osv finished with 0 finding(s) in 0.15s. osv-scanner produced no JSON output. Exit code: 128. Details: Scanning dir E:\Code\semester6\AgentAudit\1\AgentAudit\datasets\ground-truth\checkouts\express-vulnerable
+Starting filesystem walk for root: E:\
+End status: 1 dirs visited, 1 inodes visited, 0 Extract calls, 1.5387ms elapsed, 1.5387ms wall time
+No package sources found, --help for usage information.
+2026-07-16T17:40:23 scanner-agent:started pip-audit started.
+2026-07-16T17:40:23 scanner-agent:skipped pip-audit finished with 0 finding(s) in 0.00s. No requirements.txt files were found.
+2026-07-16T17:40:23 scanner-agent:started npm-audit started.
+2026-07-16T17:40:26 scanner-agent:completed npm-audit finished with 0 finding(s) in 2.14s. npm audit completed with 0 finding(s).
+2026-07-16T17:40:26 scanner-agent:started gosec started.
+2026-07-16T17:40:26 scanner-agent:skipped gosec finished with 0 finding(s) in 0.00s. No Go source files found.
+2026-07-16T17:40:26 scanner-agent:started codeql started.
+2026-07-16T17:41:47 scanner-agent:completed codeql finished with 5 finding(s) in 81.59s. CodeQL completed with 5 finding(s). Languages: javascript-typescript. Build strategy: per-language database creation.
+2026-07-16T17:41:47 scanner-agent:started joern started.
+2026-07-16T17:43:29 scanner-agent:completed joern finished with 0 finding(s) in 101.43s. Joern CPG + queries completed: 0/8 queries returned findings, 0 total finding(s). Query errors: Hardcoded Credentials: skipped because this Joern script adapter supports call queries only.
+2026-07-16T17:43:29 filter-agent:completed Raw findings: 53, After filtering: 6, After dedup: 6, Security: 6, Quality: 0
+2026-07-16T17:43:29 evidence-planner:started Iterative evidence loop for 6 findings (budget: 5/finding, 30 total).

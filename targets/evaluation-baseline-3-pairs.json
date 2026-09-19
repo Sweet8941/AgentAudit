@@ -1,0 +1,77 @@
+{
+  "description": "Reduced fair baseline set: three representative official vulnerable/patched pairs (six targets).",
+  "policy": {
+    "project_count": 3,
+    "target_count": 6,
+    "projects": ["Django", "Express", "Gogs"],
+    "reason": "Covers Python, JavaScript and Go while retaining vulnerable/patched negative controls and avoiding the heaviest Struts/HTTPD deployment work."
+  },
+  "targets": [
+    {
+      "name": "Django 4.0.3 vulnerable",
+      "url": "https://github.com/django/django.git",
+      "local_path": "../datasets/ground-truth/checkouts/django-vulnerable",
+      "primary_language": "Python",
+      "category": "Web Framework",
+      "notes": "CVE-2022-28346 vulnerable.",
+      "tag": "4.0.3",
+      "pair_id": "django-cve-2022-28346",
+      "version_role": "vulnerable"
+    },
+    {
+      "name": "Django 4.0.4 patched",
+      "url": "https://github.com/django/django.git",
+      "local_path": "../datasets/ground-truth/checkouts/django-patched",
+      "primary_language": "Python",
+      "category": "Web Framework",
+      "notes": "CVE-2022-28346 patched negative control.",
+      "tag": "4.0.4",
+      "pair_id": "django-cve-2022-28346",
+      "version_role": "patched"
+    },
+    {
+      "name": "Express 4.19.1 vulnerable",
+      "url": "https://github.com/expressjs/express.git",
+      "local_path": "../datasets/ground-truth/checkouts/express-vulnerable",
+      "primary_language": "JavaScript",
+      "category": "Web Framework",
+      "notes": "CVE-2024-29041 vulnerable.",
+      "tag": "4.19.1",
+      "pair_id": "express-cve-2024-29041",
+      "version_role": "vulnerable"
+    },
+    {
+      "name": "Express 4.19.2 patched",
+      "url": "https://github.com/expressjs/express.git",
+      "local_path": "../datasets/ground-truth/checkouts/express-patched",
+      "primary_language": "JavaScript",
+      "category": "Web Framework",
+      "notes": "CVE-2024-29041 patched negative control.",
+      "tag": "4.19.2",
+      "pair_id": "express-cve-2024-29041",
+      "version_role": "patched"
+    },
+    {
+      "name": "Gogs 0.13.3 vulnerable",
+      "url": "https://github.com/gogs/gogs.git",
+      "local_path": "../datasets/ground-truth/checkouts/gogs-vulnerable",
+      "primary_language": "Go",
+      "category": "Developer Platform",
+      "notes": "CVE-2025-64111 vulnerable.",
+      "tag": "v0.13.3",
+      "pair_id": "gogs-cve-2025-64111",
+      "version_role": "vulnerable"
+    },
+    {
+      "name": "Gogs 0.13.4 patched",
+      "url": "https://github.com/gogs/gogs.git",
+      "local_path": "../datasets/ground-truth/checkouts/gogs-patched",
+      "primary_language": "Go",
+      "category": "Developer Platform",
+      "notes": "CVE-2025-64111 patched negative control.",
+      "tag": "v0.13.4",
+      "pair_id": "gogs-cve-2025-64111",
+      "version_role": "patched"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+reports/
+tmp/
+.env
+.env.*
+!.env.example
+tools/
+datasets/ground-truth/sources/
+datasets/ground-truth/checkouts/

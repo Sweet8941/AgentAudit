@@ -1,0 +1,13 @@
+{
+  "kind": "compose",
+  "framework": "Express",
+  "start_command": "docker compose -f docker-compose.yml up --build",
+  "port": 11211,
+  "confidence": "High",
+  "evidence": [
+    "Found project compose file: docker-compose.yml"
+  ],
+  "compose_file": "docker-compose.yml",
+  "docker_available": true,
+  "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+}

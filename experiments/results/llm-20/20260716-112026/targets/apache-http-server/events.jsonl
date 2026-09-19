@@ -1,0 +1,48 @@
+2026-07-16T13:02:40 batch-agent:started Starting target Apache HTTP Server.
+2026-07-16T13:02:40 recon-agent:started Analyzing repository E:\Code\semester6\AgentAudit\test\httpd-trunk.
+2026-07-16T13:02:51 recon-agent:completed Detected 485 source files, 0 entry points, languages={'C': 309, 'C/C++': 172, 'Shell': 4}.
+2026-07-16T13:02:51 scanner-agent:started rule-based-scanner started.
+2026-07-16T13:02:59 scanner-agent:completed rule-based-scanner finished with 487 finding(s) in 7.96s. Rule scanner completed with 487 finding(s).
+2026-07-16T13:02:59 scanner-agent:started semgrep started.
+2026-07-16T13:04:47 scanner-agent:completed semgrep finished with 20 finding(s) in 108.24s. Semgrep completed with 20 finding(s).
+2026-07-16T13:04:47 scanner-agent:started gitleaks started.
+2026-07-16T13:04:49 scanner-agent:completed gitleaks finished with 4 finding(s) in 1.90s. Gitleaks completed with 4 finding(s).
+2026-07-16T13:04:49 filter-agent:completed Raw findings: 511, After filtering: 483, After dedup: 483, Security: 483, Quality: 0
+2026-07-16T13:04:49 evidence-planner:started Iterative evidence loop for 483 findings (budget: 3/finding, 15 total).
+2026-07-16T13:04:49 evidence-planner:iteration 905a8ed1b398 iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration 7a610215b3fc iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration edf6a7b33c10 iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration 160e9fe2d446 iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration 668cb6799e51 iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration c5e19b629191 iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration da196398c9e7 iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration 90dda1be7de8 iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration cf4e6d571f24 iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration 074c0735c7e7 iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration 0150454a9a1b iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration 2d071182a0c2 iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration a4c6ea2951c2 iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration e903a6dce61f iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:iteration 431f6231c502 iter 1: safe_validation → verification
+2026-07-16T13:04:49 evidence-planner:completed Iterative loop done: 15 iterations, 0 reviews, 15 validations.
+2026-07-16T13:04:49 evidence-planner:search-capped Finite-depth search capped at 3 of 111 eligible candidates.
+2026-07-16T13:04:49 beam-search:started Beam Search for edf6a7b33c10 (severity=High, coverage=0.40).
+2026-07-16T13:04:49 beam-search:expand edf6a7b33c10 d1: safe_validation
+2026-07-16T13:04:49 beam-search:completed edf6a7b33c10: not converged, reward=-0.5, coverage=0.40, path=['safe_validation'].
+2026-07-16T13:04:49 mcts:started MCTS for edf6a7b33c10 (severity=High, coverage=0.40).
+2026-07-16T13:04:49 mcts:expand edf6a7b33c10 sim 1 d1: safe_validation
+2026-07-16T13:04:49 mcts:completed edf6a7b33c10: not converged, reward=-0.5, coverage=0.40, path=['safe_validation'].
+2026-07-16T13:04:49 beam-search:started Beam Search for 160e9fe2d446 (severity=High, coverage=0.40).
+2026-07-16T13:04:49 beam-search:expand 160e9fe2d446 d1: safe_validation
+2026-07-16T13:04:49 beam-search:completed 160e9fe2d446: not converged, reward=-0.5, coverage=0.40, path=['safe_validation'].
+2026-07-16T13:04:49 mcts:started MCTS for 160e9fe2d446 (severity=High, coverage=0.40).
+2026-07-16T13:04:49 mcts:expand 160e9fe2d446 sim 1 d1: safe_validation
+2026-07-16T13:04:49 mcts:completed 160e9fe2d446: not converged, reward=-0.5, coverage=0.40, path=['safe_validation'].
+2026-07-16T13:04:49 beam-search:started Beam Search for 668cb6799e51 (severity=High, coverage=0.40).
+2026-07-16T13:04:49 beam-search:expand 668cb6799e51 d1: safe_validation
+2026-07-16T13:04:49 beam-search:completed 668cb6799e51: not converged, reward=-0.5, coverage=0.40, path=['safe_validation'].
+2026-07-16T13:04:49 mcts:started MCTS for 668cb6799e51 (severity=High, coverage=0.40).
+2026-07-16T13:04:49 mcts:expand 668cb6799e51 sim 1 d1: safe_validation
+2026-07-16T13:04:49 mcts:completed 668cb6799e51: not converged, reward=-0.5, coverage=0.40, path=['safe_validation'].
+2026-07-16T13:04:49 memory-agent:completed Audit memory saved to E:\Code\semester6\AgentAudit\1\AgentAudit\src\data\knowledge\memory\a0dff155757191e8.json
+2026-07-16T13:04:55 batch-agent:completed Apache HTTP Server completed with 483 finding(s).

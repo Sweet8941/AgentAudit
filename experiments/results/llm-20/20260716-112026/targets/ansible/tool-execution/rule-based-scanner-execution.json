@@ -1,0 +1,3054 @@
+{
+  "name": "rule-based-scanner",
+  "status": "completed",
+  "message": "Rule scanner completed with 179 finding(s).",
+  "findings_count": 179,
+  "duration_seconds": 9.434,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-112026\\targets\\ansible\\tool-execution\\rule-based-scanner-execution.json",
+  "findings": [
+    {
+      "finding_id": "a274afcae23f",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/cli/scripts/ansible_connection_cli_stub.py",
+      "line": 254,
+      "snippet": "pc_data = pickle.loads(init_data, encoding='bytes')",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "0fee91272144",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/cli/scripts/ansible_connection_cli_stub.py",
+      "line": 255,
+      "snippet": "options = pickle.loads(opts_data, encoding='bytes')",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "67ca767f976a",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/service.py",
+      "line": 257,
+      "snippet": "return pickle.loads(to_bytes(return_data, errors=errors))",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "35bfaf72226f",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/content_config.py",
+      "line": 179,
+      "snippet": "return pickle.load(config_file)",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "d6ba147e6c3a",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/host_configs.py",
+      "line": 534,
+      "snippet": "return pickle.load(settings_file)",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "9f7614d1a259",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/provisioning.py",
+      "line": 79,
+      "snippet": "host_state: HostState = pickle.load(state_file)",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "736b99cfb7a3",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "test/units/inventory/test_host.py",
+      "line": 99,
+      "snippet": "hostA_clone = pickle.loads(pickled_hostA)",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "1c1cbb0e17b8",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/azp/incidental.py",
+      "line": 312,
+      "snippet": "return subprocess.check_output([self.git] + command, cwd=self.path)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "c69237cd09c7",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/create_deprecation_bug_reports.py",
+      "line": 129,
+      "snippet": "summary=f'The config option `{self.config}` should be removed from `{self.path}`. It was scheduled for removal in {self.version}.',",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "dad63cec7cbc",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/create_deprecation_bug_reports.py",
+      "line": 163,
+      "snippet": "title=f'Update bundled {self.package} to {self.new_version}',",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "d86bc8506802",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/create_deprecation_bug_reports.py",
+      "line": 164,
+      "snippet": "summary=f'Update the bundled package [{self.package}]({self.link}) from `{self.old_version}` to `{self.new_version}`.',",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "f6b4b28c68b7",
+      "title": "SQL 查询疑似通过字符串拼接构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/report.py",
+      "line": 210,
+      "snippet": "cursor.execute('INSERT INTO %s VALUES (%s)' % (name, values), row)",
+      "evidence": "规则 `python-sql-string-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要拼接 SQL 字符串。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-string-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "51e8d8cb3fc0",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/test-module.py",
+      "line": 182,
+      "snippet": "os.system(\"chmod +x %s\" % modfile)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "2385560bd8b2",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/test-module.py",
+      "line": 227,
+      "snippet": "os.system(\"chmod +x %s\" % modfile)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e58d24e290bc",
+      "title": "shell=True 的子进程调用可能使用 f-string 拼接命令",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/test-module.py",
+      "line": 233,
+      "snippet": "cmd = subprocess.Popen(invoke, shell=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)",
+      "evidence": "规则 `python-shell-command-fstring` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-command-fstring",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "b73fe0ff2626",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/test-module.py",
+      "line": 233,
+      "snippet": "cmd = subprocess.Popen(invoke, shell=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "2dab812ef68f",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/test-module.py",
+      "line": 262,
+      "snippet": "subprocess.call(\"%s %s %s\" % (debugger, modfile, argspath), shell=True)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "d331eb4404fa",
+      "title": "shell=True 的子进程调用可能使用 f-string 拼接命令",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/test-module.py",
+      "line": 262,
+      "snippet": "subprocess.call(\"%s %s %s\" % (debugger, modfile, argspath), shell=True)",
+      "evidence": "规则 `python-shell-command-fstring` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-command-fstring",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "a37ac13dbc87",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/test-module.py",
+      "line": 262,
+      "snippet": "subprocess.call(\"%s %s %s\" % (debugger, modfile, argspath), shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "389d8df8305e",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/test-module.py",
+      "line": 264,
+      "snippet": "subprocess.call(\"%s %s\" % (debugger, modfile), shell=True)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "08f9c1b0fd22",
+      "title": "shell=True 的子进程调用可能使用 f-string 拼接命令",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/test-module.py",
+      "line": 264,
+      "snippet": "subprocess.call(\"%s %s\" % (debugger, modfile), shell=True)",
+      "evidence": "规则 `python-shell-command-fstring` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-command-fstring",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "aea269685883",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/test-module.py",
+      "line": 264,
+      "snippet": "subprocess.call(\"%s %s\" % (debugger, modfile), shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "62c74995e70d",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/update-sanity-requirements.py",
+      "line": 50,
+      "snippet": "pip_freeze = subprocess.run(pip + ['freeze'], env=env, check=True, capture_output=True, text=True)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "62938641e935",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/update-sanity-requirements.py",
+      "line": 55,
+      "snippet": "subprocess.run(pip + ['install', 'wheel'], env=env, check=True)  # make bdist_wheel available during pip install",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "97ff8ca698b0",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/update-sanity-requirements.py",
+      "line": 56,
+      "snippet": "subprocess.run(pip + ['install', '-r', self.source_path], env=env, check=True)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "cc719aa6f0d4",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "hacking/update-sanity-requirements.py",
+      "line": 63,
+      "snippet": "pip_freeze = subprocess.run(pip + ['freeze'] + freeze_options, env=env, check=True, capture_output=True, text=True)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "51d862ce4935",
+      "title": "shell=True 的子进程调用可能使用 f-string 拼接命令",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/cli/__init__.py",
+      "line": 511,
+      "snippet": "p = subprocess.Popen('less --version', shell=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)",
+      "evidence": "规则 `python-shell-command-fstring` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-command-fstring",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "adc58bfea7a2",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/cli/__init__.py",
+      "line": 511,
+      "snippet": "p = subprocess.Popen('less --version', shell=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "d09666360a48",
+      "title": "shell=True 的子进程调用可能使用 f-string 拼接命令",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/cli/__init__.py",
+      "line": 524,
+      "snippet": "cmd = subprocess.Popen(CLI.PAGER, shell=True, stdin=subprocess.PIPE, stdout=sys.stdout)",
+      "evidence": "规则 `python-shell-command-fstring` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-command-fstring",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "6058b7d31468",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/cli/__init__.py",
+      "line": 524,
+      "snippet": "cmd = subprocess.Popen(CLI.PAGER, shell=True, stdin=subprocess.PIPE, stdout=sys.stdout)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "4d056dddcc56",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/executor/powershell/module_manifest.py",
+      "line": 79,
+      "snippet": "def scan_module(self, module_data, fqn=None, wrapper=False, powershell=True):",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "24b875252898",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/executor/powershell/module_manifest.py",
+      "line": 162,
+      "snippet": "self.scan_module(b_data, wrapper=True, powershell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e8699bb536a6",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/galaxy/collection/gpg.py",
+      "line": 41,
+      "snippet": "f\"Failed to get signature for collection verification from '{source}': {e}\"",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "02bfa4ab5be9",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/basic.py",
+      "line": 1945,
+      "snippet": "shell = True",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "c8e615cedae8",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/common/respawn.py",
+      "line": 62,
+      "snippet": "rc = subprocess.call([interpreter_path, '-c', 'import {0}'.format(module_name)])",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "84d8301a8767",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/aix.py",
+      "line": 168,
+      "snippet": "rc, out, err = self.module.run_command(cmd, use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e8d95b8eb861",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 59,
+      "snippet": "rc, out, err = self.module.run_command(\"ioscan -FkCprocessor | wc -l\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "77d03d9907f1",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 64,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/contrib/bin/machinfo | grep 'Number of CPUs'\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "b6bc94c776ad",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 67,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/contrib/bin/machinfo | grep 'processor family'\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "2102ea9abc0e",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 70,
+      "snippet": "rc, out, err = self.module.run_command(\"ioscan -FkCprocessor | wc -l\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "1bf315e210f7",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 74,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/contrib/bin/machinfo | grep core | wc -l\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "af7ef4a7191d",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 76,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/contrib/bin/machinfo | grep Intel\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "02616cdbc01e",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 79,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/sbin/psrset | grep LCPU\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "d3e00362f0a6",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 85,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/contrib/bin/machinfo | grep logical\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "f836c12e1209",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 94,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/contrib/bin/machinfo | grep Intel |cut -d' ' -f4-\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "2aff09f0ce95",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 97,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/contrib/bin/machinfo | egrep 'socket[s]?$' | tail -1\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "903d97be8d6e",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 99,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/contrib/bin/machinfo | grep -e '[0-9] core' | tail -1\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "20b8b564c17f",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 101,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/contrib/bin/machinfo | grep Intel\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "954000059cc9",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 111,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/bin/vmstat | tail -1\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "ff9b4e5230b7",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 124,
+      "snippet": "use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "95e5b06fbc55",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 129,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/contrib/bin/machinfo | grep Memory\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "8e04f3dfeca0",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 134,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/sbin/swapinfo -m -d -f | egrep '^dev|^fs'\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "3cb81a511628",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 152,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/contrib/bin/machinfo |grep -i 'Firmware revision' | grep -v BMC\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "53392af4e31f",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/hardware/hpux.py",
+      "line": 154,
+      "snippet": "rc, out, err = self.module.run_command(\"/usr/contrib/bin/machinfo |grep -i 'Machine serial number' \", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e563f017e96d",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/system/distribution.py",
+      "line": 594,
+      "snippet": "rc, out, err = self.module.run_command(r\"/usr/sbin/swlist |egrep 'HPUX.*OE.*[AB].[0-9]+\\.[0-9]+'\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "a588b9b01e5d",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/facts/system/service_mgr.py",
+      "line": 90,
+      "snippet": "rc, proc_1, err = module.run_command(\"ps -p 1 -o comm|tail -n 1\", use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e47472395e66",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/six/__init__.py",
+      "line": 746,
+      "snippet": "exec(\"\"\"exec _code_ in _globs_, _locs_\"\"\")",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "559580e33d50",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/cron.py",
+      "line": 273,
+      "snippet": "(rc, out, err) = self.module.run_command(self._read_user_execute(), use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e9041732cc2f",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/cron.py",
+      "line": 324,
+      "snippet": "(rc, out, err) = self.module.run_command(self._write_execute(path), use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e3a5d83bbb72",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/expect.py",
+      "line": 97,
+      "snippet": "(?i)password: \"MySekretPa$$word\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e6e71f376749",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/hostname.py",
+      "line": 419,
+      "snippet": "rc, out, err = self.module.run_command(cmd, use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "a28b82219f59",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/package_facts.py",
+      "line": 429,
+      "snippet": "rc, out, err = module.run_command(' '.join([self._cli, '-Iv', '|', 'xargs', '-n', '1024', 'qatom']), use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "255807afe67e",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/rpm_key.py",
+      "line": 212,
+      "snippet": "rc, stdout, stderr = self.module.run_command(cmd, use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "3bd045cd4c87",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 152,
+      "snippet": "rc, stdout, stderr = self.module.run_command('%s' % self.chkconfig_path, use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "5c99099095da",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 166,
+      "snippet": "rc, stdout, stderr = self.module.run_command('%s -l --allservices' % self.chkconfig_path, use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e73f1c6af9d3",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 169,
+      "snippet": "rc, stdout, stderr = self.module.run_command('%s --list' % self.chkconfig_path, use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "cbbfdeb36615",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 179,
+      "snippet": "rc, stdout, stderr = self.module.run_command('%s %s status' % (self.service_path, service_name), use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "a7ef83bd181b",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 198,
+      "snippet": "rc, stdout, stderr = self.module.run_command(\"%s -a -s -m 2>&1 | grep '^ ' | tr -d '[]'\" % self.rc_status_path, use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "3aa0bd20a9ea",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 199,
+      "snippet": "rc_u, stdout_u, stderr_u = self.module.run_command(\"%s show -v 2>&1 | grep '|'\" % self.rc_update_path, use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "f9a913231aeb",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 261,
+      "snippet": "rc, stdout, stderr = self.module.run_command(\"%s list-units --no-pager --type service --all\" % systemctl_path, use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "1b285d522b5c",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 289,
+      "snippet": "rc, stdout, stderr = self.module.run_command(\"%s list-unit-files --no-pager --type service --all\" % systemctl_path, use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "b3fdc7875e2b",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/service_facts.py",
+      "line": 300,
+      "snippet": "rc, stdout, stderr = self.module.run_command(\"%s show %s --property=ActiveState\" % (systemctl_path, service_name), use_unsafe_shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e9aad4261d3b",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/loader.py",
+      "line": 1328,
+      "snippet": "display.debug(f'Jinja plugin {target_name} from {p_map._original_path} skipped; '",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "74100f1dbb87",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/loader.py",
+      "line": 1329,
+      "snippet": "f'shadowed by plugin from {existing_plugin._original_path})')",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "becc35228e79",
+      "title": "shell=True 的子进程调用可能使用 f-string 拼接命令",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/lookup/lines.py",
+      "line": 56,
+      "snippet": "p = subprocess.Popen(term, cwd=self._loader.get_basedir(), shell=True, stdin=subprocess.PIPE, stdout=subprocess.PIPE)",
+      "evidence": "规则 `python-shell-command-fstring` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-command-fstring",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "8977e6c1497e",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/lookup/lines.py",
+      "line": 56,
+      "snippet": "p = subprocess.Popen(term, cwd=self._loader.get_basedir(), shell=True, stdin=subprocess.PIPE, stdout=subprocess.PIPE)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "8067c73edcf2",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/lookup/pipe.py",
+      "line": 22,
+      "snippet": "- Pipe lookup internally invokes Popen with shell=True (this is required and intentional).",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e046ef0aa11a",
+      "title": "shell=True 的子进程调用可能使用 f-string 拼接命令",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/lookup/pipe.py",
+      "line": 68,
+      "snippet": "p = subprocess.Popen(term, cwd=self._loader.get_basedir(), shell=True, stdin=subprocess.PIPE, stdout=subprocess.PIPE)",
+      "evidence": "规则 `python-shell-command-fstring` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-command-fstring",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "4d059967704c",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/lookup/pipe.py",
+      "line": 68,
+      "snippet": "p = subprocess.Popen(term, cwd=self._loader.get_basedir(), shell=True, stdin=subprocess.PIPE, stdout=subprocess.PIPE)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "b65979cd4c69",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/strategy/__init__.py",
+      "line": 1202,
+      "snippet": "return eval(args, globals(), self.scope)",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "0742469f5a22",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/strategy/__init__.py",
+      "line": 1225,
+      "snippet": "exec(code, globals(), self.scope)",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "1b4f757669e9",
+      "title": "execute() 调用使用了字符串拼接的 SQL",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/strategy/__init__.py",
+      "line": 1237,
+      "snippet": "self.execute(line)",
+      "evidence": "规则 `python-sql-execute-concat` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询：execute(query, (param,))，不要将拼接字符串传入 execute()。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-execute-concat",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "6bf0e3e15b9c",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 583,
+      "snippet": "exec(code_obj, module.__dict__)",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "c074ccedc3c1",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/collection_loader/_collection_finder.py",
+      "line": 614,
+      "snippet": "exec(code_obj, module.__dict__)",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "8dc045d2ff7e",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "packaging/release.py",
+      "line": 444,
+      "snippet": "display.warning(f\"Using version {version} by stripping the post release suffix from version {original_version}.\")",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "1d70e4dc7d85",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "packaging/release.py",
+      "line": 612,
+      "snippet": "raise ApplicationError(f\"Found multiple candidates for the remote from which '{fork_remote_name}' was forked from: {', '.join(ansible_remote_names)}\")",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "ee7e23bc7520",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "packaging/release.py",
+      "line": 616,
+      "snippet": "display.show(f\"Detected '{upstream_remote_name}' as the remote from which '{fork_remote_name}' was forked from.\")",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "0bee0cef5a70",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "packaging/release.py",
+      "line": 889,
+      "snippet": "raise RuntimeError(f\"Failed to get {version} from PyPI: {ex}\") from ex",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "c68f1160dd2a",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "packaging/release.py",
+      "line": 1454,
+      "snippet": "title=f\"Update Ansible release version to v{version}.\",",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "dd5e5f1f4640",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/ansible-test-integration-targets/test.py",
+      "line": 21,
+      "snippet": "skip_all = subprocess.run([*command, f'{option}_a', f'{option}_b'], text=True, capture_output=True, check=True)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "a7efdcb5891a",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/ansible-test-integration-targets/test.py",
+      "line": 22,
+      "snippet": "allow_all = subprocess.run([*command, f'--allow-{option}', f'{option}_a', f'{option}_b'], text=True, capture_output=True, check=True)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "75e420dfeecf",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/ansible-test-integration-targets/test.py",
+      "line": 23,
+      "snippet": "allow_first = subprocess.run([*command, f'{option}/{option}_a', f'{option}_b'], text=True, capture_output=True, check=True)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "eda3f435efd4",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/ansible-test-integration-targets/test.py",
+      "line": 24,
+      "snippet": "allow_last = subprocess.run([*command, f'{option}_a', f'{option}/{option}_b'], text=True, capture_output=True, check=True)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "ebeab479b0b6",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/ansible-vault/password-script.py",
+      "line": 24,
+      "snippet": "PASSWORD = 'test-vault-password'",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "4e8806e86f16",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/ansible-vault/script/vault-secret.sh",
+      "line": 15,
+      "snippet": "password=\"${default_password}-${basename#${basename_prefix}-}\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Shell"
+      }
+    },
+    {
+      "finding_id": "9ec070a9073e",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/ansible-vault/script/vault-secret.sh",
+      "line": 18,
+      "snippet": "password=\"${default_password}\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Shell"
+      }
+    },
+    {
+      "finding_id": "dec12c17da02",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/fork_safe_stdio/callback_plugins/spewstdio.py",
+      "line": 37,
+      "snippet": "os.register_at_fork(after_in_child=lambda: print(f\"hi from forked child pid {os.getpid()}\"))",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "4bc74f5fa8d7",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/prepare_http_tests/library/httptester_kinit.py",
+      "line": 107,
+      "snippet": "process = subprocess.Popen(['%skrb5-config' % prefix, '--version'], stdout=subprocess.PIPE)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "7e50cda304b1",
+      "title": "Python 命令执行参数可能可控",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/setup_rpm_repo/library/create_repo.py",
+      "line": 80,
+      "snippet": "subprocess.call(\"cp {0}/*.rpm {1}\".format(noarch_repo.repoDir, repo.repoDir), shell=True)",
+      "evidence": "规则 `python-command-injection` 命中了高风险代码模式。",
+      "recommendation": "避免拼接 shell 命令，使用参数数组传参，并对用户输入做白名单校验。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-command-injection",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "1278312540ad",
+      "title": "shell=True 的子进程调用可能使用 f-string 拼接命令",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/setup_rpm_repo/library/create_repo.py",
+      "line": 80,
+      "snippet": "subprocess.call(\"cp {0}/*.rpm {1}\".format(noarch_repo.repoDir, repo.repoDir), shell=True)",
+      "evidence": "规则 `python-shell-command-fstring` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-command-fstring",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "d586517feaea",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/setup_rpm_repo/library/create_repo.py",
+      "line": 80,
+      "snippet": "subprocess.call(\"cp {0}/*.rpm {1}\".format(noarch_repo.repoDir, repo.repoDir), shell=True)",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "996820a6589f",
+      "title": "使用了 shell=True 的子进程调用",
+      "category": "Command Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/var_precedence/ansible-var-precedence-check.py",
+      "line": 29,
+      "snippet": "shell=True,",
+      "evidence": "规则 `python-shell-true-usage` 命中了高风险代码模式。",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-shell-true-usage",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "a3c2d484d6e1",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/cli/parsers/value_parsers.py",
+      "line": 166,
+      "snippet": "user = AnyParser(no_match_message=f'Expected {{user}} from: {self.EXPECTED_FORMAT}').parse(state)",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "c9823017e54a",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/cli/parsers/value_parsers.py",
+      "line": 171,
+      "snippet": "host = AnyParser(no_match_message=f'Expected {{host}} from: {self.EXPECTED_FORMAT}').parse(state)",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "c4cdf2769c16",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/commands/integration/cloud/nios.py",
+      "line": 93,
+      "snippet": "password='infoblox',",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "62a1fbfecbbb",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/commands/integration/filters.py",
+      "line": 182,
+      "snippet": "display.warning(f'Excluding skipped hosts from inventory: {\", \".join(config.name for config in configs)}')",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "16dae40adbb8",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/core_ci.py",
+      "line": 247,
+      "snippet": "password='password' if self.platform == 'windows' else None,",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "6c95389a266f",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/core_ci.py",
+      "line": 418,
+      "snippet": "stack_trace = f'\\nTraceback (from remote server):\\n{trace}'",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "1e63280131c2",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/host_profiles.py",
+      "line": 887,
+      "snippet": "run_utility_container(self.args, f'ansible-test-cgroup-delete-{self.label}', cmd, options)",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "eb360d33e333",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/host_profiles.py",
+      "line": 1297,
+      "snippet": "raise Exception(f'Unexpected current working directory \"{pwd}\" from \"pwd\" command output:\\n{stdout.strip()}')",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "ec9b32534faa",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/host_profiles.py",
+      "line": 1351,
+      "snippet": "display.info(f'Generated SSH connection details from inventory:\\n{details}', verbosity=1)",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "dc3828a78221",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/provider/layout/ansible.py",
+      "line": 38,
+      "snippet": "f'Cannot test \"{root}\" with ansible-test from \"{ANSIBLE_TEST_ROOT}\".',",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "d993027a8197",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/python_requirements.py",
+      "line": 510,
+      "snippet": "display.info(f'>>> Python Script from Template ({path})\\n{script.strip()}', verbosity=4)",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "90d98a2cce59",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/util.py",
+      "line": 205,
+      "snippet": "display.warning(f'Unable to determine architecture for Python interpreter \"{python}\" from: {candidates}')",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "89d9c89da9e1",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/util.py",
+      "line": 210,
+      "snippet": "display.warning(f'Conflicting architectures detected ({architectures}) for Python interpreter \"{python}\" from: {candidates}')",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "324f5a1b96ae",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/sanity/code-smell/package-data.py",
+      "line": 144,
+      "snippet": "[f'{path}: missing from {source}' for path in missing] +",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "56e82d78a732",
+      "title": "execute() 调用使用了字符串拼接的 SQL",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/support/integration/plugins/modules/timezone.py",
+      "line": 573,
+      "snippet": "self.execute(cmd)",
+      "evidence": "规则 `python-sql-execute-concat` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询：execute(query, (param,))，不要将拼接字符串传入 execute()。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-execute-concat",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "ddb9b59f590d",
+      "title": "SQL 查询通过 f-string 插值构造",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/support/windows-integration/collections/ansible_collections/ansible/windows/plugins/plugin_utils/_reboot.py",
+      "line": 524,
+      "snippet": "f\"{task_action}: result from trying to abort existing shutdown - rc: {rc}, stdout: {stdout}, stderr: {stderr}\"",
+      "evidence": "规则 `python-sql-fstring-formatting` 命中了高风险代码模式。",
+      "recommendation": "使用参数化查询或 ORM 查询构造器，不要在 f-string 中拼接 SQL 变量。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "python-sql-fstring-formatting",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "c293b62b9b62",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/units/executor/test_task_result.py",
+      "line": 147,
+      "snippet": "tr = TaskResult(mock_host, mock_task, dict(_ansible_no_log=True, secret='DONTSHOWME'))",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "b2f865999092",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/units/galaxy/test_api.py",
+      "line": 289,
+      "snippet": "api = GalaxyAPI(None, \"test\", \"https://galaxy.ansible.com/api/\", token=GalaxyToken(token='my_token'))",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "aa15cf5c16ea",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/units/galaxy/test_api.py",
+      "line": 334,
+      "snippet": "api = GalaxyAPI(None, \"test\", \"https://galaxy.ansible.com/api/\", token=GalaxyToken(token='my_token'))",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "c9acca35aee9",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/units/galaxy/test_token.py",
+      "line": 79,
+      "snippet": "assert GalaxyToken(token=\"explicit\").get() == \"explicit\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "39fb499fa584",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/units/galaxy/test_token.py",
+      "line": 84,
+      "snippet": "assert GalaxyToken(token=\"explicit\").get() == \"explicit\"",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "1d02935548c5",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/units/module_utils/basic/test_exit_json.py",
+      "line": 131,
+      "snippet": "dict(username='person', password='password12345'),",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "950cf82b257b",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/units/module_utils/urls/test_generic_urlparse.py",
+      "line": 38,
+      "snippet": "assert generic_parts.password == 'passwd'",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "b8c736d5c958",
+      "title": "硬编码认证凭据或弱比较",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "test/units/playbook/test_play_context.py",
+      "line": 52,
+      "snippet": "assert play_context.password == ''",
+      "evidence": "规则 `auth-bypass-hardcoded` 命中了高风险代码模式。",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "auth-bypass-hardcoded",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "b55899b489ae",
+      "title": "敏感数据可能写入日志或错误响应",
+      "category": "Sensitive Data Exposure",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "hacking/backport/backport_of_line_adder.py",
+      "line": 237,
+      "snippet": "print('Go to https://github.com/settings/tokens/new and generate a '",
+      "evidence": "规则 `sensitive-data-exposure-log` 命中了高风险代码模式。",
+      "recommendation": "脱敏后再记录日志，禁止将密钥、Token、卡号等写入日志或错误响应。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "sensitive-data-exposure-log",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "a633c74e803e",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/cli/pull.py",
+      "line": 144,
+      "snippet": "secs = random.randint(0, int(options.sleep))",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "895affec761c",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/cli/scripts/ansible_connection_cli_stub.py",
+      "line": 47,
+      "snippet": "if data_hash != hashlib.sha1(data).hexdigest():",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "dc07998a693e",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/executor/powershell/module_manifest.py",
+      "line": 322,
+      "snippet": "exec_manifest[\"async_jid\"] = f'j{random.randint(0, 999999999999)}'",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "9fac27280d6a",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/api.py",
+      "line": 135,
+      "snippet": "yield random.randint(0, min(delay_threshold, delay_base * 2 ** retry))",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "8393e2de412a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/basic.py",
+      "line": 1580,
+      "snippet": "def md5(self, filename):",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "0bc5609be9b3",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/basic.py",
+      "line": 1595,
+      "snippet": "def sha1(self, filename):",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "dd9fdbb4f91d",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/module_utils/connection.py",
+      "line": 63,
+      "snippet": "data_hash = to_bytes(hashlib.sha1(src).hexdigest())",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "1a08ef591f3c",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/apt.py",
+      "line": 1356,
+      "snippet": "randomize = random.randint(0, 1000) / 1000.0",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "f1c66dfc611b",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/apt_repository.py",
+      "line": 738,
+      "snippet": "randomize = random.randint(0, 1000) / 1000.0",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "b38510b05b21",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/assemble.py",
+      "line": 242,
+      "snippet": "path_hash = module.sha1(path)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e7a55f1d2b0e",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/assemble.py",
+      "line": 247,
+      "snippet": "pathmd5 = module.md5(path)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "c4c6f34ff40d",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/assemble.py",
+      "line": 253,
+      "snippet": "dest_hash = module.sha1(dest)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "8c5180ff50dd",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/copy.py",
+      "line": 587,
+      "snippet": "checksum_src = module.sha1(src)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "24f291dd6dad",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/copy.py",
+      "line": 592,
+      "snippet": "md5sum_src = module.md5(src)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e2ba97f1e514",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/copy.py",
+      "line": 645,
+      "snippet": "checksum_dest = module.sha1(dest)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "74ee96d8382a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/find.py",
+      "line": 493,
+      "snippet": "r['checksum'] = module.sha1(fsname)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "2a73734fc035",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/find.py",
+      "line": 514,
+      "snippet": "r['checksum'] = module.sha1(fsname)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e651daa68cf2",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/get_url.py",
+      "line": 638,
+      "snippet": "result['checksum_src'] = module.sha1(tmpsrc)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "a4b625ac9c7a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/get_url.py",
+      "line": 649,
+      "snippet": "result['checksum_dest'] = module.sha1(dest)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "c532828bb2e9",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/get_url.py",
+      "line": 696,
+      "snippet": "result['md5sum'] = module.md5(dest)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "10a44362c7c2",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/stat.py",
+      "line": 524,
+      "snippet": "output['md5'] = module.md5(b_path)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "357fe9c13158",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/uri.py",
+      "line": 493,
+      "snippet": "checksum_src = module.sha1(tmpsrc)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "3440de12bc3e",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/modules/uri.py",
+      "line": 494,
+      "snippet": "checksum_dest = module.sha1(dest)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "97d6d02ce5a3",
+      "title": "文件路径可能由外部输入控制",
+      "category": "Path Traversal",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "lib/ansible/modules/yum_repository.py",
+      "line": 558,
+      "snippet": "with open(self.params['dest'], 'w') as fd:",
+      "evidence": "规则 `path-traversal-user-input` 命中了高风险代码模式。",
+      "recommendation": "将用户输入限制在固定目录内，规范化路径并拒绝 `..` 等路径穿越片段。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "path-traversal-user-input",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "a550ec06d8ed",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/parsing/vault/__init__.py",
+      "line": 793,
+      "snippet": "chunk_len = random.randint(max_chunk_len // 2, max_chunk_len)",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "820412db1fa5",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/action/__init__.py",
+      "line": 1140,
+      "snippet": "async_jid = f'j{random.randint(0, 999999999999)}'",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "901ac8cab9d0",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/action/fetch.py",
+      "line": 184,
+      "snippet": "new_md5 = md5(dest)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "d8df2e482d33",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/action/fetch.py",
+      "line": 199,
+      "snippet": "local_md5 = md5(dest)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "1b8dd85d72b8",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/action/reboot.py",
+      "line": 303,
+      "snippet": "random_int = random.randint(0, 1000) / 1000",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "3227de0a558c",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/connection/psrp.py",
+      "line": 572,
+      "snippet": "sha1_hash = sha1()",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "a51de611633a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/connection/ssh.py",
+      "line": 605,
+      "snippet": "m = hashlib.sha1()",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "487e1d52f34a",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/filter/core.py",
+      "line": 232,
+      "snippet": "def rand(environment, end, start=None, step=None, seed=None):",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "837a16a77430",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/inventory/__init__.py",
+      "line": 314,
+      "snippet": "m = hashlib.sha1()",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "9955b34d9372",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/inventory/__init__.py",
+      "line": 318,
+      "snippet": "n = hashlib.sha1()",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "1d87a1f2bd10",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/lookup/password.py",
+      "line": 271,
+      "snippet": "lockfile_name = to_bytes(\"%s.ansible_lockfile\" % hashlib.sha1(b_path).hexdigest())",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "9707911a8f72",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/shell/__init__.py",
+      "line": 86,
+      "snippet": "return 'ansible-tmp-%s-%s-%s' % (time.time(), os.getpid(), random.randint(0, 2**48))",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "09a5e69121ad",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/plugins/shell/sh.py",
+      "line": 73,
+      "snippet": "u\"({0} -c 'import hashlib; BLOCKSIZE = 65536; hasher = hashlib.sha1();{2}afile = open(\\\"'{1}'\\\", \\\"rb\\\"){2}buf = afile.read(BLOCKSIZE){2}while len(buf) > 0:{2}\\thasher.update(buf){2}\\tbuf = afile.read(BLOCKSIZE){2}afile.close(){2}print(hasher.hexdigest())' 2>/dev/null)\".format(python_interp, shell_escaped_path, self._SHELL_EMBEDDED_PY_EOL),  # NOQA  Python > 2.4 (including python3)",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "633ca783da30",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/hashing.py",
+      "line": 86,
+      "snippet": "def md5(filename):",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "2749814e2256",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/utils/vars.py",
+      "line": 42,
+      "snippet": "random_int = (\"%08x\" % random.randint(0, _MAXSIZE))[:8]",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "ffec313c660c",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/vars/manager.py",
+      "line": 85,
+      "snippet": "self._omit_token = '__omit_place_holder__%s' % sha1(os.urandom(64)).hexdigest()",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "e864cf3c7372",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "lib/ansible/vars/manager.py",
+      "line": 128,
+      "snippet": "self._omit_token = data.get('omit_token', '__omit_place_holder__%s' % sha1(os.urandom(64)).hexdigest())",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "81c3343eaa9f",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "test/integration/targets/inventory_cache/plugins/inventory/cache_host.py",
+      "line": 51,
+      "snippet": "host = 'testhost{0}'.format(random.randint(0, 50))",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "d9fce334c39d",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/ci/local.py",
+      "line": 60,
+      "snippet": "random.randint(10000000, 99999999),",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "cd1bf3ecd7b0",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/containers.py",
+      "line": 736,
+      "snippet": "Ports=dict(('%d/tcp' % port, [dict(HostPort=random.randint(30000, 40000) if self.publish_ports else port)]) for port in self.ports),",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "12b36c1aa339",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "test/lib/ansible_test/_internal/ssh.py",
+      "line": 144,
+      "snippet": "src_port = random.randint(40000, 50000)",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "6d1e23f99876",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "test/support/network-integration/collections/ansible_collections/ansible/netcommon/plugins/action/net_get.py",
+      "line": 161,
+      "snippet": "sha1 = hashlib.sha1()",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "4d15f163483b",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "test/support/network-integration/collections/ansible_collections/ansible/netcommon/plugins/action/net_get.py",
+      "line": 166,
+      "snippet": "sha1 = hashlib.sha1()",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "6609353b4067",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "test/support/network-integration/collections/ansible_collections/ansible/netcommon/plugins/action/net_put.py",
+      "line": 180,
+      "snippet": "sha1 = hashlib.sha1()",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "168ca519a91d",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "test/support/network-integration/collections/ansible_collections/ansible/netcommon/plugins/action/net_put.py",
+      "line": 185,
+      "snippet": "sha1 = hashlib.sha1()",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "b787c533c9b2",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "test/support/network-integration/collections/ansible_collections/ansible/netcommon/plugins/module_utils/network/common/config.py",
+      "line": 190,
+      "snippet": "def sha1(self):",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "4aebf7f51a15",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "test/support/network-integration/collections/ansible_collections/ansible/netcommon/plugins/module_utils/network/common/config.py",
+      "line": 191,
+      "snippet": "sha1 = hashlib.sha1()",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "Python"
+      }
+    },
+    {
+      "finding_id": "c5100215abfa",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "test/support/windows-integration/collections/ansible_collections/ansible/windows/plugins/plugin_utils/_reboot.py",
+      "line": 405,
+      "snippet": "random_int = random.randint(0, 1000) / 1000",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "Python"
+      }
+    }
+  ]
+}

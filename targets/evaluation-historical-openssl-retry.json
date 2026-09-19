@@ -1,0 +1,16 @@
+{
+  "description": "Targeted zero-LLM retry for the OpenSSL Semgrep timeout observed in historical-20/20260716-final.",
+  "targets": [
+    {
+      "name": "OpenSSL",
+      "url": "https://github.com/openssl/openssl",
+      "local_path": "E:\\Code\\semester6\\AgentAudit\\test\\openssl-master",
+      "primary_language": "C",
+      "category": "Cryptography",
+      "tag": "openssl-3.0.6",
+      "commit": "75a6bc17f32505421a78476a972d4d9b74f303b6",
+      "version_role": "vulnerable-baseline-candidate",
+      "baseline_eligibility": "pending-advisory-and-patched-control"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "system": "agentstalker",
+  "target": "gogs-main",
+  "status": "completed",
+  "findings": [
+    {
+      "cwe": "CWE-295",
+      "severity": "High",
+      "file": "internal/auth/github/github.go",
+      "line": 22,
+      "title": "GitHub认证跳过TLS证书验证导致中间人攻击",
+      "description": "在GitHub认证过程中，HTTP传输配置了InsecureSkipVerify=true，导致TLS证书验证被完全跳过。攻击者可以实施中间人攻击，窃取用户的GitHub凭据和其他敏感信息。",
+      "attack_path": "用户发起GitHub认证 → 创建HTTP客户端时设置InsecureSkipVerify=true → 发送认证请求 → 攻击者拦截并伪造证书 → 凭据泄露",
+      "has_guard": false
+    },
+    {
+      "cwe": "CWE-79",
+      "severity": "High",
+      "file": "internal/app/api.go",
+      "line": 18,
+      "title": "IPython notebook清理器允许data: URL scheme导致跨站脚本攻击",
+      "description": "ipynbSanitizer函数使用bluemonday的UGCPolicy并额外允许了data: URL scheme。这允许攻击者在IPython notebook中注入使用data: scheme的恶意链接或图像，例如<a href='data:text/html;base64,...'>，当用户点击或渲染时可能导致XSS攻击。",
+      "attack_path": "攻击者提交包含恶意data: URL的IPython notebook HTML → SanitizeIpynb处理未过滤data: scheme → 前端渲染时执行恶意脚本",
+      "has_guard": false
+    },
+    {
+      "cwe": "CWE-214",
+      "severity": "Low",
+      "file": "internal/cmd/admin.go",
+      "line": 31,
+      "title": "创建用户时密码通过命令行参数传递可能泄露",
+      "description": "admin create-user命令接受--password参数，密码以明文形式通过命令行传递，可能被同一系统上的其他用户通过进程列表或shell历史记录窃取。",
+      "attack_path": "管理员执行create-user命令并传递密码 → 密码出现在进程参数中 → 本地攻击者通过ps或/proc获取密码",
+      "has_guard": false
+    },
+    {
+      "cwe": "CWE-400",
+      "severity": "Medium",
+      "file": "internal/app/api.go",
+      "line": 26,
+      "title": "IPython notebook清理接口未限制请求体大小导致拒绝服务",
+      "description": "SanitizeIpynb处理函数直接读取整个请求体到内存而不限制大小，攻击者可以发送超大请求体耗尽服务器内存，导致拒绝服务。",
+      "attack_path": "攻击者发送超大HTTP请求体到清理接口 → 服务器读取全部内容到内存 → 内存耗尽 → 服务不可用",
+      "has_guard": false
+    }
+  ],
+  "error": null,
+  "llm_usage": {
+    "prompt_tokens": 4214,
+    "completion_tokens": 8055,
+    "total_tokens": 12269,
+    "completion_tokens_details": {
+      "reasoning_tokens": 7420
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 4214
+  },
+  "llm_response_raw": "{\n  \"vulnerabilities\": [\n    {\n      \"cwe\": \"CWE-295\",\n      \"severity\": \"High\",\n      \"file\": \"internal/auth/github/github.go\",\n      \"line\": 22,\n      \"title\": \"GitHub认证跳过TLS证书验证导致中间人攻击\",\n      \"description\": \"在GitHub认证过程中，HTTP传输配置了InsecureSkipVerify=true，导致TLS证书验证被完全跳过。攻击者可以实施中间人攻击，窃取用户的GitHub凭据和其他敏感信息。\",\n      \"attack_path\": \"用户发起GitHub认证 → 创建HTTP客户端时设置InsecureSkipVerify=true → 发送认证请求 → 攻击者拦截并伪造证书 → 凭据泄露\",\n      \"has_guard\": false\n    },\n    {\n      \"cwe\": \"CWE-79\",\n      \"severity\": \"High\",\n      \"file\": \"internal/app/api.go\",\n      \"line\": 18,\n      \"title\": \"IPython notebook清理器允许data: URL scheme导致跨站脚本攻击\",\n      \"description\": \"ipynbSanitizer函数使用bluemonday的UGCPolicy并额外允许了data: URL scheme。这允许攻击者在IPython notebook中注入使用data: scheme的恶意链接或图像，例如<a href='data:text/html;base64,...'>，当用户点击或渲染时可能导致XSS攻击。\",\n      \"attack_path\": \"攻击者提交包含恶意data: URL的IPython notebook HTML → SanitizeIpynb处理未过滤data: scheme → 前端渲染时执行恶意脚本\",\n      \"has_guard\": false\n    },\n    {\n      \"cwe\": \"CWE-214\",\n      \"severity\": \"Low\",\n      \"file\": \"internal/cmd/admin.go\",\n      \"line\": 31,\n      \"title\": \"创建用户时密码通过命令行参数传递可能泄露\",\n      \"description\": \"admin create-user命令接受--password参数，密码以明文形式通过命令行传递，可能被同一系统上的其他用户通过进程列表或shell历史记录窃取。\",\n      \"attack_path\": \"管理员执行create-user命令并传递密码 → 密码出现在进程参数中 → 本地攻击者通过ps或/proc获取密码\",\n      \"has_guard\": false\n    },\n    {\n      \"cwe\": \"CWE-400\",\n      \"severity\": \"Medium\",\n      \"file\": \"internal/app/api.go\",\n      \"line\": 26,\n      \"title\": \"IPython notebook清理接口未限制请求体大小导致拒绝服务\",\n      \"description\": \"SanitizeIpynb处理函数直接读取整个请求体到内存而不限制大小，攻击者可以发送超大请求体耗尽服务器内存，导致拒绝服务。\",\n      \"attack_path\": \"攻击者发送超大HTTP请求体到清理接口 → 服务器读取全部内容到内存 → 内存耗尽 → 服务不可用\",\n      \"has_guard\": false\n    }\n  ]\n}",
+  "analysis_data": "{}",
+  "elapsed_seconds": 250.14
+}

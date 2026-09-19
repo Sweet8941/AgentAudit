@@ -1,0 +1,8 @@
+{
+  "system": "opensecurity",
+  "target": "flask-main",
+  "status": "failed",
+  "findings": [],
+  "error": "DEEPSEEK_API_KEY is not configured.",
+  "elapsed_seconds": 0.19
+}

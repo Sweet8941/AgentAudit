@@ -1,0 +1,142 @@
+{
+  "project_fingerprint": "b13e29a3ab6fb4e3",
+  "project_root": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\tests\\exploitable_projects\\python_path",
+  "scan_timestamp": "2026-07-15T03:18:51.531910+00:00",
+  "mode": "standard",
+  "languages": {
+    "Python": 1
+  },
+  "frameworks": [
+    "Flask"
+  ],
+  "source_file_count": 1,
+  "confirmed_findings": [],
+  "rejected_findings": [],
+  "pending_findings": [
+    {
+      "finding_id": "f96fd4af52b5",
+      "category": "Path Traversal",
+      "severity": "High",
+      "file_path": "app.py",
+      "line": 15,
+      "title": "文件路径参数可能来自用户请求输入"
+    },
+    {
+      "finding_id": "a2321dea2619",
+      "category": "Path Traversal",
+      "severity": "High",
+      "file_path": "app.py",
+      "line": 29,
+      "title": "文件路径参数可能来自用户请求输入"
+    }
+  ],
+  "evidence_summary": [
+    {
+      "finding_id": "f96fd4af52b5",
+      "decision": "Verified",
+      "coverage": 0.83,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验",
+        "具备可复现验证或安全复核结果"
+      ]
+    },
+    {
+      "finding_id": "a2321dea2619",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "f96fd4af52b5",
+      "recommendation": "使用 os.path.realpath 规范化路径并校验是否在允许目录内，拒绝 .. 穿越。"
+    },
+    {
+      "finding_id": "a2321dea2619",
+      "recommendation": "使用 os.path.realpath 规范化路径并校验是否在允许目录内，拒绝 .. 穿越。"
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 0,
+    "total_cost_cny": 0.0,
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "soft_limit_cny": 120.0,
+    "hard_limit_cny": 150.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {},
+    "by_role": {}
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-15T03:18:34.832362+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 2 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-15T03:18:34.988431+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-15T03:18:34.989344+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 2, ledger entries: 18",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-15T03:18:51.528286+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-15T03:18:51.529268+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-15T03:18:51.529282+00:00"
+    }
+  ]
+}

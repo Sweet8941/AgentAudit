@@ -1,0 +1,18 @@
+{
+  "kind": "go",
+  "framework": "Go",
+  "start_command": "go run .",
+  "port": 8200,
+  "confidence": "High",
+  "evidence": [
+    "Found go.mod",
+    "Found main.go in project root.",
+    "Selected Go entry point: .",
+    "Detected Go startup command: go run ."
+  ],
+  "go_entry": ".",
+  "service_name": "",
+  "runtime_adapter": "",
+  "docker_available": true,
+  "docker_executable": "C:\\Users\\yayag\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.EXE"
+}

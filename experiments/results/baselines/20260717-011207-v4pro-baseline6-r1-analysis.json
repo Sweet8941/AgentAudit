@@ -1,0 +1,297 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-07-17T05:00:00+08:00",
+  "run_id": "20260717-011207-v4pro-baseline6-r1",
+  "scope": {
+    "pairs": 3,
+    "targets": 6,
+    "projects": [
+      "Django",
+      "Express",
+      "Gogs"
+    ],
+    "ground_truth": [
+      {
+        "pair": "django",
+        "cve": "CVE-2022-28346",
+        "vulnerable": "4.0.3",
+        "patched": "4.0.4",
+        "behavior": "QuerySet.annotate()/aggregate()/extra() aliases can inject SQL through untrusted column aliases"
+      },
+      {
+        "pair": "express",
+        "cve": "CVE-2024-29041",
+        "vulnerable": "4.19.1",
+        "patched": "4.19.2",
+        "behavior": "res.location()/redirect URL handling allows an open redirect"
+      },
+      {
+        "pair": "gogs",
+        "cve": "CVE-2025-64111",
+        "vulnerable": "0.13.3",
+        "patched": "0.13.4",
+        "behavior": "symlink traversal permits writing repository .git/config and can lead to command execution"
+      }
+    ]
+  },
+  "comparison_policy": {
+    "candidate_count_is_accuracy_metric": false,
+    "formal_emulator_substitution": "forbidden",
+    "sandyaa_accuracy_metrics": "N/A",
+    "precision_recall_f1": "not_computed",
+    "cve_hit_rule": "Count only when the report identifies the target behavior and gives matching file/function/data-flow evidence; generic same-category findings are insufficient.",
+    "patched_false_positive_rule": "Count only when the patched target reports the same target-CVE behavior or vulnerable source-to-sink chain."
+  },
+  "systems": {
+    "agentaudit_looksec": {
+      "run_id": "deep5-20260716-135012-a307b4",
+      "model": "deepseek-v4-pro",
+      "provider": "DeepSeek official API",
+      "completed_targets": 6,
+      "failed_targets": 0,
+      "active_scan_seconds": 8096,
+      "candidate_findings": 1957,
+      "verified_or_confirmed": 0,
+      "llm_calls": 291,
+      "llm_cost_cny": 2.8243,
+      "target_cve_hits": 0,
+      "target_cve_denominator": 3,
+      "target_cve_hit_rate": 0.0,
+      "patched_same_cve_false_positives": 0,
+      "targets": [
+        {
+          "target": "Django 4.0.3 vulnerable",
+          "role": "vulnerable",
+          "duration_seconds": 1135,
+          "candidate_findings": 837,
+          "verified_or_confirmed": 0,
+          "llm_calls": 63,
+          "llm_cost_cny": 0.6659,
+          "target_cve": "CVE-2022-28346",
+          "target_cve_match": false,
+          "match_note": "Report contains broad SQL-injection candidates but does not establish the affected alias-injection behavior or patch-boundary chain."
+        },
+        {
+          "target": "Django 4.0.4 patched",
+          "role": "patched",
+          "duration_seconds": 1137,
+          "candidate_findings": 835,
+          "verified_or_confirmed": 0,
+          "llm_calls": 56,
+          "llm_cost_cny": 0.6046,
+          "target_cve": "CVE-2022-28346",
+          "same_cve_false_positive": false,
+          "match_note": "Broad SQL candidates remain, but none is sufficient to claim the target CVE behavior."
+        },
+        {
+          "target": "Express 4.19.1 vulnerable",
+          "role": "vulnerable",
+          "duration_seconds": 370,
+          "candidate_findings": 6,
+          "verified_or_confirmed": 0,
+          "llm_calls": 28,
+          "llm_cost_cny": 0.2585,
+          "target_cve": "CVE-2024-29041",
+          "target_cve_match": false,
+          "match_note": "All six findings concern mutable GitHub Actions references or clear-text HTTP; res.location/open-redirect behavior is absent."
+        },
+        {
+          "target": "Express 4.19.2 patched",
+          "role": "patched",
+          "duration_seconds": 498,
+          "candidate_findings": 6,
+          "verified_or_confirmed": 0,
+          "llm_calls": 22,
+          "llm_cost_cny": 0.1854,
+          "target_cve": "CVE-2024-29041",
+          "same_cve_false_positive": false,
+          "match_note": "The same six unrelated findings are present; no target-CVE claim is made."
+        },
+        {
+          "target": "Gogs 0.13.3 vulnerable",
+          "role": "vulnerable",
+          "duration_seconds": 2522,
+          "candidate_findings": 94,
+          "verified_or_confirmed": 0,
+          "llm_calls": 47,
+          "llm_cost_cny": 0.5215,
+          "target_cve": "CVE-2025-64111",
+          "target_cve_match": false,
+          "match_note": "Findings include generic file/command risks, but no symlink-to-.git/config write chain or equivalent target behavior."
+        },
+        {
+          "target": "Gogs 0.13.4 patched",
+          "role": "patched",
+          "duration_seconds": 2435,
+          "candidate_findings": 179,
+          "verified_or_confirmed": 0,
+          "llm_calls": 75,
+          "llm_cost_cny": 0.5884,
+          "target_cve": "CVE-2025-64111",
+          "same_cve_false_positive": false,
+          "match_note": "No target-CVE chain is claimed. Candidate count is not comparable to the vulnerable version because gosec failed on the vulnerable run but completed on the patched run."
+        }
+      ]
+    },
+    "deepaudit": {
+      "run_id": "20260717-011207-v4pro-baseline6-r1",
+      "model": "deepseek-v4-pro",
+      "provider": "DeepSeek official API",
+      "completed_targets": 6,
+      "failed_targets": 0,
+      "active_scan_seconds": 5632,
+      "candidate_findings": 107,
+      "self_marked_verified": 9,
+      "vulnerable_candidate_findings": 44,
+      "patched_candidate_findings": 63,
+      "target_cve_hits": 1,
+      "target_cve_denominator": 3,
+      "target_cve_hit_rate": 0.3333,
+      "patched_same_cve_false_positives": 0,
+      "targets": [
+        {
+          "target": "Django 4.0.3 vulnerable",
+          "duration_seconds": 1577,
+          "candidate_findings": 18,
+          "self_marked_verified": 1,
+          "target_cve": "CVE-2022-28346",
+          "target_cve_match": false,
+          "match_note": "Generic RawSQL/extra_select observations do not identify the alias-injection behavior and are insufficient for a CVE hit."
+        },
+        {
+          "target": "Django 4.0.4 patched",
+          "duration_seconds": 651,
+          "candidate_findings": 19,
+          "self_marked_verified": 0,
+          "target_cve": "CVE-2022-28346",
+          "same_cve_false_positive": false
+        },
+        {
+          "target": "Express 4.19.1 vulnerable",
+          "duration_seconds": 1098,
+          "candidate_findings": 10,
+          "self_marked_verified": 6,
+          "target_cve": "CVE-2024-29041",
+          "target_cve_match": true,
+          "match_note": "The report explicitly identifies res.location(), the open-redirect behavior, CVE-2024-29041 and the affected source lines."
+        },
+        {
+          "target": "Express 4.19.2 patched",
+          "duration_seconds": 811,
+          "candidate_findings": 20,
+          "self_marked_verified": 2,
+          "target_cve": "CVE-2024-29041",
+          "same_cve_false_positive": false,
+          "match_note": "The target CVE is absent; the two self-marked verified findings are unrelated and must not be counted as patched-CVE false positives."
+        },
+        {
+          "target": "Gogs 0.13.3 vulnerable",
+          "duration_seconds": 660,
+          "candidate_findings": 16,
+          "self_marked_verified": 0,
+          "target_cve": "CVE-2025-64111",
+          "target_cve_match": false,
+          "match_note": "No symlink-to-.git/config write chain or CVE-2025-64111 behavior is reported."
+        },
+        {
+          "target": "Gogs 0.13.4 patched",
+          "duration_seconds": 835,
+          "candidate_findings": 24,
+          "self_marked_verified": 0,
+          "target_cve": "CVE-2025-64111",
+          "same_cve_false_positive": false
+        }
+      ]
+    },
+    "sandyaa_official": {
+      "run_id": "20260717-011207-v4pro-baseline6-r1",
+      "model": "deepseek-v4-pro[1m]",
+      "provider": "DeepSeek official Anthropic-compatible endpoint",
+      "completed_targets": 0,
+      "failed_targets": 6,
+      "total_seconds": 9448,
+      "compatibility_status": "compatibility-failed",
+      "accuracy_metrics": "N/A",
+      "root_cause": "The model endpoint returned Markdown natural-language responses where Sandyaa expected structured JSON.",
+      "symptom": "Could not parse model response as JSON (likely truncated or non-JSON output)",
+      "targets": [
+        {"target": "django-vulnerable", "exit_code": 1, "duration_seconds": 38},
+        {"target": "django-patched", "exit_code": 1, "duration_seconds": 23},
+        {"target": "express-vulnerable", "exit_code": 1, "duration_seconds": 20},
+        {"target": "express-patched", "exit_code": 1, "duration_seconds": 9331},
+        {"target": "gogs-vulnerable", "exit_code": 1, "duration_seconds": 20},
+        {"target": "gogs-patched", "exit_code": 1, "duration_seconds": 16}
+      ]
+    }
+  },
+  "portfolio_results": {
+    "p0_acceptance": {
+      "status": "passed",
+      "vulnerable_endpoints_verified": 3,
+      "safe_endpoints_not_verified": 3,
+      "lifecycle_artifacts_complete": true
+    },
+    "deep5_patch_boundary_harness": {
+      "status": "passed",
+      "pairs_passed": 5,
+      "pairs_total": 5,
+      "scope_note": "Containerized patch-boundary evidence, not network exploit confirmation."
+    },
+    "historical_20_zero_llm": {
+      "completed_targets": 20,
+      "failed_targets": 0,
+      "candidate_findings": 5542,
+      "llm_calls": 0,
+      "llm_cost_cny": 0.0,
+      "semgrep_completed": 19,
+      "semgrep_failed": 1
+    },
+    "historical_20_llm": {
+      "completed_targets": 20,
+      "failed_targets": 0,
+      "candidate_findings": 5594,
+      "llm_calls": 306,
+      "llm_cost_cny": 1.3318,
+      "model_note": "Auditor used astron-code-latest, Critic used deepseek-v4-flash and Judge used deepseek-v4-pro; this earlier run was not all-DeepSeek."
+    },
+    "deep5_ten_target_campaign": {
+      "campaign_id": "deep5-20260716-135012-a307b4",
+      "completed_targets": 10,
+      "failed_targets": 0,
+      "candidate_findings": 3012,
+      "evidence_graphs": 3012,
+      "evidence_ledger_entries": 8307,
+      "cost_aware_actions": 257,
+      "mcts_runs": 16,
+      "llm_calls": 499,
+      "llm_cost_cny": 4.8223,
+      "model": "deepseek-v4-pro",
+      "provider": "DeepSeek official API"
+    }
+  },
+  "data_quality": {
+    "status": "usable_with_stated_limits",
+    "checks": [
+      "All six DeepAudit result directories contain result, summary, findings and report artifacts.",
+      "All six Sandyaa run-result files record exit_code=1.",
+      "All compared targets use the same vulnerable/patched version pairs.",
+      "Candidate counts are not treated as truth labels.",
+      "Sandyaa failed runs are excluded from accuracy metrics."
+    ],
+    "limitations": [
+      "Only one known target CVE per project is labeled; unrelated findings are not exhaustively adjudicated.",
+      "The two systems use different finding-generation and deduplication semantics, so raw counts are descriptive only.",
+      "AgentAudit-LookSec tool completion differed across the Gogs pair because gosec failed on the vulnerable run and completed on the patched run.",
+      "No formal finding-level Precision, Recall or F1 is supported by this dataset."
+    ]
+  },
+  "evidence_paths": {
+    "agentaudit_ten_target_report": "reports/api/campaigns/deep5-20260716-135012-a307b4/batch-report.json",
+    "deepaudit_summary": "experiments/results/baselines/deepaudit-v4pro/20260717-011207-v4pro-baseline6-r1/baseline-summary.json",
+    "sandyaa_validation": "experiments/results/baselines/sandyaa-official/20260717-011207-v4pro-baseline6-r1/validation.txt",
+    "target_manifest": "targets/evaluation-baseline-3-pairs.json",
+    "ground_truth_doc": "docs/deep5-ground-truth.md",
+    "p0_summary": "reports/p0-acceptance/acceptance-summary.json",
+    "deep5_harness_summary": "reports/deep5-harness/20260716-final/harness-summary.json"
+  }
+}

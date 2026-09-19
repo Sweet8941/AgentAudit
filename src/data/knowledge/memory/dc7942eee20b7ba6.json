@@ -1,0 +1,3803 @@
+{
+  "project_fingerprint": "dc7942eee20b7ba6",
+  "project_root": "E:\\Code\\semester6\\AgentAudit\\test\\gitea-main",
+  "scan_timestamp": "2026-07-16T04:28:48.317022+00:00",
+  "mode": "research",
+  "languages": {
+    "Go": 2044,
+    "JavaScript": 95,
+    "SQL": 1,
+    "Shell": 6
+  },
+  "frameworks": [
+    "Express"
+  ],
+  "source_file_count": 2146,
+  "confirmed_findings": [],
+  "rejected_findings": [
+    {
+      "finding_id": "ae1b92d0e67e",
+      "category": "Secret Exposure",
+      "severity": "Critical",
+      "file_path": "contrib/pr/checkout.go",
+      "line": 72,
+      "title": "疑似泄露密钥：Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data."
+    }
+  ],
+  "pending_findings": [
+    {
+      "finding_id": "8d0c0fb7c528",
+      "category": "CWE-269: Improper Privilege Management",
+      "severity": "High",
+      "file_path": "Dockerfile",
+      "line": 61,
+      "title": "By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'."
+    },
+    {
+      "finding_id": "3add03a8a47b",
+      "category": "CWE-250: Execution with Unnecessary Privileges",
+      "severity": "High",
+      "file_path": "Dockerfile",
+      "line": 62,
+      "title": "By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'."
+    },
+    {
+      "finding_id": "36d8e063ebe9",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "cmd/serv.go",
+      "line": 303,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "c54ee11ab332",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "cmd/serv.go",
+      "line": 308,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "a23c7bdc22d2",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "contrib/pr/checkout.go",
+      "line": 258,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "75aded61cf49",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "modules/git/command.go",
+      "line": 288,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "03f426ac00ee",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "file_path": "modules/log/smtp.go",
+      "line": 53,
+      "title": "疑似硬编码密钥或口令"
+    },
+    {
+      "finding_id": "045693c887d1",
+      "category": "CWE-667: Improper Locking",
+      "severity": "High",
+      "file_path": "modules/process/manager.go",
+      "line": 159,
+      "title": "Missing mutex unlock (`pm.mutex` variable) before returning from a function.  This could result in panics resulting from double lock operations"
+    },
+    {
+      "finding_id": "a37802ef38a1",
+      "category": "CWE-667: Improper Locking",
+      "severity": "High",
+      "file_path": "modules/process/manager.go",
+      "line": 164,
+      "title": "Missing mutex unlock (`pm.mutex` variable) before returning from a function.  This could result in panics resulting from double lock operations"
+    },
+    {
+      "finding_id": "5098f361c3b0",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "modules/process/manager_exec.go",
+      "line": 52,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "0206933f46be",
+      "category": "CWE-667: Improper Locking",
+      "severity": "High",
+      "file_path": "modules/queue/queue_disk_channel.go",
+      "line": 188,
+      "title": "Missing mutex unlock (`q.lock` variable) before returning from a function.  This could result in panics resulting from double lock operations"
+    },
+    {
+      "finding_id": "abc9775f733f",
+      "category": "CWE-667: Improper Locking",
+      "severity": "High",
+      "file_path": "modules/queue/queue_disk_channel.go",
+      "line": 193,
+      "title": "Missing mutex unlock (`q.lock` variable) before returning from a function.  This could result in panics resulting from double lock operations"
+    },
+    {
+      "finding_id": "336c94598c80",
+      "category": "CWE-667: Improper Locking",
+      "severity": "High",
+      "file_path": "modules/queue/unique_queue_disk_channel.go",
+      "line": 199,
+      "title": "Missing mutex unlock (`q.lock` variable) before returning from a function.  This could result in panics resulting from double lock operations"
+    },
+    {
+      "finding_id": "ee33caea56af",
+      "category": "CWE-667: Improper Locking",
+      "severity": "High",
+      "file_path": "modules/queue/unique_queue_disk_channel.go",
+      "line": 226,
+      "title": "Missing mutex unlock (`q.lock` variable) before returning from a function.  This could result in panics resulting from double lock operations"
+    },
+    {
+      "finding_id": "cbf3faf139c2",
+      "category": "CWE-667: Improper Locking",
+      "severity": "High",
+      "file_path": "modules/queue/unique_queue_disk_channel.go",
+      "line": 231,
+      "title": "Missing mutex unlock (`q.lock` variable) before returning from a function.  This could result in panics resulting from double lock operations"
+    },
+    {
+      "finding_id": "2e7963256833",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "modules/ssh/ssh.go",
+      "line": 85,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "5209ec8417d8",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "High",
+      "file_path": "routers/api/packages/chef/auth.go",
+      "line": 209,
+      "title": "`Clean` is not intended to sanitize against path traversal attacks. This function is for finding the shortest path name equivalent to the given input. Using `Clean` to sanitize file reads may expose this application to path traversal attacks, where an attacker could access arbitrary files on the server. To fix this easily, write this: `filepath.FromSlash(path.Clean(\"/\"+strings.Trim(req.URL.Path, \"/\")))` However, a better solution is using the `SecureJoin` function in the package `filepath-securejoin`. See https://pkg.go.dev/github.com/cyphar/filepath-securejoin#section-readme."
+    },
+    {
+      "finding_id": "818ad85f5634",
+      "category": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+      "severity": "High",
+      "file_path": "routers/api/packages/chef/auth.go",
+      "line": 217,
+      "title": "`Clean` is not intended to sanitize against path traversal attacks. This function is for finding the shortest path name equivalent to the given input. Using `Clean` to sanitize file reads may expose this application to path traversal attacks, where an attacker could access arbitrary files on the server. To fix this easily, write this: `filepath.FromSlash(path.Clean(\"/\"+strings.Trim(req.URL.Path, \"/\")))` However, a better solution is using the `SecureJoin` function in the package `filepath-securejoin`. See https://pkg.go.dev/github.com/cyphar/filepath-securejoin#section-readme."
+    },
+    {
+      "finding_id": "8e02657570cd",
+      "category": "CWE-94: Improper Control of Generation of Code ('Code Injection')",
+      "severity": "High",
+      "file_path": "services/mailer/mailer.go",
+      "line": 301,
+      "title": "Detected non-static command inside Command. Audit the input to 'exec.Command'. If unverified user data can reach this call site, this is a code injection vulnerability. A malicious actor can inject a malicious script to execute arbitrary code."
+    },
+    {
+      "finding_id": "7a032b0a1359",
+      "category": "Authentication Bypass",
+      "severity": "High",
+      "file_path": "web_src/js/features/org-team.js",
+      "line": 10,
+      "title": "硬编码认证凭据或弱比较"
+    },
+    {
+      "finding_id": "9c0d73d1d4a7",
+      "category": "CWE-321: Use of Hard-coded Cryptographic Key",
+      "severity": "High",
+      "file_path": "contrib/pr/checkout.go",
+      "line": 72,
+      "title": "JWT token detected"
+    },
+    {
+      "finding_id": "17922a488e75",
+      "category": "CWE-829: Inclusion of Functionality from Untrusted Control Sphere",
+      "severity": "Medium",
+      "file_path": ".npmrc",
+      "line": 1,
+      "title": "This .npmrc does not set a minimum release age or sets it too low. Newly published packages can be malicious or unstable. Add `min-release-age = 7` to wait 7 days before resolving newly published package versions. Added in: v11.10 Reference: https://github.blog/changelog/2026-02-18-npm-bulk-trusted-publishing-config-and-script-security-now-generally-available/"
+    },
+    {
+      "finding_id": "7d6ff09e9a5b",
+      "category": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "severity": "Medium",
+      "file_path": "cmd/web.go",
+      "line": 75,
+      "title": "An HTTP redirect was found to be crafted from user-input `r`. This can lead to open redirect vulnerabilities, potentially allowing attackers to redirect users to malicious web sites. It is recommend where possible to not allow user-input to craft the redirect URL. When user-input is necessary to craft the request, it is recommended to follow OWASP best practices to restrict the URL to domains in an allowlist."
+    },
+    {
+      "finding_id": "5dd968b3b44b",
+      "category": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "severity": "Medium",
+      "file_path": "cmd/web_acme.go",
+      "line": 134,
+      "title": "An HTTP redirect was found to be crafted from user-input `r`. This can lead to open redirect vulnerabilities, potentially allowing attackers to redirect users to malicious web sites. It is recommend where possible to not allow user-input to craft the redirect URL. When user-input is necessary to craft the request, it is recommended to follow OWASP best practices to restrict the URL to domains in an allowlist."
+    },
+    {
+      "finding_id": "3ff92c1381a5",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "models/activities/notification.go",
+      "line": 248,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "596133f609ca",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "models/git/branches.go",
+      "line": 85,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "72ad03c45e7c",
+      "category": "CWE-681: Incorrect Conversion between Numeric Types",
+      "severity": "Medium",
+      "file_path": "models/issues/label.go",
+      "line": 164,
+      "title": "Downcasting or changing sign of an integer with `uint32` method"
+    },
+    {
+      "finding_id": "c5a9cbd893ea",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "models/issues/tracked_time.go",
+      "line": 217,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "12fddaa01f79",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "file_path": "models/packages/descriptor.go",
+      "line": 138,
+      "title": "Deserializing into `interface{}` allows arbitrary data structures and types, which can lead to security vulnerabilities (CWE-502). Use a concrete struct type instead."
+    },
+    {
+      "finding_id": "3a9bd8778e00",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "models/perm/access/repo_permission.go",
+      "line": 335,
+      "title": "Variable `perm` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "09d49740fa4e",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "models/repo/collaboration.go",
+      "line": 47,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "85148d8e29da",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "models/repo/repo.go",
+      "line": 527,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "ae5ea0988992",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "models/repo/repo.go",
+      "line": 529,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "d4af3fb8ed84",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "models/unittest/reflection.go",
+      "line": 15,
+      "title": "If an attacker can supply values that the application then uses to determine which method or field to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "1c06e89c283a",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/charset/ambiguous/generate.go",
+      "line": 13,
+      "title": "When working with web applications that involve rendering user-generated  content, it's important to properly escape any HTML content to prevent  Cross-Site Scripting (XSS) attacks. In Go, the `text/template` package does  not automatically escape HTML content, which can leave your application  vulnerable to these types of attacks. To mitigate this risk, it's  recommended to use the `html/template` package instead, which provides  built-in functionality for HTML escaping. By using `html/template` to render  your HTML content, you can help to ensure that your web application is more  secure and less susceptible to XSS vulnerabilities."
+    },
+    {
+      "finding_id": "6f402395cc10",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/charset/invisible/generate.go",
+      "line": 12,
+      "title": "When working with web applications that involve rendering user-generated  content, it's important to properly escape any HTML content to prevent  Cross-Site Scripting (XSS) attacks. In Go, the `text/template` package does  not automatically escape HTML content, which can leave your application  vulnerable to these types of attacks. To mitigate this risk, it's  recommended to use the `html/template` package instead, which provides  built-in functionality for HTML escaping. By using `html/template` to render  your HTML content, you can help to ensure that your web application is more  secure and less susceptible to XSS vulnerabilities."
+    },
+    {
+      "finding_id": "9b353f0bcf26",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/context/access_log.go",
+      "line": 10,
+      "title": "When working with web applications that involve rendering user-generated  content, it's important to properly escape any HTML content to prevent  Cross-Site Scripting (XSS) attacks. In Go, the `text/template` package does  not automatically escape HTML content, which can leave your application  vulnerable to these types of attacks. To mitigate this risk, it's  recommended to use the `html/template` package instead, which provides  built-in functionality for HTML escaping. By using `html/template` to render  your HTML content, you can help to ensure that your web application is more  secure and less susceptible to XSS vulnerabilities."
+    },
+    {
+      "finding_id": "d033abdc6596",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/context/context.go",
+      "line": 23,
+      "title": "When working with web applications that involve rendering user-generated  content, it's important to properly escape any HTML content to prevent  Cross-Site Scripting (XSS) attacks. In Go, the `text/template` package does  not automatically escape HTML content, which can leave your application  vulnerable to these types of attacks. To mitigate this risk, it's  recommended to use the `html/template` package instead, which provides  built-in functionality for HTML escaping. By using `html/template` to render  your HTML content, you can help to ensure that your web application is more  secure and less susceptible to XSS vulnerabilities."
+    },
+    {
+      "finding_id": "19b82bf0edbb",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/context/context.go",
+      "line": 792,
+      "title": "Detected user input flowing into a manually constructed HTML string. You may be accidentally bypassing secure methods of rendering HTML by manually constructing HTML and this could create a cross-site scripting vulnerability, which could let attackers steal sensitive user data. Use the `html/template` package which will safely render HTML instead, or inspect that the HTML is rendered safely."
+    },
+    {
+      "finding_id": "e49e4dd52662",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/context/pagination.go",
+      "line": 48,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "a51dd5e6c7d5",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "modules/context/repo.go",
+      "line": 414,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "58ba48ca6a98",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "modules/context/repo.go",
+      "line": 501,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "1fe250f62032",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "file_path": "modules/log/level.go",
+      "line": 105,
+      "title": "Deserializing into `interface{}` allows arbitrary data structures and types, which can lead to security vulnerabilities (CWE-502). Use a concrete struct type instead."
+    },
+    {
+      "finding_id": "b4f2205b6b07",
+      "category": "CWE-502: Deserialization of Untrusted Data",
+      "severity": "Medium",
+      "file_path": "modules/packages/pub/metadata.go",
+      "line": 137,
+      "title": "Deserializing into `interface{}` allows arbitrary data structures and types, which can lead to security vulnerabilities (CWE-502). Use a concrete struct type instead."
+    },
+    {
+      "finding_id": "6e879bc1ea3a",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/setting/ssh.go",
+      "line": 11,
+      "title": "When working with web applications that involve rendering user-generated  content, it's important to properly escape any HTML content to prevent  Cross-Site Scripting (XSS) attacks. In Go, the `text/template` package does  not automatically escape HTML content, which can leave your application  vulnerable to these types of attacks. To mitigate this risk, it's  recommended to use the `html/template` package instead, which provides  built-in functionality for HTML escaping. By using `html/template` to render  your HTML content, you can help to ensure that your web application is more  secure and less susceptible to XSS vulnerabilities."
+    },
+    {
+      "finding_id": "e7fee04f5f51",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/svg/svg.go",
+      "line": 42,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "04d92a337f30",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/dynamic.go",
+      "line": 13,
+      "title": "When working with web applications that involve rendering user-generated  content, it's important to properly escape any HTML content to prevent  Cross-Site Scripting (XSS) attacks. In Go, the `text/template` package does  not automatically escape HTML content, which can leave your application  vulnerable to these types of attacks. To mitigate this risk, it's  recommended to use the `html/template` package instead, which provides  built-in functionality for HTML escaping. By using `html/template` to render  your HTML content, you can help to ensure that your web application is more  secure and less susceptible to XSS vulnerabilities."
+    },
+    {
+      "finding_id": "c106821921a1",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 24,
+      "title": "When working with web applications that involve rendering user-generated  content, it's important to properly escape any HTML content to prevent  Cross-Site Scripting (XSS) attacks. In Go, the `text/template` package does  not automatically escape HTML content, which can leave your application  vulnerable to these types of attacks. To mitigate this risk, it's  recommended to use the `html/template` package instead, which provides  built-in functionality for HTML escaping. By using `html/template` to render  your HTML content, you can help to ensure that your web application is more  secure and less susceptible to XSS vulnerabilities."
+    },
+    {
+      "finding_id": "ec8d33b6d6bc",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 185,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "c6dd7f51d121",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 389,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "5ab329109fcc",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 402,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "405711cdcff9",
+      "category": "CWE-681: Incorrect Conversion between Numeric Types",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 456,
+      "title": "Downcasting or changing sign of an integer with `$CAST_METHOD` method"
+    },
+    {
+      "finding_id": "002e7403c7e0",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 617,
+      "title": "Found a formatted template string passed to 'template.HTML()'. 'template.HTML()' does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability."
+    },
+    {
+      "finding_id": "2b50cb073d15",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 676,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "5e2300efe092",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 681,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "3baca6de998b",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 686,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "198302225a6f",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 729,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "01db32afc0cf",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 757,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "1c66c0d4ee2d",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 783,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "2347d5e9b7fb",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 793,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "125d9c58dd11",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 807,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "56ae9d0711ef",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 877,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "9f66288362d5",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 884,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "f0597456ef5a",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 888,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "1148e203145c",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 890,
+      "title": "Found a formatted template string passed to 'template.HTML()'. 'template.HTML()' does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability."
+    },
+    {
+      "finding_id": "dd711cd00874",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 905,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "af8bf4e3c104",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/helper.go",
+      "line": 1072,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "f5188970fb94",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/mailer.go",
+      "line": 12,
+      "title": "When working with web applications that involve rendering user-generated  content, it's important to properly escape any HTML content to prevent  Cross-Site Scripting (XSS) attacks. In Go, the `text/template` package does  not automatically escape HTML content, which can leave your application  vulnerable to these types of attacks. To mitigate this risk, it's  recommended to use the `html/template` package instead, which provides  built-in functionality for HTML escaping. By using `html/template` to render  your HTML content, you can help to ensure that your web application is more  secure and less susceptible to XSS vulnerabilities."
+    },
+    {
+      "finding_id": "1735b0783e56",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/templates/static.go",
+      "line": 16,
+      "title": "When working with web applications that involve rendering user-generated  content, it's important to properly escape any HTML content to prevent  Cross-Site Scripting (XSS) attacks. In Go, the `text/template` package does  not automatically escape HTML content, which can leave your application  vulnerable to these types of attacks. To mitigate this risk, it's  recommended to use the `html/template` package instead, which provides  built-in functionality for HTML escaping. By using `html/template` to render  your HTML content, you can help to ensure that your web application is more  secure and less susceptible to XSS vulnerabilities."
+    },
+    {
+      "finding_id": "3bc8e12a646a",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/timeutil/since.go",
+      "line": 236,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "a09f9ed01c13",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "modules/timeutil/since.go",
+      "line": 247,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "b7000ad9db27",
+      "category": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')",
+      "severity": "Medium",
+      "file_path": "modules/web/middleware/binding.go",
+      "line": 100,
+      "title": "If an attacker can supply values that the application then uses to determine which method or field to invoke, the potential exists for the attacker to create control flow paths through the application that were not intended by the application developers. This attack vector may allow the attacker to bypass authentication or access control checks or otherwise cause the application to behave in an unexpected manner."
+    },
+    {
+      "finding_id": "181f4c70de66",
+      "category": "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+      "severity": "Medium",
+      "file_path": "modules/web/middleware/cookie.go",
+      "line": 67,
+      "title": "A session cookie was detected without setting the 'Secure' flag. The 'secure' flag for cookies prevents the client from transmitting the cookie over insecure channels such as HTTP. Set the 'Secure' flag by setting 'Secure' to 'true' in the Options struct."
+    },
+    {
+      "finding_id": "fece30426bf0",
+      "category": "CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag",
+      "severity": "Medium",
+      "file_path": "modules/web/middleware/cookie.go",
+      "line": 111,
+      "title": "A session cookie was detected without setting the 'HttpOnly' flag. The 'HttpOnly' flag for cookies instructs the browser to forbid client-side scripts from reading the cookie which mitigates XSS attacks. Set the 'HttpOnly' flag by setting 'HttpOnly' to 'true' in the Cookie."
+    },
+    {
+      "finding_id": "ba0c0041b0a1",
+      "category": "CWE-614: Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+      "severity": "Medium",
+      "file_path": "modules/web/middleware/cookie.go",
+      "line": 111,
+      "title": "A session cookie was detected without setting the 'Secure' flag. The 'secure' flag for cookies prevents the client from transmitting the cookie over insecure channels such as HTTP. Set the 'Secure' flag by setting 'Secure' to 'true' in the Options struct."
+    },
+    {
+      "finding_id": "410d336508d9",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/api/packages/container/manifest.go",
+      "line": 343,
+      "title": "Variable `pv` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "4bbd07b8128e",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/api/v1/api.go",
+      "line": 113,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "b82e0bd2d581",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/api/v1/api.go",
+      "line": 168,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "0ae41e2a7222",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/api/v1/org/team.go",
+      "line": 606,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "a553b29fad3c",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/api/v1/repo/collaborators.go",
+      "line": 106,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "cd66e6da3393",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/api/v1/repo/issue_reaction.go",
+      "line": 199,
+      "title": "Variable `reaction` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "50b1250f1d2c",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/api/v1/repo/issue_reaction.go",
+      "line": 409,
+      "title": "Variable `reaction` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "adfaf4e4e92d",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/api/v1/repo/issue_subscription.go",
+      "line": 118,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "af97a2b8eda9",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/api/v1/repo/issue_tracked_time.go",
+      "line": 417,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "f52ec6802c38",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/api/v1/repo/repo.go",
+      "line": 241,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "05789ad49e60",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/api/v1/repo/repo.go",
+      "line": 406,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "6abaa0a6b811",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/api/v1/repo/repo.go",
+      "line": 559,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "5914c037ee9a",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/api/v1/user/helper.go",
+      "line": 16,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "31a288f2bb20",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/private/serv.go",
+      "line": 54,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "744d7f725ef3",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/private/serv.go",
+      "line": 139,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "5810f3d3c0de",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/private/serv.go",
+      "line": 262,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "f4844eee1a36",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/auth/oauth.go",
+      "line": 200,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "31f7a173dcec",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "routers/web/healthcheck/check.go",
+      "line": 88,
+      "title": "Detected directly writing or similar in 'http.ResponseWriter.write()'. This bypasses HTML escaping that prevents cross-site scripting vulnerabilities. Instead, use the 'html/template' package and render data using 'template.Execute()'."
+    },
+    {
+      "finding_id": "666e6229c133",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/org/projects.go",
+      "line": 299,
+      "title": "Variable `project` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "23dc0fd38958",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/org/projects.go",
+      "line": 447,
+      "title": "Variable `project` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "70216fc7378a",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/org/projects.go",
+      "line": 490,
+      "title": "Variable `project` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "a1a6897a4684",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/org/projects.go",
+      "line": 524,
+      "title": "Variable `project` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "5fa684fb2af8",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/org/projects.go",
+      "line": 609,
+      "title": "Variable `project` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "cfad858991a7",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/org/teams.go",
+      "line": 223,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "6f94b4269ece",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "routers/web/repo/blame.go",
+      "line": 265,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "9656ebb9e441",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "routers/web/repo/blame.go",
+      "line": 288,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "aa2e2a388a73",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/repo/http.go",
+      "line": 120,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "2e4d103fec02",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "routers/web/repo/lfs.go",
+      "line": 325,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "cc3927fef1c4",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "routers/web/repo/lfs.go",
+      "line": 331,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "e7c37e6e16da",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/repo/projects.go",
+      "line": 289,
+      "title": "Variable `project` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "f5bef774c697",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/repo/projects.go",
+      "line": 414,
+      "title": "Variable `project` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "07301990c2ee",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/repo/projects.go",
+      "line": 463,
+      "title": "Variable `project` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "5335be29a18e",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/repo/projects.go",
+      "line": 503,
+      "title": "Variable `project` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "92fbebced914",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/repo/projects.go",
+      "line": 595,
+      "title": "Variable `project` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "4add404d7f81",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/repo/pull.go",
+      "line": 81,
+      "title": "Variable `repo` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "e3d1cf61691d",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "routers/web/user/avatar.go",
+      "line": 32,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "c9a7c359e4a3",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "routers/web/user/setting/security/2fa.go",
+      "line": 123,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "44caf9babe7c",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "services/auth/oauth2.go",
+      "line": 139,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "69f9f2c4ffc8",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "services/auth/reverseproxy.go",
+      "line": 61,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "64fdd5740f55",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "services/auth/reverseproxy.go",
+      "line": 94,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "4a95677be3bc",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "services/auth/session.go",
+      "line": 59,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "42bc3c181d82",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "services/auth/sspi_windows.go",
+      "line": 123,
+      "title": "Variable `user` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "28542626fb8b",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "services/convert/pull.go",
+      "line": 46,
+      "title": "Variable `p` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "0637081efe3e",
+      "category": "CWE-665: Improper Initialization",
+      "severity": "Medium",
+      "file_path": "services/convert/pull.go",
+      "line": 139,
+      "title": "Variable `p` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference"
+    },
+    {
+      "finding_id": "2153cecf25a8",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "services/gitdiff/gitdiff.go",
+      "line": 174,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "f427df9f26d9",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "services/gitdiff/gitdiff.go",
+      "line": 277,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "6df4a1281c18",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "services/gitdiff/gitdiff.go",
+      "line": 284,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "3e9860c36167",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "services/gitdiff/gitdiff.go",
+      "line": 334,
+      "title": "Semgrep could not determine that the argument to 'template.HTML()' is a constant. 'template.HTML()' and similar does not escape contents. Be absolutely sure there is no user-controlled data in this template. If user data can reach this template, you may have a XSS vulnerability. Instead, do not use this function and use 'template.Execute()'."
+    },
+    {
+      "finding_id": "1027ee90c01f",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "services/mailer/mail.go",
+      "line": 16,
+      "title": "When working with web applications that involve rendering user-generated  content, it's important to properly escape any HTML content to prevent  Cross-Site Scripting (XSS) attacks. In Go, the `text/template` package does  not automatically escape HTML content, which can leave your application  vulnerable to these types of attacks. To mitigate this risk, it's  recommended to use the `html/template` package instead, which provides  built-in functionality for HTML escaping. By using `html/template` to render  your HTML content, you can help to ensure that your web application is more  secure and less susceptible to XSS vulnerabilities."
+    },
+    {
+      "finding_id": "f928b904e092",
+      "category": "CWE-829: Inclusion of Functionality from Untrusted Control Sphere",
+      "severity": "Medium",
+      "file_path": "web_src/fomantic/.npmrc",
+      "line": 1,
+      "title": "This .npmrc does not set a minimum release age or sets it too low. Newly published packages can be malicious or unstable. Add `min-release-age = 7` to wait 7 days before resolving newly published package versions. Added in: v11.10 Reference: https://github.blog/changelog/2026-02-18-npm-bulk-trusted-publishing-config-and-script-security-now-generally-available/"
+    },
+    {
+      "finding_id": "9b5f85efa857",
+      "category": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "severity": "Medium",
+      "file_path": "web_src/js/components/PullRequestMergeForm.vue",
+      "line": 14,
+      "title": "Dynamically rendering arbitrary HTML on your website can be very dangerous because it can easily lead to XSS vulnerabilities. Only use HTML interpolation on trusted content and never on user-provided content."
+    },
+    {
+      "finding_id": "1cefe04835f6",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "file_path": "web_src/js/features/repo-issue.js",
+      "line": 409,
+      "title": "安全场景使用不安全随机数生成器"
+    },
+    {
+      "finding_id": "a22d7ee2bb16",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "Medium",
+      "file_path": "cmd/web.go",
+      "line": 154,
+      "title": "Found an HTTP server without TLS. Use 'http.ListenAndServeTLS' instead. See https://golang.org/pkg/net/http/#ListenAndServeTLS for more information."
+    },
+    {
+      "finding_id": "ef7dab8fa79b",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "cmd/web_https.go",
+      "line": 139,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "fb414fbe95de",
+      "category": "CWE-319: Cleartext Transmission of Sensitive Information",
+      "severity": "Medium",
+      "file_path": "contrib/pr/checkout.go",
+      "line": 137,
+      "title": "Found an HTTP server without TLS. Use 'http.ListenAndServeTLS' instead. See https://golang.org/pkg/net/http/#ListenAndServeTLS for more information."
+    },
+    {
+      "finding_id": "cedb608eb619",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "models/auth/twofactor.go",
+      "line": 7,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "015452d4002d",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "models/auth/twofactor.go",
+      "line": 95,
+      "title": "Detected MD5 hash algorithm which is considered insecure. MD5 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "974cb0a1d4ed",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "models/git/commit_status.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "8e16b5d1813b",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "models/git/commit_status.go",
+      "line": 347,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "0ca7a9932ec1",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "models/user/avatar.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "ccc9f9f77533",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "models/user/avatar.go",
+      "line": 108,
+      "title": "Detected MD5 hash algorithm which is considered insecure. MD5 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "a16b0a960da3",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "modules/auth/password/pwn/pwn.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "1a983cb1b154",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "modules/auth/password/pwn/pwn.go",
+      "line": 80,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "098ca171d592",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "modules/base/tool.go",
+      "line": 7,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "b00a8e7ca586",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "modules/base/tool.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "23fb35082f50",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "modules/base/tool.go",
+      "line": 33,
+      "title": "Detected MD5 hash algorithm which is considered insecure. MD5 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "3e263455bcb9",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "modules/base/tool.go",
+      "line": 40,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "e252958fdf1d",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "modules/base/tool.go",
+      "line": 132,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "766641916d5a",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "modules/context/xsrf.go",
+      "line": 23,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "f148a6ab76eb",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "modules/git/repo_tree_gogit.go",
+      "line": 38,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "32e0b7c6b38e",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "modules/git/sha1_nogogit.go",
+      "line": 10,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "6ca30ea57e4a",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "modules/git/sha1_nogogit.go",
+      "line": 49,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "579ed8dd0765",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "modules/markup/camo.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "d6c99d2b3563",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "modules/nosql/manager_redis.go",
+      "line": 237,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "ecf6dd5cd6eb",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "modules/packages/multi_hasher.go",
+      "line": 7,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "de60214482a1",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "modules/packages/multi_hasher.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "5c18430ed900",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "modules/packages/multi_hasher.go",
+      "line": 43,
+      "title": "Detected MD5 hash algorithm which is considered insecure. MD5 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "111ce9662282",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "modules/packages/multi_hasher.go",
+      "line": 44,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "c7e6097db06f",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "modules/packages/npm/creator.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "98cff52fa16f",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "modules/packages/npm/creator.go",
+      "line": 262,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "878f4511edc6",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "modules/private/internal.go",
+      "line": 56,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "5a60073cf84e",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "modules/storage/minio.go",
+      "line": 105,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "3abf1cedde0d",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "routers/api/packages/chef/auth.go",
+      "line": 9,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "6d023125a59a",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "routers/api/packages/chef/auth.go",
+      "line": 200,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "2f0a099cc838",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "routers/api/packages/chef/auth.go",
+      "line": 217,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "e1f0f088d59c",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "routers/api/packages/chef/auth.go",
+      "line": 236,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "de39e22014fd",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "routers/api/packages/maven/maven.go",
+      "line": 7,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "606d4dc8df06",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "routers/api/packages/maven/maven.go",
+      "line": 8,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "488f74d26f60",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "routers/api/packages/maven/maven.go",
+      "line": 119,
+      "title": "Detected MD5 hash algorithm which is considered insecure. MD5 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "b17df6532449",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "routers/api/packages/maven/maven.go",
+      "line": 122,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "finding_id": "cb0f1ca048c2",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "services/auth/source/ldap/source_search.go",
+      "line": 114,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "5aaa87a111a1",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "services/auth/source/smtp/auth.go",
+      "line": 58,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "7e77c65e1f30",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "services/mailer/incoming/incoming.go",
+      "line": 85,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "f7549696d4db",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "services/mailer/mailer.go",
+      "line": 173,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "c7ea1e7553ba",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "services/webhook/deliver.go",
+      "line": 9,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "ff5a4298cc1d",
+      "category": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "severity": "Medium",
+      "file_path": "services/webhook/deliver.go",
+      "line": 279,
+      "title": "`MinVersion` is missing from this TLS configuration.  By default, as of Go 1.22, TLS 1.2 is currently used as the minimum. General purpose web applications should default to TLS 1.3 with all other protocols disabled.  Only where it is known that a web server must support legacy clients with unsupported an insecure browsers (such as Internet Explorer 10), it may be necessary to enable TLS 1.0 to provide support. Add `MinVersion: tls.VersionTLS13' to the TLS configuration to bump the minimum version to TLS 1.3."
+    },
+    {
+      "finding_id": "f5fb970e2b05",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "file_path": "services/webhook/matrix.go",
+      "line": 7,
+      "title": "使用弱加密算法或不安全哈希"
+    },
+    {
+      "finding_id": "feae02ee4c4d",
+      "category": "CWE-328: Use of Weak Hash",
+      "severity": "Medium",
+      "file_path": "services/webhook/matrix.go",
+      "line": 251,
+      "title": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    }
+  ],
+  "evidence_summary": [
+    {
+      "finding_id": "ae1b92d0e67e",
+      "decision": "Needs Review",
+      "coverage": 0.6,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "值形态符合密钥、Token、密码或私钥特征",
+        "需要轮换或迁移到密钥管理"
+      ]
+    },
+    {
+      "finding_id": "8d0c0fb7c528",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "3add03a8a47b",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "36d8e063ebe9",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "c54ee11ab332",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "a23c7bdc22d2",
+      "decision": "Needs Review",
+      "coverage": 0.67,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    },
+    {
+      "finding_id": "75aded61cf49",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "03f426ac00ee",
+      "decision": "Needs Review",
+      "coverage": 0.6,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "值形态符合密钥、Token、密码或私钥特征",
+        "需要轮换或迁移到密钥管理"
+      ]
+    },
+    {
+      "finding_id": "045693c887d1",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a37802ef38a1",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5098f361c3b0",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0206933f46be",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "abc9775f733f",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "336c94598c80",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ee33caea56af",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "cbf3faf139c2",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2e7963256833",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5209ec8417d8",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "818ad85f5634",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "8e02657570cd",
+      "decision": "Needs Verification",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7a032b0a1359",
+      "decision": "Needs Verification",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "认证逻辑存在缺陷"
+      ]
+    },
+    {
+      "finding_id": "9c0d73d1d4a7",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    },
+    {
+      "finding_id": "17922a488e75",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7d6ff09e9a5b",
+      "decision": "Needs Review",
+      "coverage": 0.6,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在重定向函数调用",
+        "重定向目标来自外部输入"
+      ]
+    },
+    {
+      "finding_id": "5dd968b3b44b",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在重定向函数调用"
+      ]
+    },
+    {
+      "finding_id": "3ff92c1381a5",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "596133f609ca",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "72ad03c45e7c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c5a9cbd893ea",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "12fddaa01f79",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3a9bd8778e00",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "09d49740fa4e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "85148d8e29da",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ae5ea0988992",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d4af3fb8ed84",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1c06e89c283a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6f402395cc10",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9b353f0bcf26",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "d033abdc6596",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "19b82bf0edbb",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e49e4dd52662",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a51dd5e6c7d5",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "58ba48ca6a98",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1fe250f62032",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b4f2205b6b07",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6e879bc1ea3a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e7fee04f5f51",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "04d92a337f30",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c106821921a1",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ec8d33b6d6bc",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c6dd7f51d121",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5ab329109fcc",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "405711cdcff9",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "002e7403c7e0",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2b50cb073d15",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5e2300efe092",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3baca6de998b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "198302225a6f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "01db32afc0cf",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1c66c0d4ee2d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2347d5e9b7fb",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "125d9c58dd11",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "56ae9d0711ef",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9f66288362d5",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f0597456ef5a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1148e203145c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "dd711cd00874",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "af8bf4e3c104",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f5188970fb94",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1735b0783e56",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3bc8e12a646a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a09f9ed01c13",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b7000ad9db27",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "181f4c70de66",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "fece30426bf0",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ba0c0041b0a1",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "410d336508d9",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4bbd07b8128e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b82e0bd2d581",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0ae41e2a7222",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a553b29fad3c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "cd66e6da3393",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "50b1250f1d2c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "adfaf4e4e92d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "af97a2b8eda9",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f52ec6802c38",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "05789ad49e60",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6abaa0a6b811",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5914c037ee9a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "31a288f2bb20",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "744d7f725ef3",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5810f3d3c0de",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f4844eee1a36",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "31f7a173dcec",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "666e6229c133",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "23dc0fd38958",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "70216fc7378a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a1a6897a4684",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5fa684fb2af8",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "cfad858991a7",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6f94b4269ece",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9656ebb9e441",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "aa2e2a388a73",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2e4d103fec02",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "cc3927fef1c4",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e7c37e6e16da",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f5bef774c697",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "07301990c2ee",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5335be29a18e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "92fbebced914",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4add404d7f81",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e3d1cf61691d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c9a7c359e4a3",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "44caf9babe7c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "69f9f2c4ffc8",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "64fdd5740f55",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "4a95677be3bc",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "42bc3c181d82",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "28542626fb8b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0637081efe3e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2153cecf25a8",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f427df9f26d9",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "6df4a1281c18",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3e9860c36167",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1027ee90c01f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f928b904e092",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "9b5f85efa857",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "1cefe04835f6",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全随机数生成器"
+      ]
+    },
+    {
+      "finding_id": "a22d7ee2bb16",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    },
+    {
+      "finding_id": "ef7dab8fa79b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "fb414fbe95de",
+      "decision": "Needs Review",
+      "coverage": 0.5,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源"
+      ]
+    },
+    {
+      "finding_id": "cedb608eb619",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "015452d4002d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "974cb0a1d4ed",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "8e16b5d1813b",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "0ca7a9932ec1",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "ccc9f9f77533",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "a16b0a960da3",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "1a983cb1b154",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "098ca171d592",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "b00a8e7ca586",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "23fb35082f50",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3e263455bcb9",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e252958fdf1d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "766641916d5a",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "f148a6ab76eb",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "32e0b7c6b38e",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "6ca30ea57e4a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "579ed8dd0765",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "d6c99d2b3563",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "ecf6dd5cd6eb",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "de60214482a1",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "5c18430ed900",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "111ce9662282",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c7e6097db06f",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "98cff52fa16f",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "878f4511edc6",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5a60073cf84e",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "3abf1cedde0d",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "6d023125a59a",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "2f0a099cc838",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "e1f0f088d59c",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "de39e22014fd",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "606d4dc8df06",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "488f74d26f60",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "b17df6532449",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "cb0f1ca048c2",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "5aaa87a111a1",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "7e77c65e1f30",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f7549696d4db",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "c7ea1e7553ba",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "ff5a4298cc1d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    },
+    {
+      "finding_id": "f5fb970e2b05",
+      "decision": "Candidate",
+      "coverage": 0.4,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "使用了不安全算法（MD5/DES/ECB等）"
+      ]
+    },
+    {
+      "finding_id": "feae02ee4c4d",
+      "decision": "Candidate",
+      "coverage": 0.33,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "ae1b92d0e67e",
+      "recommendation": "立即轮换该凭据，清理历史提交，并加入提交前密钥扫描。"
+    },
+    {
+      "finding_id": "8d0c0fb7c528",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3add03a8a47b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "36d8e063ebe9",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c54ee11ab332",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a23c7bdc22d2",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "75aded61cf49",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "03f426ac00ee",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。"
+    },
+    {
+      "finding_id": "045693c887d1",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a37802ef38a1",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5098f361c3b0",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0206933f46be",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "abc9775f733f",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "336c94598c80",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ee33caea56af",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "cbf3faf139c2",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2e7963256833",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5209ec8417d8",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "818ad85f5634",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "8e02657570cd",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7a032b0a1359",
+      "recommendation": "凭据必须从安全存储读取，使用常量时间比较函数防止时序攻击。"
+    },
+    {
+      "finding_id": "9c0d73d1d4a7",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "17922a488e75",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7d6ff09e9a5b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5dd968b3b44b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3ff92c1381a5",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "596133f609ca",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "72ad03c45e7c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c5a9cbd893ea",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "12fddaa01f79",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3a9bd8778e00",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "09d49740fa4e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "85148d8e29da",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ae5ea0988992",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "d4af3fb8ed84",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1c06e89c283a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "6f402395cc10",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "9b353f0bcf26",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "d033abdc6596",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "19b82bf0edbb",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "e49e4dd52662",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a51dd5e6c7d5",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "58ba48ca6a98",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1fe250f62032",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b4f2205b6b07",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "6e879bc1ea3a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "e7fee04f5f51",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "04d92a337f30",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c106821921a1",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ec8d33b6d6bc",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c6dd7f51d121",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5ab329109fcc",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "405711cdcff9",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "002e7403c7e0",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2b50cb073d15",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5e2300efe092",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3baca6de998b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "198302225a6f",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "01db32afc0cf",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1c66c0d4ee2d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2347d5e9b7fb",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "125d9c58dd11",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "56ae9d0711ef",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "9f66288362d5",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f0597456ef5a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1148e203145c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "dd711cd00874",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "af8bf4e3c104",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f5188970fb94",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1735b0783e56",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3bc8e12a646a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a09f9ed01c13",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b7000ad9db27",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "181f4c70de66",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "fece30426bf0",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ba0c0041b0a1",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "410d336508d9",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4bbd07b8128e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b82e0bd2d581",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0ae41e2a7222",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a553b29fad3c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "cd66e6da3393",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "50b1250f1d2c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "adfaf4e4e92d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "af97a2b8eda9",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f52ec6802c38",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "05789ad49e60",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "6abaa0a6b811",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5914c037ee9a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "31a288f2bb20",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "744d7f725ef3",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5810f3d3c0de",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f4844eee1a36",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "31f7a173dcec",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "666e6229c133",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "23dc0fd38958",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "70216fc7378a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a1a6897a4684",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5fa684fb2af8",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "cfad858991a7",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "6f94b4269ece",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "9656ebb9e441",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "aa2e2a388a73",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2e4d103fec02",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "cc3927fef1c4",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "e7c37e6e16da",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f5bef774c697",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "07301990c2ee",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5335be29a18e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "92fbebced914",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4add404d7f81",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "e3d1cf61691d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c9a7c359e4a3",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "44caf9babe7c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "69f9f2c4ffc8",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "64fdd5740f55",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "4a95677be3bc",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "42bc3c181d82",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "28542626fb8b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0637081efe3e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2153cecf25a8",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f427df9f26d9",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "6df4a1281c18",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3e9860c36167",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1027ee90c01f",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f928b904e092",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "9b5f85efa857",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "1cefe04835f6",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。"
+    },
+    {
+      "finding_id": "a22d7ee2bb16",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ef7dab8fa79b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "fb414fbe95de",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "cedb608eb619",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "015452d4002d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "974cb0a1d4ed",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "8e16b5d1813b",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "0ca7a9932ec1",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "ccc9f9f77533",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "a16b0a960da3",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "1a983cb1b154",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "098ca171d592",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "b00a8e7ca586",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "23fb35082f50",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3e263455bcb9",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "e252958fdf1d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "766641916d5a",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "f148a6ab76eb",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "32e0b7c6b38e",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "6ca30ea57e4a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "579ed8dd0765",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "d6c99d2b3563",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "ecf6dd5cd6eb",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "de60214482a1",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "5c18430ed900",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "111ce9662282",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c7e6097db06f",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "98cff52fa16f",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "878f4511edc6",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5a60073cf84e",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "3abf1cedde0d",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "6d023125a59a",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "2f0a099cc838",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "e1f0f088d59c",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "de39e22014fd",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "606d4dc8df06",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "488f74d26f60",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "b17df6532449",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "cb0f1ca048c2",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "5aaa87a111a1",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "7e77c65e1f30",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f7549696d4db",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "c7ea1e7553ba",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "ff5a4298cc1d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    },
+    {
+      "finding_id": "f5fb970e2b05",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。"
+    },
+    {
+      "finding_id": "feae02ee4c4d",
+      "recommendation": "复核该数据流是否可达，并按规则说明改用安全 API 或参数化处理。"
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 200,
+    "total_cost_cny": 0.8316,
+    "total_input_tokens": 319045,
+    "total_output_tokens": 87766,
+    "soft_limit_cny": 40.0,
+    "hard_limit_cny": 40.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {
+      "astron-code-latest": {
+        "calls": 67,
+        "input_tokens": 46663,
+        "output_tokens": 27608,
+        "cost_cny": 0.0
+      },
+      "deepseek-v4-flash": {
+        "calls": 67,
+        "input_tokens": 109887,
+        "output_tokens": 31680,
+        "cost_cny": 0.1736
+      },
+      "deepseek-v4-pro": {
+        "calls": 66,
+        "input_tokens": 162495,
+        "output_tokens": 28478,
+        "cost_cny": 0.658
+      }
+    },
+    "by_role": {
+      "xfyun:auditor": {
+        "calls": 67,
+        "input_tokens": 46663,
+        "output_tokens": 27608,
+        "cost_cny": 0.0
+      },
+      "deepseek:critic": {
+        "calls": 67,
+        "input_tokens": 109887,
+        "output_tokens": 31680,
+        "cost_cny": 0.1736
+      },
+      "deepseek:judge": {
+        "calls": 66,
+        "input_tokens": 162495,
+        "output_tokens": 28478,
+        "cost_cny": 0.658
+      }
+    }
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:22:30.754443+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 174 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:23:50.152871+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:23:50.154205+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 174, ledger entries: 386",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:28:48.312513+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:28:48.313468+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T04:28:48.313479+00:00"
+    }
+  ]
+}

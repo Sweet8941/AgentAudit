@@ -1,0 +1,157 @@
+{
+  "project_fingerprint": "09fcb401c811fe13",
+  "project_root": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\tests\\exploitable_projects\\python_command",
+  "scan_timestamp": "2026-07-16T01:32:02.350890+00:00",
+  "mode": "deep",
+  "languages": {
+    "Python": 1
+  },
+  "frameworks": [
+    "Flask"
+  ],
+  "source_file_count": 1,
+  "confirmed_findings": [
+    {
+      "finding_id": "87d6bf1322a7",
+      "category": "Command Injection",
+      "severity": "High",
+      "file_path": "app.py",
+      "line": 14,
+      "title": "使用了 shell=True 的子进程调用"
+    }
+  ],
+  "rejected_findings": [],
+  "pending_findings": [],
+  "evidence_summary": [
+    {
+      "finding_id": "87d6bf1322a7",
+      "decision": "Verified",
+      "coverage": 1.0,
+      "key_nodes": [
+        "定位到具体文件与代码行",
+        "存在危险 Sink 或安全敏感操作",
+        "存在外部可控输入或敏感数据来源",
+        "Source 到 Sink 的传播路径可解释",
+        "缺少参数化、过滤、鉴权或边界校验"
+      ]
+    }
+  ],
+  "fix_suggestions": [
+    {
+      "finding_id": "87d6bf1322a7",
+      "recommendation": "避免 shell=True，使用参数数组传参；如必须使用，严格校验和转义用户输入。"
+    }
+  ],
+  "llm_budget_summary": {
+    "total_calls": 3,
+    "total_cost_cny": 0.0129,
+    "total_input_tokens": 4808,
+    "total_output_tokens": 1281,
+    "soft_limit_cny": 3.0,
+    "hard_limit_cny": 5.0,
+    "soft_limit_reached": false,
+    "hard_limit_reached": false,
+    "by_model": {
+      "astron-code-latest": {
+        "calls": 1,
+        "input_tokens": 589,
+        "output_tokens": 337,
+        "cost_cny": 0.0
+      },
+      "deepseek-v4-flash": {
+        "calls": 1,
+        "input_tokens": 1694,
+        "output_tokens": 504,
+        "cost_cny": 0.0027
+      },
+      "deepseek-v4-pro": {
+        "calls": 1,
+        "input_tokens": 2525,
+        "output_tokens": 440,
+        "cost_cny": 0.0102
+      }
+    },
+    "by_role": {
+      "xfyun:auditor": {
+        "calls": 1,
+        "input_tokens": 589,
+        "output_tokens": 337,
+        "cost_cny": 0.0
+      },
+      "deepseek:critic": {
+        "calls": 1,
+        "input_tokens": 1694,
+        "output_tokens": 504,
+        "cost_cny": 0.0027
+      },
+      "deepseek:judge": {
+        "calls": 1,
+        "input_tokens": 2525,
+        "output_tokens": 440,
+        "cost_cny": 0.0102
+      }
+    }
+  },
+  "transition_log": [
+    {
+      "from_stage": "RECON",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting repository reconnaissance",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T01:31:14.336188+00:00"
+    },
+    {
+      "from_stage": "SCANNING",
+      "agent": "scanner-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Static scan produced 1 candidate findings",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T01:31:14.468343+00:00"
+    },
+    {
+      "from_stage": "REVIEWING",
+      "agent": "verifier-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Starting iterative evidence-driven review",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T01:31:14.469241+00:00"
+    },
+    {
+      "from_stage": "EVIDENCE",
+      "agent": "evidence-planner",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Evidence graphs built: 1, ledger entries: 7",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T01:32:02.347759+00:00"
+    },
+    {
+      "from_stage": "REPORTING",
+      "agent": "report-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Generating structured audit report",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T01:32:02.348735+00:00"
+    },
+    {
+      "from_stage": "COMPLETED",
+      "agent": "orchestrator-agent",
+      "finding_id": "",
+      "tool_calls": [],
+      "output_summary": "Audit pipeline finished",
+      "duration_seconds": 0.0,
+      "failure_reason": "",
+      "timestamp": "2026-07-16T01:32:02.348746+00:00"
+    }
+  ]
+}

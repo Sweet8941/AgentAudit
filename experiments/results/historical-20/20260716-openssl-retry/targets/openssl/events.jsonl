@@ -1,0 +1,7 @@
+2026-07-16T01:45:42 batch-agent:started Starting target OpenSSL.
+2026-07-16T01:45:42 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\openssl-master.
+2026-07-16T01:45:54 recon-agent:completed Detected 1803 source files.
+2026-07-16T01:45:54 scanner-agent:started semgrep started.
+2026-07-16T01:48:31 scanner-agent:completed semgrep finished with 83 finding(s) in 156.91s. Semgrep completed with 83 finding(s).
+2026-07-16T01:48:31 filter-agent:completed Raw findings: 83, After filtering: 70, After dedup: 69, Security: 69, Quality: 0
+2026-07-16T01:48:32 batch-agent:completed OpenSSL completed with 69 finding(s).

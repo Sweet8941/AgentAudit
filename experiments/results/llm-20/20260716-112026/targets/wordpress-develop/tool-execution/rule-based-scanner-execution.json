@@ -1,0 +1,5111 @@
+{
+  "name": "rule-based-scanner",
+  "status": "completed",
+  "message": "Rule scanner completed with 300 finding(s).",
+  "findings_count": 300,
+  "duration_seconds": 24.36,
+  "artifacts": [],
+  "artifact_path": "E:\\Code\\semester6\\AgentAudit\\1\\AgentAudit\\experiments\\results\\llm-20\\20260716-112026\\targets\\wordpress-develop\\tool-execution\\rule-based-scanner-execution.json",
+  "findings": [
+    {
+      "finding_id": "3754e835df4e",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/js/_enqueues/lib/lists.js",
+      "line": 209,
+      "snippet": "var url      = wpAjax.unserialize( element.attr( 'href' ) ),",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "4f86fe51ed8c",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/js/_enqueues/lib/lists.js",
+      "line": 337,
+      "snippet": "}, wpAjax.unserialize( data[4] || '' ) ) );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "69695396c76f",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/js/_enqueues/lib/lists.js",
+      "line": 428,
+      "snippet": "}, wpAjax.unserialize( data[4] || '' ) );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "7361986a640e",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/js/_enqueues/lib/lists.js",
+      "line": 523,
+      "snippet": "}, wpAjax.unserialize( data[6] || '' ) );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "f9a15bcf619b",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/upgrade.php",
+      "line": 2386,
+      "snippet": "if ( ! @unserialize( $value ) ) {",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ad65c103bcd6",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/Requests/src/Utility/FilteredIterator.php",
+      "line": 96,
+      "snippet": "public function unserialize($data) {}",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9518af0d65d9",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Cache/File.php",
+      "line": 126,
+      "snippet": "return unserialize(file_get_contents($this->name));",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "47246171d822",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Cache/Memcache.php",
+      "line": 131,
+      "snippet": "return unserialize($data);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f1c7d4dac94e",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Cache/Memcached.php",
+      "line": 122,
+      "snippet": "return unserialize($data);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3de0a05db546",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Cache/MySQL.php",
+      "line": 318,
+      "snippet": "$data = unserialize($row[1]);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "edb615116f60",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Cache/MySQL.php",
+      "line": 366,
+      "snippet": "$feed['child'][SIMPLEPIE_NAMESPACE_ATOM_10]['entry'][] = unserialize($row);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "1a1fb30ce1a4",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Cache/Redis.php",
+      "line": 122,
+      "snippet": "return unserialize($data);",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "1c49b835adda",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/blocks/legacy-widget.php",
+      "line": 40,
+      "snippet": "$instance = unserialize( $serialized_instance );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3049dd292b9a",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-customize-widgets.php",
+      "line": 1474,
+      "snippet": "$instance = unserialize( $decoded );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "79a99f3eb25e",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/functions.php",
+      "line": 650,
+      "snippet": "return @unserialize( trim( $data ) );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9708baf7ae50",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/rest-api/endpoints/class-wp-rest-widget-types-controller.php",
+      "line": 487,
+      "snippet": "$instance = unserialize( $serialized_instance );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d3d138505702",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/rest-api/endpoints/class-wp-rest-widgets-controller.php",
+      "line": 584,
+      "snippet": "$instance = unserialize( $serialized_instance );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "eb93cfa10bc6",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/rss.php",
+      "line": 802,
+      "snippet": "function unserialize ( $data ) {",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "83d9cf6437a2",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/rss.php",
+      "line": 803,
+      "snippet": "return unserialize( $data );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "fc3099cbf32b",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/blocks/render.php",
+      "line": 365,
+      "snippet": "$data = unserialize( base64_decode( $output ) );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d07ce490aeb6",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/blocks/render.php",
+      "line": 393,
+      "snippet": "$data = unserialize( base64_decode( $output ) );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "520dbd8bd31b",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/blocks/render.php",
+      "line": 411,
+      "snippet": "$data = unserialize( base64_decode( $output ) );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9cde3280d6a7",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/functions/maybeSerialize.php",
+      "line": 40,
+      "snippet": "$expected = unserialize( trim( $value ) );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2715f9692660",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/functions/maybeSerialize.php",
+      "line": 217,
+      "snippet": "$new_value = unserialize( $serialized );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d907ffac5049",
+      "title": "不安全反序列化可能触发代码执行",
+      "category": "Insecure Deserialization",
+      "severity": "Critical",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/functions/maybeSerialize.php",
+      "line": 224,
+      "snippet": "$this->assertSame( $value->count(), unserialize( $serialized )->count() );",
+      "evidence": "规则 `insecure-deserialization` 命中了高风险代码模式。",
+      "recommendation": "使用 JSON 等安全序列化格式；Python 用 pickle 仅限可信数据，Java 用白名单过滤。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-deserialization",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9278988482d0",
+      "title": "文件上传可能缺少类型和大小校验",
+      "category": "File Upload",
+      "severity": "High",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/class-custom-background.php",
+      "line": 536,
+      "snippet": "$uploaded_file = $_FILES['import'];",
+      "evidence": "规则 `file-upload-no-validation` 命中了高风险代码模式。",
+      "recommendation": "校验文件类型（白名单扩展名+MIME）、限制大小、存储到非 Web 可达目录。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "file-upload-no-validation",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "369f21ceac9b",
+      "title": "文件上传可能缺少类型和大小校验",
+      "category": "File Upload",
+      "severity": "High",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/class-custom-image-header.php",
+      "line": 974,
+      "snippet": "$uploaded_file = $_FILES['import'];",
+      "evidence": "规则 `file-upload-no-validation` 命中了高风险代码模式。",
+      "recommendation": "校验文件类型（白名单扩展名+MIME）、限制大小、存储到非 Web 可达目录。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "file-upload-no-validation",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "96d62d433c60",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/class-wp-debug-data.php",
+      "line": 664,
+      "snippet": "$gs = exec( 'gs --version' );",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "8fb3c9a3c0ba",
+      "title": "PHP SQL 查询疑似拼接请求参数",
+      "category": "SQL Injection",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/user-edit.php",
+      "line": 165,
+      "snippet": "$wpdb->query( $wpdb->prepare( \"UPDATE {$wpdb->signups} SET user_email = %s WHERE user_login = %s\", $_POST['email'], $user_login ) );",
+      "evidence": "规则 `php-sql-request-concat` 命中了高风险代码模式。",
+      "recommendation": "使用预编译语句和绑定参数，避免直接拼接请求参数。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "php-sql-request-concat",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c4b658920917",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Cache/MySQL.php",
+      "line": 131,
+      "snippet": "$query = $this->mysql->exec('CREATE TABLE `' . $this->options['extras']['prefix'] . 'cache_data` (`id` TEXT CHARACTER SET utf8 NOT NULL, `items` SMALLINT NOT NULL DEFAULT 0, `data` BLOB NOT NULL, `mtime` INT UNSIGNED NOT NULL, UNIQUE (`id`(125)))');",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "dc3e839e92f8",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Cache/MySQL.php",
+      "line": 142,
+      "snippet": "$query = $this->mysql->exec('CREATE TABLE `' . $this->options['extras']['prefix'] . 'items` (`feed_id` TEXT CHARACTER SET utf8 NOT NULL, `id` TEXT CHARACTER SET utf8 NOT NULL, `data` MEDIUMBLOB NOT NULL, `posted` INT UNSIGNED NOT NULL, INDEX `feed_id` (`feed_id`(125)))');",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "1d282c38570c",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-snoopy.php",
+      "line": 1018,
+      "snippet": "exec( $this->curl_path . ' ' . $cmdline_params . ' ' . escapeshellarg( $URI ), $results, $return );",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b6f650dcde2d",
+      "title": "发现危险动态执行函数",
+      "category": "Unsafe Evaluation",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/includes/plural-form-function.php",
+      "line": 14,
+      "snippet": "$index = (int) eval( 'return ' . $expression . ';' );",
+      "evidence": "规则 `dangerous-eval` 命中了高风险代码模式。",
+      "recommendation": "移除动态执行逻辑；如必须保留，应使用受限解释器并隔离执行环境。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "dangerous-eval",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "bf58899993cc",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/comment/wpHandleCommentSubmission.php",
+      "line": 199,
+      "snippet": "$password = 'password';",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "61e9dec9cdf0",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/oembed/filterResult.php",
+      "line": 20,
+      "snippet": "preg_match( '|src=\".*#\\?secret=([\\w\\d]+)\" data-secret=\"([\\w\\d]+)\"|', $actual, $matches );",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "336153d6f896",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/oembed/filterResult.php",
+      "line": 64,
+      "snippet": "preg_match( '|src=\"https://wordpress.org#\\?secret=([\\w\\d]+)\" data-secret=\"([\\w\\d]+)\"|', $actual, $matches );",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c375be43258b",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/oembed/template.php",
+      "line": 326,
+      "snippet": "$post_embed     = '<blockquote class=\"wp-embedded-content\" data-secret=\"S24AQCJW9i\"><a href=\"https://make.wordpress.org/core/2016/03/11/embeds-changes-in-wordpress-4-5/\">Embeds Changes in WordPress 4.5</a></blockquote><iframe class=\"wp-embedded-content\" sandbox=\"allow-scripts\" security=\"restricted\" style=\"position: absolute; clip: rect(1px, 1px, 1px, 1px);\" title=\"&#8220;Embeds Changes in WordPress 4.5&#8221; &#8212; Make WordPress Core\" src=\"https://make.wordpress.org/core/2016/03/11/embeds-changes-in-wordpress-4-5/embed/#?secret=S24AQCJW9i\" data-secret=\"S24AQCJW9i\" width=\"600\" height=\"338\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"></iframe>';",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "58b891bcdc09",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/oembed/template.php",
+      "line": 343,
+      "snippet": "$post_embed = '<blockquote class=\"wp-embedded-content\" data-secret=\"S24AQCJW9i\"><a href=\"https://make.wordpress.org/core/2016/03/11/embeds-changes-in-wordpress-4-5/\">Embeds Changes in WordPress 4.5</a></blockquote><iframe class=\"wp-embedded-content\" sandbox=\"allow-scripts\" security=\"restricted\" style=\"position: absolute; clip: rect(1px, 1px, 1px, 1px);\" title=\"&#8220;Embeds Changes in WordPress 4.5&#8221; &#8212; Make WordPress Core\" src=\"https://make.wordpress.org/core/2016/03/11/embeds-changes-in-wordpress-4-5/embed/#?secret=S24AQCJW9i\" data-secret=\"S24AQCJW9i\" width=\"600\" height=\"338\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"></iframe>';",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "cb8ca2c4a803",
+      "title": "疑似硬编码密钥或口令",
+      "category": "Secret Exposure",
+      "severity": "High",
+      "confidence": "Medium",
+      "file_path": "tests/qunit/wp-admin/js/password-strength-meter.js",
+      "line": 30,
+      "snippet": "password = 'password',",
+      "evidence": "规则 `hardcoded-secret-generic` 命中了高风险代码模式。",
+      "recommendation": "将密钥迁移到环境变量或密钥管理系统，并立即轮换已泄露凭据。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "hardcoded-secret-generic",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "6933e5d23eb0",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/js/_enqueues/admin/postbox.js",
+      "line": 390,
+      "snippet": "return 'sort_' + parseInt( Math.random() * 100000, 10 ).toString() + '_' + currentName;",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "2923034a01ce",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/js/_enqueues/lib/image-edit.js",
+      "line": 563,
+      "snippet": "'rand': t.intval(Math.random() * 1000000)",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "898f730e61f0",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/js/_enqueues/wp/autosave.js",
+      "line": 205,
+      "snippet": "var test = Math.random().toString(),",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "eb7754e7f4d6",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/js/_enqueues/wp/customize/nav-menus.js",
+      "line": 50,
+      "snippet": "return -Math.ceil( api.Menus.data.phpIntMax * Math.random() );",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "b6cb367e2c61",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/js/_enqueues/wp/editor/base.js",
+      "line": 681,
+      "snippet": "var selectionID = 'SELRES_' + Math.random();",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "077c2c7dd8eb",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/js/_enqueues/wp/embed.js",
+      "line": 99,
+      "snippet": "secret = Math.random().toString( 36 ).substring( 2, 12 );",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "4edcaa6f5234",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-activate.php",
+      "line": 131,
+      "snippet": "<form name=\"activateform\" id=\"activateform\" method=\"post\" action=\"<?php echo network_site_url( $blog_details->path . 'wp-activate.php' ); ?>\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "41dd09ef78f1",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/admin.php",
+      "line": 80,
+      "snippet": "if ( $c <= 50 || ( $c > 50 && mt_rand( 0, (int) ( $c / 50 ) ) === 1 ) ) {",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2bf417f2fd73",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/edit-form-comment.php",
+      "line": 19,
+      "snippet": "<form name=\"post\" action=\"comment.php\" method=\"post\" id=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2e5c3ce1cac8",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/edit-tags.php",
+      "line": 614,
+      "snippet": "<form id=\"posts-filter\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5389f1ccd225",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/erase-personal-data.php",
+      "line": 156,
+      "snippet": "<form method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "22a1da91aec2",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/export-personal-data.php",
+      "line": 156,
+      "snippet": "<form method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "82bfabeb596a",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/ajax-actions.php",
+      "line": 516,
+      "snippet": "if ( 0 == $total % $per_page || 1 == mt_rand( 1, $per_page ) ) {",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "52cba0cd655e",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/class-custom-background.php",
+      "line": 322,
+      "snippet": "<form method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "72edc30f257d",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/class-custom-background.php",
+      "line": 336,
+      "snippet": "<form method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "72a48446b76a",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/class-custom-background.php",
+      "line": 348,
+      "snippet": "<td><form enctype=\"multipart/form-data\" id=\"upload-form\" class=\"wp-upload-form\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "69f85a104792",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/class-custom-background.php",
+      "line": 370,
+      "snippet": "<form method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "39a1ae9d44a9",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/class-custom-image-header.php",
+      "line": 659,
+      "snippet": "<form enctype=\"multipart/form-data\" id=\"upload-form\" class=\"wp-upload-form\" method=\"post\" action=\"<?php echo esc_url( add_query_arg( 'step', 2 ) ); ?>\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a2076407fcb7",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/class-custom-image-header.php",
+      "line": 691,
+      "snippet": "<form method=\"post\" action=\"<?php echo esc_url( add_query_arg( 'step', 1 ) ); ?>\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "65822b7c56fb",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/class-custom-image-header.php",
+      "line": 930,
+      "snippet": "<form method=\"post\" action=\"<?php echo esc_url( add_query_arg( 'step', 3 ) ); ?>\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5fe3d1380475",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/class-wp-community-events.php",
+      "line": 316,
+      "snippet": "$key = 'community-events-' . md5( $location['ip'] );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "17032f89bef5",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/class-wp-community-events.php",
+      "line": 318,
+      "snippet": "$key = 'community-events-' . md5( $location['latitude'] . $location['longitude'] );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a8ff4e7bd042",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/class-wp-ms-themes-list-table.php",
+      "line": 514,
+      "snippet": "$checkbox_id = 'checkbox_' . md5( $theme->get( 'Name' ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6112e22b2d87",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/class-wp-plugins-list-table.php",
+      "line": 990,
+      "snippet": "$checkbox_id = 'checkbox_' . md5( $plugin_file );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "96dbd6994448",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/class-wp-screen.php",
+      "line": 1070,
+      "snippet": "$form_start = \"\\n<form id='adv-settings' method='post'>\\n\";",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f68ffcb8e6f5",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/dashboard.php",
+      "line": 247,
+      "snippet": "echo '<form method=\"post\" class=\"dashboard-widget-control-form wp-clearfix\">';",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "41cf4df3639a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/dashboard.php",
+      "line": 1198,
+      "snippet": "$cache_key = 'dash_v2_' . md5( $widget_id . '_' . $locale );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "e837103ced61",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/dashboard.php",
+      "line": 1298,
+      "snippet": "$cache_key = 'dash_v2_' . md5( $widget_id . '_' . $locale );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "1022433fd021",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/dashboard.php",
+      "line": 1814,
+      "snippet": "$key = md5( $_SERVER['HTTP_USER_AGENT'] );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "753f1e91cb17",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/file.php",
+      "line": 338,
+      "snippet": "<# var elementId = 'el-' + String( Math.random() ); #>",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "972fa8bbb954",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/file.php",
+      "line": 527,
+      "snippet": "$scrape_key   = md5( rand() );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "e82d9c3268a5",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/image.php",
+      "line": 524,
+      "snippet": "$hash   = md5( $metadata['image']['data'] );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "866d463de02c",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/import.php",
+      "line": 143,
+      "snippet": "$cache_key         = 'popular_importers_' . md5( $locale . $wp_version );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3fbd099a2f52",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/media.php",
+      "line": 2342,
+      "snippet": "<form enctype=\"multipart/form-data\" method=\"post\" action=\"<?php echo esc_url( $form_action_url ); ?>\" class=\"<?php echo $form_class; ?>\" id=\"<?php echo $type; ?>-form\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d265c84acd1f",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/media.php",
+      "line": 2411,
+      "snippet": "<form enctype=\"multipart/form-data\" method=\"post\" action=\"<?php echo esc_url( $form_action_url ); ?>\" class=\"<?php echo $form_class; ?>\" id=\"<?php echo $type; ?>-form\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6b0da439a6d4",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/media.php",
+      "line": 2578,
+      "snippet": "<form enctype=\"multipart/form-data\" method=\"post\" action=\"<?php echo esc_url( $form_action_url ); ?>\" class=\"<?php echo $form_class; ?>\" id=\"gallery-form\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "35d0eae881fb",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/media.php",
+      "line": 2884,
+      "snippet": "<form enctype=\"multipart/form-data\" method=\"post\" action=\"<?php echo esc_url( $form_action_url ); ?>\" class=\"<?php echo $form_class; ?>\" id=\"library-form\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d78bd3ea78ac",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/misc.php",
+      "line": 1468,
+      "snippet": "$hash            = md5( $value . time() . wp_rand() );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2d53267d8b7a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/misc.php",
+      "line": 1588,
+      "snippet": "$key     = md5( $version );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0a6e8663230d",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/ms.php",
+      "line": 745,
+      "snippet": "$post_name .= mt_rand( 1, 10 );",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "620126184ec9",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/ms.php",
+      "line": 872,
+      "snippet": "<form action=\"users.php?action=dodelete\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "646e49a3d620",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/network.php",
+      "line": 172,
+      "snippet": "echo '<form method=\"post\">';",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2e418737e512",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/plugin-install.php",
+      "line": 246,
+      "snippet": "$key  = md5( serialize( $args ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6026d8c63b43",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/plugin-install.php",
+      "line": 355,
+      "snippet": "<form method=\"post\" enctype=\"multipart/form-data\" class=\"wp-upload-form\" action=\"<?php echo esc_url( self_admin_url( 'update.php?action=upload-plugin' ) ); ?>\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9331a298c801",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/plugin-install.php",
+      "line": 427,
+      "snippet": "<form id=\"plugin-filter\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "4cfed2dc1fc5",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/plugin.php",
+      "line": 1348,
+      "snippet": "$collision_avoider = base_convert( substr( md5( $menu_slug . $menu_title ), -4 ), 16, 10 ) * 0.00001;",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "49c7516c0f3e",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/post.php",
+      "line": 2359,
+      "snippet": "<form id=\"toggle-custom-fields-form\" method=\"post\" action=\"<?php echo esc_url( admin_url( 'post.php' ) ); ?>\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "1d5a23bb8484",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/schema.php",
+      "line": 1113,
+      "snippet": "$hostname = substr( md5( time() ), 0, 6 ) . '.' . $domain; // Very random hostname!",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "7bcb63ea928d",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/template.php",
+      "line": 1027,
+      "snippet": "<form enctype=\"multipart/form-data\" id=\"import-upload-form\" method=\"post\" class=\"wp-upload-form\" action=\"<?php echo esc_url( wp_nonce_url( $action, 'import-upload' ) ); ?>\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "812abce9dd32",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/theme-install.php",
+      "line": 198,
+      "snippet": "<form method=\"post\" enctype=\"multipart/form-data\" class=\"wp-upload-form\" action=\"<?php echo esc_url( self_admin_url( 'update.php?action=upload-theme' ) ); ?>\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "11d16483422e",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/includes/upgrade.php",
+      "line": 963,
+      "snippet": "$wpdb->update( $wpdb->users, array( 'user_pass' => md5( $row->user_pass ) ), array( 'ID' => $row->ID ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6c88252b0f4b",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/includes/widgets.php",
+      "line": 207,
+      "snippet": "$before_form           = isset( $sidebar_args['before_form'] ) ? $sidebar_args['before_form'] : '<form method=\"post\">';",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b5bbc1dc1caf",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/install.php",
+      "line": 111,
+      "snippet": "<form id=\"setup\" method=\"post\" action=\"install.php?step=2\" novalidate=\"novalidate\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "316451d9fef5",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/install.php",
+      "line": 346,
+      "snippet": "echo '<form id=\"setup\" method=\"post\" action=\"?step=1\">';",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a3137737e105",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/media-new.php",
+      "line": 76,
+      "snippet": "<form enctype=\"multipart/form-data\" method=\"post\" action=\"<?php echo esc_url( admin_url( 'media-new.php' ) ); ?>\" class=\"<?php echo esc_attr( $form_class ); ?>\" id=\"file-form\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "cd0df3f131c4",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/ms-delete-site.php",
+      "line": 120,
+      "snippet": "<form method=\"post\" name=\"deletedirect\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d918e2635035",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/my-sites.php",
+      "line": 99,
+      "snippet": "<form id=\"myblogs\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3f61d72beb29",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/nav-menus.php",
+      "line": 844,
+      "snippet": "<form method=\"post\" action=\"<?php echo esc_url( add_query_arg( array( 'action' => 'locations' ), admin_url( 'nav-menus.php' ) ) ); ?>\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a1c08cb88c16",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/nav-menus.php",
+      "line": 1057,
+      "snippet": "<form id=\"nav-menu-meta\" class=\"nav-menu-meta\" method=\"post\" enctype=\"multipart/form-data\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "46cfb09da216",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/nav-menus.php",
+      "line": 1068,
+      "snippet": "<form id=\"update-nav-menu\" method=\"post\" enctype=\"multipart/form-data\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "34d3716f1baa",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/network/settings.php",
+      "line": 154,
+      "snippet": "<form method=\"post\" action=\"settings.php\" novalidate=\"novalidate\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "231d8ecee810",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/network/site-info.php",
+      "line": 160,
+      "snippet": "<form method=\"post\" action=\"site-info.php?action=update-site\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c9383990b41f",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/network/site-new.php",
+      "line": 207,
+      "snippet": "<form method=\"post\" action=\"<?php echo esc_url( network_admin_url( 'site-new.php?action=add-site' ) ); ?>\" novalidate=\"novalidate\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9daf97763bbb",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/network/site-settings.php",
+      "line": 118,
+      "snippet": "<form method=\"post\" action=\"site-settings.php?action=update-site\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c8e5d16768a8",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/network/site-themes.php",
+      "line": 246,
+      "snippet": "<form method=\"post\" action=\"site-themes.php?action=update-site\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "12b2abd201f4",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/network/site-users.php",
+      "line": 298,
+      "snippet": "<form method=\"post\" action=\"site-users.php?action=update-site\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9215a607d5c1",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/network/site-users.php",
+      "line": 317,
+      "snippet": "<form action=\"site-users.php?action=adduser\" id=\"adduser\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ad0bdeee572c",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/network/sites.php",
+      "line": 194,
+      "snippet": "<form action=\"sites.php?action=delete_sites\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "426fbf9e4967",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/network/sites.php",
+      "line": 407,
+      "snippet": "<form id=\"form-site-list\" action=\"sites.php?action=allblogs\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f62ea120f5f3",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/network/themes.php",
+      "line": 176,
+      "snippet": "<form method=\"post\" action=\"<?php echo esc_url( $_SERVER['REQUEST_URI'] ); ?>\" style=\"display:inline;\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d48052bf993a",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/network/themes.php",
+      "line": 196,
+      "snippet": "<form method=\"post\" action=\"<?php echo $referer ? esc_url( $referer ) : ''; ?>\" style=\"display:inline;\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "28a27d8da33c",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/network/themes.php",
+      "line": 474,
+      "snippet": "<form id=\"bulk-action-form\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "298ecf121245",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/network/users.php",
+      "line": 315,
+      "snippet": "<form id=\"form-user-list\" action=\"users.php?action=allusers\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "280caae10ab6",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/options-discussion.php",
+      "line": 42,
+      "snippet": "<form method=\"post\" action=\"options.php\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ddb3e6972aa5",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/options-general.php",
+      "line": 70,
+      "snippet": "<form method=\"post\" action=\"options.php\" novalidate=\"novalidate\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "7b9be2151b10",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/options-media.php",
+      "line": 52,
+      "snippet": "<form action=\"options.php\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "1ddc0d1532bc",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/options-permalink.php",
+      "line": 219,
+      "snippet": "<form name=\"form\" action=\"options-permalink.php\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "cc3503c9efd1",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/options-permalink.php",
+      "line": 475,
+      "snippet": "<form action=\"options-permalink.php\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9a9d234f1fcb",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/options-permalink.php",
+      "line": 507,
+      "snippet": "<form action=\"options-permalink.php\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "eb4459e87d61",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/options-permalink.php",
+      "line": 542,
+      "snippet": "<form action=\"options-permalink.php\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "be415b4153a1",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/options-privacy.php",
+      "line": 273,
+      "snippet": "<form class=\"wp-create-privacy-page\" method=\"post\" action=\"\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5ba32ef21582",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/options-privacy.php",
+      "line": 296,
+      "snippet": "<form method=\"post\" action=\"\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3f73540d5bbf",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/options-reading.php",
+      "line": 63,
+      "snippet": "<form method=\"post\" action=\"options.php\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c1475ef2a2ba",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/options-writing.php",
+      "line": 65,
+      "snippet": "<form method=\"post\" action=\"options.php\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "07e1b0008b31",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/options.php",
+      "line": 387,
+      "snippet": "<form name=\"form\" action=\"options.php\" method=\"post\" id=\"all-options\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ead0e8802660",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/plugin-editor.php",
+      "line": 284,
+      "snippet": "<form name=\"template\" id=\"template\" action=\"plugin-editor.php\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "413a7c1aa1f9",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/plugins.php",
+      "line": 398,
+      "snippet": "<form method=\"post\" action=\"<?php echo esc_url( $_SERVER['REQUEST_URI'] ); ?>\" style=\"display:inline;\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6e988a1d3082",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/plugins.php",
+      "line": 416,
+      "snippet": "<form method=\"post\" action=\"<?php echo $referer ? esc_url( $referer ) : ''; ?>\" style=\"display:inline;\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f92992598245",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/plugins.php",
+      "line": 791,
+      "snippet": "<form method=\"post\" id=\"bulk-action-form\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "96b1342bff52",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/setup-config.php",
+      "line": 133,
+      "snippet": "echo '<form id=\"setup\" method=\"post\" action=\"?step=0\">';",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "924e515875b3",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/setup-config.php",
+      "line": 221,
+      "snippet": "<form method=\"post\" action=\"setup-config.php?step=2\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c75d1ed21363",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/theme-editor.php",
+      "line": 310,
+      "snippet": "<form name=\"template\" id=\"template\" action=\"theme-editor.php\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "bbed579faf89",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/update-core.php",
+      "line": 159,
+      "snippet": "echo '<form method=\"post\" action=\"' . esc_url( $form_action ) . '\" name=\"upgrade\" class=\"upgrade\">';",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "e893775540b1",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/update-core.php",
+      "line": 494,
+      "snippet": "<form method=\"post\" action=\"<?php echo esc_url( $form_action ); ?>\" name=\"upgrade-plugins\" class=\"upgrade\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5774a7b83730",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/update-core.php",
+      "line": 580,
+      "snippet": "$checkbox_id = 'checkbox_' . md5( $plugin_file );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6955dd99d6a8",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/update-core.php",
+      "line": 670,
+      "snippet": "<form method=\"post\" action=\"<?php echo esc_url( $form_action ); ?>\" name=\"upgrade-themes\" class=\"upgrade\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "45ac69aed3b7",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-admin/update-core.php",
+      "line": 758,
+      "snippet": "$checkbox_id = 'checkbox_' . md5( $theme->get( 'Name' ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "333b44709d83",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/update-core.php",
+      "line": 828,
+      "snippet": "<form method=\"post\" action=\"<?php echo esc_url( $form_action ); ?>\" name=\"upgrade-translations\" class=\"upgrade\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "76f8f70ee110",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/users.php",
+      "line": 335,
+      "snippet": "<form method=\"post\" name=\"updateusers\" id=\"updateusers\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "48930665da73",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/users.php",
+      "line": 513,
+      "snippet": "<form method=\"post\" name=\"updateusers\" id=\"updateusers\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ad646d161c8e",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/widgets-form.php",
+      "line": 287,
+      "snippet": "<form action=\"widgets.php\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "e47ac006cd2f",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/widgets-form.php",
+      "line": 481,
+      "snippet": "<form action=\"\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "129779ac2ed6",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-admin/widgets-form.php",
+      "line": 564,
+      "snippet": "<form method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c638e2e84433",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-content/plugins/hello.php",
+      "line": 49,
+      "snippet": "return wptexturize( $lyrics[ mt_rand( 0, count( $lyrics ) - 1 ) ] );",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "7eb843248926",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-content/themes/twentyeleven/inc/theme-options.php",
+      "line": 353,
+      "snippet": "<form method=\"post\" action=\"options.php\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0002c2ddb8e5",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-content/themes/twentytwentyone/inc/template-functions.php",
+      "line": 423,
+      "snippet": "<form action=\"' . esc_url( site_url( 'wp-login.php?action=postpass', 'login_post' ) ) . '\" class=\"post-password-form\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2c898d592fcf",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ID3/module.tag.apetag.php",
+      "line": 314,
+      "snippet": "$destination_filename = $this->inline_attachments.DIRECTORY_SEPARATOR.md5($info['filenamepath']).'_'.$thisfile_ape_items_current['data_offset'];",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b3f7c8022866",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ID3/module.tag.id3v2.php",
+      "line": 1474,
+      "snippet": "$destination_filename = $dir.DIRECTORY_SEPARATOR.md5($info['filenamepath']).'_'.$frame_offset;",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "fc8fb2dfe20f",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/PHPMailer/PHPMailer.php",
+      "line": 2796,
+      "snippet": "$bytes = hash('sha256', uniqid((string) mt_rand(), true), true);",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "83a52e99d3bb",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/PHPMailer/SMTP.php",
+      "line": 648,
+      "snippet": "$key = pack('H*', md5($key));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "cbb4de0ec435",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/PHPMailer/SMTP.php",
+      "line": 656,
+      "snippet": "return md5($k_opad . pack('H*', md5($k_ipad . $data)));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "319545226f33",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Author.php",
+      "line": 102,
+      "snippet": "return md5(serialize($this));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3c2f2165f1dc",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Cache/Memcache.php",
+      "line": 99,
+      "snippet": "$this->name = $this->options['extras']['prefix'] . md5(\"$name:$type\");",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "adf1065edd07",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Cache/Memcached.php",
+      "line": 95,
+      "snippet": "$this->name = $this->options['extras']['prefix'] . md5(\"$name:$type\");",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5f2003b1d767",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Caption.php",
+      "line": 120,
+      "snippet": "return md5(serialize($this));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a464fc29915f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Category.php",
+      "line": 115,
+      "snippet": "return md5(serialize($this));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f6eca6591c3c",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Copyright.php",
+      "line": 92,
+      "snippet": "return md5(serialize($this));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "7a915619341a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Credit.php",
+      "line": 101,
+      "snippet": "return md5(serialize($this));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "03ee75fc2d22",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Enclosure.php",
+      "line": 271,
+      "snippet": "return md5(serialize($this));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ccb88c55b26f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Item.php",
+      "line": 116,
+      "snippet": "return md5(serialize($this->data));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "49b06104ef04",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Rating.php",
+      "line": 92,
+      "snippet": "return md5(serialize($this));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a38a753bd76d",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Restriction.php",
+      "line": 101,
+      "snippet": "return md5(serialize($this));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "64056a76413c",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/SimplePie/Source.php",
+      "line": 73,
+      "snippet": "return md5(serialize($this->data));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "7db238da39c8",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/block-supports/elements.php",
+      "line": 19,
+      "snippet": "return 'wp-elements-' . md5( serialize( $block ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "55e36bae5f84",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/block-supports/settings.php",
+      "line": 21,
+      "snippet": "return 'wp-settings-' . md5( serialize( $block ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9f6b41c0eb40",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/bookmark.php",
+      "line": 153,
+      "snippet": "$key   = md5( serialize( $parsed_args ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "51ecfbad6c87",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-phpass.php",
+      "line": 83,
+      "snippet": "md5(microtime() . $this->random_state);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c120fa711963",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-phpass.php",
+      "line": 84,
+      "snippet": "$output .= md5($this->random_state, TRUE);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "4cf2554d0547",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-phpass.php",
+      "line": 152,
+      "snippet": "$hash = md5($salt . $password, TRUE);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a9083ab0c8f7",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-phpass.php",
+      "line": 154,
+      "snippet": "$hash = md5($hash . $password, TRUE);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f8b11774372b",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-pop3.php",
+      "line": 194,
+      "snippet": "$APOPString = md5($AuthString);",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ad97942e1076",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-simplepie.php",
+      "line": 745,
+      "snippet": "return md5(serialize($this->data));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "e99a696d8b3d",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-snoopy.php",
+      "line": 1218,
+      "snippet": "$this->_mime_boundary = \"Snoopy\".md5(uniqid(microtime()));",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5fe547306f6d",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-comment-query.php",
+      "line": 451,
+      "snippet": "$key          = md5( serialize( $_args ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "4006513217e8",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-comment-query.php",
+      "line": 1026,
+      "snippet": "$key          = md5( serialize( wp_array_slice_assoc( $this->query_vars, array_keys( $this->query_var_defaults ) ) ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "148f671ab983",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-customize-manager.php",
+      "line": 4338,
+      "snippet": "<# var elementId = 'el-' + String( Math.random() ); #>",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c1b879fc5b96",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-embed.php",
+      "line": 235,
+      "snippet": "$key_suffix    = md5( $url . serialize( $attr ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "fd9d3fd4c61b",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-network-query.php",
+      "line": 249,
+      "snippet": "$key          = md5( serialize( $_args ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "26e35472a4a7",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-oembed-controller.php",
+      "line": 176,
+      "snippet": "$cache_key = 'oembed_' . md5( serialize( $args ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "af8077e8980f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-query.php",
+      "line": 1130,
+      "snippet": "$this->query_vars_hash    = md5( serialize( $this->query_vars ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "925165ef23e3",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-query.php",
+      "line": 1904,
+      "snippet": "$hash = md5( serialize( $this->query_vars ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3f049186ceea",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-query.php",
+      "line": 2817,
+      "snippet": "$key          = md5( $comments_request );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2a743f246889",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-query.php",
+      "line": 3396,
+      "snippet": "$comment_key          = md5( $comments_request );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d4b03d33032f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-query.php",
+      "line": 4879,
+      "snippet": "$key = md5( serialize( $args ) . $sql );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "1bf82f4050f3",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-recovery-mode-cookie-service.php",
+      "line": 142,
+      "snippet": "return sha1( $random );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3a72c2ca23db",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-session-tokens.php",
+      "line": 75,
+      "snippet": "return sha1( $token );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "7eb9d80f27d1",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-site-query.php",
+      "line": 357,
+      "snippet": "$key          = md5( serialize( $_args ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6d2966ab1a57",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-term-query.php",
+      "line": 1178,
+      "snippet": "$key          = md5( serialize( $cache_args ) . serialize( $taxonomies ) . $sql );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a2763d1dbb0a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-text-diff-renderer-table.php",
+      "line": 490,
+      "snippet": "$count_key1 = md5( $string1 );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ffec0d4fecd4",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-text-diff-renderer-table.php",
+      "line": 491,
+      "snippet": "$count_key2 = md5( $string2 );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "270e52da0183",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-text-diff-renderer-table.php",
+      "line": 504,
+      "snippet": "$difference_key = md5( implode( ',', $chars1 ) . ':' . implode( ',', $chars2 ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9b8be36fe4b7",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-theme.php",
+      "line": 280,
+      "snippet": "$this->cache_hash = md5( $this->theme_root . '/' . $this->stylesheet );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "84d49553f5c5",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp-user-query.php",
+      "line": 1057,
+      "snippet": "$key          = md5( $sql );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "1397b261f075",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/class-wp.php",
+      "line": 508,
+      "snippet": "$wp_etag           = '\"' . md5( $wp_last_modified ) . '\"';",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "160c83d1e8b6",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-includes/comment-template.php",
+      "line": 2701,
+      "snippet": "'<form action=\"%s\" method=\"post\" id=\"%s\" class=\"%s\"%s>',",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "306f97ad6419",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/cron.php",
+      "line": 123,
+      "snippet": "$key       = md5( serialize( $event->args ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "1122df614c1a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/cron.php",
+      "line": 301,
+      "snippet": "$key = md5( serialize( $event->args ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ebd77f08d92f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/cron.php",
+      "line": 511,
+      "snippet": "$key   = md5( serialize( $args ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "13ac01b9d017",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/cron.php",
+      "line": 611,
+      "snippet": "$key     = md5( serialize( $args ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5d3fb0ae5ee6",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/cron.php",
+      "line": 784,
+      "snippet": "$key = md5( serialize( $args ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "13b9bb3d8c95",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/cron.php",
+      "line": 1274,
+      "snippet": "$key = md5( serialize( $args['args'] ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3c847415fd4e",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/customize/class-wp-customize-code-editor-control.php",
+      "line": 94,
+      "snippet": "<# var elementIdPrefix = 'el' + String( Math.random() ); #>",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "e099e8674040",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/default-constants.php",
+      "line": 250,
+      "snippet": "define( 'COOKIEHASH', md5( $siteurl ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ca6776c2c210",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/functions.php",
+      "line": 2284,
+      "snippet": "return win_is_writable( $path . uniqid( mt_rand() ) . '.tmp' );",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "80db8f1a4b4a",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/functions.php",
+      "line": 2287,
+      "snippet": "return win_is_writable( $path . '/' . uniqid( mt_rand() ) . '.tmp' );",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "df60185bfc85",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/functions.php",
+      "line": 7775,
+      "snippet": "mt_rand( 0, 0xffff ),",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "57542d26c3a6",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/functions.php",
+      "line": 7776,
+      "snippet": "mt_rand( 0, 0xffff ),",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "4af1ebcfba5d",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/functions.php",
+      "line": 7777,
+      "snippet": "mt_rand( 0, 0xffff ),",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0540a94e4c63",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/functions.php",
+      "line": 7778,
+      "snippet": "mt_rand( 0, 0x0fff ) | 0x4000,",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "992c316cbc3d",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/functions.php",
+      "line": 7779,
+      "snippet": "mt_rand( 0, 0x3fff ) | 0x8000,",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "5ba207995418",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/functions.php",
+      "line": 7780,
+      "snippet": "mt_rand( 0, 0xffff ),",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "57e5fed09e80",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/functions.php",
+      "line": 7781,
+      "snippet": "mt_rand( 0, 0xffff ),",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6a94ba7fc36e",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/functions.php",
+      "line": 7782,
+      "snippet": "mt_rand( 0, 0xffff )",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "83d9371784c4",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-includes/general-template.php",
+      "line": 589,
+      "snippet": "'<form name=\"%1$s\" id=\"%1$s\" action=\"%2$s\" method=\"post\">',",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9610b83dd140",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/general-template.php",
+      "line": 2059,
+      "snippet": "$key     = md5( $query );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d2c55bdea467",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/general-template.php",
+      "line": 2084,
+      "snippet": "$key     = md5( $query );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "aee05fb4affb",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/general-template.php",
+      "line": 2108,
+      "snippet": "$key     = md5( $query );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "342248c953d5",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/general-template.php",
+      "line": 2134,
+      "snippet": "$key     = md5( $query );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6980a0fffe5c",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/general-template.php",
+      "line": 2173,
+      "snippet": "$key     = md5( $query );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2f0eb4cbb76f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/general-template.php",
+      "line": 2239,
+      "snippet": "$key   = md5( $m . $monthnum . $year );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "91d65da14d70",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/l10n.php",
+      "line": 1190,
+      "snippet": "$md5_filename = $file_base . '-' . md5( $relative ) . '.json';",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d7cb5024d846",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/link-template.php",
+      "line": 1991,
+      "snippet": "$key          = md5( $query );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6ef8647d7ea2",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/link-template.php",
+      "line": 4502,
+      "snippet": "$email_hash = md5( strtolower( trim( $email ) ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ace1f2d48e80",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-blogs.php",
+      "line": 135,
+      "snippet": "$key  = md5( $fields['domain'] . $fields['path'] );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "fc0baf10dfb5",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-blogs.php",
+      "line": 153,
+      "snippet": "$key  = md5( $fields['domain'] );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "14dbcc96211e",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-blogs.php",
+      "line": 269,
+      "snippet": "$key = md5( $details->domain . $details->path );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "370b72c7db5c",
+      "title": "重定向 URL 可能由外部输入控制",
+      "category": "Open Redirect",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-deprecated.php",
+      "line": 295,
+      "snippet": "if ( isset( $_GET['redirect'] ) && isset( $_POST['redirect'] ) && $_GET['redirect'] !== $_POST['redirect'] ) {",
+      "evidence": "规则 `open-redirect` 命中了高风险代码模式。",
+      "recommendation": "校验重定向目标为白名单域名或相对路径，拒绝外部 URL。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "open-redirect",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "57100970f2f2",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-files.php",
+      "line": 58,
+      "snippet": "$wp_etag          = '\"' . md5( $wp_last_modified ) . '\"';",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9be102985b01",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-functions.php",
+      "line": 342,
+      "snippet": "$id     = wp_cache_get( md5( $domain . $path ), 'blog-id-cache' );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "fa97c2d88ace",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-functions.php",
+      "line": 361,
+      "snippet": "wp_cache_set( md5( $domain . $path ), -1, 'blog-id-cache' );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "febc7bc0ec76",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-functions.php",
+      "line": 365,
+      "snippet": "wp_cache_set( md5( $domain . $path ), $id, 'blog-id-cache' );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "38752c7ad19d",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-functions.php",
+      "line": 788,
+      "snippet": "$key = substr( md5( time() . wp_rand() . $domain ), 0, 16 );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ca24ca77c0d6",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-functions.php",
+      "line": 857,
+      "snippet": "$key        = substr( md5( time() . wp_rand() . $user_email ), 0, 16 );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6f8ef90bfaa1",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-functions.php",
+      "line": 2109,
+      "snippet": "$id = mt_rand();",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "100493003abb",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-functions.php",
+      "line": 2731,
+      "snippet": "$hash            = md5( $value . time() . mt_rand() );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c66a425e27ce",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-functions.php",
+      "line": 2731,
+      "snippet": "$hash            = md5( $value . time() . mt_rand() );",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "db0d0b5d69f1",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/ms-site.php",
+      "line": 992,
+      "snippet": "$domain_path_key = md5( $blog->domain . $blog->path );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "38ede0be4bde",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/pluggable.php",
+      "line": 2577,
+      "snippet": "$check = hash_equals( $hash, md5( $password ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2a0be9ed194a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/pluggable.php",
+      "line": 2726,
+      "snippet": "$rnd_value  = md5( uniqid( microtime() . mt_rand(), true ) . $seed );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "283141e1980e",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/pluggable.php",
+      "line": 2726,
+      "snippet": "$rnd_value  = md5( uniqid( microtime() . mt_rand(), true ) . $seed );",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "8649f9519a85",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/pluggable.php",
+      "line": 2727,
+      "snippet": "$rnd_value .= sha1( $rnd_value );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "840704db6b37",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/pluggable.php",
+      "line": 2728,
+      "snippet": "$rnd_value .= sha1( $rnd_value . $seed );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "616eca4e6d72",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/pluggable.php",
+      "line": 2729,
+      "snippet": "$seed       = md5( $seed . $rnd_value );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "132e2513d182",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-includes/post-template.php",
+      "line": 1768,
+      "snippet": "$output = '<form action=\"' . esc_url( site_url( 'wp-login.php?action=postpass', 'login_post' ) ) . '\" class=\"post-password-form\" method=\"post\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "dfdda58119e6",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/post.php",
+      "line": 5721,
+      "snippet": "$hash      = md5( $page_path . serialize( $post_type ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ea302d3992f4",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/query.php",
+      "line": 1156,
+      "snippet": "$key          = md5( $query );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "543b8524d6f8",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/query.php",
+      "line": 1199,
+      "snippet": "$key          = md5( $query );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6e1ebf683116",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php",
+      "line": 1022,
+      "snippet": "$actual      = md5( $data );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0191bd9e8cdc",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/rest-api/endpoints/class-wp-rest-pattern-directory-controller.php",
+      "line": 408,
+      "snippet": "return 'wp_remote_block_patterns_' . md5( serialize( $query_args ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ef57cc2128d4",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/rest-api/endpoints/class-wp-rest-url-details-controller.php",
+      "line": 442,
+      "snippet": "return 'g_url_details_response_' . md5( $url );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "13dd33105c6a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/rss.php",
+      "line": 813,
+      "snippet": "return md5( $url );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "112b8e033203",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/taxonomy.php",
+      "line": 874,
+      "snippet": "$cache_key    = 'get_objects_in_term:' . md5( $sql ) . \":$last_changed\";",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "319efcb01789",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/user.php",
+      "line": 3685,
+      "snippet": "$hash           = md5( $_POST['email'] . time() . wp_rand() );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9849a5a5d008",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/widgets/class-wp-widget-custom-html.php",
+      "line": 268,
+      "snippet": "<# var elementIdPrefix = 'el' + String( Math.random() ).replace( /\\D/g, '' ) + '_' #>",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a4e15b9fe867",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/widgets/class-wp-widget-media-image.php",
+      "line": 355,
+      "snippet": "<# var elementIdPrefix = 'el' + String( Math.random() ) + '_'; #>",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "8203f0387c67",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/widgets/class-wp-widget-media.php",
+      "line": 419,
+      "snippet": "<# var elementIdPrefix = 'el' + String( Math.random() ) + '_' #>",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b9788774a9f4",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "src/wp-includes/widgets/class-wp-widget-text.php",
+      "line": 534,
+      "snippet": "<# var elementIdPrefix = 'el' + String( Math.random() ).replace( /\\D/g, '' ) + '_' #>",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "c8439b024acc",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-signup.php",
+      "line": 398,
+      "snippet": "<form id=\"setupform\" method=\"post\" action=\"wp-signup.php\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2f113a61bfe4",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-signup.php",
+      "line": 625,
+      "snippet": "<form id=\"setupform\" method=\"post\" action=\"wp-signup.php\" novalidate=\"novalidate\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2ef106e5cd4b",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "src/wp-signup.php",
+      "line": 768,
+      "snippet": "<form id=\"setupform\" method=\"post\" action=\"wp-signup.php\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "64e711337f45",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/data/formatting/sizzle.js",
+      "line": 10,
+      "snippet": "expando = \"sizcache\" + (Math.random() + '').replace('.', ''),",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    },
+    {
+      "finding_id": "36af66c6df8d",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/includes/utils.php",
+      "line": 13,
+      "snippet": "return substr( md5( uniqid( rand() ) ), 0, $len );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0a6ad27be42e",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/ajax/wpAjaxAjaxTagSearch.php",
+      "line": 76,
+      "snippet": "$_GET['q']   = md5( uniqid() );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "7a59a2cf0a43",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/ajax/wpAjaxHeartbeat.php",
+      "line": 52,
+      "snippet": "$md5   = md5( uniqid() );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "6fbc1b1248be",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/ajax/wpAjaxHeartbeat.php",
+      "line": 99,
+      "snippet": "$md5   = md5( uniqid() );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "832484fa34a0",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/ajax/wpAjaxHeartbeat.php",
+      "line": 150,
+      "snippet": "'_wpnonce' => substr( md5( uniqid() ), 0, 10 ),",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a8d58e2d5f58",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/auth.php",
+      "line": 175,
+      "snippet": "$nonce = substr( md5( uniqid() ), 0, 10 );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b96044e6926e",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/avatar.php",
+      "line": 83,
+      "snippet": "$url2 = get_avatar_url( md5( WP_TESTS_EMAIL ) . '@md5.gravatar.com' );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "328050734246",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/comment/query.php",
+      "line": 4488,
+      "snippet": "$key          = md5( serialize( wp_array_slice_assoc( $q1->query_vars, array_keys( $q1->query_var_defaults ) ) ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a4610a223e7b",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/cron.php",
+      "line": 440,
+      "snippet": "$expected_preflight[ $ts2 ][ $hook ][ md5( serialize( array() ) ) ] = array(",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "bac609d9ea6a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/cron.php",
+      "line": 446,
+      "snippet": "$expected_preflight[ $ts1 ][ $hook ][ md5( serialize( $args ) ) ] = array(",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ab3917dde72d",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/cron.php",
+      "line": 459,
+      "snippet": "$key = md5( serialize( $event->args ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ca4551126236",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 151,
+      "snippet": "$key = md5( $details->domain . $details->path );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "e8675d00d2a7",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 228,
+      "snippet": "$key     = md5( $details->domain . $details->path );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "f6f46753ed49",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 269,
+      "snippet": "$key     = md5( $details->domain . $details->path );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "b3fb1a73cb58",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 310,
+      "snippet": "$key     = md5( $details->domain . $details->path );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "acfa30bc9300",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 465,
+      "snippet": "$key     = md5( $details->domain . $details->path );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "736f64b0fc5e",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 495,
+      "snippet": "$this->assertSame( -1, wp_cache_get( md5( $details->domain . 'foo' ), 'blog-id-cache' ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "1656933bd13a",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 505,
+      "snippet": "$key     = md5( $details->domain . $details->path );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9dcc6a6cc1a4",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 519,
+      "snippet": "$key     = md5( $details->domain . $details->path );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "9fc778bebda7",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 878,
+      "snippet": "'%domain_path_key%' => md5( $site->domain . $site->path ),",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ecb6e33a0ea9",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 904,
+      "snippet": "'%domain_path_key%' => md5( $site->domain . $site->path ),",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "cf2b404c3733",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 1000,
+      "snippet": "'%domain_path_key%' => md5( $site->domain . $site->path ),",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0d5d20ae88c3",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 1613,
+      "snippet": "$domain_path_key_old = md5( $old_domain . '/' );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "bdfddea3473b",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 1614,
+      "snippet": "$domain_path_key_new = md5( $new_domain . '/' );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d981bed0ba56",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 1668,
+      "snippet": "$domain_path_key_old = md5( 'test.wordpress.org' . $old_path );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "73e0abe1d275",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/multisite/site.php",
+      "line": 1669,
+      "snippet": "$domain_path_key_new = md5( 'test.wordpress.org' . $new_path );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "ac850110bee7",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/oembed/WpEmbed.php",
+      "line": 166,
+      "snippet": "$key_suffix    = md5( $url . serialize( wp_embed_defaults( $url ) ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "25645ccb282f",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/oembed/WpEmbed.php",
+      "line": 187,
+      "snippet": "$key_suffix = md5( $url . serialize( wp_embed_defaults( $url ) ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "0b1b3eab3cc7",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/oembed/WpEmbed.php",
+      "line": 214,
+      "snippet": "$key_suffix    = md5( $url . serialize( wp_embed_defaults( $url ) ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "a312b3400b40",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/oembed/WpEmbed.php",
+      "line": 246,
+      "snippet": "$key_suffix = md5( $url . serialize( wp_embed_defaults( $url ) ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "cbea93680992",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/oembed/WpEmbed.php",
+      "line": 272,
+      "snippet": "$key_suffix = md5( $url . serialize( wp_embed_defaults( $url ) ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "50fc54812585",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/oembed/WpEmbed.php",
+      "line": 302,
+      "snippet": "$key_suffix = md5( $url . serialize( wp_embed_defaults( $url ) ) );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "2e2be7cf3ca4",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/post/query.php",
+      "line": 493,
+      "snippet": "'orderby' => 'rand(5)',",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d36669d9c188",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/query/cacheResults.php",
+      "line": 406,
+      "snippet": "'orderby'       => 'rand(6)',",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "912c0f1b0b93",
+      "title": "使用弱加密算法或不安全哈希",
+      "category": "Weak Cryptography",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/phpunit/tests/rest-api/wpRestUrlDetailsController.php",
+      "line": 1185,
+      "snippet": "return 'g_url_details_response_' . md5( static::URL_PLACEHOLDER );",
+      "evidence": "规则 `weak-cryptography` 命中了高风险代码模式。",
+      "recommendation": "使用 SHA-256+ 或 AES-GCM 替代弱算法，禁止 MD5/SHA1 用于安全场景。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "weak-cryptography",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "e1ae978cc5d6",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "tests/phpunit/tests/utils.php",
+      "line": 47,
+      "snippet": "<ol id=\"authors\"><form action=\"?import=wordpress&amp;step=2&amp;id=\" method=\"post\"><input type=\"hidden\" name=\"_wpnonce\" value=\"855ae98911\" /><input type=\"hidden\" name=\"_wp_http_referer\" value=\"wp-test.php\" /><li>Current author: <strong>Alex Shiels</strong><br />Create user  <input type=\"text\" value=\"Alex Shiels\" name=\"user[]\" maxlength=\"30\"> <br /> or map to existing<select name=\"userselect[0]\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "1b27d949a8bb",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "tests/phpunit/tests/utils.php",
+      "line": 54,
+      "snippet": "<ol id=\"authors\"><form action=\"?import=wordpress&amp;step=2&amp;id=\" method=\"post\"><input type=\"hidden\" name=\"_wpnonce\" value=\"***\" /><input type=\"hidden\" name=\"_wp_http_referer\" value=\"wp-test.php\" /><li>Current author: <strong>Alex Shiels</strong><br />Create user  <input type=\"text\" value=\"Alex Shiels\" name=\"user[]\" maxlength=\"30\"> <br /> or map to existing<select name=\"userselect[0]\">",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "d616abcd5c37",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "tests/phpunit/tests/widgets.php",
+      "line": 833,
+      "snippet": "$this->assertStringContainsString( '<form method=\"post\">', $control );",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "00babb33a9d5",
+      "title": "表单提交可能缺少 CSRF 保护",
+      "category": "CSRF",
+      "severity": "Medium",
+      "confidence": "Low",
+      "file_path": "tests/phpunit/tests/widgets.php",
+      "line": 861,
+      "snippet": "$this->assertStringNotContainsString( '<form method=\"post\">', $control );",
+      "evidence": "规则 `csrf-missing-token` 命中了高风险代码模式。",
+      "recommendation": "为所有状态变更表单添加 CSRF Token，并设置 SameSite Cookie 属性。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "csrf-missing-token",
+        "language": "PHP"
+      }
+    },
+    {
+      "finding_id": "3f38f8f9226a",
+      "title": "安全场景使用不安全随机数生成器",
+      "category": "Insecure Random",
+      "severity": "Medium",
+      "confidence": "Medium",
+      "file_path": "tests/qunit/wp-admin/js/password-strength-meter.js",
+      "line": 18,
+      "snippet": "retVal += possibility.charAt( Math.floor( Math.random() * n ) );",
+      "evidence": "规则 `insecure-random` 命中了高风险代码模式。",
+      "recommendation": "安全场景（Token、密钥、验证码）必须使用 secrets 模块或 crypto.getRandomValues。",
+      "scanner": "rule-based-scanner",
+      "metadata": {
+        "rule_id": "insecure-random",
+        "language": "JavaScript"
+      }
+    }
+  ]
+}

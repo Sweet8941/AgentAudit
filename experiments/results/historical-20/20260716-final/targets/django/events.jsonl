@@ -1,0 +1,11 @@
+2026-07-16T01:08:51 batch-agent:started Starting target Django.
+2026-07-16T01:08:51 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\django-main.
+2026-07-16T01:09:35 recon-agent:completed Detected 2802 source files.
+2026-07-16T01:09:35 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:09:49 scanner-agent:completed rule-based-scanner finished with 401 finding(s) in 14.25s. Rule scanner completed with 401 finding(s).
+2026-07-16T01:09:49 scanner-agent:started semgrep started.
+2026-07-16T01:11:09 scanner-agent:completed semgrep finished with 612 finding(s) in 79.50s. Semgrep completed with 612 finding(s).
+2026-07-16T01:11:09 scanner-agent:started gitleaks started.
+2026-07-16T01:11:11 scanner-agent:completed gitleaks finished with 6 finding(s) in 1.84s. Gitleaks completed with 6 finding(s).
+2026-07-16T01:11:11 filter-agent:completed Raw findings: 1019, After filtering: 667, After dedup: 601, Security: 600, Quality: 1
+2026-07-16T01:11:17 batch-agent:completed Django completed with 600 finding(s).

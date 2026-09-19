@@ -1,0 +1,148 @@
+{
+  "surface": "report",
+  "manifest": {
+    "version": 1,
+    "surface": "report",
+    "title": "六目标安全审计 Baseline 最终实验报告",
+    "description": "AgentAudit-LookSec、DeepAudit 与 Sandyaa official 在三个漏洞/修复版本对上的可复核结果。",
+    "generatedAt": "2026-07-17T09:50:00+08:00",
+    "tables": [
+      {
+        "id": "system_summary",
+        "title": "系统级最终结果",
+        "subtitle": "Django、Express、Gogs 三个漏洞/修复版本对，共六目标。",
+        "dataset": "systems",
+        "sourceId": "final_analysis",
+        "density": "dense",
+        "layout": "full",
+        "defaultSort": {"field": "system", "direction": "asc"},
+        "columns": [
+          {"field": "system", "label": "系统", "type": "text"},
+          {"field": "completed", "label": "完成", "type": "text"},
+          {"field": "duration", "label": "有效运行时间", "type": "text"},
+          {"field": "candidates", "label": "候选", "type": "text"},
+          {"field": "cve_hits", "label": "目标 CVE 命中", "type": "text"},
+          {"field": "status", "label": "比较状态", "type": "text"}
+        ]
+      },
+      {
+        "id": "target_summary",
+        "title": "目标级结果",
+        "subtitle": "秒数、候选、内部验证状态和目标 CVE 匹配按原始工件归一化。",
+        "dataset": "targets",
+        "sourceId": "final_analysis",
+        "density": "dense",
+        "layout": "full",
+        "defaultSort": {"field": "target", "direction": "asc"},
+        "columns": [
+          {"field": "system", "label": "系统", "type": "text"},
+          {"field": "target", "label": "目标", "type": "text"},
+          {"field": "seconds", "label": "秒", "format": "number"},
+          {"field": "candidates", "label": "候选", "type": "text"},
+          {"field": "cve_result", "label": "目标 CVE 结果", "type": "text"}
+        ]
+      }
+    ],
+    "charts": [
+      {
+        "id": "completion_chart",
+        "title": "Six-target execution completion",
+        "subtitle": "Completed targets are distinguished from compatibility failures; a failure is not scored as zero findings.",
+        "type": "bar",
+        "dataset": "completion",
+        "sourceId": "final_analysis",
+        "encodings": {
+          "x": {"field": "system", "type": "nominal", "label": "System"},
+          "y": {"field": "completed_count", "type": "quantitative", "label": "Completed targets", "format": "number"}
+        },
+        "yAxisTitle": "Completed targets",
+        "valueFormat": "number"
+      }
+    ],
+    "sources": [
+      {
+        "id": "final_analysis",
+        "label": "Baseline 6 归一化分析",
+        "path": "experiments/results/baselines/20260717-011207-v4pro-baseline6-r1-analysis.json",
+        "query": {
+          "engine": "artifact",
+          "language": "sql",
+          "sql": "SELECT * FROM (VALUES ('AgentAudit-LookSec', 6, 0, 6, 'valid scan output'), ('DeepAudit', 6, 0, 6, 'valid scan output'), ('Sandyaa official', 0, 6, 6, 'compatibility-failed; metrics N/A')) AS completion(system, completed_count, failed_count, total_targets, result_scope)",
+          "description": "Projects the normalized six-target execution status used by the completion chart.",
+          "executed_at": "2026-07-17T09:50:00+08:00"
+        }
+      }
+    ],
+    "blocks": [
+      {
+        "id": "technical_summary",
+        "type": "markdown",
+        "sourceId": "final_analysis",
+        "body": "## 技术摘要\n\nDeepAudit 和 AgentAudit-LookSec 均完成相同六目标；Sandyaa official 六目标均 exit code 1，只形成兼容性结论。按目标漏洞行为和源码证据保守匹配，DeepAudit 命中 Express CVE-2024-29041，目标 CVE 命中 **1/3**；AgentAudit-LookSec 为 **0/3**；两者修复版同 CVE 误报均为 **0/3**。Sandyaa 指标为 **N/A**。这些是三个已知 CVE 的小样本观察，不是完整 Precision、Recall 或 F1。"
+      },
+      {
+        "id": "completion_visual",
+        "type": "chart",
+        "chartId": "completion_chart"
+      },
+      {
+        "id": "limitations",
+        "type": "markdown",
+        "sourceId": "final_analysis",
+        "body": "## 限制与稳健性\n\n每个项目只标注一个目标 CVE，其他候选没有逐项独立定性；AgentAudit-LookSec 的 Gogs 漏洞版 gosec 失败而修复版完成；DeepAudit 的 9 个内部 verified 不能全部当作真阳性；Sandyaa 没有有效扫描输出。因此本实验不发布完整 Precision、Recall 或 F1，也不支持‘自研系统全面优于参考系统’的结论。"
+      }
+    ]
+  },
+  "snapshot": {
+    "version": 1,
+    "generatedAt": "2026-07-17T09:50:00+08:00",
+    "status": "ready",
+    "datasets": {
+      "completion": [
+        {"system": "AgentAudit-LookSec", "completed_count": 6, "failed_count": 0, "total_targets": 6, "result_scope": "valid scan output"},
+        {"system": "DeepAudit", "completed_count": 6, "failed_count": 0, "total_targets": 6, "result_scope": "valid scan output"},
+        {"system": "Sandyaa official", "completed_count": 0, "failed_count": 6, "total_targets": 6, "result_scope": "compatibility-failed; metrics N/A"}
+      ],
+      "systems": [
+        {"system": "AgentAudit-LookSec", "completed": "6/6", "duration": "约 135 分钟", "candidates": "1,957", "verified": "0", "cve_hits": "0/3", "patched_fp": "0/3", "status": "有效结果"},
+        {"system": "DeepAudit", "completed": "6/6", "duration": "5,632 秒", "candidates": "107", "verified": "9", "cve_hits": "1/3", "patched_fp": "0/3", "status": "有效结果"},
+        {"system": "Sandyaa official", "completed": "0/6", "duration": "9,448 秒", "candidates": "N/A", "verified": "N/A", "cve_hits": "N/A", "patched_fp": "N/A", "status": "compatibility-failed"}
+      ],
+      "targets": [
+        {"system": "AgentAudit-LookSec", "target": "Django 4.0.3 vulnerable", "status": "completed", "seconds": 1135, "candidates": "837", "verified": "0", "cve_result": "miss"},
+        {"system": "DeepAudit", "target": "Django 4.0.3 vulnerable", "status": "completed", "seconds": 1577, "candidates": "18", "verified": "1", "cve_result": "miss"},
+        {"system": "Sandyaa official", "target": "Django 4.0.3 vulnerable", "status": "exit 1", "seconds": 38, "candidates": "N/A", "verified": "N/A", "cve_result": "N/A"},
+        {"system": "AgentAudit-LookSec", "target": "Django 4.0.4 patched", "status": "completed", "seconds": 1137, "candidates": "835", "verified": "0", "cve_result": "no same-CVE claim"},
+        {"system": "DeepAudit", "target": "Django 4.0.4 patched", "status": "completed", "seconds": 651, "candidates": "19", "verified": "0", "cve_result": "no same-CVE claim"},
+        {"system": "Sandyaa official", "target": "Django 4.0.4 patched", "status": "exit 1", "seconds": 23, "candidates": "N/A", "verified": "N/A", "cve_result": "N/A"},
+        {"system": "AgentAudit-LookSec", "target": "Express 4.19.1 vulnerable", "status": "completed", "seconds": 370, "candidates": "6", "verified": "0", "cve_result": "miss"},
+        {"system": "DeepAudit", "target": "Express 4.19.1 vulnerable", "status": "completed", "seconds": 1098, "candidates": "10", "verified": "6", "cve_result": "hit CVE-2024-29041"},
+        {"system": "Sandyaa official", "target": "Express 4.19.1 vulnerable", "status": "exit 1", "seconds": 20, "candidates": "N/A", "verified": "N/A", "cve_result": "N/A"},
+        {"system": "AgentAudit-LookSec", "target": "Express 4.19.2 patched", "status": "completed", "seconds": 498, "candidates": "6", "verified": "0", "cve_result": "no same-CVE claim"},
+        {"system": "DeepAudit", "target": "Express 4.19.2 patched", "status": "completed", "seconds": 811, "candidates": "20", "verified": "2", "cve_result": "no same-CVE claim"},
+        {"system": "Sandyaa official", "target": "Express 4.19.2 patched", "status": "exit 1", "seconds": 9331, "candidates": "N/A", "verified": "N/A", "cve_result": "N/A"},
+        {"system": "AgentAudit-LookSec", "target": "Gogs 0.13.3 vulnerable", "status": "completed", "seconds": 2522, "candidates": "94", "verified": "0", "cve_result": "miss"},
+        {"system": "DeepAudit", "target": "Gogs 0.13.3 vulnerable", "status": "completed", "seconds": 660, "candidates": "16", "verified": "0", "cve_result": "miss"},
+        {"system": "Sandyaa official", "target": "Gogs 0.13.3 vulnerable", "status": "exit 1", "seconds": 20, "candidates": "N/A", "verified": "N/A", "cve_result": "N/A"},
+        {"system": "AgentAudit-LookSec", "target": "Gogs 0.13.4 patched", "status": "completed", "seconds": 2435, "candidates": "179", "verified": "0", "cve_result": "no same-CVE claim"},
+        {"system": "DeepAudit", "target": "Gogs 0.13.4 patched", "status": "completed", "seconds": 835, "candidates": "24", "verified": "0", "cve_result": "no same-CVE claim"},
+        {"system": "Sandyaa official", "target": "Gogs 0.13.4 patched", "status": "exit 1", "seconds": 16, "candidates": "N/A", "verified": "N/A", "cve_result": "N/A"}
+      ]
+    },
+    "accessIssues": []
+  },
+  "sources": [
+    {
+      "id": "final_analysis",
+      "label": "Baseline 6 归一化分析",
+      "path": "experiments/results/baselines/20260717-011207-v4pro-baseline6-r1-analysis.json",
+      "query": {
+        "engine": "artifact",
+        "language": "sql",
+        "sql": "SELECT * FROM (VALUES ('AgentAudit-LookSec', 6, 0, 6, 'valid scan output'), ('DeepAudit', 6, 0, 6, 'valid scan output'), ('Sandyaa official', 0, 6, 6, 'compatibility-failed; metrics N/A')) AS completion(system, completed_count, failed_count, total_targets, result_scope)",
+        "description": "Projects the normalized six-target execution status used by the completion chart.",
+        "executed_at": "2026-07-17T09:50:00+08:00"
+      }
+    }
+  ]
+}

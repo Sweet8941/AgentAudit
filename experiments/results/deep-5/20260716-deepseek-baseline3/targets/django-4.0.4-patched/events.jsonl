@@ -1,0 +1,7 @@
+2026-07-16T20:19:59 batch-agent:started Starting target Django 4.0.4 patched.
+2026-07-16T20:19:59 memory-agent:retrieved Retrieved historical audit memory: 837 findings from 2026-07-16T09:39:51.360919+00:00. Confirmed: 3, Rejected: 3, Pending: 831.
+2026-07-16T20:19:59 recon-agent:started Analyzing repository E:\Code\semester6\AgentAudit\1\AgentAudit\datasets\ground-truth\checkouts\django-patched.
+2026-07-16T20:20:21 recon-agent:completed Detected 2748 source files, 2 entry points, languages={'JavaScript': 38, 'Python': 2709, 'Shell': 1}.
+2026-07-16T20:20:21 scanner-agent:started rule-based-scanner started.
+2026-07-16T20:20:36 scanner-agent:completed rule-based-scanner finished with 363 finding(s) in 14.74s. Rule scanner completed with 363 finding(s).
+2026-07-16T20:20:36 scanner-agent:started semgrep started.

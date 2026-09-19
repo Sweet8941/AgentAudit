@@ -1,0 +1,11 @@
+2026-07-16T01:32:43 batch-agent:started Starting target Ansible.
+2026-07-16T01:32:43 recon-agent:started Analyzing E:\Code\semester6\AgentAudit\test\ansible-devel.
+2026-07-16T01:33:10 recon-agent:completed Detected 1741 source files.
+2026-07-16T01:33:10 scanner-agent:started rule-based-scanner started.
+2026-07-16T01:33:18 scanner-agent:completed rule-based-scanner finished with 179 finding(s) in 7.79s. Rule scanner completed with 179 finding(s).
+2026-07-16T01:33:18 scanner-agent:started semgrep started.
+2026-07-16T01:34:15 scanner-agent:completed semgrep finished with 55 finding(s) in 56.97s. Semgrep completed with 55 finding(s).
+2026-07-16T01:34:15 scanner-agent:started gitleaks started.
+2026-07-16T01:34:17 scanner-agent:completed gitleaks finished with 4 finding(s) in 1.88s. Gitleaks completed with 4 finding(s).
+2026-07-16T01:34:17 filter-agent:completed Raw findings: 238, After filtering: 182, After dedup: 149, Security: 149, Quality: 0
+2026-07-16T01:34:19 batch-agent:completed Ansible completed with 149 finding(s).

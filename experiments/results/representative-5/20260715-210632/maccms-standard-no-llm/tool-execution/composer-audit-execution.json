@@ -1,0 +1,10 @@
+{
+  "name": "composer-audit",
+  "status": "completed",
+  "message": "composer audit produced no output (no vulnerabilities).",
+  "findings_count": 0,
+  "duration_seconds": 1.563,
+  "artifacts": [],
+  "artifact_path": "experiments\\results\\representative-5\\20260715-210632\\maccms-standard-no-llm\\tool-execution\\composer-audit-execution.json",
+  "findings": []
+}

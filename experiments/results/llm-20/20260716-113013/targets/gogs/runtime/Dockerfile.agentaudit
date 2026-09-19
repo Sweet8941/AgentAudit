@@ -1,0 +1,5 @@
+FROM python:3.12-slim
+WORKDIR /app
+COPY . /app
+EXPOSE 22
+CMD ["docker", "build", "-t", "agentaudit-target", ".", "&&", "docker", "run", "--rm", "-p", "22:22", "agentaudit-target"]
